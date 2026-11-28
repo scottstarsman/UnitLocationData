@@ -27556,6 +27556,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     21.0111,
+     52.23
+    ]
+   },
+   "properties": {
+    "claim_id": "C14023",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-015C",
+    "unit_name": "XV Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-09-28",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL4960",
+    "location_name": "Warszawa, Masovian (on the Warsaw front)",
+    "location_represents": "sector_center",
+    "precision_km": 25,
+    "confidence": 0.5,
+    "event_type": "command_change",
+    "current_activity": "reports to Eighth Army on the Warsaw front the morning the city capitulated",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-28",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2315;R2318;R001",
+    "source_locator": "R2315: image 4 (CAMO frame 0002)",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      20.6819,
      52.4383
     ]

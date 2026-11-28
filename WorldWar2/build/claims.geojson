@@ -10356,6 +10356,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     20.61667,
+     53.05
+    ]
+   },
+   "properties": {
+    "claim_id": "C14015",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-001D",
+    "unit_name": "1st Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-02",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5239",
+    "location_name": "Grudusk (Góra Kamieńska, between Krzynowłoga Mała and Grudusk)",
+    "location_represents": "front_line_point",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "attack",
+    "current_activity": "storms the fortified Góra Kamieńska position held by the Polish 76th Infantry Regiment",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-02",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2317;R001",
+    "source_locator": "R2317: images 3-4 (CAMO frames 0002-0003)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      19.1167,
      50.8
     ]
@@ -11806,6 +11856,106 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     17.483333,
+     53.35
+    ]
+   },
+   "properties": {
+    "claim_id": "C14007",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-073D",
+    "unit_name": "73rd Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-04",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5234",
+    "location_name": "Więcbork (Vandsburg)",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "division at Vandsburg, ordered forward behind the Corridor toward Tuchel for 5 September",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-04",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2314;R001",
+    "source_locator": "R2314: order image 31 (CAMO frame 0019)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.883333,
+     53.016667
+    ]
+   },
+   "properties": {
+    "claim_id": "C14016",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-001D",
+    "unit_name": "1st Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-04",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5240",
+    "location_name": "Przasnysz (west of)",
+    "location_represents": "main_body",
+    "precision_km": 10,
+    "confidence": 0.7,
+    "event_type": "relocation",
+    "current_activity": "long marches after the Mława battle bring the division to the area west of Przasnysz",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-04",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2317;R001",
+    "source_locator": "R2317: image 6 (CAMO frame 0005)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      19.686667,
      52.546389
     ]
@@ -12148,6 +12298,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2312;R001",
     "source_locator": "R2312: war diary image 17 (CAMO frame 0016)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.1,
+     52.866667
+    ]
+   },
+   "properties": {
+    "claim_id": "C14017",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-001D",
+    "unit_name": "1st Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-05",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5241",
+    "location_name": "Maków Mazowiecki (leading elements)",
+    "location_represents": "main_body",
+    "precision_km": 5,
+    "confidence": 0.7,
+    "event_type": "relocation",
+    "current_activity": "leading elements at Maków; a military bridge over the Orzyc is built the same day",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-05",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2317;R001",
+    "source_locator": "R2317: image 6 (CAMO frame 0005)",
     "sidc": "10061000211211000000"
    }
   },
@@ -13206,6 +13406,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     17.85,
+     53.6
+    ]
+   },
+   "properties": {
+    "claim_id": "C14008",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-073D",
+    "unit_name": "73rd Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-06",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5020",
+    "location_name": "Tuchola (Tuchel)",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "division headquarters at Tuchel; the division marches on through the Tuchel Heath toward Skórcz and the Vistula at Gniew",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-06",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2314;R001",
+    "source_locator": "R2314: order image 37 (CAMO frame 0025)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      22.0731,
      53.1764
     ]
@@ -13848,6 +14098,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2312;R001",
     "source_locator": "R2312: war diary image 25 (CAMO frame 0024)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.385556,
+     52.882778
+    ]
+   },
+   "properties": {
+    "claim_id": "C14018",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-001D",
+    "unit_name": "1st Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-07",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5242",
+    "location_name": "Różan (Narew crossing at)",
+    "location_represents": "front_line_point",
+    "precision_km": 5,
+    "confidence": 0.7,
+    "event_type": "attack",
+    "current_activity": "crosses the Narew at Różan; I.R. 1 over in the night of 6/7 September, the division across on the 7th",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-07",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2317;R001",
+    "source_locator": "R2317: images 6-7 (CAMO frames 0005-0006)",
     "sidc": "10061000211211000000"
    }
   },
@@ -15498,6 +15798,106 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2312;R001",
     "source_locator": "R2312: war diary image 37 (CAMO frame 0036)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.82361111,
+     53.83611111
+    ]
+   },
+   "properties": {
+    "claim_id": "C14009",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-073D",
+    "unit_name": "73rd Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-09",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5017",
+    "location_name": "Gniew (Mewe)",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "division headquarters in the court house (Amtsgericht) at Gniew; the division quartered west of the town",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-09",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2314;R001",
+    "source_locator": "R2314: order images 42 and 44 (CAMO frames 0030, 0032)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.85,
+     52.7
+    ]
+   },
+   "properties": {
+    "claim_id": "C14019",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-001D",
+    "unit_name": "1st Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-09",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5243",
+    "location_name": "Brok (Bug crossing at)",
+    "location_represents": "front_line_point",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "attack",
+    "current_activity": "forces the Bug crossing at Brok; bridgehead formed by the reconnaissance battalion at daybreak",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-09",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2317;R001",
+    "source_locator": "R2317: images 8-9 (CAMO frames 0007-0008)",
     "sidc": "10061000211211000000"
    }
   },
@@ -17706,6 +18106,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     18.533333,
+     53.966667
+    ]
+   },
+   "properties": {
+    "claim_id": "C14010",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-073D",
+    "unit_name": "73rd Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-11",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5235",
+    "location_name": "Starogard Gdański (Preußisch Stargard)",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "division headquarters at Pr. Stargard after the march west of 10 September, now at the disposal of the army high command",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-11",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2314;R001",
+    "source_locator": "R2314: order images 54, 58 and 60 (CAMO frames 0039, 0041, 0043)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      24.0322,
      49.8425
     ]
@@ -18156,6 +18606,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     17.55,
+     53.7
+    ]
+   },
+   "properties": {
+    "claim_id": "C14011",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-073D",
+    "unit_name": "73rd Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-12",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5019",
+    "location_name": "Chojnice (Konitz)",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_move",
+    "current_activity": "division headquarters at Konitz; the division assembles round Konitz and Bütow to entrain for the west",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-12",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2314;R001",
+    "source_locator": "R2314: order image 70 (CAMO frame 0050)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      20.6333,
      50.8742
     ]
@@ -18549,6 +19049,56 @@
     "reference_ids": "R2311;R001",
     "source_locator": "R2311: typed war diary page, image 42 (CAMO frame 0024)",
     "sidc": "10061000211205000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.283333,
+     52.183333
+    ]
+   },
+   "properties": {
+    "claim_id": "C14020",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-001D",
+    "unit_name": "1st Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-13",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5244",
+    "location_name": "Siedlce (in and south-east of)",
+    "location_represents": "main_body",
+    "precision_km": 5,
+    "confidence": 0.7,
+    "event_type": "regroup",
+    "current_activity": "assembles in and south-east of Siedlce, then turns south against Polish columns retreating from Warsaw",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-13",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2317;R001",
+    "source_locator": "R2317: images 10-11 (CAMO frames 0009-0010)",
+    "sidc": "10061000211211000000"
    }
   },
   {
@@ -19198,6 +19748,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2313;R001",
     "source_locator": "R2313: war diary image 24 (CAMO frame 0023)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.16667,
+     52.03333
+    ]
+   },
+   "properties": {
+    "claim_id": "C14021",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-001D",
+    "unit_name": "1st Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-14",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5245",
+    "location_name": "Domanice",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "division command post at Domanice attacked at dawn; fighting in the woods toward Seroczyn and Stoczek",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-14",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2317;R001",
+    "source_locator": "R2317: image 12 (CAMO frame 0011)",
     "sidc": "10061000211211000000"
    }
   },
@@ -23606,6 +24206,106 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     20.4144,
+     52.2775
+    ]
+   },
+   "properties": {
+    "claim_id": "C14014",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-LT-002D",
+    "unit_name": "2nd Light Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Armoured",
+    "date": "1939-09-17",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5238",
+    "location_name": "Grabnik (on the line Grabnik-Kirsztajnów)",
+    "location_represents": "front_line_point",
+    "precision_km": 5,
+    "confidence": 0.7,
+    "event_type": "attack",
+    "current_activity": "Kav.Schützen-Regt. 6 on the line Grabnik-Kirsztajnów at 14:20 on the south side of the Kampinos forest",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-17",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2316;R001",
+    "source_locator": "R2316: images 19 and 20 (CAMO frames 0015, 0016)",
+    "sidc": "10061000211211020000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.616667,
+     51.9
+    ]
+   },
+   "properties": {
+    "claim_id": "C14022",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-001D",
+    "unit_name": "1st Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-17",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5246",
+    "location_name": "Garwolin",
+    "location_represents": "front_line_point",
+    "precision_km": 5,
+    "confidence": 0.7,
+    "event_type": "attack",
+    "current_activity": "I.R. 1 reaches Garwolin; the division advances on the line Garwolin-Łaskarzew to the Vistula",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-17",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2317;R001",
+    "source_locator": "R2317: image 13 (CAMO frame 0012)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      25.2829,
      54.687
     ]
@@ -26748,6 +27448,106 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2311;R001",
     "source_locator": "R2311: typed war diary page, image 82 (CAMO frame 0044)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.625,
+     52.108889
+    ]
+   },
+   "properties": {
+    "claim_id": "C14012",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-ARMY-008A",
+    "unit_name": "Eighth Army (Germany)",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-09-28",
+    "commander": "Johannes Blaskowitz",
+    "commander_person_id": "PE0037",
+    "commander_on_date": "Johannes Blaskowitz",
+    "commander_on_date_person_id": "PE0037",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5236",
+    "location_name": "Grodzisk Mazowiecki",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "army headquarters at Grodzisk; Warsaw capitulation protocol signed 13:15",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-28",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2315;R001",
+    "source_locator": "R2315: image 11 (CAMO frame 0009)",
+    "sidc": "10061000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.433333,
+     52.05
+    ]
+   },
+   "properties": {
+    "claim_id": "C14013",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-029D",
+    "unit_name": "29th Infantry Division (mot.)",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-28",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5237",
+    "location_name": "Żyrardów",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "division in quarters round Żyrardów after the Warsaw fighting; headquarters in the town",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-28",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2315;R001",
+    "source_locator": "R2315: image 14 (CAMO frame 0011)",
     "sidc": "10061000211211000000"
    }
   },

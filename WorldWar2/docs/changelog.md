@@ -1,3 +1,9 @@
+## 28 November 2026 — Poland 1939: German war diaries and orders, third pass (branch poland1939-germandocs-3)
+
+**Scope (Scott t695u).** The 73rd Infantry Division orders, then the next files from the ranked germandocsinrussia.org list, then a careful pass at the handwritten 17th Infantry Division war diary. One commit per source, confidence 0.7 (one source family). Each new claim is a new row (old value none, new value the claim).
+
+**73rd Infantry Division orders (R2314, CAMO 500/12477/498).** Five new claims C14007-C14011 and two new places PL5234-PL5235 (Wikidata coordinates). The division headquarters is placed from the headers of dated division orders: Więcbork (Vandsburg) on 4 September, Tuchola on 6 September, Gniew on 9 September, Starogard Gdański on 11 September and Chojnice on 12 September, before the division entrained for the west on 14-16 September. Ordered march objectives were not entered. The orders put the division at the disposal of the army high command (OKH) from 10 September while Army Group North still sent it orders, so CR4001 (Army Group North) was left unchanged and the question is noted for Scott.
+
 ## 28 November 2026 — Poland 1939: more German war diaries from germandocsinrussia.org (branch poland1939-germandocs-2)
 
 **Scope (Scott t692u).** A systematic pass through the CAMO Bestand 500 finding aids on wwii.germandocsinrussia.org for August-October 1939 Poland files beyond the ten already used, ranked by how many units with one or two pins each file helps. Each file read is entered as its own commit at confidence 0.7 (one source family). Each new claim is a new row (old value none, new value the claim).

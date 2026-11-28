@@ -8,6 +8,8 @@
 
 **XV Corps war diary, 12-18 September (R2316, CAMO 500/12474/232).** One new claim C14014 and one new place PL5238 (Wikidata coordinates): the 2nd Light Division's Kavallerie-Schützen-Regiment 6 on the line Grabnik-Kirsztajnów on the south side of the Kampinos forest at 14:20 on 17 September 1939. The left side of most pages is burnt away, so the corps command posts and most other dated places could not be read and were left out. The diary also quotes Tenth Army orders of 12-14 September that first planned XV Corps for Fourteenth Army and then set it to defend with Eighth Army; these are plans rather than a dated change of command, so the command relations were not changed.
 
+**1st Infantry Division combat report (R2317, CAMO 500/12477/3).** Eight new claims C14015-C14022 and eight new places PL5239-PL5246 (Wikidata coordinates), following the division from the Góra Kamieńska position near Grudusk on 2 September 1939 by way of Przasnysz, Maków, the Narew crossing at Różan and the Bug crossing at Brok, to Siedlce on 13 September, its command post at Domanice on 14 September and Garwolin on 17 September. The undated end-of-campaign moves (rest quarters north of Różan, the demarcation line south of Ostrołęka) were left out.
+
 ## 28 November 2026 — Poland 1939: more German war diaries from germandocsinrussia.org (branch poland1939-germandocs-2)
 
 **Scope (Scott t692u).** A systematic pass through the CAMO Bestand 500 finding aids on wwii.germandocsinrussia.org for August-October 1939 Poland files beyond the ten already used, ranked by how many units with one or two pins each file helps. Each file read is entered as its own commit at confidence 0.7 (one source family). Each new claim is a new row (old value none, new value the claim).

@@ -7202,7 +7202,7 @@ CR4048,C13624,1,asserts_start,1939-09-01,,,,,,,,"Kennedy Chart 4 / Map 7, as of 
 CR4049,C13625,1,asserts_start,1939-09-01,,,,,,,,"Kennedy Chart 4 / Map 7, as of 0445 1 September 1939 (R2256).",narrative
 CR4050,C13626,1,asserts_start,1939-09-01,,,,,,,,"Kennedy Chart 4 / Map 7, as of 0445 1 September 1939 (R2256).",narrative
 CR4051,C13627,1,asserts_start_and_end,1939-09-01,,,,1939-09-01,,,inferred,"Kennedy Chart 4 / Map 7, as of 0445 1 September 1939 (R2256). End dated so the interval does not overlap a later published relation of the same unit; the transfer or later-war start is the day after this valid_to, or a later-war relation begins years later.",narrative
-CR4052,C13628,1,asserts_start,1939-09-01,,,,,,,,"Kennedy Chart 4 / Map 7, as of 0445 1 September 1939 (R2256).",narrative
+CR4052,C13628,1,asserts_start_and_end,1939-09-01,,,,1939-09-07,,,inferred,"Kennedy Chart 4 / Map 7, as of 0445 1 September 1939 (R2256). End dated 7 September 1939, inferred as the day before the Fourteenth Army war diary (R2311) first shows the division with XXII Corps; the 1 September source does not itself date the end.",narrative
 CR4053,C13629,1,asserts_start,1939-09-01,,,,,,,,"Kennedy Chart 4 / Map 7, as of 0445 1 September 1939 (R2256).",narrative
 CR4054,C13630,1,asserts_start_and_end,1939-09-01,,,,1939-09-01,,,inferred,"Kennedy Chart 4 / Map 7, as of 0445 1 September 1939 (R2256). End dated so the interval does not overlap a later published relation of the same unit; the transfer or later-war start is the day after this valid_to, or a later-war relation begins years later.",narrative
 CR4055,C13631,1,asserts_start,1939-09-01,,,,,,,,"Kennedy Map 7, as of 0445 1 September 1939 (R2256).",narrative
@@ -7298,3 +7298,13 @@ CR4021,C13888,1,observed_during,,,,,,,,,The division war diary reports to and re
 CR4021,C13889,1,observed_during,,,,,,,,,The division war diary reports to and receives orders from X Corps (R2278).,
 CR4021,C13890,1,observed_during,,,,,,,,,The division war diary reports to and receives orders from X Corps (R2278).,
 CR3986,C13891,1,observed_during,,,,,,,,,X Corps under Eighth Army in September 1939 (existing relation); the 30th Division war diary names X Corps (R2278).,
+CR4082,C13945,1,asserts_start_and_end,1939-09-08,,,,1939-09-17,,,inferred,"Fourteenth Army war diary (R2311): the 4th Light Division is reported with XXII Corps on 8 September 1939 (in possession of Rzeszów). End dated 17 September 1939, the last dated listing in this increment (Kennedy Map 10 still shows the division with XXII Corps); the war diary does not itself date a later transfer, and an open end would leave a 1939 subordination standing after the campaign.",narrative
+CR4082,C13946,1,observed_during,,,,,,,,,Fourteenth Army war diary (R2311): the 4th Light Division is reported with XXII Corps on this date.,
+CR4082,C13947,1,observed_during,,,,,,,,,Fourteenth Army war diary (R2311): the 4th Light Division is reported with XXII Corps on this date.,
+CR4082,C13948,1,observed_during,,,,,,,,,Fourteenth Army war diary (R2311): the 4th Light Division is reported with XXII Corps on this date.,
+CR4082,C13949,1,observed_during,,,,,,,,,Fourteenth Army war diary (R2311): the 4th Light Division is reported with XXII Corps on this date.,
+CR4082,C13799,1,observed_during,,,,,,,,,Kennedy Map 10 (R2256) shows the 4th Light Division with XXII Corps on 17 September 1939.,
+CR4083,C13950,1,asserts_start_and_end,1939-09-08,,,,1939-09-17,,,inferred,"Fourteenth Army war diary (R2311): the 2nd Panzer Division is reported with XXII Corps on 8 September 1939 (heavy fighting at Kolbuszowa). End dated 17 September 1939, inferred: the last explicit listing with the corps is 15 September, and the division is still in the same army sector on the 17 September Kennedy map; an open_at_last_claim end would overlap later-war relations of the same unit.",narrative
+CR4083,C13951,1,observed_during,,,,,,,,,Fourteenth Army war diary (R2311): the 2nd Panzer Division is reported with XXII Corps on this date.,
+CR4083,C13952,1,observed_during,,,,,,,,,Fourteenth Army war diary (R2311): the 2nd Panzer Division is reported with XXII Corps on this date.,
+CR4083,C13953,1,observed_during,,,,,,,,,Fourteenth Army war diary (R2311): the 2nd Panzer Division is reported with XXII Corps on this date.,

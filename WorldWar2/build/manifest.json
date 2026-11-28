@@ -2,7 +2,7 @@
   "schema_version": "1.1.0",
   "data_version": "1.1.0-rc1",
   "generated_at": "2026-11-24T00:00:00Z",
-  "source_tree_sha256": "c07633ac3cc00a04e280306fb4d97b142b3ba4d4ae6d4107cde63930fd6b1601",
+  "source_tree_sha256": "085e18a69e5312c607c54762b43ab376677a434d7ebff9ad4ff9f6fc3a60d4b3",
   "license": "CC-BY-SA-4.0",
   "citation": {
     "file": "CITATION.cff",
@@ -30,14 +30,14 @@
     },
     {
       "path": "build/all_claims.csv",
-      "bytes": 29637809,
-      "sha256": "a59eaf0e9e8c28c63b08feb36100ad18a75c956a28b7810fba4338a86cc9e965",
+      "bytes": 29641366,
+      "sha256": "9ed519aba486eba514f799b3fdf8b060a71b2977e8c127ea955f086e22b765c9",
       "rows": 13994
     },
     {
       "path": "build/all_claims.json",
-      "bytes": 45839822,
-      "sha256": "0429d846819ce318fc8a44d2767303fe097653eb97bab7820b9b355a677f2f52",
+      "bytes": 45843359,
+      "sha256": "f45d651c440f8647c3ed9e2ad6cda5334c6c73a8022c98bbd63b4e96e1f50b40",
       "rows": 13994
     },
     {
@@ -54,9 +54,9 @@
     },
     {
       "path": "build/command_relations.csv",
-      "bytes": 2087027,
-      "sha256": "29e572362f0dc62b1f02f4120f7ce1d64c2eeb0b7f786010b14a182a539f65aa",
-      "rows": 3374
+      "bytes": 2089184,
+      "sha256": "7ebd9c177b0221d29437478d071f36f5a41bdfe12555b49d79260a4d32568e65",
+      "rows": 3376
     },
     {
       "path": "build/coverage.csv",

@@ -22,7 +22,7 @@ TEMPLATE_RE = re.compile(r'^TT\d{4,}$')
 ASSIGNMENT_RE = re.compile(r'^UT\d{4,}$')
 DATE_RE = re.compile(r'^\d{4}-\d{2}-\d{2}$')
 PARTIAL_DATE_RE = re.compile(r'^\d{4}(-\d{2})?(-\d{2})?$')
-CONFIDENCE_VALUES = ('0.3', '0.5', '0.7', '0.9')
+CONFIDENCE_VALUES = ('0.3', '0.5', '0.7', '0.9')   # TO&E tiers; 0.1 (likely-wrong claim, claims only) is not a TO&E tier
 
 TEMPLATE_HEADER = [
     'template_id', 'template_name', 'nationality', 'domain', 'echelon', 'formation_type',

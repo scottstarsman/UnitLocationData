@@ -45,7 +45,7 @@ If two open pull requests pick the same new identifiers, rebase onto the updated
 
 Prefer free, original-language sources (official histories, contemporary documents, published primary material) over later summaries. Wikipedia is useful for leads and coordinates, but **it is not a source family of its own** in the sense of "two families agree": every Wikipedia language counts as one family, and a Wikipedia page that summarises another work is not a second family next to that work.
 
-Confidence is a 0–1 score for how well the sources support the date and the place, not a verdict on whether the event happened. Only four values are used; the full rubric is in [docs/methodology.md](docs/methodology.md):
+Confidence is a 0–1 score for how well the sources support the date and the place, not a verdict on whether the event happened. Only five values are used; the full rubric is in [docs/methodology.md](docs/methodology.md):
 
 | value | when to use it |
 |---|---|
@@ -53,6 +53,7 @@ Confidence is a 0–1 score for how well the sources support the date and the pl
 | 0.5 | An exact place with one secondary source, or an approximate place with one source family. A day-level date from one solid source often sits here when the place is exact. |
 | 0.7 | An exact place with one authoritative source (for example a US Army official history), or an approximate place with two source families. The preferred claim of a conflict group is at most 0.7. |
 | 0.9 | An exact place, and two independent source families agree. Alternate and disputed claims are at most 0.5, so they never reach 0.9. |
+| 0.1 | Likely not correct: a source states a position that better-supported rows contradict. Only on an alternate or disputed claim of a conflict group; the note says why it is probably wrong and that it is kept to record what the source shows. |
 
 A gazetteer or geocoder (Nominatim, Wikipedia coordinates) does not make a claim independently sourced. Open-ocean pins at a place of kind `sea_position` are capped at confidence 0.5 even when two source families agree; a named strait or enclosed battleground of kind `area` may reach 0.7.
 

@@ -25,7 +25,7 @@ Public ids (`C####`, `CR####`, `PL####`, `R####`, `G####`, `PE####`, `UC####`, `
 
 ## Confidence tiers
 
-The four levels are defined in [docs/methodology.md](docs/methodology.md):
+The five levels are defined in [docs/methodology.md](docs/methodology.md):
 
 | value | rule |
 |---|---|
@@ -33,6 +33,7 @@ The four levels are defined in [docs/methodology.md](docs/methodology.md):
 | 0.7 | exact place with one authoritative source, or an approximate place with two families |
 | 0.5 | exact place with one secondary source, or an approximate place with one family |
 | 0.3 | inferred or representative position, or an approximate date |
+| 0.1 | likely not correct; only on an alternate or disputed claim, kept to record what a source says and later to judge its reliability |
 
 A single source is enough to create a unit (0.3). The preferred claim of a conflict group is at most 0.7; alternate and disputed claims are at most 0.5. Wikipedia is not a source family of its own in the sense of “two families”: every Wikipedia language is one family.
 

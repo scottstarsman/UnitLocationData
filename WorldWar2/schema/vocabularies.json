@@ -143,16 +143,18 @@
     }
   },
   "confidence": {
-    "description": "Numeric 0-1 score applied by rule from location quality and source families. Only these four levels are used.",
+    "description": "Numeric 0-1 score applied by rule from location quality and source families. Only these five levels are used; 0.1 is a flag for a claim that is likely not correct, never a normal position.",
     "values": {
       "0.9": "Exact location and two independent source families agree (Wikipedia, CMH/HyperWar and each other domain count as separate families; several Wikipedia pages count as one).",
       "0.7": "Exact location with one authoritative source (for example the US Army CMH); or approximate location with two source families.",
       "0.5": "Exact location with one secondary source (Wikipedia, local-history page); or approximate location with one source family.",
-      "0.3": "Position inferred or a representative point (HQ not tied to the date, unverified beach, front-line representative point), or the date itself is approximate."
+      "0.3": "Position inferred or a representative point (HQ not tied to the date, unverified beach, front-line representative point), or the date itself is approximate.",
+      "0.1": "Likely not correct: a source states a position that other, better-supported rows contradict (a map label that falls on a unit's known position in another theater, a wrong unit number, a misread date). The row is recorded only so that it shows what the source says and can later be counted to judge how reliable that source is. It is never a normal position: it is always an alternate or disputed claim of a conflict group."
     },
     "rules": [
       "Caps for conflicts: the preferred row of a conflict group is at most 0.7; alternate and disputed rows are at most 0.5.",
-      "A manual override is allowed when the date itself is approximate (use 0.3) and must be explained in notes."
+      "A manual override is allowed when the date itself is approximate (use 0.3) and must be explained in notes.",
+      "0.1 (added 29 November 2026, Scott t711u) is used only on a claim that is an alternate or disputed row of a conflict group (validate.py: an error on a preferred or ungrouped row). The note names the better-supported rows it conflicts with, says why the row is probably wrong, and says it is kept to record what the source shows. The 0.1 rows are the data for judging source reliability later (for example the share of a source's rows that end up at 0.1). Snapshots and unit histories read preferred rows only, so a 0.1 row never becomes the shown position. Missions and TO&E rows do not use 0.1."
     ]
   },
   "event_type": {

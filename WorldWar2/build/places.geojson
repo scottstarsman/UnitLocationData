@@ -114190,8 +114190,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Masovian",
-    "claims_count": 9,
-    "claims_ground": 9,
+    "claims_count": 11,
+    "claims_ground": 11,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -115524,8 +115524,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Masovian",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 3,
+    "claims_ground": 3,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -115731,8 +115731,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Lublin",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -120262,8 +120262,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Masovian",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -121412,6 +121412,167 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.924722,
+     52.375278
+    ]
+   },
+   "properties": {
+    "place_id": "PL5304",
+    "name": "Jabłonna",
+    "alt_names": "Jablonna; Jabłonna (powiat legionowski)",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.885,
+     52.410833
+    ]
+   },
+   "properties": {
+    "place_id": "PL5305",
+    "name": "Chotomów",
+    "alt_names": "Chotomow",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.822222,
+     53.261389
+    ]
+   },
+   "properties": {
+    "place_id": "PL5306",
+    "name": "Lidzbark",
+    "alt_names": "Lidzbark (powiat działdowski); Lidzbark Welski",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Warmian-Masurian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.087222,
+     52.703889
+    ]
+   },
+   "properties": {
+    "place_id": "PL5307",
+    "name": "Pułtusk",
+    "alt_names": "Pultusk",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.380278,
+     51.928333
+    ]
+   },
+   "properties": {
+    "place_id": "PL5308",
+    "name": "Łuków",
+    "alt_names": "Lukow",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Lublin",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.470278,
+     51.133611
+    ]
+   },
+   "properties": {
+    "place_id": "PL5309",
+    "name": "Chełm",
+    "alt_names": "Chelm; Cholm",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Lublin",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.434722,
+     51.274167
+    ]
+   },
+   "properties": {
+    "place_id": "PL5310",
+    "name": "Sawin",
+    "alt_names": "Sawin (województwo lubelskie)",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Lublin",
     "claims_count": 1,
     "claims_ground": 1,
     "claims_air": 0,

@@ -1956,6 +1956,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     20.6819,
+     52.4383
+    ]
+   },
+   "properties": {
+    "claim_id": "C14133",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-ARMY-MODLIN",
+    "unit_name": "Modlin Army",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-08-30",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL4987",
+    "location_name": "Modlin, Masovian",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_move",
+    "current_activity": "the army headquarters moves from Warsaw to Modlin, into the reserve sapper cadet school",
+    "operation_id": "OP-PHASE-FALL-WEISS-POLISH-DEPLOYMENT",
+    "operation": "Polish mobilisation and covering deployment against Germany (Plan Zachód), August 1939",
+    "operation_type": "phase",
+    "campaign": null,
+    "operation_name": null,
+    "sub_operation_name": "Polish deployment Aug 1939",
+    "strength_status": "unknown",
+    "location_date": "1939-08-30",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2326;R001",
+    "source_locator": "R2326: B.I.19/b, Mayer report (PDF p. 10) and Kurzeja report (PDF p. 197) and Gałązka relacja (PDF p. 41)",
+    "sidc": "10031000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      18.61667,
      50.91667
     ]
@@ -11056,6 +11106,106 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     20.63333333,
+     52.86666667
+    ]
+   },
+   "properties": {
+    "claim_id": "C14139",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-008D",
+    "unit_name": "8th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-01",
+    "commander": "Teodor Furgalski",
+    "commander_person_id": "PE0688",
+    "commander_on_date": "Teodor Furgalski",
+    "commander_on_date_person_id": "PE0688",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5253",
+    "location_name": "Ciechanów",
+    "location_represents": "main_body",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "other",
+    "current_activity": "the division stands in the army reserve around Ciechanów under Col. Furgalski on the first day of the war",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-01",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2326;R001",
+    "source_locator": "R2326: B.I.19/b, Schmidt-Borucki report (PDF pp. 34, 35, 83, 85 and 156)",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.822222,
+     53.261389
+    ]
+   },
+   "properties": {
+    "claim_id": "C14140",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-CAV-NOWB",
+    "unit_name": "Nowogródzka Cavalry Brigade",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "brigade",
+    "branch": "Army",
+    "date": "1939-09-01",
+    "commander": "Władysław Anders",
+    "commander_person_id": "PE0685",
+    "commander_on_date": "Władysław Anders",
+    "commander_on_date_person_id": "PE0685",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5306",
+    "location_name": "Lidzbark",
+    "location_represents": "sector_center",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "other",
+    "current_activity": "the brigade stands around Lidzbark and Działdowo on the western flank of the army on the first day of the war",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-01",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2326;R001",
+    "source_locator": "R2326: B.I.19/b, Schmidt-Borucki report (PDF pp. 34, 70 and 77) and Libert sheets (PDF p. 204)",
+    "sidc": "10031000181213000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      20.3667,
      53.1167
     ]
@@ -14006,6 +14156,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     20.6819,
+     52.4383
+    ]
+   },
+   "properties": {
+    "claim_id": "C14134",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-ARMY-MODLIN",
+    "unit_name": "Modlin Army",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-09-04",
+    "commander": "Emil Krukowicz-Przedrzymirski",
+    "commander_person_id": "PE0683",
+    "commander_on_date": "Emil Krukowicz-Przedrzymirski",
+    "commander_on_date_person_id": "PE0683",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL4987",
+    "location_name": "Modlin, Masovian",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "the army headquarters is still at Modlin on the fourth day of the war, before moving to Jabłonna that night",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-04",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2326;R001",
+    "source_locator": "R2326: B.I.19/b, Libert sheets (PDF p. 206) and Mayer report (PDF p. 12)",
+    "sidc": "10031000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      19.686667,
      52.546389
     ]
@@ -15798,6 +15998,156 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2321;R001",
     "source_locator": "R2321: B.I.13/a, Majorkiewicz concept, 5-6 September (PDF p. 31) and Gorzko answers (PDF p. 79) and Krzisch report (PDF p. 128)",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.924722,
+     52.375278
+    ]
+   },
+   "properties": {
+    "claim_id": "C14135",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-ARMY-MODLIN",
+    "unit_name": "Modlin Army",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-09-06",
+    "commander": "Emil Krukowicz-Przedrzymirski",
+    "commander_person_id": "PE0683",
+    "commander_on_date": "Emil Krukowicz-Przedrzymirski",
+    "commander_on_date_person_id": "PE0683",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5304",
+    "location_name": "Jabłonna",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "the army headquarters is at Jabłonna north-east of Warsaw",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-06",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2326;R001",
+    "source_locator": "R2326: B.I.19/b, Mayer report (PDF p. 12) and Gałązka relacja (PDF p. 48) and Libert sheets (PDF p. 210)",
+    "sidc": "10031000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.087222,
+     52.703889
+    ]
+   },
+   "properties": {
+    "claim_id": "C14142",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-OG-WYSZKOW",
+    "unit_name": "Wyszków Operational Group (Odwód NW „Wyszków”)",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-09-06",
+    "commander": "Wincenty Kowalski",
+    "commander_person_id": "PE0681",
+    "commander_on_date": "Wincenty Kowalski",
+    "commander_on_date_person_id": "PE0681",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5307",
+    "location_name": "Pułtusk (forest on the Wyszków road about 7 km from the town)",
+    "location_represents": "headquarters",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "the group headquarters of Gen. Kowalski is in a forest on the Wyszków road about 7 km from Pułtusk",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-06",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2326;R001",
+    "source_locator": "R2326: B.I.19/b, Schmidt-Borucki report (PDF pp. 90, 92 and 161-162)",
+    "sidc": "10031000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.087222,
+     52.703889
+    ]
+   },
+   "properties": {
+    "claim_id": "C14143",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-001D",
+    "unit_name": "1st Legions Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-06",
+    "commander": "Wincenty Kowalski",
+    "commander_person_id": "PE0681",
+    "commander_on_date": "Wincenty Kowalski",
+    "commander_on_date_person_id": "PE0681",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5307",
+    "location_name": "Pułtusk (forest on the Wyszków road)",
+    "location_represents": "main_body",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "defense",
+    "current_activity": "the division, under Gen. Kowalski, is on the Wyszków-Pułtusk axis with the Narew bridgehead at Pułtusk",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-06",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2326;R001",
+    "source_locator": "R2326: B.I.19/b, Schmidt-Borucki report (PDF pp. 90, 92 and 161-162) and Mayer report (PDF p. 11)",
     "sidc": "10031000211211000000"
    }
   },
@@ -17956,6 +18306,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     21.16111111,
+     52.25888889
+    ]
+   },
+   "properties": {
+    "claim_id": "C14136",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-ARMY-MODLIN",
+    "unit_name": "Modlin Army",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-09-08",
+    "commander": "Emil Krukowicz-Przedrzymirski",
+    "commander_person_id": "PE0683",
+    "commander_on_date": "Emil Krukowicz-Przedrzymirski",
+    "commander_on_date_person_id": "PE0683",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5047",
+    "location_name": "Rembertów",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "the army headquarters is at Rembertów, in the infantry training centre",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-08",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2326;R001",
+    "source_locator": "R2326: B.I.19/b, Gałązka relacja (PDF p. 48) and Horoszewicz questionnaire (PDF pp. 186-187) and Mayer report (PDF p. 12)",
+    "sidc": "10031000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      18.25,
      54.6
     ]
@@ -18999,6 +19399,106 @@
     "reference_ids": "R2321;R001",
     "source_locator": "R2321: B.I.13/a, Majorkiewicz concept, 9 September (PDF pp. 36-37, 91) and Bloński report (PDF p. 106)",
     "sidc": "10031000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.16111111,
+     52.25888889
+    ]
+   },
+   "properties": {
+    "claim_id": "C14137",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-ARMY-MODLIN",
+    "unit_name": "Modlin Army",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-09-09",
+    "commander": "Emil Krukowicz-Przedrzymirski",
+    "commander_person_id": "PE0683",
+    "commander_on_date": "Emil Krukowicz-Przedrzymirski",
+    "commander_on_date_person_id": "PE0683",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5047",
+    "location_name": "Rembertów",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "the army headquarters is still at Rembertów on 9 September, before the move east toward Kałuszyn",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-09",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2326;R001",
+    "source_locator": "R2326: B.I.19/b, Gałązka relacja (PDF p. 48) and Horoszewicz questionnaire (PDF pp. 186-187) and Libert sheets (PDF p. 212)",
+    "sidc": "10031000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.885,
+     52.410833
+    ]
+   },
+   "properties": {
+    "claim_id": "C14138",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-020D",
+    "unit_name": "20th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-09",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5305",
+    "location_name": "Chotomów (forest around the village)",
+    "location_represents": "main_body",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "arrival",
+    "current_activity": "the division, over the Modlin bridge at Nowy Dwór, gathers in the Chotomów forest and is given the Struga to Ryń sector",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-09",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2326;R001",
+    "source_locator": "R2326: B.I.19/b, Libert sheets (PDF p. 212) and Schmidt-Borucki report (PDF pp. 97 and 166) and Gałązka relacja (PDF p. 47)",
+    "sidc": "10031000211211000000"
    }
   },
   {
@@ -23098,6 +23598,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2325;R001",
     "source_locator": "R2325: B.I.14/a, chaplain's report, 13 September 1939 (pp. 33-34)",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.380278,
+     51.928333
+    ]
+   },
+   "properties": {
+    "claim_id": "C14144",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-001D",
+    "unit_name": "1st Legions Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-13",
+    "commander": "Wincenty Kowalski",
+    "commander_person_id": "PE0681",
+    "commander_on_date": "Wincenty Kowalski",
+    "commander_on_date_person_id": "PE0681",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5308",
+    "location_name": "Łuków (forests north-west of the town)",
+    "location_represents": "main_body",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "defense",
+    "current_activity": "the division is in the forests north-west of Łuków and is encircled that night",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-13",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2326;R001",
+    "source_locator": "R2326: B.I.19/b, Mayer report (PDF p. 13) and Schmidt-Borucki report (PDF pp. 98, 99 and 167)",
     "sidc": "10031000211211000000"
    }
   },
@@ -29206,6 +29756,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     23.434722,
+     51.274167
+    ]
+   },
+   "properties": {
+    "claim_id": "C14141",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-041D",
+    "unit_name": "41st Reserve Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-18",
+    "commander": "Piekarski",
+    "commander_person_id": "PE0700",
+    "commander_on_date": "Piekarski",
+    "commander_on_date_person_id": "PE0700",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5310",
+    "location_name": "Sawin (forests around the village)",
+    "location_represents": "main_body",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "defense",
+    "current_activity": "the division fights the battle of Sawin with the 33rd Division, whose regiments pass to it",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-18",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2326;R001",
+    "source_locator": "R2326: B.I.19/b, Schmidt-Borucki report (PDF pp. 101, 169 and 170) and Mayer report (PDF p. 13)",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      18.5446,
      54.548
     ]
@@ -29899,6 +30499,56 @@
     "reference_ids": "R2294;R001",
     "source_locator": "R2294: B.I.24/a, diary entry of 19 September 1939 (PDF p. 31)",
     "sidc": "10031000181213000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.470278,
+     51.133611
+    ]
+   },
+   "properties": {
+    "claim_id": "C14145",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-001D",
+    "unit_name": "1st Legions Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-19",
+    "commander": "Wincenty Kowalski",
+    "commander_person_id": "PE0681",
+    "commander_on_date": "Wincenty Kowalski",
+    "commander_on_date_person_id": "PE0681",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5309",
+    "location_name": "Chełm",
+    "location_represents": "main_body",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "arrival",
+    "current_activity": "the remnants of the division reach the army at Chełm; Gen. Kowalski reports there",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-19",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2326;R001",
+    "source_locator": "R2326: B.I.19/b, Schmidt-Borucki report (PDF pp. 101 and 169) and Mayer report (PDF pp. 13-14)",
+    "sidc": "10031000211211000000"
    }
   },
   {
@@ -31799,6 +32449,56 @@
     "reference_ids": "R2294;R001",
     "source_locator": "R2294: B.I.24/a, diary entry of 24 September 1939 (PDF pp. 35-37)",
     "sidc": "10031000181213000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.41666667,
+     50.45
+    ]
+   },
+   "properties": {
+    "claim_id": "C14146",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-001D",
+    "unit_name": "1st Legions Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-24",
+    "commander": "Wincenty Kowalski",
+    "commander_person_id": "PE0681",
+    "commander_on_date": "Wincenty Kowalski",
+    "commander_on_date_person_id": "PE0681",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5056",
+    "location_name": "Tomaszów Lubelski (north-east of the town)",
+    "location_represents": "main_body",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "defense",
+    "current_activity": "the division remnants fight the lost battle of Tomaszów Lubelski, where Gen. Kowalski is captured",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-24",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2326;R001",
+    "source_locator": "R2326: B.I.19/b, Schmidt-Borucki report (PDF pp. 104, 171 and 172) and Mayer report (PDF p. 14)",
+    "sidc": "10031000211211000000"
    }
   },
   {

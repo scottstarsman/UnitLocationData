@@ -58,7 +58,7 @@ This is the most useful check and the one that needs the sample: see "Sampled ro
 - F1. For each sampled claim, recompute the confidence from the rubric (`docs/methodology.md`, "Confidence rubric"; `schema/vocabularies.json`, `confidence`) using what the row cites: is the exactness of the location, and the number of independent source families, what the rubric needs for the level given?
 - F2. Are the caps applied (a preferred claim of a conflict group at most 0.7; alternate and disputed at most 0.5)?
 - F3. Is confidence about the claim's date and place only (as stated), and is that clear to a user? Does any row mix in the event or the importance of the unit?
-- F4. Four levels, applied by rule: is this sufficient and comparable across nationalities and sources of different kinds (a CMH table, a Wikipedia article, a memorial)?
+- F4. Five levels (0.1 is only for likely-wrong alternate or disputed rows), applied by rule: is this sufficient and comparable across nationalities and sources of different kinds (a CMH table, a Wikipedia article, a memorial)?
 - F5. Do the confidence levels correlate with `precision_km` and `location_basis` in a sensible way? (Sort `build/all_claims.csv` by confidence.)
 
 ## G. Vocabulary and controlled lists

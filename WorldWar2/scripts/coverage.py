@@ -14,6 +14,7 @@ import common
 
 MAP_FAMILY = 'loc_12ag_situation_maps'
 GEOCODER = 'gazetteer_geocoder'
+# conf_0_3_or_less is every row below 0.5, so it includes the 0.1 likely-wrong alternates (vocabulary confidence, 29 November 2026)
 BANDS = [('conf_0_9', lambda c: c >= 0.9), ('conf_0_7', lambda c: 0.7 <= c < 0.9), ('conf_0_5', lambda c: 0.5 <= c < 0.7), ('conf_0_3_or_less', lambda c: c < 0.5)]
 UNIT_HEADER = ['unit_id', 'unit_name', 'nationality', 'domain', 'echelon', 'branch', 'first_claim_date', 'last_claim_date', 'span_days', 'claim_count',
                'conf_0_9', 'conf_0_7', 'conf_0_5', 'conf_0_3_or_less', 'map_only_rows', 'map_only_share', 'source_families', 'source_family_list',

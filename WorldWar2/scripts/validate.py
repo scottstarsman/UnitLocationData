@@ -869,6 +869,13 @@ def check_claim_keys(claims, schema):
     return exc
 
 
+def likely_wrong_problem(claim):
+    """Message when a claim at confidence 0.1 (likely not correct, vocabulary confidence) is a preferred or ungrouped row; '' otherwise."""
+    if claim['confidence'] == '0.1' and (claim['claim_status'] == 'preferred' or not claim['conflict_group_id']):
+        return 'confidence 0.1 marks a claim that is likely not correct: it must be an alternate or disputed row of a conflict group, never a preferred or ungrouped row (vocabulary confidence)'
+    return ''
+
+
 def sea_position_problem(place, claim):
     """Message when a claim at a sea_position place has a confidence above 0.5 (a point at sea is capped at 0.5); '' otherwise."""
     if place['kind'] == 'sea_position' and claim['confidence'] and float(claim['confidence']) > 0.5:
@@ -1927,6 +1934,8 @@ def check_missions(units, claims, place_rows, aircraft, vocabs, relset):
         p = places.get(m['target_place_id'])
         if p is not None and p['kind'] == 'sea_position' and m['confidence'] and is_number(m['confidence']) and float(m['confidence']) > 0.5:
             err(w, 'target %s is a sea_position: confidence is at most 0.5' % p['place_id'])
+        if m['confidence'] == '0.1':
+            err(w, 'confidence 0.1 (a claim that is likely not correct) is used on claims only, not on missions')
         ids = br.parse_ids(m['reference_ids'])
         if not ids:
             err(w, 'reference_ids: at least one reference is required')
@@ -2148,6 +2157,8 @@ def main():
                 err(where, 'source must contain at least one URL')
             if row['claim_status'] != 'preferred' and not row['conflict_group_id']:
                 err(where, 'claim_status %s requires a conflict_group_id' % row['claim_status'])
+            if likely_wrong_problem(row):
+                err(where, likely_wrong_problem(row))
             check_strength_json(where, row['strength_json'], vocabs, aircraft)
             if u and u['echelon'] == 'naval_unit':
                 if row['event_type'] == 'redesignation' and not re.search(r'[Rr]eclassified from \S+ to \S+', row['notes']):

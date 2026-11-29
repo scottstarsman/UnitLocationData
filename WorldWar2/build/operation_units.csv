@@ -3574,9 +3574,13 @@ OP-CAMP-SAAR-1939,FR-MOT-012D39,French 12th Motorised Infantry Division (1939),g
 OP-CAMP-SAAR-1939,FR-MOT-015D39,French 15th Motorised Infantry Division (1939),ground,France,Allied,,division,Army,active,direct,campaign,1,1,1,1,0,0,1939-09-07,1939-09-07,UC0818,PE0718,Parisot
 OP-CAMP-SAAR-1939,FR-NAF-002D39,French 2nd North African Infantry Division (1939),ground,France,Allied,,division,Army,active,direct,campaign,1,1,1,1,0,0,1939-09-07,1939-09-07,UC0813,PE0714,Lescanne
 OP-CAMP-SAAR-1939,FR-NAF-004D39,French 4th North African Infantry Division (1939),ground,France,Allied,,division,Army,active,direct,campaign,2,2,2,2,0,0,1939-09-07,1939-09-09,UC0815,PE0713,Sancelme
+OP-CAMP-SAAR-1939,GER-AA-00AAA,Armee-Abteilung A (1939),ground,Germany,Axis,,army,Army,active,direct,campaign,2,2,2,2,0,0,1939-09-10,1939-10-13,UC0842,PE0742,Kurt Freiherr von Hammerstein-Equord
+OP-CAMP-SAAR-1939,GER-ARMY-005A,"Fifth Army (Germany; AOK 5, 1939)",ground,Germany,Axis,,army,Army,active,direct,campaign,1,1,1,1,0,0,1939-09-15,1939-09-15,UC0837,PE0737,Curt Liebmann
+OP-CAMP-SAAR-1939,GER-ARMY-006A,Sixth Army (Germany),ground,Germany,Axis,,army,Army,active,direct,campaign,1,1,1,1,0,0,1939-10-10,1939-10-10,UC0838,PE0738,Walter von Reichenau
 OP-CAMP-SAAR-1939,GER-COR-012C,XII Corps,ground,Germany,Axis,,corps,Army,active,direct,campaign,1,1,1,1,0,0,1939-09-12,1939-09-12,UC0832,PE0732,Walter Schroth
+OP-CAMP-SAAR-1939,GER-COR-023C,XXIII Corps (Kommandostab Eifel and Generalkommando der Grenztruppen Eifel until 18 September 1939),ground,Germany,Axis,,corps,Army,active,direct,campaign,3,3,3,3,0,0,1939-09-18,1939-10-20,UC0840,PE0740,Erich Raschick
 OP-CAMP-SAAR-1939,GER-COR-024C,XXIV Corps (Generalkommando der Grenztruppen Saarpfalz until 17 September 1939; later XXIV Panzer Corps),ground,Germany,Axis,,corps,Army,active,direct,campaign,1,1,1,1,0,0,1939-09-17,1939-09-17,UC0833,PE0733,Walter Kuntze
-OP-CAMP-SAAR-1939,GER-COR-030C,XXX Corps,ground,Germany,Axis,,corps,Army,active,direct,campaign,1,1,1,1,0,0,1939-10-15,1939-10-15,UC0834,PE0734,Otto Hartmann
+OP-CAMP-SAAR-1939,GER-COR-030C,XXX Corps,ground,Germany,Axis,,corps,Army,active,direct,campaign,2,2,2,2,0,0,1939-09-15,1939-10-15,UC0834,PE0734,Otto Hartmann
 OP-CAMP-SAAR-1939,GER-INF-006D,6th Infantry Division,ground,Germany,Axis,,division,Army,active,direct,campaign,3,3,3,3,0,0,1939-09-09,1939-10-15,UC0822,PE0722,Arnold Freiherr von Biegeleben
 OP-CAMP-SAAR-1939,GER-INF-009D,9th Infantry Division,ground,Germany,Axis,,division,Army,active,direct,campaign,2,2,2,2,0,0,1939-09-09,1939-09-15,UC0823,PE0723,Georg von Apell
 OP-CAMP-SAAR-1939,GER-INF-015D,15th Infantry Division,ground,Germany,Axis,,division,Army,active,direct,campaign,3,3,3,3,0,0,1939-09-09,1939-10-06,UC0824;UC0825,PE0724;PE0725,Walter Behschnitt;Friedrich-Wilhelm von Chappuis
@@ -8098,13 +8102,18 @@ OP-PRE-INVASION,FR-MOT-015D39,French 15th Motorised Infantry Division (1939),gro
 OP-PRE-INVASION,FR-NAF-002D39,French 2nd North African Infantry Division (1939),ground,France,,,division,Army,active,rolled_only,phase,0,0,2,2,0,0,1939-09-03,1939-09-07,UC0813,PE0714,Lescanne
 OP-PRE-INVASION,FR-NAF-003D39,French 3rd North African Infantry Division (1939),ground,France,,,division,Army,active,rolled_only,phase,0,0,1,1,0,0,1939-09-03,1939-09-03,UC0814,PE0715,Chapouilly
 OP-PRE-INVASION,FR-NAF-004D39,French 4th North African Infantry Division (1939),ground,France,,,division,Army,active,rolled_only,phase,0,0,3,3,0,0,1939-09-03,1939-09-09,UC0815,PE0713,Sancelme
+OP-PRE-INVASION,GER-AA-00AAA,Armee-Abteilung A (1939),ground,Germany,Axis,,army,Army,active,direct,campaign,1,1,3,3,0,0,1939-09-06,1939-10-13,UC0842,PE0742,Kurt Freiherr von Hammerstein-Equord
 OP-PRE-INVASION,GER-AG-00CG,Army Group C (Heeresgruppe C),ground,Germany,Axis,,army_group,Army,active,direct,umbrella,1,1,1,1,0,0,1939-09-01,1939-09-01,UC0836,PE0736,Wilhelm Ritter von Leeb
 OP-PRE-INVASION,GER-ARMY-001A,First Army (Germany),ground,Germany,Axis,,army,Army,active,direct,umbrella,1,1,1,1,0,0,1939-09-01,1939-09-01,UC0835,PE0735,Erwin von Witzleben
+OP-PRE-INVASION,GER-ARMY-005A,"Fifth Army (Germany; AOK 5, 1939)",ground,Germany,Axis,,army,Army,active,rolled_only,campaign,0,0,1,1,0,0,1939-09-15,1939-09-15,UC0837,PE0737,Curt Liebmann
+OP-PRE-INVASION,GER-ARMY-006A,Sixth Army (Germany),ground,Germany,Axis,,army,Army,active,rolled_only,campaign,0,0,1,1,0,0,1939-10-10,1939-10-10,UC0838,PE0738,Walter von Reichenau
+OP-PRE-INVASION,GER-COR-009C,IX Corps,ground,Germany,Axis,,corps,Army,active,direct,umbrella,2,2,2,2,0,0,1939-09-01,1939-10-25,UC0839,PE0739,Hermann Geyer
 OP-PRE-INVASION,GER-COR-012C,XII Corps,ground,Germany,Axis,,corps,Army,active,direct,campaign,1,1,2,2,0,0,1939-09-12,1940-07-01,UC0832,PE0732,Walter Schroth
 OP-PRE-INVASION,GER-COR-013C,XIII Corps,ground,Germany,Axis,,corps,Army,active,direct,umbrella,4,4,4,4,0,0,1940-07-05,1940-10-18,,,
+OP-PRE-INVASION,GER-COR-023C,XXIII Corps (Kommandostab Eifel and Generalkommando der Grenztruppen Eifel until 18 September 1939),ground,Germany,Axis,,corps,Army,active,direct,campaign,1,1,4,4,0,0,1939-09-18,1939-10-26,UC0840;UC0841,PE0740;PE0741,Erich Raschick;Albrecht Schubert
 OP-PRE-INVASION,GER-COR-024C,XXIV Corps (Generalkommando der Grenztruppen Saarpfalz until 17 September 1939; later XXIV Panzer Corps),ground,Germany,Axis,,corps,Army,active,direct,campaign,1,1,2,2,0,0,1939-09-01,1939-09-17,UC0833,PE0733,Walter Kuntze
 OP-PRE-INVASION,GER-COR-025C,XXV Corps,ground,Germany,Axis,,corps,Army,active,direct,umbrella,7,7,7,7,0,0,1940-06-18,1942-10-15,,,
-OP-PRE-INVASION,GER-COR-030C,XXX Corps,ground,Germany,Axis,,corps,Army,active,rolled_only,campaign,0,0,1,1,0,0,1939-10-15,1939-10-15,UC0834,PE0734,Otto Hartmann
+OP-PRE-INVASION,GER-COR-030C,XXX Corps,ground,Germany,Axis,,corps,Army,active,rolled_only,campaign,0,0,2,2,0,0,1939-09-15,1939-10-15,UC0834,PE0734,Otto Hartmann
 OP-PRE-INVASION,GER-COR-067C,LXVII Corps,ground,Germany,Axis,,corps,Army,active,direct,umbrella,1,1,1,1,0,0,1944-06-05,1944-06-05,UC0112,PE0573,Walter Fischer von Weikersthal
 OP-PRE-INVASION,GER-DIV-405,Division Nr. 405,ground,Germany,Axis,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1942-10-10,1942-10-10,,,
 OP-PRE-INVASION,GER-FJ-002C,II Fallschirmjäger Corps,ground,Germany,Axis,,corps,Luftwaffe,active,direct,umbrella,1,1,1,1,0,0,1944-05-05,1944-05-05,UC0144,PE0344,Eugen Meindl

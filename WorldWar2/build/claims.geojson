@@ -11506,6 +11506,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     7.4345,
+     49.2808
+    ]
+   },
+   "properties": {
+    "claim_id": "C14225",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-009C",
+    "unit_name": "IX Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-09-01",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5333",
+    "location_name": "Saarpfalz (Saarland and western Palatinate)",
+    "location_represents": "sector_center",
+    "precision_km": 50,
+    "confidence": 0.3,
+    "event_type": "hq_observation",
+    "current_activity": "IX. Armeekorps in the Saarpfalz under the 1. Armee (position carried from the 26 August row)",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-09-01",
+    "location_basis": "operational_area",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2337;R001",
+    "source_locator": "R2337: Korps/IXKorps-R.htm, table 1939 row 26. August and Gliederung of 1. September 1939",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      20.3667,
      53.1167
     ]
@@ -17856,6 +17906,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.96,
+     50.9384
+    ]
+   },
+   "properties": {
+    "claim_id": "C14231",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-AA-00AAA",
+    "unit_name": "Armee-Abteilung A (1939)",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-09-06",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0591",
+    "location_name": "Cologne (Köln), North Rhine-Westphalia (Köln-Mülheim)",
+    "location_represents": "headquarters",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "activation",
+    "current_activity": "Armee-Abteilung A formed with headquarters at Köln-Mülheim under Heeresgruppe C",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-09-06",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2337;R002",
+    "source_locator": "R2337: ArmeeAbteilung/ArmeeAbtA-R.htm, text Einsatz und Unterstellung and table 1939 row 6. September",
+    "sidc": "10061000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      22.0731,
      53.1764
     ]
@@ -23656,6 +23756,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.96,
+     50.9384
+    ]
+   },
+   "properties": {
+    "claim_id": "C14232",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-AA-00AAA",
+    "unit_name": "Armee-Abteilung A (1939)",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-09-10",
+    "commander": "Kurt Freiherr von Hammerstein-Equord",
+    "commander_person_id": "PE0742",
+    "commander_on_date": "Kurt Freiherr von Hammerstein-Equord",
+    "commander_on_date_person_id": "PE0742",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL0591",
+    "location_name": "Cologne (Köln), North Rhine-Westphalia (Köln-Mülheim)",
+    "location_represents": "headquarters",
+    "precision_km": 10,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "Armee-Abteilung A: Hammerstein-Equord commander; V., XXVII. and XXX. Armeekorps assigned (Gliederung 11 September)",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-10",
+    "location_basis": "inferred",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2337;R002",
+    "source_locator": "R2337: ArmeeAbteilung/ArmeeAbtA-R.htm, commander list and Gliederung of 11. September 1939",
+    "sidc": "10061000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      19.3667,
      52.2333
     ]
@@ -28399,6 +28549,106 @@
     "reference_ids": "R2337;R001",
     "source_locator": "R2337: Infanteriedivisionen/86ID-R.htm, table 1939 row September and text Einsatz und Unterstellung",
     "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.87,
+     50.39
+    ]
+   },
+   "properties": {
+    "claim_id": "C14223",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-ARMY-005A",
+    "unit_name": "Fifth Army (Germany; AOK 5, 1939)",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-09-15",
+    "commander": "Curt Liebmann",
+    "commander_person_id": "PE0737",
+    "commander_on_date": "Curt Liebmann",
+    "commander_on_date_person_id": "PE0737",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5334",
+    "location_name": "Eifel, Rheinland-Pfalz",
+    "location_represents": "sector_center",
+    "precision_km": 50,
+    "confidence": 0.3,
+    "event_type": "hq_observation",
+    "current_activity": "5. Armee on border security in the west under Heeresgruppe C",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-15",
+    "location_basis": "inferred",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2337;R001",
+    "source_locator": "R2337: Armeen/5Armee-R.htm, table 1939 row 26. August, text Einsatz und Unterstellung and commander list",
+    "sidc": "10061000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.549,
+     51.364
+    ]
+   },
+   "properties": {
+    "claim_id": "C14234",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-030C",
+    "unit_name": "XXX Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-09-15",
+    "commander": "Otto Hartmann",
+    "commander_person_id": "PE0734",
+    "commander_on_date": "Otto Hartmann",
+    "commander_on_date_person_id": "PE0734",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5335",
+    "location_name": "Niederrhein, North Rhine-Westphalia",
+    "location_represents": "sector_center",
+    "precision_km": 50,
+    "confidence": 0.3,
+    "event_type": "hq_observation",
+    "current_activity": "XXX. Armeekorps on the Lower Rhine under Armee-Abteilung A",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-15",
+    "location_basis": "operational_area",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2337;R001",
+    "source_locator": "R2337: Korps/XXXKorps-R.htm, table 1939 row September and text Einsatz und Unterstellung",
+    "sidc": "10061000221210000000"
    }
   },
   {
@@ -33199,6 +33449,56 @@
     "reference_ids": "R2326;R001",
     "source_locator": "R2326: B.I.19/b, Schmidt-Borucki report (PDF pp. 101, 169 and 170) and Mayer report (PDF p. 13)",
     "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.87,
+     50.39
+    ]
+   },
+   "properties": {
+    "claim_id": "C14227",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-023C",
+    "unit_name": "XXIII Corps (Kommandostab Eifel and Generalkommando der Grenztruppen Eifel until 18 September 1939)",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-09-18",
+    "commander": "Erich Raschick",
+    "commander_person_id": "PE0740",
+    "commander_on_date": "Erich Raschick",
+    "commander_on_date_person_id": "PE0740",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5334",
+    "location_name": "Eifel, Rheinland-Pfalz",
+    "location_represents": "sector_center",
+    "precision_km": 50,
+    "confidence": 0.5,
+    "event_type": "redesignation",
+    "current_activity": "Generalkommando der Grenztruppen Eifel renamed XXIII. Armeekorps",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-18",
+    "location_basis": "operational_area",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2337;R001",
+    "source_locator": "R2337: Korps/XXIIIKorps-R.htm, text Einsatz und Unterstellung and table 1939 row 25. August",
+    "sidc": "10061000221210000000"
    }
   },
   {
@@ -38406,6 +38706,106 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.1376,
+     51.7896
+    ]
+   },
+   "properties": {
+    "claim_id": "C14224",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-ARMY-006A",
+    "unit_name": "Sixth Army (Germany)",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-10-10",
+    "commander": "Walter von Reichenau",
+    "commander_person_id": "PE0738",
+    "commander_on_date": "Walter von Reichenau",
+    "commander_on_date_person_id": "PE0738",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL0578",
+    "location_name": "Kleve, North Rhine-Westphalia",
+    "location_represents": "sector_center",
+    "precision_km": 25,
+    "confidence": 0.5,
+    "event_type": "redesignation",
+    "current_activity": "AOK 10 renamed AOK 6 on its move west; border security in the area of Kleve under Heeresgruppe B",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-10-10",
+    "location_basis": "operational_area",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2337;R002",
+    "source_locator": "R2337: Armeen/6Armee-R.htm, table 1939 row 10. Oktober and text Einsatz und Unterstellung",
+    "sidc": "10061000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.87,
+     50.39
+    ]
+   },
+   "properties": {
+    "claim_id": "C14228",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-023C",
+    "unit_name": "XXIII Corps (Kommandostab Eifel and Generalkommando der Grenztruppen Eifel until 18 September 1939)",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-10-10",
+    "commander": "Erich Raschick",
+    "commander_person_id": "PE0740",
+    "commander_on_date": "Erich Raschick",
+    "commander_on_date_person_id": "PE0740",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5334",
+    "location_name": "Eifel, Rheinland-Pfalz",
+    "location_represents": "sector_center",
+    "precision_km": 50,
+    "confidence": 0.5,
+    "event_type": "subordinate_assignment",
+    "current_activity": "XXIII. Armeekorps under the 6. Armee, Heeresgruppe B, in the Eifel",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-10-10",
+    "location_basis": "operational_area",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2337;R001",
+    "source_locator": "R2337: Korps/XXIIIKorps-R.htm, table 1939 row 10. Oktober",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      22.45,
      51.65
     ]
@@ -38449,6 +38849,56 @@
     "reference_ids": "R2270;R001",
     "source_locator": "R2270: leaf 0052 (image 54), Korpsbefehl Nr. 31, handover of command on 13 October 1939 00:00",
     "sidc": "10061000221205000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.96,
+     50.9384
+    ]
+   },
+   "properties": {
+    "claim_id": "C14233",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-AA-00AAA",
+    "unit_name": "Armee-Abteilung A (1939)",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-10-13",
+    "commander": "Kurt Freiherr von Hammerstein-Equord",
+    "commander_person_id": "PE0742",
+    "commander_on_date": "Kurt Freiherr von Hammerstein-Equord",
+    "commander_on_date_person_id": "PE0742",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL0591",
+    "location_name": "Cologne (Köln), North Rhine-Westphalia (Köln-Mülheim)",
+    "location_represents": "headquarters",
+    "precision_km": 10,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "Armee-Abteilung A dissolved to form the Grenzabschnittskommando Süd in Poland",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-10-13",
+    "location_basis": "inferred",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2337;R002",
+    "source_locator": "R2337: ArmeeAbteilung/ArmeeAbtA-R.htm, text Einsatz und Unterstellung",
+    "sidc": "10061000231210000000"
    }
   },
   {
@@ -38761,6 +39211,56 @@
     ]
    },
    "properties": {
+    "claim_id": "C14229",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-023C",
+    "unit_name": "XXIII Corps (Kommandostab Eifel and Generalkommando der Grenztruppen Eifel until 18 September 1939)",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-10-20",
+    "commander": "Erich Raschick",
+    "commander_person_id": "PE0740",
+    "commander_on_date": "Erich Raschick",
+    "commander_on_date_person_id": "PE0740",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL0417",
+    "location_name": "Trier, Rheinland-Pfalz",
+    "location_represents": "headquarters",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "subordinate_assignment",
+    "current_activity": "XXIII. Armeekorps under the 12. Armee, Heeresgruppe A, at Trier",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-10-20",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2337;R001",
+    "source_locator": "R2337: Korps/XXIIIKorps-R.htm, table 1939 rows 20. Oktober and 25. Oktober",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.6414,
+     49.7567
+    ]
+   },
+   "properties": {
     "claim_id": "C8861",
     "conflict_group_id": null,
     "claim_status": "preferred",
@@ -38798,6 +39298,106 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R255;R001",
     "source_locator": "R255: Einsatz und Unterstellung, table of 1939, 21 October row",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.4345,
+     49.2808
+    ]
+   },
+   "properties": {
+    "claim_id": "C14226",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-009C",
+    "unit_name": "IX Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-10-25",
+    "commander": "Hermann Geyer",
+    "commander_person_id": "PE0739",
+    "commander_on_date": "Hermann Geyer",
+    "commander_on_date_person_id": "PE0739",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5333",
+    "location_name": "Saarpfalz (Saarland and western Palatinate)",
+    "location_represents": "sector_center",
+    "precision_km": 50,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "IX. Armeekorps: Geyer commander",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-10-25",
+    "location_basis": "operational_area",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2337;R001",
+    "source_locator": "R2337: Korps/IXKorps-R.htm, commander list and table 1939 row 26. August",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.6414,
+     49.7567
+    ]
+   },
+   "properties": {
+    "claim_id": "C14230",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-023C",
+    "unit_name": "XXIII Corps (Kommandostab Eifel and Generalkommando der Grenztruppen Eifel until 18 September 1939)",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-10-26",
+    "commander": "Albrecht Schubert",
+    "commander_person_id": "PE0741",
+    "commander_on_date": "Albrecht Schubert",
+    "commander_on_date_person_id": "PE0741",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL0417",
+    "location_name": "Trier, Rheinland-Pfalz",
+    "location_represents": "headquarters",
+    "precision_km": 5,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "XXIII. Armeekorps: Schubert commander",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-10-26",
+    "location_basis": "inferred",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2337;R001",
+    "source_locator": "R2337: Korps/XXIIIKorps-R.htm, commander list and table 1939 rows 20. and 25. Oktober",
     "sidc": "10061000221210000000"
    }
   },

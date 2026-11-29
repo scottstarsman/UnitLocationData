@@ -10253,8 +10253,8 @@
     "precision_km": 5,
     "country": "DE",
     "region": "Hessen",
-    "claims_count": 2,
-    "claims_ground": 2,
+    "claims_count": 3,
+    "claims_ground": 3,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -122058,6 +122058,75 @@
     "region": "Rheinland-Pfalz",
     "claims_count": 1,
     "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.042,
+     49.1838
+    ]
+   },
+   "properties": {
+    "place_id": "PL5332",
+    "name": "Bübingen, Saarland",
+    "alt_names": "Bübingen (Saarbrücken)",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "DE",
+    "region": "Saarland",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.4345,
+     49.2808
+    ]
+   },
+   "properties": {
+    "place_id": "PL5333",
+    "name": "Saarpfalz (Saarland and western Palatinate)",
+    "alt_names": "Saarpfalz; Gau Saarpfalz",
+    "kind": "area",
+    "precision_km": 50,
+    "country": "DE",
+    "region": "Saarland / Rheinland-Pfalz",
+    "claims_count": 17,
+    "claims_ground": 17,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.87,
+     50.39
+    ]
+   },
+   "properties": {
+    "place_id": "PL5334",
+    "name": "Eifel, Rheinland-Pfalz",
+    "alt_names": "Eifel",
+    "kind": "area",
+    "precision_km": 50,
+    "country": "DE",
+    "region": "Rheinland-Pfalz",
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }

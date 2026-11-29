@@ -90017,8 +90017,8 @@
     "precision_km": 3,
     "country": "LT",
     "region": "Vilnius",
-    "claims_count": 4,
-    "claims_ground": 4,
+    "claims_count": 5,
+    "claims_ground": 5,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -114144,8 +114144,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Podlaskie",
-    "claims_count": 6,
-    "claims_ground": 6,
+    "claims_count": 7,
+    "claims_ground": 7,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -120009,8 +120009,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Masovian",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 6,
+    "claims_ground": 6,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -120285,8 +120285,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Podlaskie",
-    "claims_count": 2,
-    "claims_ground": 2,
+    "claims_count": 3,
+    "claims_ground": 3,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -121274,6 +121274,144 @@
     "precision_km": 3,
     "country": "BY",
     "region": "Brest",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.990833,
+     53.038056
+    ]
+   },
+   "properties": {
+    "place_id": "PL5298",
+    "name": "Śniadowo",
+    "alt_names": "Sniadowo",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Podlaskie",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.583056,
+     52.743056
+    ]
+   },
+   "properties": {
+    "place_id": "PL5299",
+    "name": "Hajnówka",
+    "alt_names": "Hajnowka",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Podlaskie",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.466667,
+     52.55
+    ]
+   },
+   "properties": {
+    "place_id": "PL5300",
+    "name": "Prużana",
+    "alt_names": "Pruzhany; Prużany",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "BY",
+    "region": "Brest",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.316667,
+     53.083333
+    ]
+   },
+   "properties": {
+    "place_id": "PL5301",
+    "name": "Słonim",
+    "alt_names": "Slonim",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "BY",
+    "region": "Grodno",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.983333,
+     53.116667
+    ]
+   },
+   "properties": {
+    "place_id": "PL5302",
+    "name": "Baranowicze",
+    "alt_names": "Baranavichy",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "BY",
+    "region": "Brest",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.571389,
+     53.081389
+    ]
+   },
+   "properties": {
+    "place_id": "PL5303",
+    "name": "Ostrołęka",
+    "alt_names": "Ostroleka",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Masovian",
     "claims_count": 1,
     "claims_ground": 1,
     "claims_air": 0,

@@ -9448,8 +9448,8 @@
     "precision_km": 5,
     "country": "DE",
     "region": "Rheinland-Pfalz",
-    "claims_count": 19,
-    "claims_ground": 19,
+    "claims_count": 21,
+    "claims_ground": 21,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -13082,8 +13082,8 @@
     "precision_km": 5,
     "country": "DE",
     "region": "North Rhine-Westphalia",
-    "claims_count": 28,
-    "claims_ground": 28,
+    "claims_count": 29,
+    "claims_ground": 29,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -13381,8 +13381,8 @@
     "precision_km": 10,
     "country": "DE",
     "region": "North Rhine-Westphalia",
-    "claims_count": 4,
-    "claims_ground": 3,
+    "claims_count": 7,
+    "claims_ground": 6,
     "claims_air": 1,
     "claims_naval": 0
    }
@@ -122102,8 +122102,8 @@
     "precision_km": 50,
     "country": "DE",
     "region": "Saarland / Rheinland-Pfalz",
-    "claims_count": 17,
-    "claims_ground": 17,
+    "claims_count": 19,
+    "claims_ground": 19,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -122125,8 +122125,31 @@
     "precision_km": 50,
     "country": "DE",
     "region": "Rheinland-Pfalz",
-    "claims_count": 2,
-    "claims_ground": 2,
+    "claims_count": 5,
+    "claims_ground": 5,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.549,
+     51.364
+    ]
+   },
+   "properties": {
+    "place_id": "PL5335",
+    "name": "Niederrhein, North Rhine-Westphalia",
+    "alt_names": "Niederrhein; Lower Rhine",
+    "kind": "area",
+    "precision_km": 50,
+    "country": "DE",
+    "region": "North Rhine-Westphalia",
+    "claims_count": 1,
+    "claims_ground": 1,
     "claims_air": 0,
     "claims_naval": 0
    }

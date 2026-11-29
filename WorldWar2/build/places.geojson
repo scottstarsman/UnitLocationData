@@ -116628,8 +116628,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Kuyavian-Pomeranian",
-    "claims_count": 2,
-    "claims_ground": 2,
+    "claims_count": 8,
+    "claims_ground": 8,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -121573,6 +121573,121 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Lublin",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.871389,
+     52.241944
+    ]
+   },
+   "properties": {
+    "place_id": "PL5311",
+    "name": "Czerniew",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 4,
+    "claims_ground": 4,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.900556,
+     52.606389
+    ]
+   },
+   "properties": {
+    "place_id": "PL5312",
+    "name": "Brześć Kujawski",
+    "alt_names": "Brzesc Kujawski",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Kuyavian-Pomeranian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.535833,
+     52.1775
+    ]
+   },
+   "properties": {
+    "place_id": "PL5313",
+    "name": "Szewce",
+    "alt_names": "Szewce Nadolne",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "PL",
+    "region": "Łódź",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.224167,
+     53.079167
+    ]
+   },
+   "properties": {
+    "place_id": "PL5314",
+    "name": "Solec Kujawski",
+    "alt_names": "Solec Kujawski (town)",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Kuyavian-Pomeranian",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.307,
+     53.811
+    ]
+   },
+   "properties": {
+    "place_id": "PL5315",
+    "name": "Lubichowo–Ocypel–Osieczna area",
+    "alt_names": null,
+    "kind": "area",
+    "precision_km": 10,
+    "country": "PL",
+    "region": "Pomeranian",
     "claims_count": 1,
     "claims_ground": 1,
     "claims_air": 0,

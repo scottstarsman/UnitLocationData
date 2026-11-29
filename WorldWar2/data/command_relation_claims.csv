@@ -7386,3 +7386,19 @@ CR4098,C14164,1,observed_during,,,,,,,,,"The row records the army on 3 September
 CR4099,C14165,1,observed_during,,,,,,,,,"The row records the army on 3 September 1939; the group assignment itself comes from R2331 and R2334, which do not date it.",
 CR4100,C14200,1,observed_during,,,,,,,,,R2333 puts the division under the 20e Corps at the start of the offensive.,
 CR4101,C14199,1,asserts_start_and_end,1939-09-04,,,,1939-11-20,,,narrative,R2335 (after Hiegel) says the division was under the 6e Corps from 4 September 1939 and under the Corps d'armée colonial from 21 November 1939.,narrative
+CR4102,C14221,1,asserts_end,,,,,1940-10-26,,,narrative,"The 1. Armee table of the Lexikon gives Heeresgruppe C until the row of 27 October 1940 (Heeresgruppe D); valid_to is the day before. The old value is: no end (valid_to blank, basi",narrative
+CR4103,C14217,1,asserts_start,1939-09-01,,,,,,,,The XXIV. Armeekorps table row of 1 September 1939 names the 1. Armee and Heeresgruppe C.,
+CR4103,C14218,1,observed_during,,,,,,,,,,
+CR4104,C14219,1,observed_during,,,,,,,,,,
+CR4105,C14220,1,asserts_end,,,,,1940-06-30,,,inferred,"The page text says the corps moved in July 1940 to the 18. Armee, without a day; valid_to is 30 June 1940, the day before the month (inferred value). The old value is: no end (vali",inferred
+CR4106,C14202,1,observed_during,,,,,,,,,,
+CR4107,C14203,1,observed_during,,,,,,,,,,
+CR4108,C14204,1,observed_during,,,,,,,,,,
+CR4109,C14205,1,observed_during,,,,,,,,,,
+CR4110,C14208,1,observed_during,,,,,,,,,,
+CR4111,C14209,1,observed_during,,,,,,,,,,
+CR4112,C14210,1,observed_during,,,,,,,,,,
+CR4112,C14211,1,observed_during,,,,,,,,,,
+CR4112,C14212,1,observed_during,,,,,,,,,,
+CR4113,C14213,1,asserts_start,1939-09-02,,,,,,,,The division table row dated 2 September 1939 names the XXIV. Armeekorps.,
+CR4114,C14207,1,observed_during,,,,,,,,,,

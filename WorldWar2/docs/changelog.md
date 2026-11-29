@@ -1,3 +1,13 @@
+## 28 November 2026 — Poland 1939: 25th Infantry Division from a handwritten PISM file, and Polish August positions (branch poland1939-pism-25dp-august)
+
+**Scope (Scott t699u).** Part 1: one handwritten Polish Institute (PISM) B.I file, B.I.37/a (Sztab 25 Dywizji Piechoty, 25 page images, 21 handwritten and 4 typed), timed from start to commit. Part 2: Polish August 1939 assembly and readiness positions, on the model of the German August window (PR #171).
+
+**Claims, Part 1 (R2320).** Twelve new claims C14031-C14042, all confidence 0.5 (postwar staff accounts, one file) and each a new row (old value none, new value the claim): Kalisz on 2 September, Turek on the 4th, the Warta crossing at Uniejów on the 7th, south of Łęczyca on the 9th, the battle of Łęczyca on the 12th, the Żychlin rest area on the 13th, north of Sochaczew on the 16th, then Warsaw: Młociny on 21 September, Bielany on the 22nd, Fort Szczęśliwice on the 25th, the staff at the girls gymnasium on ul. Piusa XI on the 26th, and the capitulation and departure on the 29th. Four new places PL5249-PL5252 (Wikidata coordinates). The division had four pins (1, 11, 17 and 20 September); the new claims leave those unchanged. Where the accounts disagree with an existing claim (the 11 September Kutno pin, the 17 September Witkowice crossing, the 27 September Warsaw Army surrender) the older claim is kept and the difference is stated on the new claim.
+
+**Command.** Gen. Franciszek Alter, named in every account, is added as person PE0691 with tenure UC0789 (24 August to 29 September 1939). CR3973 (25th Infantry assigned to Poznań Army, open-ended) now has valid_to 20 September (old value none, open_at_last_claim; new value 20 September, inferred from the next claim; valid_from unchanged). CR4092 puts the division under Army Warszawa from 21 to 29 September as unspecified_subordination, because the accounts say it fought in the Warsaw defence under the western-sector commander and do not say assigned or attached.
+
+**Not entered.** The 8 September Dąbie march (the village could not be identified safely and Puchowski dates it three days earlier), the 17 September Sanniki crossing, 19-20 September Palmiry, the 23 September staff address, the post-surrender march to Łowicz, and staff names other than Alter. Private reading notes are in the source-notes folder, not in the repo.
+
 ## 28 November 2026 — Poland 1939: 20th Infantry Division from a handwritten PISM file (branch poland1939-pism-handwritten)
 
 **Scope (Scott t698u).** One handwritten Polish Institute (PISM) B.I file as a sample, to judge readability before doing more. The file chosen is B.I.21/a, 21 pages, covering the 20th Infantry Division, which had only one pin.

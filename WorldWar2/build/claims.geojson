@@ -21112,7 +21112,7 @@
    },
    "properties": {
     "claim_id": "C14009",
-    "conflict_group_id": null,
+    "conflict_group_id": "G320",
     "claim_status": "preferred",
     "unit_id": "GER-INF-073D",
     "unit_name": "73rd Infantry Division",
@@ -21899,6 +21899,56 @@
     "reference_ids": "R2333;R001",
     "source_locator": "R2333: Parcours de guerre du 21e RTA, section on the 4e DINA and Operation Sarre",
     "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.6375,
+     49.4427
+    ]
+   },
+   "properties": {
+    "claim_id": "C14201",
+    "conflict_group_id": "G320",
+    "claim_status": "alternate",
+    "unit_id": "GER-INF-073D",
+    "unit_name": "73rd Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-09",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL1054",
+    "location_name": "Merzig, Saarland",
+    "location_represents": "sector_center",
+    "precision_km": 25,
+    "confidence": 0.3,
+    "event_type": "other",
+    "current_activity": "map label of the division near Merzig; conflicts with the Poland rows of the same day",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-09",
+    "location_basis": "representative_point",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2329;R002",
+    "source_locator": "R2329: map \"L'offensive française dans la Sarre, 7-20 septembre 1939\", label of the 73rd Infantry Division",
+    "sidc": "10061000211211000000"
    }
   },
   {

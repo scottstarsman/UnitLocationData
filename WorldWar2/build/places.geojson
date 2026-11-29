@@ -113661,8 +113661,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Masovian",
-    "claims_count": 16,
-    "claims_ground": 14,
+    "claims_count": 17,
+    "claims_ground": 15,
     "claims_air": 2,
     "claims_naval": 0
    }
@@ -114834,8 +114834,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Pomeranian",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -114880,8 +114880,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Pomeranian",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -114903,8 +114903,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Kuyavian-Pomeranian",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -119802,6 +119802,305 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Podlaskie",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.483333,
+     53.35
+    ]
+   },
+   "properties": {
+    "place_id": "PL5234",
+    "name": "Więcbork (Vandsburg)",
+    "alt_names": "Vandsburg; Wiecbork",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Kuyavian-Pomeranian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.533333,
+     53.966667
+    ]
+   },
+   "properties": {
+    "place_id": "PL5235",
+    "name": "Starogard Gdański (Preußisch Stargard)",
+    "alt_names": "Preußisch Stargard; Pr. Stargard; Starogard",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Pomeranian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.625,
+     52.108889
+    ]
+   },
+   "properties": {
+    "place_id": "PL5236",
+    "name": "Grodzisk Mazowiecki",
+    "alt_names": "Grodzisk",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.433333,
+     52.05
+    ]
+   },
+   "properties": {
+    "place_id": "PL5237",
+    "name": "Żyrardów",
+    "alt_names": "Zyrardow",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.4144,
+     52.2775
+    ]
+   },
+   "properties": {
+    "place_id": "PL5238",
+    "name": "Grabnik",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.61667,
+     53.05
+    ]
+   },
+   "properties": {
+    "place_id": "PL5239",
+    "name": "Grudusk",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.883333,
+     53.016667
+    ]
+   },
+   "properties": {
+    "place_id": "PL5240",
+    "name": "Przasnysz",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.1,
+     52.866667
+    ]
+   },
+   "properties": {
+    "place_id": "PL5241",
+    "name": "Maków Mazowiecki",
+    "alt_names": "Maków",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.385556,
+     52.882778
+    ]
+   },
+   "properties": {
+    "place_id": "PL5242",
+    "name": "Różan",
+    "alt_names": "Rozan",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.85,
+     52.7
+    ]
+   },
+   "properties": {
+    "place_id": "PL5243",
+    "name": "Brok",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.283333,
+     52.183333
+    ]
+   },
+   "properties": {
+    "place_id": "PL5244",
+    "name": "Siedlce",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.16667,
+     52.03333
+    ]
+   },
+   "properties": {
+    "place_id": "PL5245",
+    "name": "Domanice",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.616667,
+     51.9
+    ]
+   },
+   "properties": {
+    "place_id": "PL5246",
+    "name": "Garwolin",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Masovian",
     "claims_count": 1,
     "claims_ground": 1,
     "claims_air": 0,

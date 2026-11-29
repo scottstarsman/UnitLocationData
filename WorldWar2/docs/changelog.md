@@ -8,6 +8,16 @@
 
 **Not entered.** The 8 September Dąbie march (the village could not be identified safely and Puchowski dates it three days earlier), the 17 September Sanniki crossing, 19-20 September Palmiry, the 23 September staff address, the post-surrender march to Łowicz, and staff names other than Alter. Private reading notes are in the source-notes folder, not in the repo.
 
+**Part 2, Polish August 1939 window (Scott t699u).** The theater floor of 1 August 1939 and the checker exception for a pre-war WW2 row already exist from PR #171, so only data was needed, plus one test update:
+
+- `data/nation_allegiance.csv`: new row POL, Allied, 1-31 August 1939 (old value none; the published POL row from 1 September 1939 is unchanged). It is the Polish counterpart of the German row; the note says it records only that the units belong to the side attacked on 1 September.
+- `data/operations.csv`: new phase `OP-PHASE-FALL-WEISS-POLISH-DEPLOYMENT` (Polish mobilisation and covering deployment, Plan Zachód), 1-31 August 1939, nationality scope Poland, under `OP-CAMP-FALL-WEISS` with a `parent_date_exception`.
+- `scripts/semantic_tests.py`: scenario 374 no longer asserts that Poland has no side in August (old value None, new value Allied, because the new row now gives one); new scenario 375 tests the Polish row, the unchanged 1 September row and the new phase. The validator itself did not change.
+- Six August claims C14043-C14048, all confidence 0.5, each a new row: 25th Infantry at Kalisz on 24 August (mobilisation) and 31 August (Prosna covering positions); 20th Infantry with its staff at Ciechanów (dated 1 August, location_basis inferred, because Lelo dates only July-August as a whole) and manning the Mława position on 24 August; 33rd Reserve Infantry at Grodno on 26 August and in the Narew reserve at Uśnik on 30 August. One new place, PL5253 Ciechanów.
+- Command: CR4093 (25th Infantry assigned to Poznań Army, 24-31 August; the start is inferred from the mobilisation and is a little uncertain; CR3973 keeps its published valid_from of 1 September), CR4094 (33rd Reserve Infantry assigned to Narew Operational Group from 29 August, open at the last claim), and the tenure UC0790 (Zieleniewski, 25-31 August; UC0783 keeps its published valid_from of 1 September).
+
+Other Polish files already on hand with August material (B.I.13/a, 17/a, 24/a, 30/A) were not read for this branch; they are the next candidates.
+
 ## 28 November 2026 — Poland 1939: 20th Infantry Division from a handwritten PISM file (branch poland1939-pism-handwritten)
 
 **Scope (Scott t698u).** One handwritten Polish Institute (PISM) B.I file as a sample, to judge readability before doing more. The file chosen is B.I.21/a, 21 pages, covering the 20th Infantry Division, which had only one pin.

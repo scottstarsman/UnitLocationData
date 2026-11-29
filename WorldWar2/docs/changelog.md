@@ -1,3 +1,19 @@
+## 29 November 2026 — Saar 1939, German parents: Lexikon der Wehrmacht pass 2 (branch saar1939-parents)
+
+**Source (R2337, reused).** The Lexikon pages of the 5. Armee, 6. Armee, Armee-Abteilung A, the IX. and XXIII. Armeekorps and (for the September row) the XXX. Armeekorps; the page is in each `source_locator`. Printed days are entered at 0.5, months and carried-forward positions at 0.3 with old and new values in the notes.
+
+**New units (5).** `GER-ARMY-005A` (5. Armee, formed 25 August 1939, to Poland 13 October 1939, renamed 18. Armee 15 May 1940), `GER-ARMY-006A` (6. Armee, formed 10 October 1939 by renaming the AOK 10, the Tenth Army of Poland, `GER-ARMY-010A`; no lineage row was added), `GER-COR-009C` (IX Corps), `GER-COR-023C` (XXIII Corps; Kommandostab Eifel, Generalkommando der Grenztruppen Eifel until 18 September 1939) and `GER-AA-00AAA` (Armee-Abteilung A, formed 6 September 1939 at Köln-Mülheim, dissolved 13 October 1939). One new place, PL5335 (Niederrhein area, 50 km, midpoint of Kleve and Cologne); Cologne, Kleve, Trier and the Saarpfalz and Eifel areas are reused.
+
+**Claims C14223-C14234 (12 new rows).** 5. Armee (15 September, Eifel inferred, 0.3); 6. Armee (10 October, Kleve, 0.5); IX Corps (1 September carried from the 26 August row, 0.3; Geyer from 25 October, 0.3); XXIII Corps (renaming 18 September, 6. Armee 10 October and Trier 20 October at 0.5; Schubert 26 October at 0.3); Armee-Abteilung A (formation 6 September at 0.5; 10 September and the dissolution on 13 October at 0.3); XXX Corps (15 September, Niederrhein, under Armee-Abteilung A, 0.3).
+
+**Existing rows changed.** `C14215` and `C14216` (86th Division, September and October): parent_unit_id old value blank, new value `GER-ARMY-005A` and `GER-COR-023C`; nothing else changed.
+
+**Command.** Six people PE0737-PE0742 and six tenures UC0837-UC0842 (Liebmann, Reichenau, Geyer, Raschick, Schubert, Hammerstein-Equord; dates as printed; Dollmann of the IX Corps is not entered because his start is not dated); a link from the XXX Corps tenure of Hartmann  to the new claim `C14234`. Nine relations CR4115-CR4123: the 5. Armee under Army Group C (ended 12 October 1939, the day before the move to Poland), the 6. Armee under Army Group B, Armee-Abteilung A under Army Group C (`assigned`, the page says "unterstellt"), the IX Corps under the 1. Armee (ended 30 April 1940, inferred, the page names the 6. Armee in May 1940), the XXIII Corps under the 5. and then the 6. Armee, the XXX Corps under Armee-Abteilung A, and the 86th Division under the 5. Armee and then the XXIII Corps.
+
+**Conflicts and gaps.** No conflict group: the Lexikon pages disagree internally, and the rows were left as the division tables give them. The 15. Infanterie-Division is listed on 1 September 1939 by both the IX and XII corps pages; the 86. Infanterie-Division is listed by the XXIII page while its own table names the 5. Armee without a corps. The 12. and 16. Armee of 1939, the V and XXVII Corps and Heeresgruppe D are not in the dataset (the dataset's Twelfth Army is the army of 1945), so those parents stay blank. The 6. Armee's own table row (10 October) precedes the formation date 12 October of the existing Army Group B row.
+
+**Ids used.** C14223-C14234, PL5335, PE0737-PE0742, UC0837-UC0842, CR4115-CR4123. Next free: C14235, PL5336, R2338, PE0743, UC0843, CR4124, G321, MSN0121.
+
 ## 29 November 2026 — Saar 1939, German side: Lexikon der Wehrmacht pass (branch saar1939-lexikon)
 
 **Source (R2337).** One new reference, the Lexikon der Wehrmacht (lexikon-der-wehrmacht.de, Gliederungen pages), read from the page text on 29 November 2026; each claim names its page in `source_locator` and holds at 0.5 (a printed day) or 0.3 (a month or an inferred position). The existing per-page Lexikon references use the older host spelling and cover formation facts only, so the new reference carries the Saar rows. The site is one secondary family.

@@ -11306,6 +11306,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     20.3667,
+     53.1167
+    ]
+   },
+   "properties": {
+    "claim_id": "C14024",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-020D",
+    "unit_name": "20th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-03",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL4963",
+    "location_name": "Mława, Masovian",
+    "location_represents": "main_body",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "defense",
+    "current_activity": "the division is in its third day of defending the Mława position",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-03",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2319;R001",
+    "source_locator": "R2319: B.I.21/a, Dudziński and Lelo, 3 September, defence of the Mława position",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      20.0167,
      49.4667
     ]
@@ -11956,6 +12006,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     20.190833,
+     52.39
+    ]
+   },
+   "properties": {
+    "claim_id": "C14025",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-020D",
+    "unit_name": "20th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-04",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5078",
+    "location_name": "Wyszogród (at the Vistula bridge)",
+    "location_represents": "headquarters",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "withdrawal",
+    "current_activity": "the infantry commander and the division commander meet at the Vistula bridge at Wyszogród in the evening",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-04",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2319;R001",
+    "source_locator": "R2319: B.I.21/a, Lelo, evening 4 September, Vistula crossing at Wyszogród",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      19.686667,
      52.546389
     ]
@@ -12349,6 +12449,56 @@
     "reference_ids": "R2317;R001",
     "source_locator": "R2317: image 6 (CAMO frame 0005)",
     "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.261667,
+     52.322222
+    ]
+   },
+   "properties": {
+    "claim_id": "C14026",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-020D",
+    "unit_name": "20th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-05",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5075",
+    "location_name": "Brochów",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "arrival",
+    "current_activity": "division headquarters at Brochów; units assembling in the Kampinos Forest",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-05",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2319;R001",
+    "source_locator": "R2319: B.I.21/a, Lelo, 5-6 September, division staff at Brochów",
+    "sidc": "10031000211211000000"
    }
   },
   {
@@ -14999,6 +15149,56 @@
     "reference_ids": "R2312;R001",
     "source_locator": "R2312: war diary image 33 (CAMO frame 0032)",
     "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.68416667,
+     52.41916667
+    ]
+   },
+   "properties": {
+    "claim_id": "C14027",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-020D",
+    "unit_name": "20th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-08",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5247",
+    "location_name": "Kazuń Nowy (in the forests of the Kazuń area)",
+    "location_represents": "headquarters",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "arrival",
+    "current_activity": "division headquarters at Kazuń; the division halts in the nearby forests and crosses the Vistula at night",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-08",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2319;R001",
+    "source_locator": "R2319: B.I.21/a, Lelo, 8 September, staff command post at Kazuń",
+    "sidc": "10031000211211000000"
    }
   },
   {
@@ -19106,6 +19306,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     21.10697,
+     52.44209
+    ]
+   },
+   "properties": {
+    "claim_id": "C14028",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-020D",
+    "unit_name": "20th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-13",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5248",
+    "location_name": "Beniaminów (village and fort, and the northern edge of the forest)",
+    "location_represents": "main_body",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "attack",
+    "current_activity": "the division attacks from the Beniaminów forest toward Rynia, Wolica and Siwki",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-13",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2319;R001",
+    "source_locator": "R2319: B.I.21/a, Lelo, 13 September, attack from the Beniaminów forest",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      18.54,
      54.5175
     ]
@@ -19799,6 +20049,56 @@
     "reference_ids": "R2317;R001",
     "source_locator": "R2317: image 12 (CAMO frame 0011)",
     "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.0283,
+     52.2633
+    ]
+   },
+   "properties": {
+    "claim_id": "C14029",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-020D",
+    "unit_name": "20th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-14",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL4982",
+    "location_name": "Praga, Warszawa (railway directorate by Dworzec Wileński; units on a defensive line in Praga)",
+    "location_represents": "headquarters",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "arrival",
+    "current_activity": "the division reaches Praga around 04:00 and takes a defensive line",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-14",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2319;R001",
+    "source_locator": "R2319: B.I.21/a, Lelo, 14 September, arrival in Praga, staff at Dworzec Wileński",
+    "sidc": "10031000211211000000"
    }
   },
   {
@@ -27399,6 +27699,56 @@
     "reference_ids": "R2312;R001",
     "source_locator": "R2312: war diary image 146 (CAMO frame 0145)",
     "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.0283,
+     52.2633
+    ]
+   },
+   "properties": {
+    "claim_id": "C14030",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-020D",
+    "unit_name": "20th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-27",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL4982",
+    "location_name": "Praga, Warszawa (Praga defensive sector)",
+    "location_represents": "main_body",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "surrender",
+    "current_activity": "the division capitulates in its Praga sector at 14:00, at the Warsaw ceasefire",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-27",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2319;R001",
+    "source_locator": "R2319: B.I.21/a, Lelo, 27 September, capitulation in Warsaw at 14:00",
+    "sidc": "10031000211211000000"
    }
   },
   {

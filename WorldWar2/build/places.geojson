@@ -113730,8 +113730,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Masovian",
-    "claims_count": 19,
-    "claims_ground": 19,
+    "claims_count": 20,
+    "claims_ground": 20,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -114121,8 +114121,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Masovian",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 3,
+    "claims_ground": 3,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -116168,8 +116168,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Masovian",
-    "claims_count": 3,
-    "claims_ground": 3,
+    "claims_count": 4,
+    "claims_ground": 4,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -116237,8 +116237,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Masovian",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -120099,6 +120099,52 @@
     "alt_names": null,
     "kind": "point",
     "precision_km": 3,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.68416667,
+     52.41916667
+    ]
+   },
+   "properties": {
+    "place_id": "PL5247",
+    "name": "Kazuń Nowy",
+    "alt_names": "Kazun Nowy; Kazuń",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.10697,
+     52.44209
+    ]
+   },
+   "properties": {
+    "place_id": "PL5248",
+    "name": "Beniaminów",
+    "alt_names": "Benjaminów; Fort Beniaminów; Beniaminow",
+    "kind": "point",
+    "precision_km": 5,
     "country": "PL",
     "region": "Masovian",
     "claims_count": 1,

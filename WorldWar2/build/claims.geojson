@@ -706,6 +706,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     22.0731,
+     53.1764
+    ]
+   },
+   "properties": {
+    "claim_id": "C14119",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-OG-NAREW",
+    "unit_name": "Narew Operational Group",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-08-25",
+    "commander": "Młot-Fijałkowski",
+    "commander_person_id": "PE0692",
+    "commander_on_date": "Młot-Fijałkowski",
+    "commander_on_date_person_id": "PE0692",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL4983",
+    "location_name": "Łomża, Podlaskie",
+    "location_represents": "headquarters",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "activation",
+    "current_activity": "the group headquarters is at Łomża when the artillery commander Gen. Krzisch joins it on 25 August",
+    "operation_id": "OP-PHASE-FALL-WEISS-POLISH-DEPLOYMENT",
+    "operation": "Polish mobilisation and covering deployment against Germany (Plan Zachód), August 1939",
+    "operation_type": "phase",
+    "campaign": null,
+    "operation_name": null,
+    "sub_operation_name": "Polish deployment Aug 1939",
+    "strength_status": "unknown",
+    "location_date": "1939-08-25",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2321;R001",
+    "source_locator": "R2321: B.I.13/a, Krzisch report of 3 November 1939 (PDF p. 123) and Krasodomski staff list (PDF pp. 214-215)",
+    "sidc": "10031000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      18.21361,
      50.67889
     ]
@@ -1698,6 +1748,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2324;R001",
     "source_locator": "R2324: B.I.26/a, typed staff account and the staff officer Janecki, headquarters of 9 DP from 29 August 1939 (pp. 66 and 72)",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.385556,
+     52.882778
+    ]
+   },
+   "properties": {
+    "claim_id": "C14127",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-041D",
+    "unit_name": "41st Reserve Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-08-29",
+    "commander": "Piekarski",
+    "commander_person_id": "PE0700",
+    "commander_on_date": "Piekarski",
+    "commander_on_date_person_id": "PE0700",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5242",
+    "location_name": "Różan",
+    "location_represents": "base",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "activation",
+    "current_activity": "the 41st Reserve Division is forming near Różan under Gen. Piekarski, newly appointed",
+    "operation_id": "OP-PHASE-FALL-WEISS-POLISH-DEPLOYMENT",
+    "operation": "Polish mobilisation and covering deployment against Germany (Plan Zachód), August 1939",
+    "operation_type": "phase",
+    "campaign": null,
+    "operation_name": null,
+    "sub_operation_name": "Polish deployment Aug 1939",
+    "strength_status": "unknown",
+    "location_date": "1939-08-29",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2321;R001",
+    "source_locator": "R2321: B.I.13/a, Bloński report (PDF p. 101)",
     "sidc": "10031000211211000000"
    }
   },
@@ -11906,6 +12006,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     21.990833,
+     53.038056
+    ]
+   },
+   "properties": {
+    "claim_id": "C14120",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-OG-NAREW",
+    "unit_name": "Narew Operational Group",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-09-02",
+    "commander": "Młot-Fijałkowski",
+    "commander_person_id": "PE0692",
+    "commander_on_date": "Młot-Fijałkowski",
+    "commander_on_date_person_id": "PE0692",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5298",
+    "location_name": "Śniadowo",
+    "location_represents": "headquarters",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "the forward command post of the group is at Śniadowo while the main echelon and services sit at Zambrów",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-02",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2321;R001",
+    "source_locator": "R2321: B.I.13/a, Krasodomski questionnaire (PDF pp. 214-215) and Bloński report (PDF pp. 101-106)",
+    "sidc": "10031000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      19.1167,
      50.8
     ]
@@ -14356,6 +14506,106 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     21.385556,
+     52.882778
+    ]
+   },
+   "properties": {
+    "claim_id": "C14128",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-041D",
+    "unit_name": "41st Reserve Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-05",
+    "commander": "Piekarski",
+    "commander_person_id": "PE0700",
+    "commander_on_date": "Piekarski",
+    "commander_on_date_person_id": "PE0700",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5242",
+    "location_name": "Różan",
+    "location_represents": "sector_center",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "defense",
+    "current_activity": "the 41st Reserve Division holds the sector on both sides of Różan, south of the 33rd Division",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-05",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2321;R001",
+    "source_locator": "R2321: B.I.13/a, Krzisch report (PDF pp. 127-128) and Podkowiński relacja (PDF p. 13)",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.571389,
+     53.081389
+    ]
+   },
+   "properties": {
+    "claim_id": "C14131",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-033D",
+    "unit_name": "33rd Reserve Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-05",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Tadeusz Zieleniewski",
+    "commander_on_date_person_id": "PE0686",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "narrative",
+    "place_id": "PL5303",
+    "location_name": "Ostrołęka",
+    "location_represents": "main_body",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "defense",
+    "current_activity": "two thirds of the 33rd Reserve Division stand in reserve in the woods south of Ostrołęka",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-05",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2321;R001",
+    "source_locator": "R2321: B.I.13/a, Krzisch report (PDF p. 127) and Majorkiewicz concept (PDF p. 30) and Bloński report (PDF p. 105)",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      19.9372,
      50.0614
     ]
@@ -15506,6 +15756,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     21.385556,
+     52.882778
+    ]
+   },
+   "properties": {
+    "claim_id": "C14129",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-041D",
+    "unit_name": "41st Reserve Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-06",
+    "commander": "Piekarski",
+    "commander_person_id": "PE0700",
+    "commander_on_date": "Piekarski",
+    "commander_on_date_person_id": "PE0700",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5242",
+    "location_name": "Różan",
+    "location_represents": "main_body",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "withdrawal",
+    "current_activity": "the division is passed to the Narew Group and marches south from Różan, leaving only a cover",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-06",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2321;R001",
+    "source_locator": "R2321: B.I.13/a, Majorkiewicz concept, 5-6 September (PDF p. 31) and Gorzko answers (PDF p. 79) and Krzisch report (PDF p. 128)",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      22.0731,
      53.1764
     ]
@@ -16399,6 +16699,106 @@
     "reference_ids": "R2321;R001",
     "source_locator": "R2321: B.I.13/a, Majorkiewicz concept, 7 September 1939 (PDF pp. 31-33)",
     "sidc": "10031000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.385556,
+     52.882778
+    ]
+   },
+   "properties": {
+    "claim_id": "C14130",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-041D",
+    "unit_name": "41st Reserve Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-07",
+    "commander": "Piekarski",
+    "commander_person_id": "PE0700",
+    "commander_on_date": "Piekarski",
+    "commander_on_date_person_id": "PE0700",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5242",
+    "location_name": "Różan",
+    "location_represents": "main_body",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "other",
+    "current_activity": "in the night of 6/7 September the division fights the 33rd Division by mistake near Różan and loses two battalions",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-07",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2321;R001",
+    "source_locator": "R2321: B.I.13/a, Krzisch report (PDF p. 129) and Majorkiewicz concept, 7 September (PDF p. 33)",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.385556,
+     52.882778
+    ]
+   },
+   "properties": {
+    "claim_id": "C14132",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-033D",
+    "unit_name": "33rd Reserve Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-07",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Tadeusz Zieleniewski",
+    "commander_on_date_person_id": "PE0686",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "narrative",
+    "place_id": "PL5242",
+    "location_name": "Różan",
+    "location_represents": "main_body",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "other",
+    "current_activity": "in the night of 6/7 September the division clashes with the 41st Division by mistake near Różan",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-07",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2321;R001",
+    "source_locator": "R2321: B.I.13/a, Krzisch report (PDF p. 129) and Majorkiewicz concept (PDF p. 34)",
+    "sidc": "10031000211211000000"
    }
   },
   {
@@ -18548,6 +18948,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2323;R001",
     "source_locator": "R2323: B.I.30/A, signals chief, 9 September 1939 (p. 15 of the report)",
+    "sidc": "10031000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.51444444,
+     52.91916667
+    ]
+   },
+   "properties": {
+    "claim_id": "C14121",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-OG-NAREW",
+    "unit_name": "Narew Operational Group",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-09-09",
+    "commander": "Młot-Fijałkowski",
+    "commander_person_id": "PE0692",
+    "commander_on_date": "Młot-Fijałkowski",
+    "commander_on_date_person_id": "PE0692",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5254",
+    "location_name": "Wysokie Mazowieckie",
+    "location_represents": "headquarters",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "the group staff is at the Michałki farm near Wysokie Mazowieckie and receives the Supreme Command order toward Brześć",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-09",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2321;R001",
+    "source_locator": "R2321: B.I.13/a, Majorkiewicz concept, 9 September (PDF pp. 36-37, 91) and Bloński report (PDF p. 106)",
     "sidc": "10031000231210000000"
    }
   },
@@ -21956,6 +22406,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     23.583056,
+     52.743056
+    ]
+   },
+   "properties": {
+    "claim_id": "C14122",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-OG-NAREW",
+    "unit_name": "Narew Operational Group",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-09-12",
+    "commander": "Młot-Fijałkowski",
+    "commander_person_id": "PE0692",
+    "commander_on_date": "Młot-Fijałkowski",
+    "commander_on_date_person_id": "PE0692",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5299",
+    "location_name": "Hajnówka",
+    "location_represents": "headquarters",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "hq_move",
+    "current_activity": "the second echelon of the group staff under Gen. Krzisch withdraws from Bielsk Podlaski to Hajnówka in the night",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-12",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2321;R001",
+    "source_locator": "R2321: B.I.13/a, Bloński report (PDF p. 108) and Krasodomski questionnaire (PDF p. 218) and Schmied oral account (PDF p. 235)",
+    "sidc": "10031000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      20.6333,
      50.8742
     ]
@@ -23406,6 +23906,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     24.466667,
+     52.55
+    ]
+   },
+   "properties": {
+    "claim_id": "C14123",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-OG-NAREW",
+    "unit_name": "Narew Operational Group",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-09-14",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5300",
+    "location_name": "Prużana",
+    "location_represents": "headquarters",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "hq_move",
+    "current_activity": "the remaining staff and motor column of the group stand at Prużana; Gen. Krzisch is the senior officer",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-14",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2321;R001",
+    "source_locator": "R2321: B.I.13/a, Krzisch notes by Żarski (PDF p. 136) and Schmied oral account (PDF p. 235) and Woźniak oral account (PDF p. 95)",
+    "sidc": "10031000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      18.5446,
      54.548
     ]
@@ -23949,6 +24499,56 @@
     "reference_ids": "R2313;R001",
     "source_locator": "R2313: war diary image 25 (CAMO frame 0024)",
     "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.316667,
+     53.083333
+    ]
+   },
+   "properties": {
+    "claim_id": "C14124",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-OG-NAREW",
+    "unit_name": "Narew Operational Group",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-09-15",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5301",
+    "location_name": "Słonim",
+    "location_represents": "main_body",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "hq_move",
+    "current_activity": "the motor column of the group staff, turned back at Zaprudy, reaches Słonim on its way to Baranowicze",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-15",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2321;R001",
+    "source_locator": "R2321: B.I.13/a, Woźniak oral account (PDF p. 95) and Krasodomski questionnaire (PDF p. 219) and Bloński report (PDF p. 109)",
+    "sidc": "10031000231210000000"
    }
   },
   {
@@ -24899,6 +25499,56 @@
     "reference_ids": "R2323;R001",
     "source_locator": "R2323: B.I.30/A, report of Capt. Skrzypkowski, 16 September 1939 (PDF pp. 78-79)",
     "sidc": "10031000211210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.983333,
+     53.116667
+    ]
+   },
+   "properties": {
+    "claim_id": "C14125",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-OG-NAREW",
+    "unit_name": "Narew Operational Group",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-09-16",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5302",
+    "location_name": "Baranowicze",
+    "location_represents": "main_body",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "arrival",
+    "current_activity": "the staff column of the group reaches Baranowicze and is loaded onto railway transports",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-16",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2321;R001",
+    "source_locator": "R2321: B.I.13/a, Woźniak oral account (PDF p. 95) and Krasodomski questionnaire (PDF p. 219) and Bloński report (PDF p. 109)",
+    "sidc": "10031000231210000000"
    }
   },
   {
@@ -28099,6 +28749,56 @@
     "reference_ids": "R2322;R001",
     "source_locator": "R2322: B.I.17/a, Kalendarzyk PBK (annex 1), 17 September, p. 87 of the file",
     "sidc": "10031000181213000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2829,
+     54.687
+    ]
+   },
+   "properties": {
+    "claim_id": "C14126",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-OG-NAREW",
+    "unit_name": "Narew Operational Group",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-09-17",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL3929",
+    "location_name": "Vilnius",
+    "location_represents": "main_body",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "arrival",
+    "current_activity": "the staff column of the group, told of the Soviet invasion that morning, is sent on to Wilno and arrives that evening",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-17",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2321;R001",
+    "source_locator": "R2321: B.I.13/a, Woźniak oral account (PDF p. 95) and Bloński report (PDF p. 109) and Hernik questionnaire (PDF p. 59)",
+    "sidc": "10031000231210000000"
    }
   },
   {

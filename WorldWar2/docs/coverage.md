@@ -6,10 +6,10 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 
 | Domain | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---:|---:|---:|---:|---:|---:|
-| ground | 26 | 2 | 732 | 760 | 274 | 10407 |
+| ground | 26 | 2 | 733 | 761 | 274 | 10421 |
 | air | 20 | 0 | 1361 | 1381 | 608 | 2505 |
 | naval | 62 | 0 | 928 | 990 | 343 | 1194 |
-| **All** | **108** | **2** | **3021** | **3131** | **1225** | **14106** |
+| **All** | **108** | **2** | **3022** | **3132** | **1225** | **14120** |
 
 | Domain | Nationality | Echelon | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---|---|---:|---:|---:|---:|---:|---:|
@@ -42,8 +42,8 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | Netherlands | regiment/battle_group | 0 | 0 | 5 | 5 | 5 | 17 |
 | ground | Netherlands | battalion | 0 | 0 | 3 | 3 | 3 | 4 |
 | ground | Netherlands | other | 1 | 0 | 0 | 1 | 1 | 0 |
-| ground | Poland | army | 0 | 0 | 13 | 13 | 0 | 52 |
-| ground | Poland | division | 0 | 0 | 28 | 28 | 1 | 202 |
+| ground | Poland | army | 0 | 0 | 13 | 13 | 0 | 60 |
+| ground | Poland | division | 0 | 0 | 29 | 29 | 1 | 208 |
 | ground | Poland | brigade | 1 | 0 | 13 | 14 | 1 | 74 |
 | ground | Poland | other | 0 | 0 | 1 | 1 | 0 | 2 |
 | ground | Slovakia | army | 0 | 0 | 1 | 1 | 0 | 2 |
@@ -130,7 +130,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | naval | US | naval_division | 0 | 0 | 21 | 21 | 0 | 21 |
 | naval | US | task_force | 0 | 0 | 6 | 6 | 0 | 10 |
 | naval | US | task_group | 14 | 0 | 14 | 28 | 0 | 15 |
-| **All** | | | **108** | **2** | **3021** | **3131** | **1225** | **14106** |
+| **All** | | | **108** | **2** | **3022** | **3132** | **1225** | **14120** |
 
 ## Operations
 
@@ -139,21 +139,21 @@ Generated from `data/operations.csv` and every claim's `operation_id` (all domai
 | op_type | Operation rows | Rows used by a claim | Claims whose operation_id is of this type |
 |---|---:|---:|---:|
 | umbrella | 15 | 8 | 765 |
-| campaign | 12 | 12 | 9263 |
+| campaign | 12 | 12 | 9275 |
 | operation | 34 | 34 | 2935 |
 | battle | 27 | 27 | 776 |
-| phase | 6 | 6 | 367 |
-| **All** | **94** | **87** | **14106** |
+| phase | 6 | 6 | 369 |
+| **All** | **94** | **87** | **14120** |
 
-Derived extent quality (preferred coordinates, headquarters rows and points 200 km from the median excluded): focal 60, compact 4, broad 20, none 10. A map pin (`primary_place_id`) is a sourced place, not this centroid.
+Derived extent quality (preferred coordinates, headquarters rows and points 200 km from the median excluded): focal 61, compact 4, broad 19, none 10. A map pin (`primary_place_id`) is a sourced place, not this centroid.
 
 ## Places
 
-Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (aliases, claim and unit counts, first and last claim date) is in `build/places.csv`; `build/places.geojson` has one point per place. 5273 places and 1901 alias names for 14106 claims (all domains; claims_ground / claims_air / claims_naval are on each place row).
+Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (aliases, claim and unit counts, first and last claim date) is in `build/places.csv`; `build/places.geojson` has one point per place. 5279 places and 1908 alias names for 14120 claims (all domains; claims_ground / claims_air / claims_naval are on each place row).
 
 | kind | Places | Claims |
 |---|---:|---:|
-| point | 5076 | 12911 |
+| point | 5082 | 12925 |
 | area | 117 | 1017 |
 | line | 28 | 65 |
 | sea_position | 52 | 113 |
@@ -165,7 +165,7 @@ Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (a
 | United Kingdom (GB) | 436 | 1651 |
 | Netherlands (NL) | 537 | 1570 |
 | Belgium (BE) | 385 | 890 |
-| Poland (PL) | 312 | 623 |
+| Poland (PL) | 315 | 633 |
 | Solomon Islands (SB) | 53 | 577 |
 | Luxembourg (LU) | 90 | 234 |
 | Papua New Guinea (PG) | 4 | 50 |
@@ -173,12 +173,12 @@ Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (a
 | Czechia (CZ) | 17 | 30 |
 | Micronesia (Federated States of) (FM) | 1 | 29 |
 | Ukraine (UA) | 15 | 23 |
-| Belarus (BY) | 9 | 18 |
+| Belarus (BY) | 12 | 21 |
 | Russia (RU) | 14 | 15 |
 | Slovakia (SK) | 8 | 11 |
 | Vanuatu (VU) | 3 | 7 |
 | Italy (IT) | 5 | 5 |
-| Lithuania (LT) | 1 | 4 |
+| Lithuania (LT) | 1 | 5 |
 | Norway (NO) | 2 | 4 |
 | Denmark (DK) | 1 | 2 |
 | Moldova (MD) | 1 | 2 |

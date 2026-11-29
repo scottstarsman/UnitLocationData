@@ -6,10 +6,10 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 
 | Domain | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---:|---:|---:|---:|---:|---:|
-| ground | 26 | 2 | 730 | 758 | 274 | 10319 |
+| ground | 26 | 2 | 730 | 758 | 274 | 10337 |
 | air | 20 | 0 | 1361 | 1381 | 608 | 2505 |
 | naval | 62 | 0 | 928 | 990 | 343 | 1194 |
-| **All** | **108** | **2** | **3019** | **3129** | **1225** | **14018** |
+| **All** | **108** | **2** | **3019** | **3129** | **1225** | **14036** |
 
 | Domain | Nationality | Echelon | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---|---|---:|---:|---:|---:|---:|---:|
@@ -43,7 +43,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | Netherlands | battalion | 0 | 0 | 3 | 3 | 3 | 4 |
 | ground | Netherlands | other | 1 | 0 | 0 | 1 | 1 | 0 |
 | ground | Poland | army | 0 | 0 | 12 | 12 | 0 | 42 |
-| ground | Poland | division | 0 | 0 | 27 | 27 | 1 | 156 |
+| ground | Poland | division | 0 | 0 | 27 | 27 | 1 | 174 |
 | ground | Poland | brigade | 1 | 0 | 13 | 14 | 1 | 42 |
 | ground | Poland | other | 0 | 0 | 1 | 1 | 0 | 2 |
 | ground | Slovakia | army | 0 | 0 | 1 | 1 | 0 | 2 |
@@ -130,7 +130,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | naval | US | naval_division | 0 | 0 | 21 | 21 | 0 | 21 |
 | naval | US | task_force | 0 | 0 | 6 | 6 | 0 | 10 |
 | naval | US | task_group | 14 | 0 | 14 | 28 | 0 | 15 |
-| **All** | | | **108** | **2** | **3019** | **3129** | **1225** | **14018** |
+| **All** | | | **108** | **2** | **3019** | **3129** | **1225** | **14036** |
 
 ## Operations
 
@@ -139,21 +139,21 @@ Generated from `data/operations.csv` and every claim's `operation_id` (all domai
 | op_type | Operation rows | Rows used by a claim | Claims whose operation_id is of this type |
 |---|---:|---:|---:|
 | umbrella | 15 | 8 | 765 |
-| campaign | 12 | 12 | 9193 |
+| campaign | 12 | 12 | 9205 |
 | operation | 34 | 34 | 2935 |
 | battle | 27 | 27 | 776 |
-| phase | 5 | 5 | 349 |
-| **All** | **93** | **86** | **14018** |
+| phase | 6 | 6 | 355 |
+| **All** | **94** | **87** | **14036** |
 
-Derived extent quality (preferred coordinates, headquarters rows and points 200 km from the median excluded): focal 60, compact 4, broad 19, none 10. A map pin (`primary_place_id`) is a sourced place, not this centroid.
+Derived extent quality (preferred coordinates, headquarters rows and points 200 km from the median excluded): focal 60, compact 4, broad 19, none 11. A map pin (`primary_place_id`) is a sourced place, not this centroid.
 
 ## Places
 
-Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (aliases, claim and unit counts, first and last claim date) is in `build/places.csv`; `build/places.geojson` has one point per place. 5224 places and 1845 alias names for 14018 claims (all domains; claims_ground / claims_air / claims_naval are on each place row).
+Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (aliases, claim and unit counts, first and last claim date) is in `build/places.csv`; `build/places.geojson` has one point per place. 5229 places and 1853 alias names for 14036 claims (all domains; claims_ground / claims_air / claims_naval are on each place row).
 
 | kind | Places | Claims |
 |---|---:|---:|
-| point | 5027 | 12823 |
+| point | 5032 | 12841 |
 | area | 117 | 1017 |
 | line | 28 | 65 |
 | sea_position | 52 | 113 |
@@ -166,14 +166,14 @@ Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (a
 | Netherlands (NL) | 537 | 1570 |
 | Belgium (BE) | 385 | 890 |
 | Solomon Islands (SB) | 53 | 577 |
-| Poland (PL) | 269 | 542 |
+| Poland (PL) | 274 | 559 |
 | Luxembourg (LU) | 90 | 234 |
 | Papua New Guinea (PG) | 4 | 50 |
 | Austria (AT) | 31 | 49 |
 | Czechia (CZ) | 17 | 30 |
 | Micronesia (Federated States of) (FM) | 1 | 29 |
 | Ukraine (UA) | 11 | 19 |
-| Belarus (BY) | 7 | 15 |
+| Belarus (BY) | 7 | 16 |
 | Russia (RU) | 14 | 15 |
 | Slovakia (SK) | 8 | 11 |
 | Vanuatu (VU) | 3 | 7 |

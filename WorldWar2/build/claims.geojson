@@ -6,6 +6,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     20.63333333,
+     52.86666667
+    ]
+   },
+   "properties": {
+    "claim_id": "C14045",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-020D",
+    "unit_name": "20th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-08-01",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5253",
+    "location_name": "Ciechanów",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "division headquarters at Ciechanów while the division builds the Mława fortifications",
+    "operation_id": "OP-PHASE-FALL-WEISS-POLISH-DEPLOYMENT",
+    "operation": "Polish mobilisation and covering deployment against Germany (Plan Zachód), August 1939",
+    "operation_type": "phase",
+    "campaign": null,
+    "operation_name": null,
+    "sub_operation_name": "Polish deployment Aug 1939",
+    "strength_status": "unknown",
+    "location_date": null,
+    "location_basis": "inferred",
+    "location_temporal_offset_days": null,
+    "reference_ids": "R2319;R001",
+    "source_locator": "R2319: B.I.21/a, Lelo, July-August, division staff at Ciechanów",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      16.75805,
      50.92669
     ]
@@ -149,6 +199,106 @@
     "reference_ids": "R2300;R001",
     "source_locator": "R2300: unit history table, entry 1939/08/24, and items P-1289a and 9123/7",
     "sidc": "10061000171211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.08,
+     51.7575
+    ]
+   },
+   "properties": {
+    "claim_id": "C14043",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-025D",
+    "unit_name": "25th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-08-24",
+    "commander": "Franciszek Alter",
+    "commander_person_id": "PE0691",
+    "commander_on_date": "Franciszek Alter",
+    "commander_on_date_person_id": "PE0691",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5025",
+    "location_name": "Kalisz (Kalisch)",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "activation",
+    "current_activity": "the division mobilises at its Kalisz garrison on the mobilisation alarm",
+    "operation_id": "OP-PHASE-FALL-WEISS-POLISH-DEPLOYMENT",
+    "operation": "Polish mobilisation and covering deployment against Germany (Plan Zachód), August 1939",
+    "operation_type": "phase",
+    "campaign": null,
+    "operation_name": null,
+    "sub_operation_name": "Polish deployment Aug 1939",
+    "strength_status": "unknown",
+    "location_date": "1939-08-24",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2320;R001",
+    "source_locator": "R2320: B.I.37/a, Bajsarowicz and Wroniecki, 24 August, mobilisation of the division at Kalisz",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.3667,
+     53.1167
+    ]
+   },
+   "properties": {
+    "claim_id": "C14046",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-020D",
+    "unit_name": "20th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-08-24",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL4963",
+    "location_name": "Mława, Masovian",
+    "location_represents": "sector_center",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "defense",
+    "current_activity": "combat readiness is ordered and the regiments man the Mława defensive position",
+    "operation_id": "OP-PHASE-FALL-WEISS-POLISH-DEPLOYMENT",
+    "operation": "Polish mobilisation and covering deployment against Germany (Plan Zachód), August 1939",
+    "operation_type": "phase",
+    "campaign": null,
+    "operation_name": null,
+    "sub_operation_name": "Polish deployment Aug 1939",
+    "strength_status": "unknown",
+    "location_date": "1939-08-24",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2319;R001",
+    "source_locator": "R2319: B.I.21/a, Lelo, 24 August, combat readiness and manning of the Mława position",
+    "sidc": "10031000211211000000"
    }
   },
   {
@@ -599,6 +749,56 @@
     "reference_ids": "R2301;R001",
     "source_locator": "R2301: item 37412/1 description, and unit history table entry 1939/08/25",
     "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.8333,
+     53.6667
+    ]
+   },
+   "properties": {
+    "claim_id": "C14047",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-033D",
+    "unit_name": "33rd Reserve Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-08-26",
+    "commander": "Tadeusz Zieleniewski",
+    "commander_person_id": "PE0686",
+    "commander_on_date": "Tadeusz Zieleniewski",
+    "commander_on_date_person_id": "PE0686",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL4995",
+    "location_name": "Grodno (Hrodna)",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "activation",
+    "current_activity": "the division mobilises at Grodno and in the Suwałki-Sejny area",
+    "operation_id": "OP-PHASE-FALL-WEISS-POLISH-DEPLOYMENT",
+    "operation": "Polish mobilisation and covering deployment against Germany (Plan Zachód), August 1939",
+    "operation_type": "phase",
+    "campaign": null,
+    "operation_name": null,
+    "sub_operation_name": "Polish deployment Aug 1939",
+    "strength_status": "unknown",
+    "location_date": "1939-08-26",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2296;R001",
+    "source_locator": "R2296: B.I.15/a, Zieleniewski, 25-27 August, taking command and mobilisation at Grodno",
+    "sidc": "10031000211211000000"
    }
   },
   {
@@ -1156,6 +1356,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     21.91555556,
+     53.08638889
+    ]
+   },
+   "properties": {
+    "claim_id": "C14048",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-033D",
+    "unit_name": "33rd Reserve Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-08-30",
+    "commander": "Tadeusz Zieleniewski",
+    "commander_person_id": "PE0686",
+    "commander_on_date": "Tadeusz Zieleniewski",
+    "commander_on_date_person_id": "PE0686",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5085",
+    "location_name": "Uśnik",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "arrival",
+    "current_activity": "the division moves into the area south of Nowogród as reserve of Narew Operational Group, headquarters at Uśnik",
+    "operation_id": "OP-PHASE-FALL-WEISS-POLISH-DEPLOYMENT",
+    "operation": "Polish mobilisation and covering deployment against Germany (Plan Zachód), August 1939",
+    "operation_type": "phase",
+    "campaign": null,
+    "operation_name": null,
+    "sub_operation_name": "Polish deployment Aug 1939",
+    "strength_status": "unknown",
+    "location_date": "1939-08-30",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2296;R001",
+    "source_locator": "R2296: B.I.15/a, Zieleniewski, 29-30 August, reserve of Narew Operational Group at Uśnik",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      18.61667,
      50.91667
     ]
@@ -1299,6 +1549,56 @@
     "reference_ids": "R2278;R001",
     "source_locator": "R2278: typed page 8 (image 12)",
     "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.08,
+     51.7575
+    ]
+   },
+   "properties": {
+    "claim_id": "C14044",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-025D",
+    "unit_name": "25th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-08-31",
+    "commander": "Franciszek Alter",
+    "commander_person_id": "PE0691",
+    "commander_on_date": "Franciszek Alter",
+    "commander_on_date_person_id": "PE0691",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5025",
+    "location_name": "Kalisz (Kalisch)",
+    "location_represents": "sector_center",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "defense",
+    "current_activity": "covering elements occupy the prepared covering positions on the Prosna while the rest of the division mobilises",
+    "operation_id": "OP-PHASE-FALL-WEISS-POLISH-DEPLOYMENT",
+    "operation": "Polish mobilisation and covering deployment against Germany (Plan Zachód), August 1939",
+    "operation_type": "phase",
+    "campaign": null,
+    "operation_name": null,
+    "sub_operation_name": "Polish deployment Aug 1939",
+    "strength_status": "unknown",
+    "location_date": "1939-08-31",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2320;R001",
+    "source_locator": "R2320: B.I.37/a, Wroniecki, 31 August, covering positions on the Prosna near Kalisz",
+    "sidc": "10031000211211000000"
    }
   },
   {
@@ -6725,10 +7025,10 @@
     "date": "1939-09-01",
     "commander": "unknown",
     "commander_person_id": null,
-    "commander_on_date": null,
-    "commander_on_date_person_id": null,
-    "commander_on_date_source": null,
-    "commander_on_date_basis": null,
+    "commander_on_date": "Franciszek Alter",
+    "commander_on_date_person_id": "PE0691",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "narrative",
     "place_id": "PL5025",
     "location_name": "Kalisz (Kalisch)",
     "location_represents": "main_body",
@@ -10406,6 +10706,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     18.08,
+     51.7575
+    ]
+   },
+   "properties": {
+    "claim_id": "C14031",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-025D",
+    "unit_name": "25th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-02",
+    "commander": "Franciszek Alter",
+    "commander_person_id": "PE0691",
+    "commander_on_date": "Franciszek Alter",
+    "commander_on_date_person_id": "PE0691",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5025",
+    "location_name": "Kalisz (Kalisch)",
+    "location_represents": "main_body",
+    "precision_km": 25,
+    "confidence": 0.5,
+    "event_type": "arrival",
+    "current_activity": "the 56th and 60th regiments reach the Kalisz region, completing the division",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-02",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2320;R001",
+    "source_locator": "R2320: B.I.37/a, Wroniecki, 2 September, regiments gathered in the Kalisz region",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      19.1167,
      50.8
     ]
@@ -12048,6 +12398,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2319;R001",
     "source_locator": "R2319: B.I.21/a, Lelo, evening 4 September, Vistula crossing at Wyszogród",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.5,
+     52.01666667
+    ]
+   },
+   "properties": {
+    "claim_id": "C14032",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-025D",
+    "unit_name": "25th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-04",
+    "commander": "Franciszek Alter",
+    "commander_person_id": "PE0691",
+    "commander_on_date": "Franciszek Alter",
+    "commander_on_date_person_id": "PE0691",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5249",
+    "location_name": "Turek",
+    "location_represents": "main_body",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "withdrawal",
+    "current_activity": "the division withdraws without contact and takes a defensive position in the Turek area",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-04",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2320;R001",
+    "source_locator": "R2320: B.I.37/a, Wroniecki and Gliński, 3-4 September, withdrawal to the Turek area",
     "sidc": "10031000211211000000"
    }
   },
@@ -14306,6 +14706,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     18.80027778,
+     51.97
+    ]
+   },
+   "properties": {
+    "claim_id": "C14033",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-025D",
+    "unit_name": "25th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-07",
+    "commander": "Franciszek Alter",
+    "commander_person_id": "PE0691",
+    "commander_on_date": "Franciszek Alter",
+    "commander_on_date_person_id": "PE0691",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5250",
+    "location_name": "Uniejów",
+    "location_represents": "sector_center",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "defense",
+    "current_activity": "the division crosses the Warta at Uniejów and beats off a German attack on the bridgehead",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-07",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2320;R001",
+    "source_locator": "R2320: B.I.37/a, Wroniecki, Gliński and Puchowski, 6-7 September, Warta crossing at Uniejów",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      22.370278,
      52.951111
     ]
@@ -16106,6 +16556,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     19.2,
+     52.05
+    ]
+   },
+   "properties": {
+    "claim_id": "C14034",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-025D",
+    "unit_name": "25th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-09",
+    "commander": "Franciszek Alter",
+    "commander_person_id": "PE0691",
+    "commander_on_date": "Franciszek Alter",
+    "commander_on_date_person_id": "PE0691",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5147",
+    "location_name": "Łęczyca",
+    "location_represents": "approach_route",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "arrival",
+    "current_activity": "the division reaches the area south of Łęczyca and takes up its start positions for the attack",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-09",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2320;R001",
+    "source_locator": "R2320: B.I.37/a, Wroniecki and Puchowski, 9 September, start positions south of Łęczyca",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      22.25,
      52.9833
     ]
@@ -17425,10 +17925,10 @@
     "date": "1939-09-11",
     "commander": "unknown",
     "commander_person_id": null,
-    "commander_on_date": null,
-    "commander_on_date_person_id": null,
-    "commander_on_date_source": null,
-    "commander_on_date_basis": null,
+    "commander_on_date": "Franciszek Alter",
+    "commander_on_date_person_id": "PE0691",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "narrative",
     "place_id": "PL4997",
     "location_name": "Kutno, Łódź",
     "location_represents": "sector_center",
@@ -18856,6 +19356,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     19.2,
+     52.05
+    ]
+   },
+   "properties": {
+    "claim_id": "C14035",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-025D",
+    "unit_name": "25th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-12",
+    "commander": "Franciszek Alter",
+    "commander_person_id": "PE0691",
+    "commander_on_date": "Franciszek Alter",
+    "commander_on_date_person_id": "PE0691",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5147",
+    "location_name": "Łęczyca",
+    "location_represents": "objective",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "attack",
+    "current_activity": "the division fights the battle of Łęczyca on 10-12 September; the HQ command post moves to Tum",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-12",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2320;R001",
+    "source_locator": "R2320: B.I.37/a, Kopytyński and Puchowski, 10-12 September, battle of Łęczyca",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      20.6333,
      50.8742
     ]
@@ -19348,6 +19898,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2319;R001",
     "source_locator": "R2319: B.I.21/a, Lelo, 13 September, attack from the Beniaminów forest",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.62361111,
+     52.24527778
+    ]
+   },
+   "properties": {
+    "claim_id": "C14036",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-025D",
+    "unit_name": "25th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-13",
+    "commander": "Franciszek Alter",
+    "commander_person_id": "PE0691",
+    "commander_on_date": "Franciszek Alter",
+    "commander_on_date_person_id": "PE0691",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5251",
+    "location_name": "Żychlin",
+    "location_represents": "main_body",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "regroup",
+    "current_activity": "the division moves by night to the Żychlin region and rests for 24 hours",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-13",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2320;R001",
+    "source_locator": "R2320: B.I.37/a, Wroniecki, 13 September, rest in the Żychlin region",
     "sidc": "10031000211211000000"
    }
   },
@@ -21449,6 +22049,56 @@
     "reference_ids": "R2312;R001",
     "source_locator": "R2312: war diary image 83 (CAMO frame 0082)",
     "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.23333,
+     52.23333
+    ]
+   },
+   "properties": {
+    "claim_id": "C14037",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-025D",
+    "unit_name": "25th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-16",
+    "commander": "Franciszek Alter",
+    "commander_person_id": "PE0691",
+    "commander_on_date": "Franciszek Alter",
+    "commander_on_date_person_id": "PE0691",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5142",
+    "location_name": "Sochaczew",
+    "location_represents": "front_line_point",
+    "precision_km": 25,
+    "confidence": 0.5,
+    "event_type": "attack",
+    "current_activity": "the division fights unsuccessfully for a place north of Sochaczew before crossing the Bzura on the 17th",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-16",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2320;R001",
+    "source_locator": "R2320: B.I.37/a, Wroniecki, 15-16 September, area north of Sochaczew",
+    "sidc": "10031000211211000000"
    }
   },
   {
@@ -24325,10 +24975,10 @@
     "date": "1939-09-17",
     "commander": "unknown",
     "commander_person_id": null,
-    "commander_on_date": null,
-    "commander_on_date_person_id": null,
-    "commander_on_date_source": null,
-    "commander_on_date_basis": null,
+    "commander_on_date": "Franciszek Alter",
+    "commander_on_date_person_id": "PE0691",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "narrative",
     "place_id": "PL5075",
     "location_name": "Brochów (and at Witkowice)",
     "location_represents": "main_body",
@@ -25925,10 +26575,10 @@
     "date": "1939-09-20",
     "commander": "unknown",
     "commander_person_id": null,
-    "commander_on_date": null,
-    "commander_on_date_person_id": null,
-    "commander_on_date_source": null,
-    "commander_on_date_basis": null,
+    "commander_on_date": "Franciszek Alter",
+    "commander_on_date_person_id": "PE0691",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "narrative",
     "place_id": "PL5076",
     "location_name": "Młociny (on the highway through the village)",
     "location_represents": "main_body",
@@ -26406,6 +27056,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     20.920556,
+     52.309167
+    ]
+   },
+   "properties": {
+    "claim_id": "C14038",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-025D",
+    "unit_name": "25th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-21",
+    "commander": "Franciszek Alter",
+    "commander_person_id": "PE0691",
+    "commander_on_date": "Franciszek Alter",
+    "commander_on_date_person_id": "PE0691",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5076",
+    "location_name": "Młociny",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_move",
+    "current_activity": "the remnants break through to Młociny; the first command post in Warsaw is the manor at Młociny",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-21",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2320;R001",
+    "source_locator": "R2320: B.I.37/a, Wroniecki, Kopytyński and Lech, 21 September, remnants and staff at Młociny",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      23.6852,
      52.0938
     ]
@@ -26699,6 +27399,56 @@
     "reference_ids": "R2300;R001",
     "source_locator": "R2300: unit history table, entry 1939/09/22, and item P-1289a",
     "sidc": "10061000171211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.93388889,
+     52.28888889
+    ]
+   },
+   "properties": {
+    "claim_id": "C14039",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-025D",
+    "unit_name": "25th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-22",
+    "commander": "Franciszek Alter",
+    "commander_person_id": "PE0691",
+    "commander_on_date": "Franciszek Alter",
+    "commander_on_date_person_id": "PE0691",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5105",
+    "location_name": "Bielany, Warsaw",
+    "location_represents": "sector_center",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "defense",
+    "current_activity": "the 60th Infantry Regiment and the artillery group hold the Bielany wood from the Vistula to Zdobycz Robotnicza",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-22",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2320;R001",
+    "source_locator": "R2320: B.I.37/a, Lech, 22 September, defence of Las Bielański",
+    "sidc": "10031000211211000000"
    }
   },
   {
@@ -27206,6 +27956,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     20.95,
+     52.206944
+    ]
+   },
+   "properties": {
+    "claim_id": "C14040",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-025D",
+    "unit_name": "25th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-25",
+    "commander": "Franciszek Alter",
+    "commander_person_id": "PE0691",
+    "commander_on_date": "Franciszek Alter",
+    "commander_on_date_person_id": "PE0691",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL5252",
+    "location_name": "Fort Szczęśliwice",
+    "location_represents": "objective",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "counterattack",
+    "current_activity": "the 29th Infantry Regiment attacks to retake Fort Szczęśliwice and fails",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-25",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2320;R001",
+    "source_locator": "R2320: B.I.37/a, Lech, 23-25 September, western sector and Fort Szczęśliwice",
+    "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      22.973056,
      50.500556
     ]
@@ -27299,6 +28099,56 @@
     "reference_ids": "R2284;R001",
     "source_locator": "R2284: B.I.18/a, Podhorski march table, rest in the Witoroż area on 26 September, with minor fights against Soviet forces, after a 50 km march there on the night of 25-26 September",
     "sidc": "10031000181213000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.0111,
+     52.23
+    ]
+   },
+   "properties": {
+    "claim_id": "C14041",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-025D",
+    "unit_name": "25th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-26",
+    "commander": "Franciszek Alter",
+    "commander_person_id": "PE0691",
+    "commander_on_date": "Franciszek Alter",
+    "commander_on_date_person_id": "PE0691",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL4960",
+    "location_name": "Warszawa, Masovian (girls gymnasium on ul. Piusa XI (ground floor))",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_move",
+    "current_activity": "the division staff moves to the ground floor of the girls gymnasium on ul. Piusa XI after its earlier post is bombed",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-26",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2320;R001",
+    "source_locator": "R2320: B.I.37/a, Lech and Kopytyński, 26 September, HQ at the girls gymnasium on ul. Piusa XI",
+    "sidc": "10031000211211000000"
    }
   },
   {
@@ -28249,6 +29099,56 @@
     "reference_ids": "R2275;R001",
     "source_locator": "R2275: report p. 7 (image 13), section 12 \"Erneuter Vormarsch zum Bug\"",
     "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.0111,
+     52.23
+    ]
+   },
+   "properties": {
+    "claim_id": "C14042",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "POL-INF-025D",
+    "unit_name": "25th Infantry Division",
+    "nationality": "Poland",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-29",
+    "commander": "Franciszek Alter",
+    "commander_person_id": "PE0691",
+    "commander_on_date": "Franciszek Alter",
+    "commander_on_date_person_id": "PE0691",
+    "commander_on_date_source": "claim",
+    "commander_on_date_basis": "stated",
+    "place_id": "PL4960",
+    "location_name": "Warszawa, Masovian (ul. Piusa XI and ul. Mazowiecka)",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "surrender",
+    "current_activity": "the division capitulates; the staff releases the soldiers and the division leaves Warsaw at 20:30",
+    "operation_id": "OP-CAMP-FALL-WEISS",
+    "operation": "German invasion of Poland (Fall Weiss)",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Fall Weiss",
+    "strength_status": "unknown",
+    "location_date": "1939-09-29",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2320;R001",
+    "source_locator": "R2320: B.I.37/a, Kopytyński and Lech, 29 September, capitulation and departure from Warsaw",
+    "sidc": "10031000211211000000"
    }
   },
   {

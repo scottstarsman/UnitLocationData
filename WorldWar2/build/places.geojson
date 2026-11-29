@@ -113661,8 +113661,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Masovian",
-    "claims_count": 17,
-    "claims_ground": 15,
+    "claims_count": 19,
+    "claims_ground": 17,
     "claims_air": 2,
     "claims_naval": 0
    }
@@ -113730,8 +113730,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Masovian",
-    "claims_count": 20,
-    "claims_ground": 20,
+    "claims_count": 21,
+    "claims_ground": 21,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -114328,8 +114328,8 @@
     "precision_km": 3,
     "country": "BY",
     "region": "Grodno Region",
-    "claims_count": 0,
-    "claims_ground": 0,
+    "claims_count": 1,
+    "claims_ground": 1,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -115018,8 +115018,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Greater Poland",
-    "claims_count": 3,
-    "claims_ground": 3,
+    "claims_count": 6,
+    "claims_ground": 6,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -116191,8 +116191,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Masovian",
-    "claims_count": 2,
-    "claims_ground": 2,
+    "claims_count": 3,
+    "claims_ground": 3,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -116398,8 +116398,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Podlaskie",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -116858,8 +116858,8 @@
     "precision_km": 5,
     "country": "PL",
     "region": "Masovian",
-    "claims_count": 2,
-    "claims_ground": 2,
+    "claims_count": 3,
+    "claims_ground": 3,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -117709,8 +117709,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Masovian",
-    "claims_count": 0,
-    "claims_ground": 0,
+    "claims_count": 1,
+    "claims_ground": 1,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -117824,8 +117824,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Łódź",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 3,
+    "claims_ground": 3,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -120145,6 +120145,121 @@
     "alt_names": "Benjaminów; Fort Beniaminów; Beniaminow",
     "kind": "point",
     "precision_km": 5,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.5,
+     52.01666667
+    ]
+   },
+   "properties": {
+    "place_id": "PL5249",
+    "name": "Turek",
+    "alt_names": "Turek (Poland)",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "PL",
+    "region": "Greater Poland",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.80027778,
+     51.97
+    ]
+   },
+   "properties": {
+    "place_id": "PL5250",
+    "name": "Uniejów",
+    "alt_names": "Uniejow",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Łódź",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.62361111,
+     52.24527778
+    ]
+   },
+   "properties": {
+    "place_id": "PL5251",
+    "name": "Żychlin",
+    "alt_names": "Zychlin",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Łódź",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.95,
+     52.206944
+    ]
+   },
+   "properties": {
+    "place_id": "PL5252",
+    "name": "Fort Szczęśliwice",
+    "alt_names": "Szczęśliwice; Fort Szczęśliwicki; Fort Szcza; Szczesliwice",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.63333333,
+     52.86666667
+    ]
+   },
+   "properties": {
+    "place_id": "PL5253",
+    "name": "Ciechanów",
+    "alt_names": "Ciechanow",
+    "kind": "point",
+    "precision_km": 3,
     "country": "PL",
     "region": "Masovian",
     "claims_count": 1,

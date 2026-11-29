@@ -676,7 +676,7 @@ OP-CAMP-FALL-WEISS,POL-INF-021D,21st Mountain Division,ground,Poland,Allied,,div
 OP-CAMP-FALL-WEISS,POL-INF-022D,22nd Mountain Division,ground,Poland,Allied,,division,Army,active,direct,campaign,1,1,1,1,0,0,1939-09-01,1939-09-01,,,
 OP-CAMP-FALL-WEISS,POL-INF-023D,23rd Infantry Division,ground,Poland,Allied,,division,Army,active,direct,campaign,1,1,1,1,0,0,1939-09-01,1939-09-01,,,
 OP-CAMP-FALL-WEISS,POL-INF-024D,24th Infantry Division,ground,Poland,Allied,,division,Army,active,direct,campaign,2,2,2,2,0,0,1939-09-01,1939-09-10,,,
-OP-CAMP-FALL-WEISS,POL-INF-025D,25th Infantry Division,ground,Poland,Allied,,division,Army,active,direct,campaign,4,4,4,4,0,0,1939-09-01,1939-09-20,,,
+OP-CAMP-FALL-WEISS,POL-INF-025D,25th Infantry Division,ground,Poland,Allied,,division,Army,active,direct,campaign,16,16,16,16,0,0,1939-09-01,1939-09-29,UC0789,PE0691,Franciszek Alter
 OP-CAMP-FALL-WEISS,POL-INF-026D,26th Infantry Division,ground,Poland,Allied,,division,Army,active,direct,campaign,2,2,2,2,0,0,1939-09-11,1939-09-16,,,
 OP-CAMP-FALL-WEISS,POL-INF-027D,27th Infantry Division,ground,Poland,Allied,,division,Army,active,direct,campaign,1,1,1,1,0,0,1939-09-01,1939-09-01,,,
 OP-CAMP-FALL-WEISS,POL-INF-028D,28th Infantry Division,ground,Poland,Allied,,division,Army,active,direct,campaign,2,2,2,2,0,0,1939-09-01,1939-09-11,,,
@@ -3953,7 +3953,7 @@ OP-FRONT-EASTERN,POL-INF-021D,21st Mountain Division,ground,Poland,Allied,,divis
 OP-FRONT-EASTERN,POL-INF-022D,22nd Mountain Division,ground,Poland,Allied,,division,Army,active,rolled_only,campaign,0,0,1,1,0,0,1939-09-01,1939-09-01,,,
 OP-FRONT-EASTERN,POL-INF-023D,23rd Infantry Division,ground,Poland,Allied,,division,Army,active,rolled_only,campaign,0,0,1,1,0,0,1939-09-01,1939-09-01,,,
 OP-FRONT-EASTERN,POL-INF-024D,24th Infantry Division,ground,Poland,Allied,,division,Army,active,rolled_only,campaign,0,0,2,2,0,0,1939-09-01,1939-09-10,,,
-OP-FRONT-EASTERN,POL-INF-025D,25th Infantry Division,ground,Poland,Allied,,division,Army,active,rolled_only,campaign,0,0,4,4,0,0,1939-09-01,1939-09-20,,,
+OP-FRONT-EASTERN,POL-INF-025D,25th Infantry Division,ground,Poland,Allied,,division,Army,active,rolled_only,campaign,0,0,16,16,0,0,1939-09-01,1939-09-29,UC0789,PE0691,Franciszek Alter
 OP-FRONT-EASTERN,POL-INF-026D,26th Infantry Division,ground,Poland,Allied,,division,Army,active,rolled_only,campaign,0,0,2,2,0,0,1939-09-11,1939-09-16,,,
 OP-FRONT-EASTERN,POL-INF-027D,27th Infantry Division,ground,Poland,Allied,,division,Army,active,rolled_only,campaign,0,0,1,1,0,0,1939-09-01,1939-09-01,,,
 OP-FRONT-EASTERN,POL-INF-028D,28th Infantry Division,ground,Poland,Allied,,division,Army,active,rolled_only,campaign,0,0,2,2,0,0,1939-09-01,1939-09-11,,,
@@ -7971,6 +7971,9 @@ OP-PHASE-FALL-WEISS-ASSEMBLY,GER-PZ-001D,1st Panzer Division,ground,Germany,Axis
 OP-PHASE-FALL-WEISS-ASSEMBLY,GER-PZ-004D,4th Panzer Division,ground,Germany,Axis,,division,Armoured,active,direct,phase,1,1,1,1,0,0,1939-08-27,1939-08-27,,,
 OP-PHASE-FALL-WEISS-ASSEMBLY,GER-PZ-014C,XIV Panzer Corps,ground,Germany,Axis,,corps,Army,active,direct,phase,3,3,3,3,0,0,1939-08-25,1939-08-27,,,
 OP-PHASE-FALL-WEISS-ASSEMBLY,GER-SSST-LSSAH,SS Regiment Leibstandarte Adolf Hitler,ground,Germany,Axis,,regiment/battle_group,Waffen-SS,active,direct,phase,1,1,1,1,0,0,1939-08-24,1939-08-24,,,
+OP-PHASE-FALL-WEISS-POLISH-DEPLOYMENT,POL-INF-020D,20th Infantry Division,ground,Poland,Allied,,division,Army,active,direct,phase,2,2,2,2,0,0,1939-08-01,1939-08-24,,,
+OP-PHASE-FALL-WEISS-POLISH-DEPLOYMENT,POL-INF-025D,25th Infantry Division,ground,Poland,Allied,,division,Army,active,direct,phase,2,2,2,2,0,0,1939-08-24,1939-08-31,UC0789,PE0691,Franciszek Alter
+OP-PHASE-FALL-WEISS-POLISH-DEPLOYMENT,POL-INF-033D,33rd Reserve Infantry Division,ground,Poland,Allied,,division,Army,active,direct,phase,2,2,2,2,0,0,1939-08-26,1939-08-30,UC0790,PE0686,Tadeusz Zieleniewski
 OP-PHEASANT,CAN-ARM-002B,2nd Canadian Armoured Brigade,ground,Canada,Allied,,brigade,Armoured,active,direct,operation,1,1,1,1,0,0,1944-10-27,1944-10-27,UC0004,PE0032,J. F. Bingham
 OP-PHEASANT,CAN-ARM-004D,4th Canadian Armoured Division,ground,Canada,Allied,,division,Armoured,active,direct,operation,5,5,5,5,0,0,1944-10-22,1944-11-01,UC0006,PE0164,H. W. Foster
 OP-PHEASANT,GER-ARMY-015A,Fifteenth Army,ground,Germany,Axis,,army,Army,active,direct,operation,1,1,1,1,0,0,1944-10-26,1944-10-26,UC0083,PE0602,Gustav-Adolf von Zangen

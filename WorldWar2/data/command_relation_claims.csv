@@ -7423,7 +7423,7 @@ CR4128,C14574,2,asserts_start,1939-10-12,,,1939-10-12,,,,,Korpsbefehl Nr. 29: th
 CR4129,C14575,1,asserts_start,1939-10-18,,,1939-10-18,,,,,Korpsbefehl Nr. 33: under the XXIV. A.K. on arrival in its billeting area.,order
 CR4129,C14576,1,observed_during,,,,,,,,,,
 CR4130,C14577,1,asserts_start,1939-10-15,,,1939-10-15,,,,,"Korpsbefehl Nr. 34: the 268. Division takes command of the 9. Division sector on 21 October 12.00. Review (NARA Saar 1939 pass, branch nara-saar1939, 30 November 2026): stated_effective_from old value 1939-10-21, new value 1939-10-15; stated_effective_time old value 12:00, new value blank; stated_ordered_date old value 1939-10-19, new value 1939-10-15; reason: Armee-Befehl Nr. 24 of the 1. Armee (15 October 1939; NARA T-312 roll 2 images 551-560, R2343) puts the 268. I.D. under the XXIV. A.K. to relieve the 9. I.D.; the command of the sector followed at 12.00 on 21 October (Korpsbefehl Nr. 34).",order
-CR4131,C14579,1,observed_during,,,,,,,,,,
+CR4131,C14579,1,asserts_start,1939-09-14,,,1939-09-13,,,,,"Review (NARA Saar 1939 pass, branch nara-saar1939, 30 November 2026): stated_effective_from old value blank, new value 1939-09-14; stated_ordered_date old value blank, new value 1939-09-13; stated_date_basis old value blank, new value narrative; reason: the XII. A.K. war diary (KTB 2, NARA T-314 roll 500, R2344) p71 states the start.",narrative
 CR4131,C14580,1,observed_during,,,,,,,,,,
 CR4132,C14578,1,asserts_start,1939-09-19,,,1939-09-19,,,,,IX. A.K. order of 19 September 1939: the 22. Division is newly under the corps.,order
 CR4133,C14560,1,asserts_start,1939-09-09,,,1939-09-09,,,,,Korpsbefehl Nr. 2 of 9 September 1939: the division is on the distribution list of the corps.,order
@@ -7470,3 +7470,10 @@ CR4160,C14608,1,observed_during,,,,,,,,,,
 CR4161,C14609,1,observed_during,,,,,,,,,,
 CR4162,C14612,1,observed_during,,,,,,,,,,
 CR4163,C14611,1,observed_during,,,,,,,,,,
+CR4129,C14619,1,asserts_end,,,,,1939-11-01,,,narrative,"XII. A.K. KTB 2, 2 November 1939: the 252. Division is put under the XII. A.K.",narrative
+CR4164,C14619,2,asserts_start,1939-11-02,,,,,,,,"XII. A.K. KTB 2, 2 November 1939: the 252. Division is put under the XII. A.K.",narrative
+CR4165,C14616,1,asserts_start,1939-09-25,,,,,,,,"XII. A.K. KTB 2, 25 September 1939: the 73. Division is put under the corps.",narrative
+CR4166,C14617,1,asserts_start_and_end,1939-09-27,,,,1939-10-07,,,narrative,"XII. A.K. KTB 2: under the corps 27 September, leaves the corps 7 October 1939.",narrative
+CR4167,C14618,1,asserts_start,1939-10-31,,16:00,,,,,,XII. A.K. KTB 2: command taken over 31 October 16.00.,narrative
+CR4112,C14615,1,observed_during,,,,,,,,,,
+CR4104,C14614,1,observed_during,,,,,,,,,,

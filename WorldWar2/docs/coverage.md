@@ -6,17 +6,20 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 
 | Domain | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---:|---:|---:|---:|---:|---:|
-| ground | 26 | 2 | 770 | 798 | 281 | 10523 |
+| ground | 26 | 2 | 873 | 901 | 281 | 10848 |
 | air | 20 | 0 | 1361 | 1381 | 608 | 2505 |
 | naval | 62 | 0 | 928 | 990 | 343 | 1194 |
-| **All** | **108** | **2** | **3059** | **3169** | **1232** | **14222** |
+| **All** | **108** | **2** | **3162** | **3272** | **1232** | **14547** |
 
 | Domain | Nationality | Echelon | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---|---|---:|---:|---:|---:|---:|---:|
 | ground | Allied | army | 1 | 0 | 0 | 1 | 1 | 0 |
 | ground | Allied | other | 2 | 0 | 0 | 2 | 0 | 0 |
 | ground | Australia | other | 1 | 0 | 0 | 1 | 0 | 0 |
+| ground | Belgium | corps | 0 | 0 | 2 | 2 | 0 | 2 |
+| ground | Belgium | division | 0 | 0 | 10 | 10 | 0 | 10 |
 | ground | Belgium | brigade | 0 | 0 | 1 | 1 | 1 | 16 |
+| ground | Belgium | regiment/battle_group | 0 | 0 | 2 | 2 | 0 | 2 |
 | ground | Canada | army | 0 | 0 | 1 | 1 | 1 | 50 |
 | ground | Canada | corps | 0 | 0 | 2 | 2 | 2 | 84 |
 | ground | Canada | division | 0 | 0 | 5 | 5 | 3 | 424 |
@@ -24,12 +27,13 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | Czechoslovakia | brigade | 0 | 0 | 1 | 1 | 1 | 8 |
 | ground | France | army_group | 0 | 0 | 1 | 1 | 0 | 1 |
 | ground | France | army | 0 | 0 | 5 | 5 | 2 | 39 |
-| ground | France | corps | 0 | 0 | 5 | 5 | 2 | 43 |
-| ground | France | division | 0 | 0 | 25 | 25 | 10 | 278 |
-| ground | Germany | army_group | 0 | 0 | 8 | 8 | 5 | 75 |
-| ground | Germany | army | 1 | 0 | 25 | 26 | 14 | 377 |
-| ground | Germany | corps | 1 | 0 | 71 | 72 | 44 | 952 |
-| ground | Germany | division | 1 | 0 | 200 | 201 | 115 | 2907 |
+| ground | France | corps | 0 | 0 | 8 | 8 | 2 | 46 |
+| ground | France | division | 0 | 0 | 57 | 57 | 10 | 316 |
+| ground | France | brigade | 0 | 0 | 2 | 2 | 0 | 2 |
+| ground | Germany | army_group | 0 | 0 | 9 | 9 | 5 | 82 |
+| ground | Germany | army | 1 | 0 | 27 | 28 | 14 | 392 |
+| ground | Germany | corps | 1 | 0 | 74 | 75 | 44 | 997 |
+| ground | Germany | division | 1 | 0 | 234 | 235 | 115 | 3096 |
 | ground | Germany | brigade | 0 | 0 | 18 | 18 | 11 | 107 |
 | ground | Germany | regiment/battle_group | 3 | 0 | 40 | 43 | 3 | 98 |
 | ground | Germany | battalion | 3 | 0 | 20 | 23 | 0 | 29 |
@@ -39,6 +43,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | Japan | brigade | 0 | 0 | 1 | 1 | 0 | 5 |
 | ground | Japan | regiment/battle_group | 1 | 1 | 9 | 11 | 0 | 26 |
 | ground | Japan | battalion | 1 | 1 | 6 | 8 | 0 | 11 |
+| ground | Netherlands | army | 0 | 0 | 1 | 1 | 0 | 1 |
 | ground | Netherlands | brigade | 0 | 0 | 1 | 1 | 0 | 23 |
 | ground | Netherlands | regiment/battle_group | 0 | 0 | 5 | 5 | 5 | 17 |
 | ground | Netherlands | battalion | 0 | 0 | 3 | 3 | 3 | 4 |
@@ -54,6 +59,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | Soviet Union | army | 0 | 0 | 4 | 4 | 0 | 4 |
 | ground | Soviet Union | division | 0 | 0 | 1 | 1 | 0 | 1 |
 | ground | Soviet Union | brigade | 0 | 0 | 3 | 3 | 0 | 3 |
+| ground | Switzerland | brigade | 0 | 0 | 11 | 11 | 0 | 11 |
 | ground | UK | army_group | 0 | 0 | 1 | 1 | 1 | 28 |
 | ground | UK | army | 0 | 0 | 1 | 1 | 0 | 47 |
 | ground | UK | corps | 0 | 0 | 5 | 5 | 1 | 193 |
@@ -131,7 +137,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | naval | US | naval_division | 0 | 0 | 21 | 21 | 0 | 21 |
 | naval | US | task_force | 0 | 0 | 6 | 6 | 0 | 10 |
 | naval | US | task_group | 14 | 0 | 14 | 28 | 0 | 15 |
-| **All** | | | **108** | **2** | **3059** | **3169** | **1232** | **14222** |
+| **All** | | | **108** | **2** | **3162** | **3272** | **1232** | **14547** |
 
 ## Operations
 
@@ -139,33 +145,33 @@ Generated from `data/operations.csv` and every claim's `operation_id` (all domai
 
 | op_type | Operation rows | Rows used by a claim | Claims whose operation_id is of this type |
 |---|---:|---:|---:|
-| umbrella | 15 | 8 | 772 |
-| campaign | 13 | 13 | 9347 |
+| umbrella | 15 | 8 | 916 |
+| campaign | 13 | 13 | 9513 |
 | operation | 34 | 34 | 2935 |
 | battle | 27 | 27 | 776 |
-| phase | 8 | 7 | 392 |
-| **All** | **97** | **89** | **14222** |
+| phase | 8 | 7 | 407 |
+| **All** | **97** | **89** | **14547** |
 
-Derived extent quality (preferred coordinates, headquarters rows and points 200 km from the median excluded): focal 60, compact 4, broad 21, none 12. A map pin (`primary_place_id`) is a sourced place, not this centroid.
+Derived extent quality (preferred coordinates, headquarters rows and points 200 km from the median excluded): focal 60, compact 5, broad 21, none 11. A map pin (`primary_place_id`) is a sourced place, not this centroid.
 
 ## Places
 
-Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (aliases, claim and unit counts, first and last claim date) is in `build/places.csv`; `build/places.geojson` has one point per place. 5311 places and 1927 alias names for 14222 claims (all domains; claims_ground / claims_air / claims_naval are on each place row).
+Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (aliases, claim and unit counts, first and last claim date) is in `build/places.csv`; `build/places.geojson` has one point per place. 5383 places and 1945 alias names for 14547 claims (all domains; claims_ground / claims_air / claims_naval are on each place row).
 
 | kind | Places | Claims |
 |---|---:|---:|
-| point | 5110 | 13001 |
-| area | 121 | 1043 |
+| point | 5182 | 13323 |
+| area | 121 | 1046 |
 | line | 28 | 65 |
 | sea_position | 52 | 113 |
 
 | country | Places | Claims |
 |---|---:|---:|
-| France (FR) | 1862 | 5077 |
-| Germany (DE) | 1501 | 3304 |
+| France (FR) | 1882 | 5120 |
+| Germany (DE) | 1534 | 3560 |
 | United Kingdom (GB) | 436 | 1651 |
-| Netherlands (NL) | 537 | 1570 |
-| Belgium (BE) | 385 | 890 |
+| Netherlands (NL) | 537 | 1571 |
+| Belgium (BE) | 393 | 904 |
 | Poland (PL) | 327 | 662 |
 | Solomon Islands (SB) | 53 | 577 |
 | Luxembourg (LU) | 90 | 234 |
@@ -176,6 +182,7 @@ Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (a
 | Ukraine (UA) | 15 | 23 |
 | Belarus (BY) | 12 | 21 |
 | Russia (RU) | 14 | 15 |
+| Switzerland (CH) | 11 | 11 |
 | Slovakia (SK) | 8 | 11 |
 | Vanuatu (VU) | 3 | 7 |
 | Italy (IT) | 5 | 5 |

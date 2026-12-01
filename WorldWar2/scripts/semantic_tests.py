@@ -8928,8 +8928,8 @@ def scenario_380_finish_1939():
 
 
 def scenario_381_nara_t311_r2_fullread():
-    """NARA T-311 roll 2 full read (branch nara-t311-002-fullread, 1 December 2026; Scott pt740u): one own-side claim from the
-    12 August 1944 1:200,000 Feindlage (R785); Allied enemy-situation positions stay notes-only."""
+    """NARA T-311 roll 2 full read (branch nara-t311-002-fullread, 1 December 2026; Scott pt740u): own-side claims from R785 (21st Panzer at La Rocque and 2nd Panzer at Gathemo, 12 August 1944;
+    elements of 10th SS Panzer at Andelst, 18 October and 1 November); Allied enemy-situation positions stay notes-only."""
     s = 'scenario 381'
     claims = {}
     places = {r['place_id']: r for r in common.read_dicts(os.path.join(common.ROOT, 'data', 'places.csv'))[1]}
@@ -8943,6 +8943,23 @@ def scenario_381_nara_t311_r2_fullread():
     expect(s + ': PL5471 is La Rocque (Valdallière), Calvados',
            (places['PL5471']['name'], places['PL5471']['country']),
            ('La Rocque (Valdallière), Calvados', 'FR'))
+    c = claims['C14783']
+    expect(s + ': 2nd Panzer at Gathemo on 12 August 1944 from R785 (0.5, own-side label)',
+           (c['unit_id'], c['date'], c['place_id'], c['confidence'], 'R785' in c['reference_ids'], c['claim_status']),
+           ('GER-PZ-002D', '1944-08-12', 'PL5472', '0.5', True, 'preferred'))
+    expect(s + ': PL5472 is Gathemo, Manche',
+           (places['PL5472']['name'], places['PL5472']['country']),
+           ('Gathemo, Manche', 'FR'))
+    c = claims['C14785']
+    expect(s + ': 10th SS Panzer elements at Andelst on 1 November 1944 from R785 (0.5, Tle.)',
+           (c['unit_id'], c['date'], c['place_id'], c['confidence'], c['location_represents'], 'R785' in c['reference_ids']),
+           ('GER-SSPZ-010D', '1944-11-01', 'PL5473', '0.5', 'front_line_point', True))
+    expect(s + ': PL5473 is Andelst, Gelderland',
+           (places['PL5473']['name'], places['PL5473']['country']),
+           ('Andelst, Gelderland', 'NL'))
+    expect(s + ': two dated Andelst observations were taken',
+           sorted(x['date'] for x in claims.values() if x['place_id']=='PL5473' and x['unit_id']=='GER-SSPZ-010D'),
+           ['1944-10-18', '1944-11-01'])
 
 
 def main():

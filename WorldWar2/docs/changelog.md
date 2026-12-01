@@ -10,7 +10,7 @@
 
 **Places PL5454-PL5458 (5 new).** Nominatim pins (R002): Boverath (Daun), Mettendorf and Geichlingen in the Eifel, Erching and Spicheren in Moselle (France).
 
-**Command relations CR4233-CR4234 (2 new).** The 16. and 69. Division under the VI. A.K. from 7 November 1939 (claim date). Links added to the existing relations CR4103 (XXIV. A.K. under the A.O.K. 1), CR4183 (87. Division under the VI. A.K.), CR4164 (252. Division under the XII. A.K.) and CR4131 (75. Division under the XII. A.K.). No published start date was changed.
+**Command relations CR4233-CR4234 (2 new).** The 16. and 69. Division under the VI. A.K. from 7 November 1939 (claim date). Links added to the existing relations CR4103 (XXIV. A.K. under the A.O.K. 1), CR4183 (87. Division under the VI. A.K.), CR4164 (252. Division under the XII. A.K.) and CR4131 (75. Division under the XII. A.K.); the `valid_to_earliest` of CR4183 moves from 23 to 29 September 1939 to follow the new link (old value in the note). No published start date was changed. The 16. Division and A.O.K. 12 rows use the 1939 records `GER-INF-016D39` and `GER-ARMY-012A39`.
 
 **Conflict group G329.** The 33. Division at Ludwigshafen (Armeebefehl Nr. 29 of 23 October 1939, preferred) against Wörth am Rhein on the Lage West map of 25 October 1939 (C14550, alternate), 48 km apart.
 

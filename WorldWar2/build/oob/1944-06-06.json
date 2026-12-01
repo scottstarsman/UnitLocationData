@@ -13,16 +13,16 @@
   "root_unit": "",
   "operation": "",
   "include_placeholders": true,
-  "n_units": 2023,
-  "n_roots": 508,
+  "n_units": 2024,
+  "n_roots": 509,
   "n_by_domain": {
    "air": 1228,
    "naval": 661,
-   "ground": 134
+   "ground": 135
   },
   "n_by_side": {
    "Allied": 1775,
-   "Axis": 248
+   "Axis": 249
   }
  },
  "trees": [
@@ -7426,6 +7426,47 @@
      "children": []
     }
    ]
+  },
+  {
+   "unit_id": "GER-INF-016D",
+   "unit_name": "16th Infantry Division (16. Infanterie-Division, 1944)",
+   "domain": "ground",
+   "nationality": "Germany",
+   "side": "Axis",
+   "echelon": "division",
+   "branch": "Army",
+   "record_status": "active",
+   "primary_parent_unit_id": "GER-COR-006C",
+   "primary_parent_name": "German VI Corps",
+   "primary_relationship": "unspecified_subordination",
+   "primary_relation_status": "possible",
+   "primary_relation_id": "CR4233",
+   "primary_relation_why": "end between 1939-11-07 and 1944-07-01",
+   "additional_parents": [],
+   "handover": false,
+   "parent_reason": "",
+   "location_claim_id": "C9456",
+   "location_date": "1944-08-04",
+   "location_offset_days": 59,
+   "location_in_window": false,
+   "place_id": "PL0936",
+   "place_name": "La Rochelle, Charente-Maritime",
+   "lat": "46.1597",
+   "lon": "-1.1516",
+   "location_represents": "main_body",
+   "activity_status": "",
+   "activity_basis": "",
+   "event_type": "activation",
+   "strength_json": "",
+   "authorized_template_id": "",
+   "authorized_template_name": "",
+   "authorized_personnel": "",
+   "authorized_strength_json": "",
+   "commanders": [],
+   "sidc": "10061000211211000000",
+   "standard_identity": "6",
+   "symbol_side": "Axis",
+   "children": []
   },
   {
    "unit_id": "GER-INF-047D",

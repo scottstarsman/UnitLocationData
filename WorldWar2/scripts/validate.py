@@ -754,6 +754,93 @@ def check_activity(claims):
                 open_status = None
 
 
+RETIRED_RELATIONS_CSV = os.path.join(common.ROOT, 'data', 'retired_relations.csv')
+RETIRED_RELATIONS_HEADER = ['relation_id', 'replaced_by_relation_id', 'reason']
+
+
+def check_retired_relations(relset):
+    """data/retired_relations.csv (roadmap 431, 30 November 2026): a command relation that has to leave data/command_relations.csv (for example
+    because its subject or higher unit moved to another unit record when a record was split) is recorded here with its replacement and a reason;
+    its full old row goes into docs/changelog.md. A retired id is never a relation again. The file is optional (no rows = no retired relation).
+    Returns the retired rows (dicts)."""
+    where = 'data/retired_relations.csv'
+    out = []
+    if not os.path.isfile(RETIRED_RELATIONS_CSV):
+        return out
+    live = {r['relation_id'] for r in relset.rows}
+    h, rows = common.read_rows(RETIRED_RELATIONS_CSV)
+    if h != RETIRED_RELATIONS_HEADER:
+        err(where, 'header %s != %s' % (h, RETIRED_RELATIONS_HEADER))
+        return out
+    seen = set()
+    for i, r in enumerate(rows, start=2):
+        w = '%s line %d' % (where, i)
+        if len(r) != len(h):
+            err(w, 'expected %d fields, found %d' % (len(h), len(r)))
+            continue
+        d = dict(zip(h, r))
+        out.append(d)
+        if not re.fullmatch(r'CR\d{4,}', d['relation_id']):
+            err(w, 'relation_id %r is not a relation id (CR0001 onward)' % d['relation_id'])
+        if d['relation_id'] in seen:
+            err(w, 'relation_id %s is retired twice' % d['relation_id'])
+        seen.add(d['relation_id'])
+        if d['relation_id'] in live:
+            err(w, 'relation_id %s is retired but is also a relation: a retired id is never reused' % d['relation_id'])
+        if d['replaced_by_relation_id'] and d['replaced_by_relation_id'] not in live:
+            err(w, 'replaced_by_relation_id %s is not a relation' % d['replaced_by_relation_id'])
+        if d['replaced_by_relation_id'] == d['relation_id']:
+            err(w, '%s cannot be replaced by itself' % d['relation_id'])
+        if not d['reason'].strip():
+            err(w, 'reason is blank: say why the relation was removed and give its old row in docs/changelog.md')
+    if [d['relation_id'] for d in out] != sorted(d['relation_id'] for d in out):
+        err(where, 'rows must be sorted by relation_id')
+    return out
+
+
+RETIRED_TENURES_CSV = os.path.join(common.ROOT, 'data', 'retired_tenures.csv')
+RETIRED_TENURES_HEADER = ['tenure_id', 'replaced_by_tenure_id', 'reason']
+
+
+def check_retired_tenures(tenure_rows):
+    """data/retired_tenures.csv (roadmap 431, 30 November 2026): a commander tenure that has to leave data/unit_commanders.csv (for example because
+    its unit record was split and the tenure belongs to the new record; scripts/renumber_new_ids.py treats a tenure's unit as part of its identity)
+    is recorded here with its replacement and a reason; its old row goes into docs/changelog.md. Optional file. Returns the retired rows."""
+    where = 'data/retired_tenures.csv'
+    out = []
+    if not os.path.isfile(RETIRED_TENURES_CSV):
+        return out
+    live = {r['tenure_id'] for r in tenure_rows}
+    h, rows = common.read_rows(RETIRED_TENURES_CSV)
+    if h != RETIRED_TENURES_HEADER:
+        err(where, 'header %s != %s' % (h, RETIRED_TENURES_HEADER))
+        return out
+    seen = set()
+    for i, r in enumerate(rows, start=2):
+        w = '%s line %d' % (where, i)
+        if len(r) != len(h):
+            err(w, 'expected %d fields, found %d' % (len(h), len(r)))
+            continue
+        d = dict(zip(h, r))
+        out.append(d)
+        if not re.fullmatch(r'UC\d{4,}', d['tenure_id']):
+            err(w, 'tenure_id %r is not a tenure id (UC0001 onward)' % d['tenure_id'])
+        if d['tenure_id'] in seen:
+            err(w, 'tenure_id %s is retired twice' % d['tenure_id'])
+        seen.add(d['tenure_id'])
+        if d['tenure_id'] in live:
+            err(w, 'tenure_id %s is retired but is also a tenure: a retired id is never reused' % d['tenure_id'])
+        if d['replaced_by_tenure_id'] and d['replaced_by_tenure_id'] not in live:
+            err(w, 'replaced_by_tenure_id %s is not a tenure' % d['replaced_by_tenure_id'])
+        if d['replaced_by_tenure_id'] == d['tenure_id']:
+            err(w, '%s cannot be replaced by itself' % d['tenure_id'])
+        if not d['reason'].strip():
+            err(w, 'reason is blank: say why the tenure was removed and give its old row in docs/changelog.md')
+    if [d['tenure_id'] for d in out] != sorted(d['tenure_id'] for d in out):
+        err(where, 'rows must be sorted by tenure_id')
+    return out
+
+
 RETIRED_CLAIMS_CSV = os.path.join(common.ROOT, 'data', 'retired_claims.csv')
 RETIRED_CLAIMS_HEADER = ['claim_id', 'replaced_by_claim_id', 'reason']
 
@@ -2255,6 +2342,7 @@ def main():
               'valid_to where a source dates the end.\n' % len(open_end))
 
     check_command_relation_tables(units, vocabs, all_rows)
+    retired_relation_rows = check_retired_relations(relset)
     check_deferred_relations(units, vocabs, all_rows)
     check_operations(all_rows, vocabs)
     check_references(all_rows)
@@ -2264,6 +2352,7 @@ def main():
     place_rows = check_places(all_rows, vocabs)
     check_lineage(units, vocabs)
     people_rows, tenure_rows, commander_links = check_commanders(units, vocabs, all_rows, nats)
+    retired_tenure_rows = check_retired_tenures(tenure_rows)
     template_rows, assignment_rows = check_toe(units, vocabs, nats)
     check_allegiance(units, vocabs)
     check_sidc(units, all_rows)
@@ -2280,6 +2369,8 @@ def main():
               'coordinate_exceptions': common.read_dicts(exc_path)[1] if os.path.isfile(exc_path) else [],
               'place_merges': placesmod.load_merges(),
               'retired_claims': common.read_dicts(RETIRED_CLAIMS_CSV)[1] if os.path.isfile(RETIRED_CLAIMS_CSV) else [],
+              'retired_relations': retired_relation_rows,
+              'retired_tenures': retired_tenure_rows,
               'claim_key_exceptions': common.read_dicts(CLAIM_KEY_EXCEPTIONS_CSV)[1] if os.path.isfile(CLAIM_KEY_EXCEPTIONS_CSV) else [],
               'references_meta': br.read_meta()[1] if os.path.isfile(br.META_CSV) else [],
               'claim_reference_roles': br.read_roles()[1] if os.path.isfile(br.ROLES_CSV) else [],

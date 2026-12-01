@@ -255,6 +255,29 @@ def _alloc(used, prefix, width):
     return i
 
 
+def _numbers_in(root, rel, regex, rev=None):
+    """Numbers matched by regex in rel: in the working tree, or at rev ('base' in the clone)."""
+    if rev:
+        txt = rn.git_show(root, rev, rel, optional=True) or ''
+    else:
+        path = os.path.join(root, rel)
+        if not os.path.isfile(path):
+            return set()
+        with open(path, encoding='utf-8') as fh:
+            txt = fh.read()
+    return {int(n) for n in regex.findall(txt)}
+
+
+def roadmap_numbers(root, rev=None):
+    """Roadmap item numbers, read as renumber_new_ids.py reads them."""
+    return _numbers_in(root, os.path.join('docs', 'roadmap.md'), rn.ROADMAP_ITEM_RE, rev)
+
+
+def scenario_numbers(root, rev=None):
+    """Scenario numbers defined in scripts/semantic_tests.py."""
+    return _numbers_in(root, os.path.join('scripts', 'semantic_tests.py'), rn.SCENARIO_DEF_RE, rev)
+
+
 def next_free_tokens(root):
     """Next free ids in the cloned working tree, so stay rows do not collide with an in-flight increment."""
     claims = _used_ids(root, 'data/claims/**/*.csv', 'claim_id', 'C')
@@ -287,8 +310,14 @@ def next_free_tokens(root):
         'sc': _alloc(scs, 'SC', 3),
         'ul': _alloc(uls, 'UL', 3),
         'mission': _alloc(msns, 'MSN', 4),
-        'roadmap': 'roadmap 431',
-        'scenario': 'scenario 400',
+        # Computed rather than hard-coded: a fixed number collides once the real dataset reaches it
+        # (the fixed roadmap number used before was added to the real roadmap on main in 97c3132d and broke this test).
+        # New: above every number on the base and on the branch being tested.
+        'roadmap': 'roadmap %d' % (max(roadmap_numbers(root) | roadmap_numbers(root, 'base') | {0}) + 1),
+        'scenario': 'scenario %d' % (max(scenario_numbers(root) | scenario_numbers(root, 'base') | {0}) + 1),
+        # Colliding on purpose: a number that exists on the base (renumber_new_ids.py compares with it).
+        'roadmap_old': 'roadmap %d' % max(roadmap_numbers(root, 'base')),
+        'scenario_old': 'scenario %d' % max(scenario_numbers(root, 'base')),
     }
     return toks
 
@@ -494,13 +523,15 @@ def add_full_dataset_collisions(root):
             'Non-colliding %s, %s, %s, %s, %s.\n' % (tok['claim'], tok['group'], tok['rel'], tok['ref'], tok['place'])
         )
     with open(os.path.join(root, 'docs', 'roadmap.md'), 'a', encoding='utf-8') as f:
-        f.write('\n430. **Stress colliding roadmap item** (see also roadmap 430).\n')
-        f.write('\n431. **Stress new roadmap item** (see also roadmap 431).\n')
-    stay.add('roadmap 431')
+        old_n, new_n = int(tok['roadmap_old'].split()[1]), int(tok['roadmap'].split()[1])
+        f.write('\n%d. **Stress colliding roadmap item** (see also roadmap %d).\n' % (old_n, old_n))
+        f.write('\n%d. **Stress new roadmap item** (see also roadmap %d).\n' % (new_n, new_n))
+    stay.add(tok['roadmap'])
     with open(os.path.join(root, 'scripts', 'semantic_tests.py'), 'a', encoding='utf-8') as f:
-        f.write("\ndef scenario_368_stress():\n    s = 'scenario 368, stress collision'\n    return s\n")
-        f.write("\ndef scenario_400_stress():\n    s = 'scenario 400, non-colliding'\n    return s\n")
-    stay.add('scenario 400')
+        old_n, new_n = int(tok['scenario_old'].split()[1]), int(tok['scenario'].split()[1])
+        f.write("\ndef scenario_%d_stress():\n    s = 'scenario %d, stress collision'\n    return s\n" % (old_n, old_n))
+        f.write("\ndef scenario_%d_stress():\n    s = 'scenario %d, non-colliding'\n    return s\n" % (new_n, new_n))
+    stay.add(tok['scenario'])
     return stay, other, tok
 
 

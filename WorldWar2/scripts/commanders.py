@@ -17,6 +17,7 @@ import common
 PEOPLE_CSV = os.path.join(common.ROOT, 'data', 'people.csv')
 TENURE_CSV = os.path.join(common.ROOT, 'data', 'unit_commanders.csv')
 LINK_CSV = os.path.join(common.ROOT, 'data', 'unit_commander_claims.csv')
+RETIRED_TENURE_CSV = os.path.join(common.ROOT, 'data', 'retired_tenures.csv')
 PEOPLE_WHERE = 'data/people.csv'
 TENURE_WHERE = 'data/unit_commanders.csv'
 LINK_WHERE = 'data/unit_commander_claims.csv'
@@ -506,7 +507,10 @@ def check(people_h, people, tenure_h, tenures, link_h, links, units, claims, voc
     tnums = [_id_num(x, 'UC') for x in tenure_ids]
     tnums = [n for n in tnums if n is not None]
     if tnums:
-        gaps = sorted(set(range(1, max(tnums) + 1)) - set(tnums))
+        retired = set()
+        if os.path.isfile(RETIRED_TENURE_CSV):   # data/retired_tenures.csv (roadmap 431): a retired id is accounted for
+            retired = {_id_num(r.get('tenure_id', ''), 'UC') for r in _load(RETIRED_TENURE_CSV)[1]}
+        gaps = sorted(set(range(1, max(tnums) + 1)) - set(tnums) - retired)
         if gaps:
             out.append((TENURE_WHERE, 'tenure id(s) below the highest are unused (ids are assigned without gaps): %s' %
                         (', '.join('UC%04d' % g for g in gaps[:20]) + (' ...' if len(gaps) > 20 else ''))))

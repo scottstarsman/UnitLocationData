@@ -6,10 +6,10 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 
 | Domain | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---:|---:|---:|---:|---:|---:|
-| ground | 29 | 2 | 904 | 935 | 287 | 11029 |
+| ground | 32 | 2 | 909 | 943 | 287 | 11058 |
 | air | 20 | 0 | 1361 | 1381 | 608 | 2505 |
 | naval | 62 | 0 | 928 | 990 | 343 | 1194 |
-| **All** | **111** | **2** | **3193** | **3306** | **1238** | **14728** |
+| **All** | **114** | **2** | **3198** | **3314** | **1238** | **14757** |
 
 | Domain | Nationality | Echelon | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---|---|---:|---:|---:|---:|---:|---:|
@@ -32,11 +32,11 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | France | brigade | 0 | 0 | 2 | 2 | 0 | 2 |
 | ground | Germany | army_group | 3 | 0 | 10 | 13 | 9 | 82 |
 | ground | Germany | army | 1 | 0 | 27 | 28 | 14 | 400 |
-| ground | Germany | corps | 1 | 0 | 76 | 77 | 45 | 1029 |
-| ground | Germany | division | 1 | 0 | 238 | 239 | 116 | 3212 |
+| ground | Germany | corps | 1 | 0 | 76 | 77 | 45 | 1033 |
+| ground | Germany | division | 1 | 0 | 238 | 239 | 116 | 3221 |
 | ground | Germany | brigade | 0 | 0 | 18 | 18 | 11 | 107 |
-| ground | Germany | regiment/battle_group | 3 | 0 | 55 | 58 | 3 | 114 |
-| ground | Germany | battalion | 3 | 0 | 29 | 32 | 0 | 38 |
+| ground | Germany | regiment/battle_group | 6 | 0 | 57 | 63 | 3 | 116 |
+| ground | Germany | battalion | 3 | 0 | 32 | 35 | 0 | 42 |
 | ground | Germany | other | 1 | 0 | 8 | 9 | 0 | 38 |
 | ground | Japan | army | 0 | 0 | 2 | 2 | 0 | 8 |
 | ground | Japan | division | 0 | 0 | 2 | 2 | 0 | 7 |
@@ -48,9 +48,9 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | Netherlands | regiment/battle_group | 0 | 0 | 5 | 5 | 5 | 17 |
 | ground | Netherlands | battalion | 0 | 0 | 3 | 3 | 3 | 4 |
 | ground | Netherlands | other | 1 | 0 | 0 | 1 | 1 | 0 |
-| ground | Poland | army | 0 | 0 | 14 | 14 | 0 | 72 |
-| ground | Poland | division | 0 | 0 | 30 | 30 | 1 | 222 |
-| ground | Poland | brigade | 1 | 0 | 13 | 14 | 1 | 77 |
+| ground | Poland | army | 0 | 0 | 14 | 14 | 0 | 75 |
+| ground | Poland | division | 0 | 0 | 30 | 30 | 1 | 228 |
+| ground | Poland | brigade | 1 | 0 | 13 | 14 | 1 | 78 |
 | ground | Poland | other | 0 | 0 | 1 | 1 | 0 | 2 |
 | ground | Slovakia | army | 0 | 0 | 1 | 1 | 0 | 2 |
 | ground | Slovakia | division | 0 | 0 | 3 | 3 | 0 | 3 |
@@ -137,7 +137,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | naval | US | naval_division | 0 | 0 | 21 | 21 | 0 | 21 |
 | naval | US | task_force | 0 | 0 | 6 | 6 | 0 | 10 |
 | naval | US | task_group | 14 | 0 | 14 | 28 | 0 | 15 |
-| **All** | | | **111** | **2** | **3193** | **3306** | **1238** | **14728** |
+| **All** | | | **114** | **2** | **3198** | **3314** | **1238** | **14757** |
 
 ## Operations
 
@@ -145,22 +145,22 @@ Generated from `data/operations.csv` and every claim's `operation_id` (all domai
 
 | op_type | Operation rows | Rows used by a claim | Claims whose operation_id is of this type |
 |---|---:|---:|---:|
-| umbrella | 15 | 8 | 954 |
-| campaign | 13 | 13 | 9656 |
+| umbrella | 15 | 8 | 956 |
+| campaign | 13 | 13 | 9683 |
 | operation | 34 | 34 | 2935 |
 | battle | 27 | 27 | 776 |
 | phase | 8 | 7 | 407 |
-| **All** | **97** | **89** | **14728** |
+| **All** | **97** | **89** | **14757** |
 
 Derived extent quality (preferred coordinates, headquarters rows and points 200 km from the median excluded): focal 60, compact 5, broad 20, none 12. A map pin (`primary_place_id`) is a sourced place, not this centroid.
 
 ## Places
 
-Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (aliases, claim and unit counts, first and last claim date) is in `build/places.csv`; `build/places.geojson` has one point per place. 5434 places and 1949 alias names for 14728 claims (all domains; claims_ground / claims_air / claims_naval are on each place row).
+Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (aliases, claim and unit counts, first and last claim date) is in `build/places.csv`; `build/places.geojson` has one point per place. 5446 places and 1954 alias names for 14757 claims (all domains; claims_ground / claims_air / claims_naval are on each place row).
 
 | kind | Places | Claims |
 |---|---:|---:|
-| point | 5233 | 13490 |
+| point | 5245 | 13519 |
 | area | 121 | 1060 |
 | line | 28 | 65 |
 | sea_position | 52 | 113 |
@@ -168,11 +168,11 @@ Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (a
 | country | Places | Claims |
 |---|---:|---:|
 | France (FR) | 1884 | 5122 |
-| Germany (DE) | 1583 | 3738 |
+| Germany (DE) | 1587 | 3757 |
 | United Kingdom (GB) | 436 | 1651 |
 | Netherlands (NL) | 537 | 1571 |
 | Belgium (BE) | 393 | 904 |
-| Poland (PL) | 327 | 662 |
+| Poland (PL) | 335 | 672 |
 | Solomon Islands (SB) | 53 | 577 |
 | Luxembourg (LU) | 90 | 234 |
 | Papua New Guinea (PG) | 4 | 50 |

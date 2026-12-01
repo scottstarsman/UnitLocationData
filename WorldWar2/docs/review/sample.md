@@ -667,7 +667,7 @@ Value coverage: confidence 5 of 5 values; echelon 19 of 19 values; event_type 19
   | R345 | general | CMH ETO order of battle: 28th Infantry Division (Wayback copy) | assignment_table | https://web.archive.org/web/2018/http://www.history.army.mil/documents/ETO-OB/28ID-ETO.htm | Assignment and Attachment to Higher Units, row 16 Mar 45, and Command Posts, row 8 Mar |
   | R782 | location | GeoNames gazetteer (country dumps) | gazetteer_geocoder | https://download.geonames.org/export/dump/ | R345: Assignment and Attachment to Higher Units, row 16 Mar 45, and Command Posts, row 8 Mar |
 
-## Part 2: command relations (20 of 4229)
+## Part 2: command relations (20 of 4240)
 
 A relation is one dated interval of one relationship between a subject unit and a higher unit. It is listed with the claims that state it (`data/command_relation_claims.csv`), what each stated, and the sources of those claims. Dates are inclusive; a blank end with `end_unknown` true means no source ends it.
 

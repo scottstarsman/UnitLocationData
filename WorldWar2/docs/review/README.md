@@ -113,7 +113,7 @@ Placeholder units by nationality: UK 37, US 28, Germany 22, Japan 11, Allied 3, 
 
 Command relations by relationship: assigned 2678, organic 718, unspecified_subordination 437, attached 257, operational_control 79, unknown 28, reserve 15, administrative_control 14, supporting 2, coordinating 1.
 
-Command relations: start basis claim_date 2597, narrative 1034, assignment_table 515, order 60, inferred 23; end basis open_at_last_claim 2895, inferred_from_next_claim 645, narrative 333, assignment_table 254, inferred 98, order 4; `end_unknown` true 208; `change_undated` true 36; status preferred 4221, alternate 8.
+Command relations: start basis claim_date 2597, narrative 1034, assignment_table 515, order 60, inferred 23; end basis open_at_last_claim 2896, inferred_from_next_claim 644, narrative 333, assignment_table 254, inferred 98, order 4; `end_unknown` true 208; `change_undated` true 36; status preferred 4221, alternate 8.
 
 Evidence roles of relation links: observed_during 4459, asserts_start 2144, asserts_start_and_end 557, asserts_end 248, listed_by_higher_unit 163.
 

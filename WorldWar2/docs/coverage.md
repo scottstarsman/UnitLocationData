@@ -6,10 +6,10 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 
 | Domain | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---:|---:|---:|---:|---:|---:|
-| ground | 26 | 2 | 902 | 930 | 281 | 11028 |
+| ground | 26 | 2 | 904 | 932 | 284 | 11028 |
 | air | 20 | 0 | 1361 | 1381 | 608 | 2505 |
 | naval | 62 | 0 | 928 | 990 | 343 | 1194 |
-| **All** | **108** | **2** | **3191** | **3301** | **1232** | **14727** |
+| **All** | **108** | **2** | **3193** | **3303** | **1235** | **14727** |
 
 | Domain | Nationality | Echelon | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---|---|---:|---:|---:|---:|---:|---:|
@@ -30,10 +30,10 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | France | corps | 0 | 0 | 8 | 8 | 2 | 46 |
 | ground | France | division | 0 | 0 | 57 | 57 | 10 | 316 |
 | ground | France | brigade | 0 | 0 | 2 | 2 | 0 | 2 |
-| ground | Germany | army_group | 0 | 0 | 9 | 9 | 5 | 82 |
+| ground | Germany | army_group | 0 | 0 | 10 | 10 | 6 | 82 |
 | ground | Germany | army | 1 | 0 | 27 | 28 | 14 | 400 |
-| ground | Germany | corps | 1 | 0 | 75 | 76 | 44 | 1028 |
-| ground | Germany | division | 1 | 0 | 238 | 239 | 115 | 3212 |
+| ground | Germany | corps | 1 | 0 | 76 | 77 | 45 | 1028 |
+| ground | Germany | division | 1 | 0 | 238 | 239 | 116 | 3212 |
 | ground | Germany | brigade | 0 | 0 | 18 | 18 | 11 | 107 |
 | ground | Germany | regiment/battle_group | 3 | 0 | 55 | 58 | 3 | 114 |
 | ground | Germany | battalion | 3 | 0 | 29 | 32 | 0 | 38 |
@@ -137,7 +137,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | naval | US | naval_division | 0 | 0 | 21 | 21 | 0 | 21 |
 | naval | US | task_force | 0 | 0 | 6 | 6 | 0 | 10 |
 | naval | US | task_group | 14 | 0 | 14 | 28 | 0 | 15 |
-| **All** | | | **108** | **2** | **3191** | **3301** | **1232** | **14727** |
+| **All** | | | **108** | **2** | **3193** | **3303** | **1235** | **14727** |
 
 ## Operations
 

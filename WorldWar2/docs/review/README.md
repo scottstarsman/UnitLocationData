@@ -85,8 +85,8 @@ Computed from the data by `python scripts/review_sample.py --counts`; the block 
 | what | count |
 |---|---|
 | claims (rows of `data/claims/`, `build/all_claims.csv`) | 14727, dated 1939-08-01 to 1945-05-31 |
-| units in `data/units.csv` | 3301: 3191 active (have claims), 108 placeholders |
-| claim files (one per active unit) | 3183 |
+| units in `data/units.csv` | 3303: 3193 active (have claims), 108 placeholders |
+| claim files (one per active unit) | 3185 |
 | conflict groups / claims in a group | 309 / 657 |
 | places (`data/places.csv`) / retired in `data/place_merges.csv` | 5434 / 9 |
 | operations / operation relations | 97 / 16 |
@@ -96,7 +96,7 @@ Computed from the data by `python scripts/review_sample.py --counts`; the block 
 | deferred relations (`docs/deferred_relations.md`, ids D01 onward) | 10 |
 | references (`data/references.csv`, generated) | 2340, of which 1812 cited by at least one claim (the others are cited by units or operations) |
 | claim-reference roles (`data/claim_reference_roles.csv`) | 82 |
-| nationalities / retired claim ids / claim-key exceptions | 43 / 7 / 15 |
+| nationalities / retired claim ids / claim-key exceptions | 43 / 19 / 15 |
 | controlled vocabularies in `schema/vocabularies.json` | 64 |
 
 Claims by nationality: Germany 5669, US 4480, UK 2577, Canada 716, France 430, Poland 424, Japan 242, Netherlands 52, Belgium 38, Czechoslovakia 27, Norway 19, Australia 17, Switzerland 11, New Zealand 9, Soviet Union 8, Slovakia 5, Greece 2, Allied 1.

@@ -14,7 +14,10 @@ join a group that landed on main first (the id checks allow a group to gain
 members). This script remaps only those unpublished rows to the next free ids
 and rewrites references in the new or changed data rows, and in lines this
 branch adds to docs, the changelog, and tests. Ids already on main are never
-changed.
+changed. A roadmap item or scenario that this branch edits in place (same
+number, and no more items of that number than the base has; for example a
+roadmap item marked resolved) is not a collision; when the branch also adds a
+second item of that number, only the added item is renumbered.
 
 Dry-run is the default: it prints a mapping table and writes nothing. --apply
 refuses a dirty work tree, remaps on a temporary copy, runs id and foreign-key
@@ -492,6 +495,39 @@ def read_text(path):
         return f.read()
 
 
+def colliding_added_lines(work_items, base_items, added):
+    """Pick the added lines that are new items colliding with an item number already on the base.
+
+    work_items: [(line_no, n, text)] for every numbered item in the working file; base_items: {n: [text, ...]}
+    for the base file; added: the line numbers this branch adds. An added line whose number is on the base is
+    only a collision when the working file has more items with that number than the base has: one added line
+    per base item with the same count is that item edited in place (for example a roadmap item marked resolved),
+    not a new item. When there are more, the added lines least similar to the base text of that number are the
+    new ones (difflib ratio, then file order). Returns {n: (collide_lines, keep_lines)} with sorted line numbers;
+    keep_lines are the added lines of number n kept as in-place edits.
+    """
+    import difflib
+    by_n = {}
+    for line_no, n, text in work_items:
+        by_n.setdefault(n, []).append((line_no, text))
+    out = {}
+    for n, entries in by_n.items():
+        if n not in base_items:
+            continue
+        extra = len(entries) - len(base_items[n])
+        cands = [(line_no, text) for line_no, text in entries if line_no in added]
+        if extra <= 0 or not cands:
+            continue
+
+        def score(e):
+            return (max(difflib.SequenceMatcher(None, e[1], b).ratio() for b in base_items[n]), e[0])
+        ranked = sorted(cands, key=score)
+        collide = sorted(e[0] for e in ranked[:extra])
+        keep = sorted(e[0] for e in cands if e[0] not in collide)
+        out[n] = (collide, keep)
+    return out
+
+
 def plan_scenario_collisions(root, rev):
     rel = os.path.join('scripts', 'semantic_tests.py')
     base_txt = git_show(root, rev, rel, optional=True) or ''
@@ -504,21 +540,26 @@ def plan_scenario_collisions(root, rev):
     mappings = []
     used = set(base_nums)
     used.update(int(n) for n in SCENARIO_DEF_RE.findall(work_txt))
-    # For each added def scenario_N_ whose N is already on the base, remumber.
-    seen = set()
-    for m in SCENARIO_DEF_RE.finditer(work_txt):
-        n = int(m.group(1))
-        # 1-based line number
-        line_no = work_txt[:m.start()].count('\n') + 1
-        if line_no not in added:
-            continue
-        if n not in base_nums:
-            continue
-        if n in seen:
-            continue
-        seen.add(n)
+
+    def items(txt):
+        lines = txt.splitlines()
+        out = []
+        for m in SCENARIO_DEF_RE.finditer(txt):
+            line_no = txt[:m.start()].count('\n') + 1   # 1-based
+            out.append((line_no, int(m.group(1)), lines[line_no - 1]))
+        return out
+    base_items = {}
+    for _l, n, text in items(base_txt):
+        base_items.setdefault(n, []).append(text)
+    # An added def scenario_N_ whose N is on the base is renumbered only when the branch adds a second scenario N;
+    # a def line edited in place (renamed) keeps its number.
+    plan = colliding_added_lines(items(work_txt), base_items, added)
+    for n in sorted(plan):
+        collide, keep = plan[n]
+        line_no = collide[0]
         nxt = max(used) + 1 if used else 1
         used.add(nxt)
+        func = re.match(r'def (scenario_\d+_\w*)', work_txt.splitlines()[line_no - 1])
         mappings.append({
             'kind': 'scenario',
             'prefix': 'scenario',
@@ -528,10 +569,15 @@ def plan_scenario_collisions(root, rev):
             'old_n': n,
             'new_n': nxt,
             'rel': rel,
-            'identity': (m.group(0),),
+            'identity': (work_txt.splitlines()[line_no - 1],),
             'reason': 'scenario %d already exists on %s' % (n, rev),
             'id_col': None,
             'scope': 'added_lines',
+            # line-restricted rewrite in scripts/semantic_tests.py: only the new function (by its full name) is
+            # renamed, and the in-place edited def line of the same number is left alone
+            'func_old': func.group(1) if func else None,
+            'func_new': (('scenario_%d_' % nxt) + func.group(1)[len('scenario_%d_' % n):]) if func else None,
+            'keep_lines': keep,
         })
     return mappings, added
 
@@ -548,18 +594,24 @@ def plan_roadmap_collisions(root, rev):
     used = set(base_nums)
     used.update(int(n) for n in ROADMAP_ITEM_RE.findall(work_txt))
     mappings = []
-    seen = set()
+
+    def items(txt):
+        out = []
+        for idx, line in enumerate(txt.splitlines(), 1):
+            m = re.match(r'^(\d+)\. ', line)
+            if m:
+                out.append((idx, int(m.group(1)), line))
+        return out
+    base_items = {}
+    for _l, n, text in items(base_txt):
+        base_items.setdefault(n, []).append(text)
     lines = work_txt.splitlines()
-    for idx, line in enumerate(lines, 1):
-        if idx not in added:
-            continue
-        m = re.match(r'^(\d+)\. ', line)
-        if not m:
-            continue
-        n = int(m.group(1))
-        if n not in base_nums or n in seen:
-            continue
-        seen.add(n)
+    # An item line this branch edits in place (same number, same count as on the base; for example
+    # "431. ... (resolved ...)") is not a new item and keeps its number (fixed 1 December 2026, roadmap 431).
+    plan = colliding_added_lines(items(work_txt), base_items, added)
+    for n in sorted(plan):
+        collide, keep = plan[n]
+        line_no = collide[0]
         nxt = max(used) + 1 if used else 1
         used.add(nxt)
         mappings.append({
@@ -571,10 +623,14 @@ def plan_roadmap_collisions(root, rev):
             'old_n': n,
             'new_n': nxt,
             'rel': rel,
-            'identity': (line[:80],),
+            'identity': (lines[line_no - 1][:80],),
             'reason': 'roadmap item %d already exists on %s' % (n, rev),
             'id_col': None,
             'scope': 'added_lines',
+            # line-restricted rewrite in docs/roadmap.md: only these item lines change number, and the
+            # in-place edited item lines of the same number are left alone
+            'lines': collide[:1],
+            'keep_lines': keep,
         })
     return mappings
 
@@ -644,21 +700,36 @@ def replace_tokens(text, tmap):
     return ID_TOKEN_RE.sub(repl, text)
 
 
-def replace_scenario_roadmap(text, mappings, only_kinds=None):
+def replace_scenario_roadmap(text, mappings, only_kinds=None, rel=None, line_no=None):
+    """Rewrite scenario and roadmap numbers in text. When rel and line_no name one line of docs/roadmap.md, a roadmap
+    mapping with 'lines' renumbers the item start ("431. ") only on those lines and leaves its 'keep_lines' (the base
+    item of that number, edited in place) untouched; on scripts/semantic_tests.py a scenario mapping with 'func_old'
+    renames only that function (by its full name) and skips its 'keep_lines'. Without rel and line_no the whole text is
+    rewritten by number, as before."""
     out = text
     # Longer / larger numbers first so 368 is not caught inside a later 36 replace
     # (tokens are bounded, but still apply most-specific first).
     items = [m for m in mappings if m['prefix'] in (only_kinds or ('scenario', 'roadmap'))]
     items.sort(key=lambda m: -m.get('old_n', 0))
+    on_roadmap = rel is not None and line_no is not None and rel.replace(os.sep, '/') == 'docs/roadmap.md'
+    on_tests = rel is not None and line_no is not None and rel.replace(os.sep, '/') == 'scripts/semantic_tests.py'
     for m in items:
         n, nxt = m['old_n'], m['new_n']
-        if m['prefix'] == 'scenario':
+        if m['prefix'] == 'scenario' and on_tests and m.get('func_old'):
+            if line_no in (m.get('keep_lines') or ()):
+                continue
+            out = re.sub(r'\b%s\b' % re.escape(m['func_old']), m['func_new'], out)
+            out = re.sub(r'\bscenario %d\b' % n, 'scenario %d' % nxt, out)
+        elif m['prefix'] == 'scenario':
             # scenario_368_name has no word break after the number.
             out = re.sub(r'\bscenario_%d(?=_)' % n, 'scenario_%d' % nxt, out)
             out = re.sub(r'\bscenario %d\b' % n, 'scenario %d' % nxt, out)
         else:
+            if on_roadmap and line_no in (m.get('keep_lines') or ()):
+                continue
             out = re.sub(r'\broadmap %d\b' % n, 'roadmap %d' % nxt, out)
-            out = re.sub(r'(?m)^%d\. ' % n, '%d. ' % nxt, out)
+            if not on_roadmap or 'lines' not in m or line_no in m['lines']:
+                out = re.sub(r'(?m)^%d\. ' % n, '%d. ' % nxt, out)
     return out
 
 
@@ -792,7 +863,7 @@ def write_csv(path, header, rows):
         f.write(data)
 
 
-def apply_text_file(path, added_lines, tmap, mappings):
+def apply_text_file(path, added_lines, tmap, mappings, rel=None):
     text = read_text(path)
     lines = text.splitlines(keepends=True)
     changed = False
@@ -800,7 +871,7 @@ def apply_text_file(path, added_lines, tmap, mappings):
     for idx, line in enumerate(lines, 1):
         if idx in added_lines:
             new = replace_tokens(line, tmap)
-            new = replace_scenario_roadmap(new, mappings)
+            new = replace_scenario_roadmap(new, mappings, rel=rel, line_no=idx)
             if new != line:
                 changed = True
                 line = new
@@ -904,7 +975,7 @@ def apply_all(root, rev, mappings):
         if not added:
             continue
         path = os.path.join(root, rel)
-        if apply_text_file(path, added, tmap, mappings):
+        if apply_text_file(path, added, tmap, mappings, rel=rel):
             written.append(rel)
     return written
 

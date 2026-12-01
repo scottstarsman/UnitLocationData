@@ -384,6 +384,48 @@ def test_column_added_to_published_claims():
         shutil.rmtree(root)
 
 
+def test_items_edited_in_place():
+    """A roadmap item or a scenario def edited in place on the branch (same number, same count as on the base; for example
+    roadmap 431 marked resolved on branch suspect-records-431) is not a collision (fixed 1 December 2026). When the branch
+    also adds a second item with that number, only the new item is renumbered and the edited one keeps its number."""
+    root = init_repo()
+    try:
+        seed_main(root)
+        sha = git(root, 'rev-parse', 'HEAD').stdout.strip()
+        rp = os.path.join(root, 'docs', 'roadmap.md')
+        sp = os.path.join(root, 'scripts', 'semantic_tests.py')
+        txt = open(rp, encoding='utf-8').read()
+        open(rp, 'w', encoding='utf-8').write(txt.replace('2. **Second item** already on main.', '2. **Second item** already on main (resolved on this branch; see roadmap 2).'))
+        st = open(sp, encoding='utf-8').read()
+        open(sp, 'w', encoding='utf-8').write(st.replace('def scenario_1_first():', 'def scenario_1_first_renamed():'))
+        mappings, problems = rn.plan(root, sha)
+        assert problems == [] and mappings == [], mappings
+
+        # Now also add a new item 2 and a new scenario 1: one mapping each, for the new lines only.
+        with open(rp, 'a', encoding='utf-8') as f:
+            f.write('\n2. **Branch item** (see also roadmap 2).\n')
+        with open(sp, 'a', encoding='utf-8') as f:
+            f.write("\ndef scenario_1_branch():\n    s = 'scenario 1, branch'\n    return s\n")
+        mappings, problems = rn.plan(root, sha)
+        assert not problems, problems
+        got = sorted((m['kind'], m['old'], m['new']) for m in mappings)
+        assert got == [('roadmap', 'roadmap 2', 'roadmap 3'), ('scenario', 'scenario 1', 'scenario 2')], got
+        rm = [m for m in mappings if m['kind'] == 'roadmap'][0]
+        assert rm['identity'][0].startswith('2. **Branch item**'), rm
+        git(root, 'add', '.')
+        git(root, 'commit', '-m', 'branch edits and additions')
+        rc = rn.main(['--root', root, '--base', sha, '--apply'])
+        assert rc == 0, rc
+        roadmap = open(rp, encoding='utf-8').read()
+        assert '2. **Second item** already on main (resolved on this branch; see roadmap 2).' in roadmap, roadmap
+        assert '3. **Branch item** (see also roadmap 3).' in roadmap, roadmap
+        assert '1. **First item** already on main.' in roadmap
+        scen = open(sp, encoding='utf-8').read()
+        assert 'def scenario_1_first_renamed():' in scen and 'def scenario_2_branch():' in scen and "scenario 2, branch" in scen, scen
+    finally:
+        shutil.rmtree(root)
+
+
 
 def main():
     tests = [
@@ -393,6 +435,7 @@ def main():
         test_token_word_boundaries,
         test_verify_detects_duplicate,
         test_column_added_to_published_claims,
+        test_items_edited_in_place,
     ]
     failed = 0
     for fn in tests:

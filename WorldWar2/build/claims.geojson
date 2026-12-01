@@ -351356,6 +351356,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     28.8323,
+     47.0245
+    ]
+   },
+   "properties": {
+    "claim_id": "C14752",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-030C39",
+    "unit_name": "XXX Corps (XXX. Armeekorps, 1939-1944)",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1944-08-31",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL3937",
+    "location_name": "Chișinău (Kishinev pocket (representative point: Chisinau; capture place on the Pruth not given))",
+    "location_represents": "main_body",
+    "precision_km": 50,
+    "confidence": 0.3,
+    "event_type": "destruction",
+    "current_activity": "the corps is destroyed in the Kishinev pocket; its commanding general is captured on the Pruth",
+    "operation_id": "OP-FRONT-EASTERN",
+    "operation": "Eastern Front",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": null,
+    "strength_status": "destroyed",
+    "location_date": "1944-08-31",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R258;R2352;R2353;R002",
+    "source_locator": "R258: section 1 (Lebenslauf, August 1944) and the 1944 table (August: unbekannt); R2352: career text, 31 August 1944; R2353: Kommandierende Generale",
+    "sidc": "10061040221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      1.9819,
      49.775
     ]

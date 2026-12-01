@@ -1,3 +1,21 @@
+## 30 November 2026 — Saar 1939: NARA captured German records, pass 3 (branch nara-saar1939-c)
+
+**Scope (Scott pt729u, 30 November 2026).** "Go ahead" with the next NARA rolls: T-312 roll 5 (A.O.K. 1), the rest of T-314 roll 239 (V. A.K.), T-314 roll 270 (VI. A.K.), T-314 roll 501 (XII. A.K.) and the later part of T-314 roll 500 (XII. A.K.), read in the German original from the NARA catalog scans. The reading notes are private and not in the repository.
+
+**References R2349-R2350 (two new).** R2349 T-312 roll 5 (A.O.K. 1: items W 564 m 1-m 3, daily reports of 1-18 September and Armeebefehle Nr. 3-34; no PDF of the roll is published, so the URL is the first frame image in the NARA media store and the claims cite the image number with the frame), R2350 T-314 roll 270 (VI. A.K.: war diaries Nr. 1 and 2 with their annexes). Roll 239 rows cite R2347 and roll 500 rows cite R2344, unchanged. T-314 roll 501 holds only 1941-1942 XII. A.K. files (war diaries 3 and 5 and their annexes), so no reference was added for it.
+
+**Claims C14718-C14739 (22 new rows, old value none).** Roll 5: C14718-C14724 (7: the billeting moves of the 212., 17. and 76. Division ordered on 14 October and of the 33. Division to Ludwigshafen on 23 October; the XXIV. A.K. command post at the Bildschacherhof near Landstuhl on 3 September; the A.O.K. 1 at Bad Kreuznach and the 214. Division around Baumholder on 4 September). Roll 270: C14725-C14734 (10: VI. A.K. at Malberg on 3 September and 7 November; the 227., 87., 56. and 62. Division and the A.O.K. 12 at Bad Bertrich, September-October; the 16. and 69. Division command posts at Mettendorf and Geichlingen in November). Roll 500: C14735-C14736 (2: the 252. Division at Erching on 13 December and the 75. Division at Spicheren on 24 December). Roll 239: C14737-C14739 (3: V. A.K. at Münstereifel on 28 October and 4 November, A.O.K. 4 at Köln on 29 October). 16 rows at 0.7 (dated orders, reports, letterheads and war-diary entries) and 6 at 0.5 (moves and arrivals ordered for a later day). Echelons: 3 army, 5 corps and 14 division rows for 19 units. War-diary facts dated before 1 September 1939 (the theater bound) were left out.
+
+**Units.** None new.
+
+**Places PL5454-PL5458 (5 new).** Nominatim pins (R002): Boverath (Daun), Mettendorf and Geichlingen in the Eifel, Erching and Spicheren in Moselle (France).
+
+**Command relations CR4233-CR4234 (2 new).** The 16. and 69. Division under the VI. A.K. from 7 November 1939 (claim date). Links added to the existing relations CR4103 (XXIV. A.K. under the A.O.K. 1), CR4183 (87. Division under the VI. A.K.), CR4164 (252. Division under the XII. A.K.) and CR4131 (75. Division under the XII. A.K.). No published start date was changed.
+
+**Conflict group G329.** The 33. Division at Ludwigshafen (Armeebefehl Nr. 29 of 23 October 1939, preferred) against Wörth am Rhein on the Lage West map of 25 October 1939 (C14550, alternate), 48 km apart.
+
+**Not entered.** T-312 roll 5 item W 564 m 1 (evening and morning reports of 11-18 September 1939: fire-damaged teletype, OCR too poor to date) and the end of m 3; roll 239 Lagenkarten 8-12 (map symbols unreadable at the scan resolution) and pages 665-849 (further Abt. Qu. papers, not read); the XII. A.K. Korpsbefehle of 1939 (not on roll 501); the 24. Division under the VI. A.K. from 1 November 1939 (no place); roll 500 war diary Nr. 3 (1940 only).
+
 ## 30 November 2026 — Saar 1939: NARA captured German records, pass 2 (branch nara-saar1939-b)
 
 **Scope (Scott pt727u, 30 November 2026).** "Ok, let's continue with more NARA rolls": the northern wing of the western front in 1939 (5. Armee, Armee-Abteilung A, then 4. and 6. Armee), read in the German original from the NARA catalog scans of four rolls, all echelons where the yield allowed. The reading notes are private and not in the repository.

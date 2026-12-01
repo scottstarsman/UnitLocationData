@@ -252,7 +252,7 @@ Values that follow from other data are not stored in the claim files; `common.lo
 
 ### Namesake units
 
-A unit id stands for one formation's life. When two different formations carried the same number, the later-entered one has a year suffix (`GER-INF-016D39`, `GER-ARMY-012A39`, the French `*39` records); a formation that was destroyed and re-formed as the same unit stays one record with a second life (an activation row after the end row). Where one formation turned into another, a `data/unit_lineage.csv` row links them. Records that share a base number and type, or the same nationality, echelon and name apart from a parenthesis with a year or hull number, are *namesakes* (`python3 scripts/unit_resolve.py --sets` lists them: 14 sets on 30 November 2026).
+A unit id stands for one formation's life. When two different formations carried the same number, the later-entered one has a year suffix (`GER-INF-016D39`, `GER-ARMY-012A39`, the French `*39` records); a formation that was destroyed and re-formed as the same unit stays one record with a second life (an activation row after the end row). Where one formation turned into another, a `data/unit_lineage.csv` row links them. Records that share a base number and type, or the same nationality, echelon and name apart from a parenthesis with a year or hull number, are *namesakes* (`python3 scripts/unit_resolve.py --sets` lists them: 16 sets on 30 November 2026, after roadmap 431 split Army Group B (`GER-AG-00BG39`) and XXX Corps (`GER-COR-030C39`); 14 before).
 
 **At entry time**, never type a namesake id from memory. Resolve it from the number and the claim date:
 

@@ -50,7 +50,8 @@ have different event types and no 'Event definition:' in notes, a current_activi
 (probably several actions in one row) or hedged ("probably", "likely"), an engaged_with plus engaged_note list longer than three, and a
 non-alternate claim dated before the unit's formed_date or after an end row or a lineage successor date (an activation after an end
 starts a new life; absorbed_into is not the successor's formation; a 3-day tail after an end and a 7-day window around a lineage date
-are allowed; see check_lifespan).
+are allowed; see check_lifespan). That lifespan finding is an ERROR instead when the unit has a namesake record (same base number
+and type, e.g. GER-INF-016D and GER-INF-016D39; scripts/unit_resolve.py), because the claim then probably sits on the wrong formation.
 Errors also cover effective_time /
 effective_to_time that are not HH:MM, location_date / location_temporal_offset_days / location_basis inconsistencies and a landing row whose coordinate is a
 town centroid or a command post of another date.
@@ -1499,7 +1500,7 @@ def lifespan_issues(units, claims, lineage_rows=None):
     - a 3-day tail after an end row and a 7-day window around a lineage date
       are allowed (month-precision lineage dates expand to the last day of the
       month when testing 'after the successor').
-    Does not change the validator exit code; check_lifespan emits WARNING lines.
+    check_lifespan turns each issue into an ERROR when the unit has a namesake record, otherwise a WARNING.
     """
     import lineage as _lineage
     if lineage_rows is None:
@@ -1591,17 +1592,26 @@ def lifespan_issues(units, claims, lineage_rows=None):
     return issues
 
 
-def check_lifespan(units, claims):
-    """Warning-only lifespan check; never changes the exit code."""
-    for issue in lifespan_issues(units, claims):
+def check_lifespan(units, claims, lineage_rows=None):
+    """Lifespan check (roadmap 370(b), 373). A non-alternate claim dated outside its unit's life is an ERROR when the
+    unit has a namesake (another record with the same base number and type, scripts/unit_resolve.py namesake_sets:
+    the claim may sit on the wrong formation) and a WARNING otherwise. Tolerances unchanged (3-day tail, 7-day lineage window)."""
+    import unit_resolve
+    sets = unit_resolve.namesake_sets(units)
+    for issue in lifespan_issues(units, claims, lineage_rows):
         bounds = []
         if issue['life_start']:
             bounds.append('life starts %s' % issue['life_start'])
         if issue['life_end']:
             bounds.append('life ended %s' % issue['life_end'])
-        warn('%s %s' % (issue['unit_id'], issue['claim_id']),
-             'dated %s, %s (%s)' % (issue['date'], issue['detail'],
-                                    '; '.join(bounds) if bounds else 'life bounds unknown'))
+        where = '%s %s' % (issue['unit_id'], issue['claim_id'])
+        msg = 'dated %s, %s (%s)' % (issue['date'], issue['detail'], '; '.join(bounds) if bounds else 'life bounds unknown')
+        others = [u for u in sets.get(issue['unit_id'], ()) if u != issue['unit_id']]
+        if others:
+            err(where, msg + '; the unit has namesake record(s) %s: move the claim to the record whose life covers the date '
+                '(python3 scripts/unit_resolve.py %s %s)' % (', '.join(others), issue['unit_id'], issue['date']))
+        else:
+            warn(where, msg)
 
 
 def check_lineage(units, vocabs):

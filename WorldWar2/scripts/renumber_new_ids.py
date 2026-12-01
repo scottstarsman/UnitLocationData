@@ -97,6 +97,8 @@ TABLES = [
 RETIRED = [
     (os.path.join('data', 'retired_claims.csv'), 'claim_id', 'C', 4),
     (os.path.join('data', 'retired_missions.csv'), 'mission_id', 'MSN', 4),
+    (os.path.join('data', 'retired_relations.csv'), 'relation_id', 'CR', 4),
+    (os.path.join('data', 'retired_tenures.csv'), 'tenure_id', 'UC', 4),
     (os.path.join('data', 'place_merges.csv'), 'retired_place_id', 'PL', 4),
 ]
 
@@ -935,11 +937,11 @@ def print_table(mappings, problems, apply=False):
 FK_SINGLE_COLS = {
     'claim_id': 'C', 'other_claim_id': 'C', 'replaced_by_claim_id': 'C', 'first_claim_id': 'C',
     'mission_id': 'MSN', 'replaced_by_mission_id': 'MSN',
-    'relation_id': 'CR', 'relation_id_a': 'CR', 'relation_id_b': 'CR',
+    'relation_id': 'CR', 'relation_id_a': 'CR', 'relation_id_b': 'CR', 'replaced_by_relation_id': 'CR',
     'reference_id': 'R', 'coord_reference_id': 'R',
     'place_id': 'PL', 'primary_place_id': 'PL', 'target_place_id': 'PL',
     'retired_place_id': 'PL', 'merged_into_place_id': 'PL',
-    'person_id': 'PE', 'tenure_id': 'UC',
+    'person_id': 'PE', 'tenure_id': 'UC', 'replaced_by_tenure_id': 'UC',
     'template_id': 'TT', 'parent_template_id': 'TT', 'assignment_id': 'UT',
     'type_id': 'AT', 'parent_type_id': 'AT', 'aircraft_type_id': 'AT',
     'class_id': 'SC', 'parent_class_id': 'SC', 'ship_class_id': 'SC',
@@ -1076,6 +1078,14 @@ def verify_renumber(root, rev, mappings, before_root=None):
                 if prefix == 'MSN':
                     rp = os.path.join(root, 'data', 'retired_missions.csv')
                     if os.path.isfile(rp) and any(r.get('mission_id') == i for r in read_csv_path(rp)[1]):
+                        continue
+                if prefix == 'CR':
+                    rp = os.path.join(root, 'data', 'retired_relations.csv')
+                    if os.path.isfile(rp) and any(r.get('relation_id') == i for r in read_csv_path(rp)[1]):
+                        continue
+                if prefix == 'UC':
+                    rp = os.path.join(root, 'data', 'retired_tenures.csv')
+                    if os.path.isfile(rp) and any(r.get('tenure_id') == i for r in read_csv_path(rp)[1]):
                         continue
                 errors.append('published %s %s is missing after remapping' % (kind, i))
                 continue

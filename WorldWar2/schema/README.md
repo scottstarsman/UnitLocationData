@@ -150,6 +150,22 @@ One row per place; claims point at it with `place_id`. Primary key `place_id`; r
 
 Validator checks: unique ids and names, an alias is not another place's name or alias, sorted, vocabulary for `kind` and `country`, alias rules, `coord_reference_id` is a geocoder and appears in the `reference_ids` of at least one claim at the place, every place has at least one claim (warning), and for every claim the point equals the place's point exactly unless `coord_override` is set (then it must differ and be within 5 km). `check_coordinates.py` also warns for a place or claim point in the open Atlantic and, with `--duplicates`, lists places of kind point within 1 km of each other.
 
+### data/retired_relations.csv (hand-maintained; added 30 November 2026, roadmap 431)
+
+Command-relation ids are never reused, and a relation id keeps its subject, higher unit and relationship (`scripts/check_other_ids.py`). A relation that has to leave `data/command_relations.csv` (for example when a unit record is split into two namesake records and the relation's subject or higher unit moves to the new record) is removed there and one row is added here; the replacement relation takes the next free id, its evidence links in `data/command_relation_claims.csv` move with it, and the full old row is recorded in `docs/changelog.md`.
+
+| column | description |
+|---|---|
+| `relation_id` | The retired id (primary key). Never a relation again. Rows sorted by `relation_id`. |
+| `replaced_by_relation_id` | The relation that carries on the retired one (foreign key to command_relations.`relation_id`), or blank when none does. |
+| `reason` | Why the relation was removed, and in which change. |
+
+Validator checks (`scripts/validate.py`, `check_retired_relations`): header, sorted, no repeated id, the id is not a relation, the replacement is a relation, the reason is not blank. `scripts/check_other_ids.py` accepts a relation id of the base revision that is gone only when it has a row here, and fails when a retired id of the base revision was forgotten; `scripts/renumber_new_ids.py` treats retired relation ids as used.
+
+### data/retired_tenures.csv (hand-maintained; added 30 November 2026, roadmap 431)
+
+The same rule for commander tenures (`data/unit_commanders.csv`): a tenure whose unit record is split and which belongs to the new record is removed, re-entered under the next free `UC` id with its claim links in `data/unit_commander_claims.csv`, and recorded here (`tenure_id`, `replaced_by_tenure_id` (foreign key to unit_commanders.`tenure_id`, or blank), `reason`), with its old row in `docs/changelog.md`. Validator checks (`check_retired_tenures`) as for retired relations; `scripts/check_commander_ids.py` accepts a base tenure id that is gone only with a row here; `scripts/renumber_new_ids.py` treats retired tenure ids as used.
+
 ### data/place_merges.csv (hand-maintained)
 
 A place id is never reused. When two places turn out to be one, the survivor keeps its id and the other id is retired: its row leaves `data/places.csv`, every claim that pointed at it points at the survivor (the context that made it a separate place moves to the claim's `location_qualifier`, and a name worth finding goes to the survivor's `alt_names`), and one row here says where the id went, so an old reference (a published copy, a note) can be resolved with `places.resolve()`.
@@ -421,6 +437,8 @@ The references between tables are declared as `foreignKeys` (Frictionless Table 
 | coordinate_exceptions | `claim_id`, `other_claim_id` | claims.`claim_id` |
 | claim_key_exceptions | `claim_id`, `other_claim_id` | claims.`claim_id` |
 | retired_claims | `replaced_by_claim_id` | claims.`claim_id` |
+| retired_relations | `replaced_by_relation_id` | command_relations.`relation_id` |
+| retired_tenures | `replaced_by_tenure_id` | unit_commanders.`tenure_id` |
 | claims | `place_id` | places.`place_id` |
 | places | `coord_reference_id` (blank for a hand-worked point) | references_meta.`reference_id` |
 | place_merges | `merged_into_place_id` | places.`place_id` |

@@ -192,6 +192,32 @@
         }
       ]
     },
+    "retired_tenures": {
+      "path": "data/retired_tenures.csv",
+      "primaryKey": "tenure_id",
+      "foreignKeys": [
+        {
+          "fields": "replaced_by_tenure_id",
+          "reference": {
+            "resource": "unit_commanders",
+            "fields": "tenure_id"
+          }
+        }
+      ]
+    },
+    "retired_relations": {
+      "path": "data/retired_relations.csv",
+      "primaryKey": "relation_id",
+      "foreignKeys": [
+        {
+          "fields": "replaced_by_relation_id",
+          "reference": {
+            "resource": "command_relations",
+            "fields": "relation_id"
+          }
+        }
+      ]
+    },
     "place_merges": {
       "path": "data/place_merges.csv",
       "primaryKey": "retired_place_id",

@@ -35,11 +35,24 @@ def test_live_next_free_is_unused():
     assert c.num(nxt) > 318
 
 
+def test_retired_relation_may_leave():
+    """Roadmap 431: a relation id of the base may be gone only when data/retired_relations.csv lists it; a changed identity is still a problem."""
+    old = {'CR0001': ('A', 'B', 'assigned'), 'CR0002': ('C', 'D', 'assigned')}
+    new = {'CR0002': ('C', 'D2', 'assigned'), 'CR0003': ('A2', 'B', 'assigned')}
+    problems = []
+    c.check_table('command relations', old, new, problems, dropped_ok=lambda i: i in {'CR0001'})
+    assert len(problems) == 1 and 'CR0002' in problems[0], problems
+    problems = []
+    c.check_table('command relations', old, new, problems)
+    assert len(problems) == 2, problems
+
+
 def main():
     tests = [
         test_tenure_only_group_is_counted,
         test_empty_map,
         test_live_next_free_is_unused,
+        test_retired_relation_may_leave,
     ]
     failed = 0
     for fn in tests:

@@ -14,7 +14,8 @@ Claim, mission, person and tenure ids are checked by check_claim_ids.py,
 check_mission_ids.py and check_commander_ids.py.
 
 It fails (exit 1) when an id that existed at <rev> is missing now (a place may leave
-data/places.csv only with a row in data/place_merges.csv), or now identifies a different
+data/places.csv only with a row in data/place_merges.csv, a command relation only with a row in
+data/retired_relations.csv), or now identifies a different
 row. A conflict group id that existed at <rev> may gain members; it is a problem only
 when none of its original claims still carry it and a disjoint set of claims uses it.
 Needs git access to <rev> (CI fetches origin/main). Standard library only.
@@ -193,10 +194,25 @@ def main():
         if pid not in new_merges:
             problems.append('retired place id %s was in data/place_merges.csv at %s and is gone: a retired id is never forgotten' % (pid, a.base))
 
+    # A command relation may leave data/command_relations.csv only with a row in data/retired_relations.csv
+    # (roadmap 431, 30 November 2026: a relation whose subject or higher unit moves to another unit record is retired
+    # and re-entered under a new id, as claims are). A retired relation id stays retired.
+    ret_path = os.path.join(common.ROOT, 'data', 'retired_relations.csv')
+    retired_relations = set()
+    if os.path.isfile(ret_path):
+        retired_relations = {r['relation_id'] for r in common.read_dicts(ret_path)[1] if r.get('relation_id')}
+    ret_txt = show(a.base, prefix, os.path.join('data', 'retired_relations.csv'), optional=True)
+    if ret_txt:
+        for r in csv.DictReader(io.StringIO(ret_txt)):
+            if r.get('relation_id') and r['relation_id'] not in retired_relations:
+                problems.append('retired relation id %s was in data/retired_relations.csv at %s and is gone: a retired id is never forgotten' % (r['relation_id'], a.base))
+
     for label, path, id_col, value_cols, prefix_code, width in tables:
         old = read_map(show(a.base, prefix, path, optional=True), id_col, value_cols)
         new = file_map(os.path.join(common.ROOT, path), id_col, value_cols)
         dropped_ok = (lambda i, _new_merges=new_merges: i in _new_merges) if path.endswith('places.csv') else None
+        if path.endswith('command_relations.csv'):
+            dropped_ok = lambda i, _ret=retired_relations: i in _ret
         added, top = check_table(label, old, new, problems, dropped_ok=dropped_ok)
         print('%s at %s: %d; now: %d; new ids: %s; next free id: %s%0*d' % (
             label, a.base, len(old), len(new), span(added), prefix_code, width, top + 1))

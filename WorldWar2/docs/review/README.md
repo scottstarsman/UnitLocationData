@@ -84,13 +84,13 @@ Computed from the data by `python scripts/review_sample.py --counts`; the block 
 
 | what | count |
 |---|---|
-| claims (rows of `data/claims/`, `build/all_claims.csv`) | 14728, dated 1939-08-01 to 1945-05-31 |
+| claims (rows of `data/claims/`, `build/all_claims.csv`) | 14757, dated 1939-08-01 to 1945-05-31 |
 | units in `data/units.csv` | 3314: 3198 active (have claims), 114 placeholders |
 | claim files (one per active unit) | 3190 |
-| conflict groups / claims in a group | 309 / 657 |
+| conflict groups / claims in a group | 311 / 661 |
 | places (`data/places.csv`) / retired in `data/place_merges.csv` | 5446 / 9 |
 | operations / operation relations | 97 / 16 |
-| command relations (`data/command_relations.csv`) | 4240 |
+| command relations (`data/command_relations.csv`) | 4245 |
 | relation-to-claim evidence links (`data/command_relation_claims.csv`) | 7599 |
 | documented relation overlaps (`data/command_relation_overlaps.csv`) | 38 |
 | deferred relations (`docs/deferred_relations.md`, ids D01 onward) | 10 |
@@ -99,21 +99,21 @@ Computed from the data by `python scripts/review_sample.py --counts`; the block 
 | nationalities / retired claim ids / claim-key exceptions | 43 / 19 / 15 |
 | controlled vocabularies in `schema/vocabularies.json` | 64 |
 
-Claims by nationality: Germany 5670, US 4480, UK 2577, Canada 716, France 430, Poland 424, Japan 242, Netherlands 52, Belgium 38, Czechoslovakia 27, Norway 19, Australia 17, Switzerland 11, New Zealand 9, Soviet Union 8, Slovakia 5, Greece 2, Allied 1.
+Claims by nationality: Germany 5689, US 4480, UK 2577, Canada 716, Poland 434, France 430, Japan 242, Netherlands 52, Belgium 38, Czechoslovakia 27, Norway 19, Australia 17, Switzerland 11, New Zealand 9, Soviet Union 8, Slovakia 5, Greece 2, Allied 1.
 
-Claims by echelon: division 7235, corps 1929, air_squadron 1351, army 826, naval_unit 752, air_group 628, brigade 387, naval_division 340, air_flight 301, regiment/battle_group 270, air_wing 165, battalion 149, army_group 147, naval_squadron 52, company 45, other 45, task_group 36, air_division 31, air_force 14, air_corps 13, task_force 10, fleet 2.
+Claims by echelon: division 7250, corps 1933, air_squadron 1351, army 829, naval_unit 752, air_group 628, brigade 388, naval_division 340, air_flight 301, regiment/battle_group 272, air_wing 165, battalion 153, army_group 147, naval_squadron 52, company 45, other 45, task_group 36, air_division 31, air_force 14, air_corps 13, task_force 10, fleet 2.
 
-Claims by branch: Army 7871, Air Force 1947, Armoured 1357, Navy 1313, Luftwaffe 949, Armored 525, Waffen-SS 376, Airborne 238, Marines 152.
+Claims by branch: Army 7900, Air Force 1947, Armoured 1357, Navy 1313, Luftwaffe 949, Armored 525, Waffen-SS 376, Airborne 238, Marines 152.
 
-Claims by event type: other 6732, hq_observation 2028, attack 1250, relocation 975, defense 891, hq_move 544, arrival 433, capture 428, subordinate_assignment 262, command_change 248, withdrawal 237, regroup 212, landing 138, surrender 89, counterattack 88, activation 79, destruction 50, redesignation 34, sortie 9, commissioning 1.
+Claims by event type: other 6738, hq_observation 2044, attack 1250, relocation 975, defense 892, hq_move 548, arrival 433, capture 428, subordinate_assignment 263, command_change 248, withdrawal 238, regroup 212, landing 138, surrender 89, counterattack 88, activation 79, destruction 50, redesignation 34, sortie 9, commissioning 1.
 
-Claims by status: preferred 14373, alternate 339, disputed 16. Claims by confidence: 0.1 2, 0.3 4529, 0.5 8270, 0.7 1849, 0.9 78.
+Claims by status: preferred 14400, alternate 341, disputed 16. Claims by confidence: 0.1 2, 0.3 4529, 0.5 8291, 0.7 1857, 0.9 78.
 
 Placeholder units by nationality: UK 37, Germany 28, US 28, Japan 11, Allied 3, Soviet Union 2, Australia 1, Canada 1, Netherlands 1, Poland 1, Slovakia 1.
 
-Command relations by relationship: assigned 2678, organic 726, unspecified_subordination 440, attached 257, operational_control 79, unknown 28, reserve 15, administrative_control 14, supporting 2, coordinating 1.
+Command relations by relationship: assigned 2679, organic 726, unspecified_subordination 444, attached 257, operational_control 79, unknown 28, reserve 15, administrative_control 14, supporting 2, coordinating 1.
 
-Command relations: start basis claim_date 2602, narrative 1034, assignment_table 515, order 66, inferred 23; end basis open_at_last_claim 2904, inferred_from_next_claim 647, narrative 333, assignment_table 254, inferred 98, order 4; `end_unknown` true 208; `change_undated` true 36; status preferred 4231, alternate 9.
+Command relations: start basis claim_date 2607, narrative 1034, assignment_table 515, order 66, inferred 23; end basis open_at_last_claim 2904, inferred_from_next_claim 652, narrative 333, assignment_table 254, inferred 98, order 4; `end_unknown` true 208; `change_undated` true 36; status preferred 4236, alternate 9.
 
 Evidence roles of relation links: observed_during 4476, asserts_start 2145, asserts_start_and_end 557, asserts_end 248, listed_by_higher_unit 173.
 

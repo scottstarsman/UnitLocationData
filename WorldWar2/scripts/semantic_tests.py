@@ -8819,12 +8819,10 @@ def scenario_378_roadmap_431_suspect_records():
     rmoved = {'CR4116': 'CR4235', 'CR4198': 'CR4236', 'CR4105': 'CR4237', 'CR4114': 'CR4238', 'CR4121': 'CR4239', 'CR4172': 'CR4240'}
     expect(s + ': the six relation ids are retired with their replacements and gone from the table',
            ({k: rret.get(k) for k in rmoved}, [k for k in rmoved if k in rel]), (rmoved, []))
-    # CR4237 and CR4238 kept 1939-10-15 through the split; the sources-1939-finish pass (1 December 2026, scenario 380) moved both
-    # to 1939-09-14 from the XII. A.K. orders of 12-13 September 1939 (R2356), an annotated edit (old value 1939-10-15).
-    expect(s + ': 1939 relations follow the split under new ids (start dates unchanged by the split; CR4237 and CR4238 later moved to 14 September 1939)',
+    expect(s + ': 1939 relations follow the split under new ids, start dates unchanged',
            [(rel[i]['subject_unit_id'], rel[i]['higher_unit_id'], rel[i]['valid_from']) for i in ('CR4235', 'CR4236', 'CR4237', 'CR4238')],
            [('GER-ARMY-006A', 'GER-AG-00BG39', '1939-10-10'), ('GER-ARMY-004A', 'GER-AG-00BG39', '1939-10-10'),
-            ('GER-COR-030C39', 'GER-ARMY-001A', '1939-09-14'), ('GER-INF-034D', 'GER-COR-030C39', '1939-09-14')])
+            ('GER-COR-030C39', 'GER-ARMY-001A', '1939-10-15'), ('GER-INF-034D', 'GER-COR-030C39', '1939-10-15')])
     data = ur.Data()
     expect(s + ': the resolver picks the 1939 records for 1939 dates and the plain records for 1944-45',
            [ur.resolve_id('GER-AG-00BG', '1939-10-18', data), ur.resolve_id('GER-AG-00BG39', '1944-06-06', data),
@@ -8907,14 +8905,19 @@ def scenario_380_finish_1939():
             ('GER-INF-214D', '1939-09-14', 'PL2695', '0.7', 'GER-COR-012C')])
     expect(s + ': G331 keeps the dated order over the month-level Lexikon row',
            [(claims[c]['conflict_group_id'], claims[c]['claim_status']) for c in ('C14774', 'C14747')], [('G331', 'preferred'), ('G331', 'alternate')])
-    expect(s + ': XXX. A.K. under the 1. Armee from 14 September 1939; the Lower Rhine relation is the alternate',
-           [(rels[r]['higher_unit_id'], rels[r]['valid_from'], rels[r]['valid_to'], rels[r]['status']) for r in ('CR4237', 'CR4239', 'CR4240')],
-           [('GER-ARMY-001A', '1939-09-14', '1940-06-30', 'preferred'), ('GER-AA-00AAA', '1939-09-15', '1939-10-14', 'alternate'),
-            ('GER-ARMY-005A', '1939-09-04', '1939-09-13', 'preferred')])
+    expect(s + ': XXX. A.K. under the 1. Armee from 14 September 1939 (new CR4254 before the unchanged CR4237); the Lower Rhine relation is the alternate',
+           [(rels[r]['higher_unit_id'], rels[r]['valid_from'], rels[r]['valid_to'], rels[r]['status']) for r in ('CR4254', 'CR4237', 'CR4239', 'CR4240')],
+           [('GER-ARMY-001A', '1939-09-14', '1939-10-14', 'preferred'), ('GER-ARMY-001A', '1939-10-15', '1940-06-30', 'preferred'),
+            ('GER-AA-00AAA', '1939-09-15', '1939-10-14', 'alternate'), ('GER-ARMY-005A', '1939-09-04', '1939-09-13', 'preferred')])
+    expect(s + ': published start dates kept; earlier spans are new rows',
+           [(rels[r]['subject_unit_id'], rels[r]['higher_unit_id'], rels[r]['valid_from'], rels[r]['valid_to']) for r in ('CR4252', 'CR4191', 'CR4253', 'CR4226', 'CR4255', 'CR4238', 'CR4256', 'CR4109')],
+           [('GER-INF-263D', 'GER-COR-005C', '1939-09-16', '1939-09-25'), ('GER-INF-263D', 'GER-COR-005C', '1939-09-26', '1939-12-12'),
+            ('GER-INF-211D', 'GER-COR-005C', '1939-10-29', '1939-11-30'), ('GER-INF-211D', 'GER-COR-005C', '1939-12-01', ''),
+            ('GER-INF-034D', 'GER-COR-030C39', '1939-09-14', '1939-10-14'), ('GER-INF-034D', 'GER-COR-030C39', '1939-10-15', ''),
+            ('GER-INF-015D', 'GER-COR-012C', '1939-09-12', '1939-09-14'), ('GER-INF-015D', 'GER-COR-012C', '1939-09-15', '')])
     expect(s + ': divisions under the XXX. and XII. A.K. from the orders of 12 September 1939',
-           [(rels[r]['subject_unit_id'], rels[r]['higher_unit_id'], rels[r]['valid_from']) for r in ('CR4238', 'CR4249', 'CR4250', 'CR4251', 'CR4109')],
-           [('GER-INF-034D', 'GER-COR-030C39', '1939-09-14'), ('GER-INF-079D', 'GER-COR-030C39', '1939-09-14'), ('GER-INF-212D', 'GER-COR-030C39', '1939-09-14'),
-            ('GER-INF-214D', 'GER-COR-012C', '1939-09-12'), ('GER-INF-015D', 'GER-COR-012C', '1939-09-12')])
+           [(rels[r]['subject_unit_id'], rels[r]['higher_unit_id'], rels[r]['valid_from']) for r in ('CR4249', 'CR4250', 'CR4251')],
+           [('GER-INF-079D', 'GER-COR-030C39', '1939-09-14'), ('GER-INF-212D', 'GER-COR-030C39', '1939-09-14'), ('GER-INF-214D', 'GER-COR-012C', '1939-09-12')])
     expect(s + ': Armia Pomorze rows (B.I.25/b and B.I.25/d)',
            [(claims[c]['unit_id'], claims[c]['date'], claims[c]['place_id'], claims[c]['event_type']) for c in ('C14768', 'C14778', 'C14779', 'C14781')],
            [('POL-ARMY-POMORZE', '1939-09-07', claims['C14768']['place_id'], 'hq_move'), ('POL-INF-016D', '1939-09-01', 'PL5468', 'hq_observation'),

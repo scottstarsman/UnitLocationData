@@ -169,7 +169,7 @@ Western Front sources often name regiments only in `composing_text`. On a new fr
 
 ## Add a claim to an existing unit
 
-1. Open `data/claims/<nationality>/<unit_id>.csv`.
+1. Open `data/claims/<nationality>/<unit_id>.csv`. If two formations carried the same number (a namesake set such as `GER-INF-016D` of 1944 and `GER-INF-016D39` of 1939-40), pick the file with `python3 scripts/unit_resolve.py <unit or base id> <claim date>`, which prints the record whose life covers the date; a row dated outside its unit's life is a validator error when the unit has a namesake ([docs/methodology.md](docs/methodology.md#namesake-units)).
 2. Add a row with the next free `claim_id`, all columns filled as described in [schema/README.md](schema/README.md), and insert it in order (sorted by `date`, then `claim_id`).
 3. Place: find the place in `data/places.csv` (search the name and the `alt_names`) and put its `place_id` in the row; put the claim-specific words ("vicinity", "division HQ") in `location_qualifier`, not in a new name. Use the place's `latitude` and `longitude` exactly. If the place is not in the table, add it (see below). Never write a free-text place name in a claim.
 4. Run `bash scripts/run_checks.sh`, then `python scripts/build.py`. Commit both the data change and the regenerated `build/` files.

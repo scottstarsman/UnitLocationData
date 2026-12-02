@@ -9048,7 +9048,8 @@ def scenario_385_nara_t314_239_fullread():
 def scenario_386_nara_1940_v_ak_positions():
     """NARA 1940 V and VI A.K. positions, roll 239 (branch nara-1940-v-vi-ak-positions, 2 December 2026; Scott approved 2 December 2026): the V. A.K.
     command-post trail of 10 May-20 June 1940 and its five army parents from the war diary cover (R2347, PDF page 1053), the divisions under it, the
-    closed 1939 tenures (valid_to only, starts unchanged) and the alternate Kempen row of the 253. Division (conflict group G332 with C14628)."""
+    closed 1939 tenures (valid_to only, starts unchanged) and the Kempen row of the 253. Division (3 September 1939, one move with C14628 Viersen on 4 September;
+    the conflict group G332 proposed earlier on the branch was withdrawn before merge, Scott pt751u)."""
     s = 'scenario 386'
     claims = {}
     for path in common.claim_files():
@@ -9067,9 +9068,9 @@ def scenario_386_nara_1940_v_ak_positions():
         expect(s + ': ' + cid + ' V. A.K. on ' + date + ' from R2347',
                (c['unit_id'], c['date'], c['place_id'], c['confidence'], c['parent_unit_id'], 'R2347' in c['reference_ids'].split(';'), c['claim_status']),
                ('GER-COR-005C', date, place, conf, parent, True, 'preferred'))
-    expect(s + ': C14809 Kempen is the alternate of C14628 Viersen in G332',
-           [(claims[c]['claim_status'], claims[c]['conflict_group_id'], claims[c]['place_id'], claims[c]['date']) for c in ('C14628', 'C14809')],
-           [('preferred', 'G332', 'PL3647', '1939-09-04'), ('alternate', 'G332', 'PL3613', '1939-09-04')])
+    expect(s + ': C14809 Kempen (3 Sep) then C14628 Viersen (4 Sep): one move, both preferred, no conflict group',
+           [(claims[c]['claim_status'], claims[c]['conflict_group_id'], claims[c]['place_id'], claims[c]['date']) for c in ('C14809', 'C14628')],
+           [('preferred', '', 'PL3613', '1939-09-03'), ('preferred', '', 'PL3647', '1939-09-04')])
     rels = {r['relation_id']: r for r in common.read_dicts(os.path.join(common.ROOT, 'data', 'command_relations.csv'))[1]}
     chain = [(rels[r]['higher_unit_id'], rels[r]['valid_from'], rels[r]['valid_to']) for r in ('CR4258', 'CR4259', 'CR4260', 'CR4261', 'CR4262')]
     expect(s + ': V. A.K. parents 1940 (A.O.K. 4, Kleist, A.O.K. 4, A.O.K. 9, A.O.K. 6)', chain,
@@ -9082,9 +9083,12 @@ def scenario_386_nara_1940_v_ak_positions():
     closed = [(rels[r]['valid_from'], rels[r]['valid_to']) for r in ('CR4221', 'CR4224', 'CR4225', 'CR4231', 'CR4156')]
     expect(s + ': 1939 tenures closed by valid_to only; published starts unchanged', closed,
            [('1939-10-22', '1940-01-11'), ('1939-10-22', '1940-05-20'), ('1939-10-22', '1940-05-20'), ('1939-12-13', '1940-05-26'), ('1939-10-31', '1940-05-26')])
-    expect(s + ': CR4184 (253. Division under the XXVII. A.K.) unchanged, CR4269 alternate',
-           ((rels['CR4184']['valid_from'], rels['CR4184']['status']), (rels['CR4269']['status'], rels['CR4269']['higher_unit_id'])),
-           (('1939-09-04', 'preferred'), ('alternate', 'GER-COR-005C')))
+    expect(s + ': CR4184 (253. Division under the XXVII. A.K.) unchanged; CR4269 (V. A.K.) preferred, 2-3 September, ends before CR4184 starts',
+           ((rels['CR4184']['valid_from'], rels['CR4184']['status']), (rels['CR4269']['status'], rels['CR4269']['higher_unit_id'], rels['CR4269']['valid_from'], rels['CR4269']['valid_to'])),
+           (('1939-09-04', 'preferred'), ('preferred', 'GER-COR-005C', '1939-09-02', '1939-09-03')))
+    expect(s + ': CR4231 and CR4126 keep their dates (notes only, roadmap 437 (ii) and (iii))',
+           ((rels['CR4231']['valid_from'], rels['CR4231']['valid_to']), (rels['CR4126']['valid_from'], rels['CR4126']['valid_to'])),
+           (('1939-12-13', '1940-05-26'), ('1939-09-11', '')))
 
 
 def scenario_387_nara_1940_vi_ak_positions():

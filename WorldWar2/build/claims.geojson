@@ -15406,6 +15406,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.4195,
+     51.3642
+    ]
+   },
+   "properties": {
+    "claim_id": "C14809",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-253D",
+    "unit_name": "253rd Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-03",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL3613",
+    "location_name": "Kempen, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "arrival",
+    "current_activity": "Division arriving in its quarters on the Dutch border; division staff Kempen from 3 September; under the Gen.Kdo. V for field works, training and supply",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-03",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2347;R002",
+    "source_locator": "R2347: PDF page 310 (frame 304), item W 168 e, order Ia Nr. 47 [?]/39 geh. (about 2 September 1939), item 3, and PDF pages 1015-1017 (frames 1009-1011), item W 1938/b, order Ia Nr. 61/39 geh. of 2 September 1939, item 10",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      20.0167,
      49.4667
     ]
@@ -19912,7 +19962,7 @@
    },
    "properties": {
     "claim_id": "C14628",
-    "conflict_group_id": "G332",
+    "conflict_group_id": null,
     "claim_status": "preferred",
     "unit_id": "GER-INF-253D",
     "unit_name": "253rd Infantry Division",
@@ -20148,56 +20198,6 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2347;R002",
     "source_locator": "R2347: PDF pages 1013-1014 (frames about 001007-001008), item W 1938/b, Befehl of the Generalkommando V. A.K., K.H.Qu. Euskirchen, 2 September 1939, Abt. Ia Nr. 57/39 geh., for the relief of parts of the 22. Division by the 225. Division, items 1 and 8",
-    "sidc": "10061000211211000000"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.4195,
-     51.3642
-    ]
-   },
-   "properties": {
-    "claim_id": "C14809",
-    "conflict_group_id": "G332",
-    "claim_status": "alternate",
-    "unit_id": "GER-INF-253D",
-    "unit_name": "253rd Infantry Division",
-    "nationality": "Germany",
-    "domain": "ground",
-    "theater": "western_europe",
-    "sub_theater": null,
-    "echelon": "division",
-    "branch": "Army",
-    "date": "1939-09-04",
-    "commander": "unknown",
-    "commander_person_id": null,
-    "commander_on_date": null,
-    "commander_on_date_person_id": null,
-    "commander_on_date_source": null,
-    "commander_on_date_basis": null,
-    "place_id": "PL3613",
-    "location_name": "Kempen, North Rhine-Westphalia",
-    "location_represents": "headquarters",
-    "precision_km": 3,
-    "confidence": 0.7,
-    "event_type": "regroup",
-    "current_activity": "Ordered to reach its quarters on the Dutch border by the evening of 4 September, division staff Kempen; under the Gen.Kdo. V for field works, training and supply",
-    "operation_id": "OP-CAMP-SAAR-1939",
-    "operation": "Saar offensive (Opération Sarre), France against Germany",
-    "operation_type": "campaign",
-    "campaign": null,
-    "operation_name": "Pre-invasion",
-    "sub_operation_name": "Saar offensive",
-    "strength_status": "unknown",
-    "location_date": "1939-09-04",
-    "location_basis": "documented_on_date",
-    "location_temporal_offset_days": 0,
-    "reference_ids": "R2347;R002",
-    "source_locator": "R2347: PDF page 310 (frame 304), item W 168 e, order Ia Nr. 47 [?]/39 geh. (about 2 September 1939), item 3, and PDF pages 1015-1017 (frames 1009-1011), item W 1938/b, order Ia Nr. 61/39 geh. of 2 September 1939, item 10",
     "sidc": "10061000211211000000"
    }
   },

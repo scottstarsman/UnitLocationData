@@ -87,7 +87,7 @@ Computed from the data by `python scripts/review_sample.py --counts`; the block 
 | claims (rows of `data/claims/`, `build/all_claims.csv`) | 14794, dated 1939-08-01 to 1945-05-31 |
 | units in `data/units.csv` | 3316: 3198 active (have claims), 116 placeholders |
 | claim files (one per active unit) | 3190 |
-| conflict groups / claims in a group | 312 / 663 |
+| conflict groups / claims in a group | 311 / 661 |
 | places (`data/places.csv`) / retired in `data/place_merges.csv` | 5465 / 9 |
 | operations / operation relations | 97 / 16 |
 | command relations (`data/command_relations.csv`) | 4260 |
@@ -105,15 +105,15 @@ Claims by echelon: division 7261, corps 1959, air_squadron 1351, army 829, naval
 
 Claims by branch: Army 7935, Air Force 1947, Armoured 1359, Navy 1313, Luftwaffe 949, Armored 525, Waffen-SS 376, Airborne 238, Marines 152.
 
-Claims by event type: other 6740, hq_observation 2058, attack 1250, relocation 977, defense 892, hq_move 562, arrival 433, capture 428, subordinate_assignment 267, command_change 248, withdrawal 238, regroup 213, landing 138, surrender 89, counterattack 88, activation 79, destruction 50, redesignation 34, sortie 9, commissioning 1.
+Claims by event type: other 6740, hq_observation 2058, attack 1250, relocation 977, defense 892, hq_move 562, arrival 434, capture 428, subordinate_assignment 267, command_change 248, withdrawal 238, regroup 212, landing 138, surrender 89, counterattack 88, activation 79, destruction 50, redesignation 34, sortie 9, commissioning 1.
 
-Claims by status: preferred 14436, alternate 342, disputed 16. Claims by confidence: 0.1 2, 0.3 4529, 0.5 8301, 0.7 1884, 0.9 78.
+Claims by status: preferred 14437, alternate 341, disputed 16. Claims by confidence: 0.1 2, 0.3 4529, 0.5 8301, 0.7 1884, 0.9 78.
 
 Placeholder units by nationality: UK 37, Germany 30, US 28, Japan 11, Allied 3, Soviet Union 2, Australia 1, Canada 1, Netherlands 1, Poland 1, Slovakia 1.
 
 Command relations by relationship: assigned 2679, organic 726, unspecified_subordination 459, attached 257, operational_control 79, unknown 28, reserve 15, administrative_control 14, supporting 2, coordinating 1.
 
-Command relations: start basis claim_date 2613, narrative 1042, assignment_table 515, order 67, inferred 23; end basis open_at_last_claim 2900, inferred_from_next_claim 661, narrative 343, assignment_table 254, inferred 98, order 4; `end_unknown` true 208; `change_undated` true 36; status preferred 4250, alternate 10.
+Command relations: start basis claim_date 2613, narrative 1042, assignment_table 515, order 67, inferred 23; end basis open_at_last_claim 2900, inferred_from_next_claim 661, narrative 343, assignment_table 254, inferred 98, order 4; `end_unknown` true 208; `change_undated` true 36; status preferred 4251, alternate 9.
 
 Evidence roles of relation links: observed_during 4497, asserts_start 2148, asserts_start_and_end 562, asserts_end 250, listed_by_higher_unit 219.
 

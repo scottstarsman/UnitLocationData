@@ -20106,6 +20106,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.5641,
+     50.6712
+    ]
+   },
+   "properties": {
+    "claim_id": "C14791",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-225D",
+    "unit_name": "225th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-04",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL2482",
+    "location_name": "Wollersheim, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Takes over the Schleiden-Nord and -Süd sectors from the 22. Division; staff at Wollersheim from 4 September",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-04",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2347;R002",
+    "source_locator": "R2347: PDF pages 1013-1014 (frames about 001007-001008), item W 1938/b, Befehl of the Generalkommando V. A.K., K.H.Qu. Euskirchen, 2 September 1939, Abt. Ia Nr. 5/39 geh., for the relief of parts of the 22. Division by the 225. Division, items 1 and 8",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      19.686667,
      52.546389
     ]
@@ -22599,6 +22649,56 @@
     "reference_ids": "R2348;R002",
     "source_locator": "R2348: PDF page 255, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of the Korps-Kommando XXVII (Ia 16/39 g.), Jülich, 6 September 1939",
     "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.5641,
+     50.6712
+    ]
+   },
+   "properties": {
+    "claim_id": "C14792",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-251D",
+    "unit_name": "251st Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-06",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL2482",
+    "location_name": "Wollersheim, North Rhine-Westphalia (division staff quarters (Div.Stabsquartier))",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Unloading at Euskirchen and Mechernich (6-7 September); division staff quarters at Wollersheim",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-06",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2347;R002",
+    "source_locator": "R2347: PDF page 293 (frame 287), item W 168 e, Gen.Kdo. V. A.K. Abt. Qu. Nr. 43/39 geheim, Besondere Anordnungen für die rückwärtigen Dienste, dated in hand 5 September 1939 K.H.Qu. Euskirchen, item 3",
+    "sidc": "10061000211211000000"
    }
   },
   {

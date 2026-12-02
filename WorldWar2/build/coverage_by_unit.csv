@@ -257,8 +257,8 @@ GER-COR-001C,I Corps,Germany,ground,corps,Army,1939-09-01,1939-09-16,15,2,0,0,2,
 GER-COR-002C,II Corps,Germany,ground,corps,Army,1939-09-01,1939-10-20,49,4,0,1,3,0,0,0.000,2,nara_captured_german_records;us_army_cmh,28,1939-09-01,1939-09-29,0,
 GER-COR-003C,III Corps,Germany,ground,corps,Army,1939-09-01,1939-10-25,54,6,0,0,3,3,0,0.000,3,bundesarchiv_rh2kart;nara_captured_german_records;us_army_cmh,21,1939-09-17,1939-10-08,0,
 GER-COR-004C,IV Corps,Germany,ground,corps,Army,1939-08-28,1939-09-27,30,4,0,2,2,0,0,0.000,2,germandocsinrussia_org;us_army_cmh,14,1939-09-01,1939-09-15,0,
-GER-COR-005C,V Corps,Germany,ground,corps,Army,1939-09-04,1939-12-16,103,13,0,10,0,3,0,0.000,2,bundesarchiv_rh2kart;nara_captured_german_records,42,1939-11-04,1939-12-16,0,
-GER-COR-006C,VI Corps,Germany,ground,corps,Army,1939-09-03,1939-12-01,89,8,0,5,0,3,0,0.000,2,bundesarchiv_rh2kart;nara_captured_german_records,24,1939-11-07,1939-12-01,0,
+GER-COR-005C,V Corps,Germany,ground,corps,Army,1939-09-04,1940-06-20,290,29,0,22,4,3,0,0.000,2,bundesarchiv_rh2kart;nara_captured_german_records,146,1939-12-16,1940-05-10,4,1940-01;1940-02;1940-03;1940-04
+GER-COR-006C,VI Corps,Germany,ground,corps,Army,1939-09-03,1940-05-16,256,16,0,13,0,3,0,0.000,2,bundesarchiv_rh2kart;nara_captured_german_records,160,1939-12-01,1940-05-09,4,1940-01;1940-02;1940-03;1940-04
 GER-COR-007C,VII Corps,Germany,ground,corps,Army,1939-09-01,1939-10-25,54,6,0,0,3,3,0,0.000,3,bundesarchiv_rh2kart;nara_captured_german_records;us_army_cmh,22,1939-09-26,1939-10-18,0,
 GER-COR-008C,VIII Corps,Germany,ground,corps,Army,1939-09-01,1939-10-25,54,7,0,0,4,3,0,0.000,3,bundesarchiv_rh2kart;nara_captured_german_records;us_army_cmh,28,1939-09-15,1939-10-13,0,
 GER-COR-009C,IX Corps,Germany,ground,corps,Army,1939-09-01,1939-10-25,54,6,0,1,0,5,0,0.000,3,bundesarchiv_rh2kart;lexikon_wehrmacht_de;nara_captured_german_records,29,1939-09-19,1939-10-18,0,
@@ -409,7 +409,7 @@ GER-INF-020D,20th Infantry Division (mot.),Germany,ground,division,Army,1939-09-
 GER-INF-021D,21st Infantry Division,Germany,ground,division,Army,1939-09-01,1939-10-25,54,5,0,0,2,3,0,0.000,2,bundesarchiv_rh2kart;us_army_cmh,31,1939-09-17,1939-10-18,0,
 GER-INF-022D,22nd Infantry Division,Germany,ground,division,Army,1939-09-09,1939-10-25,46,5,0,2,0,3,0,0.000,2,bundesarchiv_rh2kart;nara_captured_german_records,27,1939-09-21,1939-10-18,0,
 GER-INF-023D,23rd Infantry Division,Germany,ground,division,Army,1939-09-01,1939-10-25,54,14,0,8,3,3,0,0.000,4,bundesarchiv_rh2kart;germandocsinrussia_org;nara_captured_german_records;us_army_cmh,12,1939-09-17,1939-09-29,0,
-GER-INF-024D,24th Infantry Division,Germany,ground,division,Army,1939-08-25,1939-10-25,61,18,0,14,2,2,0,0.000,3,bundesarchiv_rh2kart;germandocsinrussia_org;us_army_cmh,27,1939-09-23,1939-10-20,0,
+GER-INF-024D,24th Infantry Division,Germany,ground,division,Army,1939-08-25,1940-01-29,157,20,0,15,3,2,0,0.000,4,bundesarchiv_rh2kart;germandocsinrussia_org;nara_captured_german_records;us_army_cmh,80,1939-10-25,1940-01-13,2,1939-11;1939-12
 GER-INF-025D,25th Infantry Division,Germany,ground,division,Army,1939-10-18,1939-10-25,7,3,0,0,0,3,0,0.000,1,bundesarchiv_rh2kart,5,1939-10-20,1939-10-25,0,
 GER-INF-026D,26th Infantry Division,Germany,ground,division,Army,1939-09-07,1939-10-25,48,4,0,1,0,3,0,0.000,2,bundesarchiv_rh2kart;nara_captured_german_records,41,1939-09-07,1939-10-18,0,
 GER-INF-027D,27th Infantry Division,Germany,ground,division,Army,1939-09-01,1939-11-27,87,4,0,2,2,0,0,0.000,3,germandocsinrussia_org;nara_captured_german_records;us_army_cmh,59,1939-09-29,1939-11-27,1,1939-10
@@ -437,7 +437,7 @@ GER-INF-061D,61st Infantry Division,Germany,ground,division,Army,1939-09-01,1939
 GER-INF-062D,62nd Infantry Division,Germany,ground,division,Army,1939-09-01,1939-12-13,103,11,0,3,5,3,0,0.000,3,bundesarchiv_rh2kart;nara_captured_german_records;us_army_cmh,37,1939-10-25,1939-12-01,1,1939-11
 GER-INF-064D,64th Infantry Division,Germany,ground,division,Army,1944-09-05,1944-11-01,57,19,0,0,6,13,5,0.263,7,canada_ca;canada_dhh_reports;lexikon_wehrmacht_de;loc_12ag_situation_maps;nara_captured_german_records;niod_dejong_koninkrijk;us_army_cmh,5,1944-09-17,1944-09-22,0,
 GER-INF-068D,68th Infantry Division,Germany,ground,division,Army,1939-09-01,1939-10-25,54,6,0,1,2,3,0,0.000,3,bundesarchiv_rh2kart;germandocsinrussia_org;us_army_cmh,20,1939-09-28,1939-10-18,0,
-GER-INF-069D,69th Infantry Division,Germany,ground,division,Army,1939-09-07,1939-11-07,61,6,0,3,0,3,0,0.000,2,bundesarchiv_rh2kart;nara_captured_german_records,22,1939-09-26,1939-10-18,0,
+GER-INF-069D,69th Infantry Division,Germany,ground,division,Army,1939-09-07,1940-01-24,139,7,0,3,1,3,0,0.000,2,bundesarchiv_rh2kart;nara_captured_german_records,78,1939-11-07,1940-01-24,1,1939-12
 GER-INF-070D,70th Infantry Division,Germany,ground,division,Army,1944-09-06,1944-11-06,61,16,1,1,5,9,5,0.312,9,canada_ca;canada_dhh_reports;fms_german_manuscript;lexikon_wehrmacht_de;loc_12ag_situation_maps;nara_captured_german_records;niod_dejong_koninkrijk;okw_kriegstagebuch_schramm;us_army_cmh,8,1944-09-18,1944-09-26,0,
 GER-INF-071D,71st Infantry Division,Germany,ground,division,Army,1939-09-02,1939-10-25,53,8,0,2,1,5,0,0.000,4,atlasfrance_hypotheses;bundesarchiv_rh2kart;lexikon_wehrmacht_de;nara_captured_german_records,25,1939-09-20,1939-10-15,0,
 GER-INF-072D,72nd Infantry Division,Germany,ground,division,Army,1939-10-18,1939-10-25,7,3,0,0,0,3,0,0.000,1,bundesarchiv_rh2kart,5,1939-10-20,1939-10-25,0,
@@ -487,7 +487,7 @@ GER-INF-246D,246th Infantry Division,Germany,ground,division,Army,1939-09-21,193
 GER-INF-249D,249th Infantry Division,Germany,ground,division,Army,1943-03-22,1945-04-15,755,2,0,0,0,2,0,0.000,1,lexikon_wehrmacht_de,755,1943-03-22,1945-04-15,24,1943-04;1943-05;1943-06;1943-07;1943-08;1943-09;1943-10;1943-11;1943-12;1944-01;1944-02;1944-03;1944-04;1944-05;1944-06;1944-07;1944-08;1944-09;1944-10;1944-11;1944-12;1945-01;1945-02;1945-03
 GER-INF-251D,251st Infantry Division,Germany,ground,division,Army,1939-09-06,1939-12-01,86,8,0,4,1,3,0,0.000,2,bundesarchiv_rh2kart;nara_captured_german_records,37,1939-10-25,1939-12-01,1,1939-11
 GER-INF-252D,252nd Infantry Division,Germany,ground,division,Army,1939-10-18,1939-12-13,56,7,0,4,0,3,0,0.000,2,bundesarchiv_rh2kart;nara_captured_german_records,41,1939-11-02,1939-12-13,0,
-GER-INF-253D,253rd Infantry Division,Germany,ground,division,Army,1939-09-04,1939-10-25,51,5,0,2,0,3,0,0.000,2,bundesarchiv_rh2kart;nara_captured_german_records,41,1939-09-07,1939-10-18,0,
+GER-INF-253D,253rd Infantry Division,Germany,ground,division,Army,1939-09-04,1939-10-25,51,6,0,3,0,3,0,0.000,2,bundesarchiv_rh2kart;nara_captured_german_records,41,1939-09-07,1939-10-18,0,
 GER-INF-254D,254th Infantry Division,Germany,ground,division,Army,1939-09-03,1939-10-25,52,7,0,3,1,3,0,0.000,2,bundesarchiv_rh2kart;nara_captured_german_records,27,1939-09-10,1939-10-07,0,
 GER-INF-257D,257th Infantry Division,Germany,ground,division,Army,1939-10-25,1939-10-25,0,1,0,0,0,1,0,0.000,1,bundesarchiv_rh2kart,0,,,0,
 GER-INF-258D,258th Infantry Division,Germany,ground,division,Army,1939-10-25,1939-10-31,6,2,0,1,0,1,0,0.000,2,bundesarchiv_rh2kart;nara_captured_german_records,6,1939-10-25,1939-10-31,0,

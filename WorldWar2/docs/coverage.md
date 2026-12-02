@@ -6,10 +6,10 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 
 | Domain | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---:|---:|---:|---:|---:|---:|
-| ground | 32 | 2 | 909 | 943 | 287 | 11067 |
+| ground | 34 | 2 | 909 | 945 | 288 | 11095 |
 | air | 20 | 0 | 1361 | 1381 | 608 | 2505 |
 | naval | 62 | 0 | 928 | 990 | 343 | 1194 |
-| **All** | **114** | **2** | **3198** | **3314** | **1238** | **14766** |
+| **All** | **116** | **2** | **3198** | **3316** | **1239** | **14794** |
 
 | Domain | Nationality | Echelon | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---|---|---:|---:|---:|---:|---:|---:|
@@ -31,9 +31,9 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | France | division | 0 | 0 | 57 | 57 | 10 | 316 |
 | ground | France | brigade | 0 | 0 | 2 | 2 | 0 | 2 |
 | ground | Germany | army_group | 3 | 0 | 10 | 13 | 9 | 82 |
-| ground | Germany | army | 1 | 0 | 27 | 28 | 14 | 400 |
-| ground | Germany | corps | 1 | 0 | 76 | 77 | 45 | 1035 |
-| ground | Germany | division | 1 | 0 | 238 | 239 | 116 | 3228 |
+| ground | Germany | army | 3 | 0 | 27 | 30 | 15 | 400 |
+| ground | Germany | corps | 1 | 0 | 76 | 77 | 45 | 1059 |
+| ground | Germany | division | 1 | 0 | 238 | 239 | 116 | 3232 |
 | ground | Germany | brigade | 0 | 0 | 18 | 18 | 11 | 107 |
 | ground | Germany | regiment/battle_group | 6 | 0 | 57 | 63 | 3 | 116 |
 | ground | Germany | battalion | 3 | 0 | 32 | 35 | 0 | 42 |
@@ -137,7 +137,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | naval | US | naval_division | 0 | 0 | 21 | 21 | 0 | 21 |
 | naval | US | task_force | 0 | 0 | 6 | 6 | 0 | 10 |
 | naval | US | task_group | 14 | 0 | 14 | 28 | 0 | 15 |
-| **All** | | | **114** | **2** | **3198** | **3314** | **1238** | **14766** |
+| **All** | | | **116** | **2** | **3198** | **3316** | **1239** | **14794** |
 
 ## Operations
 
@@ -145,36 +145,36 @@ Generated from `data/operations.csv` and every claim's `operation_id` (all domai
 
 | op_type | Operation rows | Rows used by a claim | Claims whose operation_id is of this type |
 |---|---:|---:|---:|
-| umbrella | 15 | 8 | 957 |
-| campaign | 13 | 13 | 9691 |
+| umbrella | 15 | 8 | 984 |
+| campaign | 13 | 13 | 9692 |
 | operation | 34 | 34 | 2935 |
 | battle | 27 | 27 | 776 |
 | phase | 8 | 7 | 407 |
-| **All** | **97** | **89** | **14766** |
+| **All** | **97** | **89** | **14794** |
 
 Derived extent quality (preferred coordinates, headquarters rows and points 200 km from the median excluded): focal 60, compact 5, broad 20, none 12. A map pin (`primary_place_id`) is a sourced place, not this centroid.
 
 ## Places
 
-Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (aliases, claim and unit counts, first and last claim date) is in `build/places.csv`; `build/places.geojson` has one point per place. 5450 places and 1956 alias names for 14766 claims (all domains; claims_ground / claims_air / claims_naval are on each place row).
+Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (aliases, claim and unit counts, first and last claim date) is in `build/places.csv`; `build/places.geojson` has one point per place. 5465 places and 1956 alias names for 14794 claims (all domains; claims_ground / claims_air / claims_naval are on each place row).
 
 | kind | Places | Claims |
 |---|---:|---:|
-| point | 5249 | 13528 |
+| point | 5264 | 13556 |
 | area | 121 | 1060 |
 | line | 28 | 65 |
 | sea_position | 52 | 113 |
 
 | country | Places | Claims |
 |---|---:|---:|
-| France (FR) | 1888 | 5127 |
-| Germany (DE) | 1587 | 3761 |
+| France (FR) | 1896 | 5141 |
+| Germany (DE) | 1589 | 3767 |
 | United Kingdom (GB) | 436 | 1651 |
 | Netherlands (NL) | 537 | 1571 |
-| Belgium (BE) | 393 | 904 |
+| Belgium (BE) | 397 | 910 |
 | Poland (PL) | 335 | 672 |
 | Solomon Islands (SB) | 53 | 577 |
-| Luxembourg (LU) | 90 | 234 |
+| Luxembourg (LU) | 91 | 236 |
 | Papua New Guinea (PG) | 4 | 50 |
 | Austria (AT) | 31 | 49 |
 | Czechia (CZ) | 17 | 30 |

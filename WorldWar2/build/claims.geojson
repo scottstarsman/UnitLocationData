@@ -45606,6 +45606,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.4249,
+     50.2069
+    ]
+   },
+   "properties": {
+    "claim_id": "C14789",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-087D",
+    "unit_name": "87th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-10-05",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0571",
+    "location_name": "Prüm, Rheinland-Pfalz (Kalvarienberg near Prüm (division command post))",
+    "location_represents": "headquarters",
+    "precision_km": 5,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "87. Division in the line either side of Brandscheid under the VI. A.K., division command post on the Kalvarienberg near Prüm",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-10-05",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2350;R002",
+    "source_locator": "R2350: PDF pages 156-157 (frames 50-52), item W 5770 b, annex to Gen.Kdo. VI. A.K. Ia op Nr. 220/39 g. of 26 September 1939 (Korpsbefehl Nr. 27, new combat tasks), and PDF pages 151-153 (frames 46-48), annex 2 to Ia op Nr. 253/39 geh. of 5 October 1939 (message-drop points), and PDF page 129, Kriegstagebuch Nr. 1 (typed copy), entry of 1 October 1939",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      22.45,
      51.65
     ]
@@ -65799,6 +65849,56 @@
     "reference_ids": "R2346;R002",
     "source_locator": "R2346: PDF page 413 (frame 000408), item E 93/18, Geheime Kommandosachen of the Generalkommando V. A.K., Abt. Ia, 23 August-21 December 1939, Kriegsgliederung der 4. Armee, Stand vom 1.12.1939, sent with the A.O.K. 4 letter Ia Nr. 184/39 geh. of 3 December 1939 (page 412)",
     "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.333,
+     49.9446
+    ]
+   },
+   "properties": {
+    "claim_id": "C14790",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-006C",
+    "unit_name": "VI Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-12-01",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5455",
+    "location_name": "Mettendorf, Rheinland-Pfalz",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Corps command post at Mettendorf; the corps order for the advance through Luxembourg keeps it there for now, later near Kippenhof",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-12-01",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2350;R002",
+    "source_locator": "R2350: PDF pages 394-401 (frames 392-399), item W 5770 d, Gen.Kdo. VI. A.K. Abt. Ia op Nr. 150/39 g.K. of 1 December 1939, Korpsbefehl für den Vormarsch, item 14, and PDF pages 323 and 360 (frames 308 and 358), item W 5770 c, Kriegstagebuch Nr. 2, entry of 19 October 1939",
+    "sidc": "10061000221210000000"
    }
   },
   {

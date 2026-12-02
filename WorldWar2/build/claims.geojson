@@ -309506,6 +309506,106 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -0.6757,
+     48.8897
+    ]
+   },
+   "properties": {
+    "claim_id": "C14782",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-PZ-021D",
+    "unit_name": "21st Panzer Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Armoured",
+    "date": "1944-08-12",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Edgar Feuchtinger",
+    "commander_on_date_person_id": "PE0156",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "inferred_start",
+    "place_id": "PL5471",
+    "location_name": "La Rocque (Valdallière), Calvados (near La Rocque (Valdallière))",
+    "location_represents": "main_body",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "other",
+    "current_activity": "Handwritten own-side label \"21. Pz\" on the Heeresgruppe B Ic Feindlage, immediately east of Le Theil-Bocage and La Rocque",
+    "operation_id": "OP-CAMP-NORTHERN-FRANCE",
+    "operation": "Northern France campaign",
+    "operation_type": "campaign",
+    "campaign": "Northern France",
+    "operation_name": "Overlord",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-08-12",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R785;R002",
+    "source_locator": "R785: frame 164 (T311-002-0164), Feindlage 12. August 1944, 1:200,000 east Section 1, handwritten label \"21. Pz\" immediately east of the printed names Le Theil (Le Theil-Bocage) and La Rocque",
+    "sidc": "10061000211205000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.9751,
+     48.7652
+    ]
+   },
+   "properties": {
+    "claim_id": "C14783",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-PZ-002D",
+    "unit_name": "2nd Panzer Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Armoured",
+    "date": "1944-08-12",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Heinrich Freiherr von Lüttwitz",
+    "commander_on_date_person_id": "PE0323",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "inferred_start_end",
+    "place_id": "PL5472",
+    "location_name": "Gathemo, Manche (near Gathemo)",
+    "location_represents": "main_body",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "other",
+    "current_activity": "Handwritten own-side label \"2. Pz\" on the Heeresgruppe B Ic Feindlage, immediately east of Gathemo",
+    "operation_id": "OP-CAMP-NORTHERN-FRANCE",
+    "operation": "Northern France campaign",
+    "operation_type": "campaign",
+    "campaign": "Northern France",
+    "operation_name": "Overlord",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-08-12",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R785;R002",
+    "source_locator": "R785: frame 164 (T311-002-0164), Feindlage 12. August 1944, 1:200,000 east Section 1, handwritten label \"2. Pz\" immediately east of the printed name Gathemo, east of the Sourdeval–Mortain road and immediately west of the typographic XXXXVII stamp",
+    "sidc": "10061000211205000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      1.0323,
      48.5595
     ]

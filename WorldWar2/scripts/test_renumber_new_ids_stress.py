@@ -255,6 +255,20 @@ def _alloc(used, prefix, width):
     return i
 
 
+def _add_retired_ids(root, used, prefix):
+    """Union retired ids into used (same sources as renumber_new_ids.used_ids_for_prefix).
+
+    Stay rows must not reuse a retired id. If they do, the tool — which does
+    skip retired ids — allocates collision remaps at the documentary "next
+    free" token already in changelog/roadmap, and the round-trip rewrite of
+    that token makes those docs differ.
+    """
+    for rel, col, pfx, _w in rn.RETIRED:
+        if pfx != prefix:
+            continue
+        used |= _used_ids(root, rel, col, prefix)
+
+
 def _numbers_in(root, rel, regex, rev=None):
     """Numbers matched by regex in rel: in the working tree, or at rev ('base' in the clone)."""
     if rev:
@@ -279,22 +293,32 @@ def scenario_numbers(root, rev=None):
 
 
 def next_free_tokens(root):
-    """Next free ids in the cloned working tree, so stay rows do not collide with an in-flight increment."""
+    """Next free ids in the cloned working tree, so stay rows do not collide with an in-flight increment.
+
+    Includes retired ids (retired_claims.csv and the other RETIRED tables), matching
+    renumber_new_ids.used_ids_for_prefix. Live-table max alone is not enough: a
+    withdrawn claim such as C14784 is gone from data/claims but still reserved.
+    """
     claims = _used_ids(root, 'data/claims/**/*.csv', 'claim_id', 'C')
+    _add_retired_ids(root, claims, 'C')
     groups = _used_ids(root, 'data/claims/**/*.csv', 'conflict_group_id', 'G')
     groups |= _used_ids(root, 'data/missions/**/*.csv', 'conflict_group_id', 'G')
     groups |= _used_ids(root, 'data/unit_commanders.csv', 'conflict_group_id', 'G')
     rels = _used_ids(root, 'data/command_relations.csv', 'relation_id', 'CR')
+    _add_retired_ids(root, rels, 'CR')
     refs = _used_ids(root, 'data/references_meta.csv', 'reference_id', 'R')
     places = _used_ids(root, 'data/places.csv', 'place_id', 'PL')
+    _add_retired_ids(root, places, 'PL')
     people = _used_ids(root, 'data/people.csv', 'person_id', 'PE')
     tens = _used_ids(root, 'data/unit_commanders.csv', 'tenure_id', 'UC')
+    _add_retired_ids(root, tens, 'UC')
     tts = _used_ids(root, 'data/toe_templates.csv', 'template_id', 'TT')
     uts = _used_ids(root, 'data/unit_toe.csv', 'assignment_id', 'UT')
     ats = _used_ids(root, 'data/aircraft_types.csv', 'type_id', 'AT')
     scs = _used_ids(root, 'data/ship_classes.csv', 'class_id', 'SC')
     uls = _used_ids(root, 'data/unit_lineage.csv', 'lineage_id', 'UL')
     msns = _used_ids(root, 'data/missions/**/*.csv', 'mission_id', 'MSN')
+    _add_retired_ids(root, msns, 'MSN')
     toks = {
         'claim': _alloc(claims, 'C', 4),
         'claim2': _alloc(claims, 'C', 4),
@@ -692,8 +716,26 @@ def test_property_random_collisions():
             shutil.rmtree(root, ignore_errors=True)
 
 
+def test_stay_ids_skip_retired():
+    """Stay-token allocation must skip retired ids, as used_ids_for_prefix does."""
+    tmp = tempfile.mkdtemp(prefix='renumber-retired-stay-')
+    try:
+        retired = os.path.join(tmp, 'data', 'retired_claims.csv')
+        os.makedirs(os.path.dirname(retired))
+        write_csv(retired, ['claim_id', 'replaced_by_claim_id', 'reason'],
+                  [['C0100', '', 'test retired']])
+        used = _used_ids(tmp, 'data/claims/**/*.csv', 'claim_id', 'C')
+        assert 'C0100' not in used
+        _add_retired_ids(tmp, used, 'C')
+        assert 'C0100' in used
+        assert _alloc(used, 'C', 4) == 'C0101'
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 def main():
     tests = [
+        test_stay_ids_skip_retired,
         test_apply_aborts_without_writing,
         test_property_random_collisions,
         test_full_dataset_collisions,

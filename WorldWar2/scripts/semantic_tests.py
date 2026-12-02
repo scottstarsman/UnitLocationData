@@ -8928,8 +8928,9 @@ def scenario_380_finish_1939():
 
 
 def scenario_381_nara_t311_r2_fullread():
-    """NARA T-311 roll 2 full read (branch nara-t311-002-fullread, 1 December 2026; Scott pt740u): own-side claims from R785 (21st Panzer at La Rocque and 2nd Panzer at Gathemo, 12 August 1944;
-    elements of 10th SS Panzer at Andelst, 18 October and 1 November); Allied enemy-situation positions stay notes-only."""
+    """NARA T-311 roll 2 full read (branch nara-t311-002-fullread, 1 December 2026; Scott pt740u): own-side claims from R785 (21st Panzer at La Rocque and 2nd Panzer at Gathemo, 12 August 1944);
+    Allied enemy-situation positions stay notes-only. The Andelst "Tle." label of 18 October-1 November 1944 is Tle. 101. L.Div. (US 101st Airborne), so the
+    10th SS rows C14784-C14785 and place PL5473 were withdrawn before merge and must not come back."""
     s = 'scenario 381'
     claims = {}
     places = {r['place_id']: r for r in common.read_dicts(os.path.join(common.ROOT, 'data', 'places.csv'))[1]}
@@ -8950,16 +8951,17 @@ def scenario_381_nara_t311_r2_fullread():
     expect(s + ': PL5472 is Gathemo, Manche',
            (places['PL5472']['name'], places['PL5472']['country']),
            ('Gathemo, Manche', 'FR'))
-    c = claims['C14785']
-    expect(s + ': 10th SS Panzer elements at Andelst on 1 November 1944 from R785 (0.5, Tle.)',
-           (c['unit_id'], c['date'], c['place_id'], c['confidence'], c['location_represents'], 'R785' in c['reference_ids']),
-           ('GER-SSPZ-010D', '1944-11-01', 'PL5473', '0.5', 'front_line_point', True))
-    expect(s + ': PL5473 is Andelst, Gelderland',
-           (places['PL5473']['name'], places['PL5473']['country']),
-           ('Andelst, Gelderland', 'NL'))
-    expect(s + ': two dated Andelst observations were taken',
-           sorted(x['date'] for x in claims.values() if x['place_id']=='PL5473' and x['unit_id']=='GER-SSPZ-010D'),
-           ['1944-10-18', '1944-11-01'])
+    expect(s + ': C14784 and C14785 (withdrawn Andelst rows) are not in the data',
+           sorted(i for i in ('C14784', 'C14785') if i in claims), [])
+    retired = {r['claim_id'] for r in common.read_dicts(os.path.join(common.ROOT, 'data', 'retired_claims.csv'))[1]}
+    expect(s + ': C14784 and C14785 are listed as retired, so their ids are never reused',
+           sorted(i for i in ('C14784', 'C14785') if i in retired), ['C14784', 'C14785'])
+    expect(s + ': the withdrawn Andelst place PL5473 is not in the data (no row may point at it)',
+           [r['place_id'] for r in places.values() if r['name'].startswith('Andelst')], [])
+    expect(s + ': no claim places the 10th SS Panzer at an Andelst place from R785',
+           sorted(x['claim_id'] for x in claims.values() if x['unit_id']=='GER-SSPZ-010D' and 'R785' in x['reference_ids']), [])
+    expect(s + ': R785 supports exactly the two 12 August claims',
+           sorted(x['claim_id'] for x in claims.values() if 'R785' in x['reference_ids'].split(';')), ['C14782', 'C14783'])
 
 
 def main():

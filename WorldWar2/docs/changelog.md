@@ -1,3 +1,16 @@
+## 2 December 2026 — NARA small-roll full reads, T-314 roll 1605 and T-315 roll 940 (branch nara-small-rolls-fullread)
+
+**Scope (Scott pt746u, "Please proceed", 2 December 2026).** After the blind spot-checks of the two small NARA rolls (both passed on every dataset claim), each roll is read cover to cover in the German original. The reading notes are private and not in the repository. One commit per roll, so each roll can be reviewed alone. Confidence follows the vocabulary: 0.7 only where an order names a place plainly, 0.5 where the place is approximate or partly identified.
+
+### NARA T-314 roll 1605 (`R796`, LXXXV Corps Ia/Qu orders): the command posts of Korpsbefehl Nr. 2 of 21 August 1944
+
+Page 7 holds item 9 of the Korpsbefehl Nr. 2 (Gen.Kdo. LXXXV. A.K. Ia Nr. 1103/44 g.Kdos, 21 August 1944, regrouping and fighting from 22 August): the command posts for the C-Line held from the night 21/22 August, "Gen.Kdo. Ferme 4 km westl. Courthézon Punkt 127; 338. Inf.Div. St. Remy; 198. Inf.Div. Robion". The roll's earlier rows (`C7127`-`C7130`) start on 24 August (order of 23 August), so these three are new rows two days earlier. Each is a new row (old value none, new value the claim); the date 22 August is the first day the order's posts apply (old value none, new value 22 August, reason: the order is dated 21 August but orders the posts for the C-Line occupied in the night 21/22 August).
+
+- **Claims (3), `C14786`-`C14788`:** `GER-COR-085C` at the farm 4 km west of Courthézon, point 127, pinned Courthézon at 5 km (`C14786`, 0.5: approximate location, the farm is not named); `GER-INF-338D` at Saint-Rémy-de-Provence (`C14787`, 0.5: the typed word is "St. Remy" and the identification rests on the Arles-Orgon sector); `GER-INF-198D` at Robion (`C14788`, 0.7: village named plainly). No parent relations are added (blank, as for `C7127`-`C7130`). They sit before the 24 August rows of the same units: no overlap, no conflict group (the Courthézon post continues to 24 August; 338. ID moves from Saint-Rémy to Carpentras, 198. ID from Robion to Travaillan).
+- **Places (2):** `PL5473` Robion (Vaucluse) and `PL5474` Saint-Rémy-de-Provence (Bouches-du-Rhône), both OpenStreetMap Nominatim, 2 December 2026.
+- **Not entered:** the Arles-Orgon sector line (a sector, no point), the other pages of the roll (Qu. supply orders of 8 November 1944 without places beyond those already used).
+- **Next free ids after this commit:** claim `C14789`, place `PL5475`, conflict group `G332`.
+
 ## 1 December 2026 — NARA T-311 roll 2 full read (branch nara-t311-002-fullread)
 
 **Scope (Scott pt740u, 1 December 2026).** "Let's do a full read of one of the rolls." Cover-to-cover reread of NARA T-311 roll 2 (`R785`, NAID 271846540, Heeresgruppe B Ic Feindlagekarten, July–November 1944, 663 frames), already noted on pass 1 (2 November 2026) as an enemy-situation series with no claims. Every frame was read in the German original. The reading notes are private and not in the repository. Allied Feindlage positions, weekly Feindtätigkeit compilations, Artillerie-Lage battery plots, and the Feind-Kräftegliederung charts stay notes-only, as on pass 1 and as `R785` was already used.

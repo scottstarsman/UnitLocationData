@@ -75757,8 +75757,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Provence-Alpes-Cote d'Azur",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -125299,6 +125299,52 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Normandy",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.1122,
+     43.8441
+    ]
+   },
+   "properties": {
+    "place_id": "PL5473",
+    "name": "Robion, Vaucluse",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 3,
+    "country": "FR",
+    "region": "Provence-Alpes-Cote d'Azur",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.8317,
+     43.7886
+    ]
+   },
+   "properties": {
+    "place_id": "PL5474",
+    "name": "Saint-Rémy-de-Provence, Bouches-du-Rhône",
+    "alt_names": "St. Remy",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "FR",
+    "region": "Provence-Alpes-Cote d'Azur",
     "claims_count": 1,
     "claims_ground": 1,
     "claims_air": 0,

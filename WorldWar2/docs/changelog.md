@@ -2,6 +2,42 @@
 
 **Scope (Scott, 2 December 2026: delete the roll 238 scan and enter the findings as a new branch).** The supported findings of the full read of NARA T-314 roll 238 (`R2346`, Generalkommando V. A.K., Abt. Ia, August 1939-January 1940; all 859 PDF pages read from the page images, blind spot-check of 50 frames) are entered from the private English full-read notes of the German original. The scan is deleted. Confidence: 0.7 for order or war-diary text naming the place, 0.5 for maps, sketches, undated charts, intentions and places carried from another date. Every candidate was checked against the existing claims and relations. No published start date is changed: where the roll shows an earlier start, a new relation carries the earlier span and ends the day before the published start. Relations are closed by valid_to only. No conflict group was needed.
 
+### Follow-up before merge (Scott pt756u, 2 December 2026: agreed to the recommendations on the judgment items)
+
+This commit supersedes the "Checked, not entered" items it takes up below (II. A.K. quarters, 253. Division at Erkelenz, 254. Division at Ameln, V. A.K. command post at Wachendorf, the VII. A.K. chart, the 225. Division split). No published start date is changed; the VI. A.K. relations keep their dates.
+
+- **Places (2; old value none, new value the row; OpenStreetMap Nominatim, `R002`):**
+  - `PL5491` Broicher Hof (Haus Broich, Kreuzweingarten-Rheder, Euskirchen), 50.6061, 6.7757: identified from Korpsbefehl Nr. 34 ("Broicherhof, 6 km N of Münstereifel", PDF page 779) and a 211. Division exercise "Broicher Hof - Antweiler - Lessenich" (PDF page 68); a direct query finds only farms of that name near Aachen.
+  - `PL5492` Ameln (Titz), 50.9853, 6.4336.
+- **Units (2; old value none, new value the row; rule 26, attachments, units.csv parent blank, claim parents blank):**
+  - `GER-ARKO-103B` Artillerie-Kommandeur 103, echelon `brigade` (a brigade-level artillery command staff; no closer echelon value; judgment item, roadmap 438 (ix)).
+  - `GER-MGB-008` Maschinengewehr-Bataillon 8, echelon `battalion`.
+  - Neither unit had a record. They have claims, so they are `active`, not placeholders.
+- **II. A.K. quarters, 4 January 1940:** `C14835` (new), Wachendorf (`PL5450`), 0.7, parent A.O.K. 4, linked to `CR4204` (observed_during). Armeebefehl Nr. 10 (PDF page 446) names "Wachendorf and Münstereifel". Convention for a headquarters in two places: the place named first in the row, the other place (Bad Münstereifel, about 5 km away) in the note only, no second row and no conflict (precedent: the Pitreavie Castle / Donibristle row).
+- **62. Division staff Blankenheim, 14 December 1939:** `C14836` (new), 0.7, order Ia Nr. 259/39 g.Kdos. item 7 (PDF pages 801-802), linked to `CR4224`. `C14715` (13 December, army order, 0.5) is kept unchanged with a note; the two rows are one move.
+- **`C14830`** (87. Division to Birgel, same order): confidence old value 0.5, new value 0.7 (Scott pt756u). `C14823` and `C14829` stay 0.5.
+- **253. Division staff Erkelenz, 22 September 1939:** `C14837` (new), 0.7, parent XXVII. A.K., organisation of the Armee-Abteilung A as of 22 September (PDF pages 195-198). Agrees with the Lage West rows near Erkelenz (`C14336`, `C14420`, `C14507`, 0.3), unchanged. Linked to `CR4184`.
+- **254. Division staff Ameln from 2 October 1939:** `C14843` (new), 0.7, parent XXVII. A.K., orders Ia Nr. 669/39 of 27 September and Ia Nr. 1012/39 of 5 October (PDF pages 224 and 233). It notes the reading "Amern" and "XXX" in a handwritten note on PDF page 196. It agrees with `C14659` and `C14662` (Kranenburg - Geldern from 7 October, XXII. A.K. from 10 October). Linked to `CR4185`, with a note that the orders say "under XXVII from 2.10" while the relation starts 10 September.
+- **Arko 103:** `C14838` (new; Broicher Hof, 6 November 1939, Korpsbefehl Nr. 34, 0.7) and `C14839` (new; Broicher Hof, 31 December 1939, "Sofortfall" special arrangements PDF page 819, 0.7). `CR4283` (new): attached to the V. A.K. from 4 November 1939 (order; ordered_date blank because the order of 5 November is dated after the effective day), open_at_last_claim, end_unknown true.
+- **M.G.Btl. 8:** `C14840` (new; Hürtgen - Germeter - Vossenack billets, 13 November 1939, order Ia Nr. 653/39 and Korpsbefehl Nr. 36, PDF pages 787 and 789, war diary PDF page 525, 0.7) and `C14841` (new; Hürtgen, 31 December 1939, PDF pages 811-812 and 819-820, 0.7). `CR4284` (new): attached to the V. A.K. from 12 November 1939 (order), open_at_last_claim, end_unknown true.
+- **V. A.K. command post to Wachendorf about 18 September 1939:** `C14842` (new), 0.5 (the day of the war-diary entry is burnt), parent Armee-Abteilung A, linked to `CR4218`. It is a separate row: `C14648` (Euskirchen, 26 September) is unchanged and there is no conflict group. The army organisation of 22 September (PDF page 195) calls the quarters "Euskirchen (Schloss Wachendorf)". Wachendorf is about 8 km from Euskirchen and about 5 km from Münstereifel. Notes are added on `C14822` and `C14665`, no value changed.
+- **valid_to_earliest raised to the new last listing** (an end inferred from the next claim keeps valid_to_earliest at the last listing; valid_from, valid_to and valid_to_basis unchanged):
+  - `CR4184`: old value 1939-09-07, new value 1939-09-22 (`C14837`);
+  - `CR4185`: old value 1939-09-10, new value 1939-10-02 (`C14843`);
+  - `CR4218`: old value 1939-09-15, new value 1939-09-18 (`C14842`).
+- **Notes only (no value changed):**
+  - `CR4282`: the order of 12 January 1940 (roll 239 PDF page 962) is addressed only to the 251. Division; Ia Nr. 9/40 of 18 January (PDF page 965) lists the 211. Division on its distribution, which does not reverse the take-over of 4 January. Settles roadmap 438 (ii).
+  - `CR4232` and `CR4197`: the A.O.K. 5 order of 4 September 1939 (PDF pages 150-154) sends the 225. Division staff and two thirds to the XXVII. A.K.; one third stays with the V. A.K. until the 251. Division arrives and then goes to the XXVII. A.K. Dates kept.
+- **VII. A.K. chart of 25 September 1939 (alternates, nothing closed or replaced):** Annex 1 to the A.O.K. 5 order of 26 September (PDF pages 215 and 218-219) lists the 211., 87. and 216. Divisions under the VII. A.K. (H.Qu. Lissingen, `C14645`), and the 16. and 69. Divisions under the VI. A.K. (as `CR4181` and `CR4180` already have).
+  - New alternate claims, each dated 26 September 1939, 0.5, place carried from the last row: `C14844` (87.), `C14845` (211.), `C14846` (216.).
+  - New alternate relations: `CR4285`, `CR4286`, `CR4287` (VII. A.K. from 26 September, ends inferred: 28 September and 17 October).
+  - New conflict groups `G332` (`C14727` preferred / `C14844`), `G333` (`C14634` / `C14845`), `G334` (`C14633` / `C14846`).
+  - `C14727`, `C14634` and `C14633`: conflict_group_id old value blank, new value `G332`, `G333` and `G334`; still preferred, no other value changed.
+  - `CR4176`, `CR4183` and `CR4177` keep their dates. The VI. A.K. war diary (`C14727`) still has the 87. Division under the VI. A.K. from 29 September, moved in between the 216. and 211. Divisions, so the annex looks like the planned hand-over.
+- **Kept out:** the 267. Division map note (PDF pages 852 and 656 against PDF pages 666 and 486); the Grenzwacht regiments, I.R. 47, I.R. 78 and the Kdtr. d. Bef. b. Aachen from the undated sector chart. The 253. Division V. A.K. then XXVII. A.K. is already `CR4269`/`CR4184`. The Armee-Abteilung A and the A.O.K. 4 stay separate.
+- Scenario 389 (new); scenario 388 updated (`C14830` 0.7; the II. A.K. row of 4 January 1940 now entered).
+- **Next free ids:** claim `C14847`, relation `CR4288`, place `PL5493`, conflict group `G335`, scenario 390, roadmap 439.
+
 ### Reference
 
 - **`R2346` (references_meta):**
@@ -85,7 +121,7 @@
 ### Tests and ids
 
 - Scenario 388 (new) covers the rows above. Scenarios 380 and 386 pinned the old valid_to of `CR4126`, `CR4224`, `CR4225` and `CR4226`; their expectations are updated with the old and new values in comments (starts unchanged).
-- **Next free ids:** claim `C14835`, relation `CR4283`, place `PL5491`, conflict group `G332`, scenario 389, roadmap 439.
+- **Next free ids (before the follow-up):** claim `C14835`, relation `CR4283`, place `PL5491`, conflict group `G332`, scenario 389, roadmap 439.
 
 ## 2 December 2026 — NARA 1940 V and VI A.K. positions, T-314 rolls 239 and 270 (branch nara-1940-v-vi-ak-positions)
 

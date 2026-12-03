@@ -107,7 +107,7 @@ Claims by branch: Army 7961, Air Force 1947, Armoured 1359, Navy 1313, Luftwaffe
 
 Claims by event type: other 6740, hq_observation 2065, attack 1250, relocation 980, defense 892, hq_move 566, arrival 436, capture 428, subordinate_assignment 277, command_change 248, withdrawal 238, regroup 212, landing 138, surrender 89, counterattack 88, activation 79, destruction 50, redesignation 34, sortie 9, commissioning 1.
 
-Claims by status: preferred 14460, alternate 344, disputed 16. Claims by confidence: 0.1 2, 0.3 4529, 0.5 8313, 0.7 1898, 0.9 78.
+Claims by status: preferred 14460, alternate 344, disputed 16. Claims by confidence: 0.1 2, 0.3 4529, 0.5 8312, 0.7 1899, 0.9 78.
 
 Placeholder units by nationality: UK 37, Germany 30, US 28, Japan 11, Allied 3, Soviet Union 2, Australia 1, Canada 1, Netherlands 1, Poland 1, Slovakia 1.
 

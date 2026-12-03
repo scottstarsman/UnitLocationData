@@ -2,7 +2,7 @@
   "schema_version": "1.1.0",
   "data_version": "1.1.0-rc1",
   "generated_at": "2026-11-24T00:00:00Z",
-  "source_tree_sha256": "150cb69429e91299c752a365f8a78d53dda5e49aec5c99e47eb1b283b9fe6a6d",
+  "source_tree_sha256": "fc73de394bd1555a9e8f5e4c1bc2ed0d587abaca9bc89a6b695831a9c5f3c186",
   "license": "CC-BY-SA-4.0",
   "citation": {
     "file": "CITATION.cff",
@@ -30,32 +30,32 @@
     },
     {
       "path": "build/all_claims.csv",
-      "bytes": 31893098,
-      "sha256": "b2d84d1d5630bf156d49f654a0d00a384185b359e3cacbddef538ffa619c636f",
+      "bytes": 31894050,
+      "sha256": "6cd952b3233d38ed081f92b23b26c77b3cfe88cecc099a918a70168af93ff817",
       "rows": 14820
     },
     {
       "path": "build/all_claims.json",
-      "bytes": 49048321,
-      "sha256": "0ad8370151c61daf3e3cf061d8493afda590ae1cd76c8ebc4890b3deb7c2833c",
+      "bytes": 49049275,
+      "sha256": "cf7e9961e2461b7bdc1ada00f29d1159577089e3d6092879b7e81e23350f55f1",
       "rows": 14820
     },
     {
       "path": "build/claim_references.csv",
-      "bytes": 1677526,
-      "sha256": "ed33cd1f7ef130512924469153021db62283ff4cd301cef8f6753609609ae52c",
+      "bytes": 1677729,
+      "sha256": "d68884c73195a980a36b6dca05957187d62c99c79668891a61c91509345f2073",
       "rows": 33839
     },
     {
       "path": "build/claims.geojson",
-      "bytes": 23232235,
-      "sha256": "be72f8214c28bb82f2b2ccdb3efd3ee669a6e0e707c4283434b46763f7d14daf",
+      "bytes": 23232424,
+      "sha256": "3c3415bc46245f7e09d0bd0139091d2e92e393541cb0ada11025f40edf0ccd25",
       "features": 14820
     },
     {
       "path": "build/command_relations.csv",
-      "bytes": 2251420,
-      "sha256": "dac6fe4103d651fd160a01f9bc7198aa2424e2284694198e7c57921d2f274a2d",
+      "bytes": 2251861,
+      "sha256": "7348221bca28420e4ed0a4c779933b2279719d777b521d4c764d6df1deee6c48",
       "rows": 3538
     },
     {
@@ -73,7 +73,7 @@
     {
       "path": "build/coverage_by_unit.csv",
       "bytes": 524957,
-      "sha256": "ee75d705f951e3c91b414585eabc36c40eca3359f594eee30dd025cb30d359b1",
+      "sha256": "dc1ef9d9ec558771b0df06c2c353bb4c00f7fb11be8f59350d64d7dfebf87d65",
       "rows": 3192
     },
     {
@@ -264,7 +264,7 @@
     {
       "path": "build/places.csv",
       "bytes": 1369859,
-      "sha256": "4da1b6a8b43b343591d6eb888189a0878868baeb6493de0dba602aedaafc5fe9",
+      "sha256": "c671a7d7d719470aa048d36624015aa5962ecfbaeb08bc7e4c03384c795a566d",
       "rows": 5468
     },
     {

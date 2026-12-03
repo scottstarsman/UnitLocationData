@@ -40406,56 +40406,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.7425,
-     50.5956
-    ]
-   },
-   "properties": {
-    "claim_id": "C14842",
-    "conflict_group_id": null,
-    "claim_status": "preferred",
-    "unit_id": "GER-COR-005C",
-    "unit_name": "V Corps",
-    "nationality": "Germany",
-    "domain": "ground",
-    "theater": "western_europe",
-    "sub_theater": null,
-    "echelon": "corps",
-    "branch": "Army",
-    "date": "1939-09-18",
-    "commander": "unknown",
-    "commander_person_id": null,
-    "commander_on_date": null,
-    "commander_on_date_person_id": null,
-    "commander_on_date_source": null,
-    "commander_on_date_basis": null,
-    "place_id": "PL5450",
-    "location_name": "Wachendorf (Mechernich), North Rhine-Westphalia",
-    "location_represents": "headquarters",
-    "precision_km": 3,
-    "confidence": 0.5,
-    "event_type": "hq_move",
-    "current_activity": "Command post of the corps staff moved from Euskirchen to Wachendorf (Euskirchen, a rail junction, too exposed to air attack)",
-    "operation_id": "OP-CAMP-SAAR-1939",
-    "operation": "Saar offensive (Opération Sarre), France against Germany",
-    "operation_type": "campaign",
-    "campaign": null,
-    "operation_name": "Pre-invasion",
-    "sub_operation_name": "Saar offensive",
-    "strength_status": "unknown",
-    "location_date": "1939-09-18",
-    "location_basis": "documented_on_date",
-    "location_temporal_offset_days": 0,
-    "reference_ids": "R2346;R002",
-    "source_locator": "R2346: PDF page 496 (frame 000491), item W 168 a, Kriegstagebuch Nr. 1 (Abt. Ia) of the Generalkommando V. A.K., 24 August-30 September 1939 (photostat of the fire-damaged original), war-diary entries of 15-2? September 1939 (day of the entry burnt, about 18 September), with PDF page 195 (frame 000190), item E 93/18, Geheime Kommandosachen of the Generalkommando V. A.K., Abt. Ia, 23 August-21 December 1939, organisation of the Armee-Abteilung A as of 22 September 1939",
-    "sidc": "10061000221210000000"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      18.5446,
      54.548
     ]
@@ -41299,6 +41249,56 @@
     "reference_ids": "R2344;R002",
     "source_locator": "R2344: p75, item W 544/b, Kriegstagebuch Nr. 2 of the Gen.Kdo. XII. A.K., entry of 19 September 1939",
     "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.7425,
+     50.5956
+    ]
+   },
+   "properties": {
+    "claim_id": "C14842",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-005C",
+    "unit_name": "V Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-09-19",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5450",
+    "location_name": "Wachendorf (Mechernich), North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_move",
+    "current_activity": "Führungsabteilung of the corps staff moves from Euskirchen to Wachendorf in the afternoon; mail to Wachendorf",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-19",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2346;R002",
+    "source_locator": "R2346: PDF page 687 (frame 000682), item W 168 c, Anlagen zum Kriegstagebuch (Abt. Ia) of the Generalkommando V. A.K., 21 August-31 December 1939, Korpsbefehl Nr. 16 (Gen.Kdo. V Abt. Ia Nr. 242/39 geh., K.H.Qu. Euskirchen, 18 September 1939), item 1, with PDF page 496 (frame 000491), item W 168 a, Kriegstagebuch Nr. 1 (Abt. Ia) of the Generalkommando V. A.K., 24 August-30 September 1939 (photostat of the fire-damaged original), war-diary entries of 15-2? September 1939, and PDF page 195 (frame 000190), item E 93/18, Geheime Kommandosachen of the Generalkommando V. A.K., Abt. Ia, 23 August-21 December 1939, organisation of the Armee-Abteilung A as of 22 September 1939",
+    "sidc": "10061000221210000000"
    }
   },
   {

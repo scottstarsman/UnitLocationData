@@ -12,6 +12,22 @@
 - **Not entered:** the 33. Division staff quarter at Ludwigshafen (image 535, Armee-Befehl Nr. 29 of 23 October 1939) is already `C14721`, entered from the copy of the same order in NARA T-312 roll 5 (`R2349`); the candidate list of the read had 21 October, the page note gives Armee-Befehl Nr. 29 of 23 October, as `C14721` has.
 - **Finding for Scott (no change made):** `C14574` (246th Infantry Division, 12 October 1939, under the XXIV. A.K., staff quarter Alsenborn) cites the same Korpsbefehl Nr. 29 (`R2342` p30); the image reads "216.Div.", as do Armee-Befehl Nr. 23 of the 1. Armee (`R2343` image 563) and its copy in T-312 roll 5 (OCR of image 711). `C14574` looks like a misreading of 216 as 246; it is left unchanged for Scott to decide (roadmap 439).
 
+### AOK 1 army headquarters (A.H.Qu.)
+
+- **`C14850`** (new): A.H.Qu. of the AOK 1 at St. Wendel (`PL5382`), 8 June 1940, 0.7. Images 838-839 (frames 7502054-7502055), item E 379: Anlage 152, Ia conference of 8 June 1940, 18.30 "(A.H.Qu., St. Wendel)"; the war diary of 6 June records the staff order "Verlegung Stab A.O.K. 1 nach St. Wendel". The handwritten margin of the Ic report (image 919) reads "Armeehauptquartier: Has[ch]bergerhof (St. Wendel)" with the farm name doubtful, so the pin is the town. Parent `GER-AG-00CG`: linked to `CR4102` (observed_during; dates unchanged) because the war diary sends the daily reports to the H.Gru. C.
+- **`C14851`** (new): Armeehauptquartier Saarbrücken (`PL0576`), 15 June 1940, 0.7. Image 922 (frame 7502139), item E 397/2, Ic Tätigkeitsbericht page 8, handwritten margin at the entry of 15 June. The day of the move is not given.
+- **`C14852`** (new): Armeehauptquartier Dieuze (`PL5317`), 18 June 1940, 0.7. Image 926 (frame 7502143), item E 397/2, page 10, handwritten margin at the entry of 18 June.
+- **Not entered: A.H.Qu. Bad Kreuznach, 26 August 1939** (image 687, frame 7501903, Armee-Tagesbefehl Nr. 1, von Witzleben takes command). The page note supports it, but the date floor of the theater western_europe is 1 September 1939 (`schema/theaters.json`) and the validator rejects an earlier row; changing the floor is a schema decision for Scott (roadmap 439). `C14723` (4 September 1939, Bad Kreuznach, Kurhotel) already has the army at Bad Kreuznach.
+- **Not entered: the Ic staff move Sobernheim (10 May 1940) - Bad Kreuznach (17 May 1940)** (images 888 and 894). The page notes name only the Ic office, not the A.H.Qu. or Armeehauptquartier, and the dataset has no way to record a staff section apart from its headquarters.
+
+### Reference
+
+- **`R2343` (references_meta):**
+  - short_title: old value "NARA T-312 roll 2, AOK 1 Armeebefehle Aug-Oct 1939 and report on 16-18 October 1939"; new value "NARA T-312 roll 2, AOK 1 Armeebefehle Aug-Oct 1939, report on 16-18 October 1939, Ic reports and maps May-June 1940".
+  - full_citation: old value ended "Read in the German original from the NARA per-frame images; image number = frame - 7501216."; new value names the items E 379 (war-diary extract and Anlage 152, images 838-839), E 397/1 and E 397/2 (Ic Tätigkeitsberichte, images 883-938), E 397/3 (surrender documents and translated French reports, images 969-1040) and E 397/4 (Lagenkarten and Feind-Lagenkarten, images 1043-1120), and the frame rule: image = frame - 7501216 for images 1-872 (image 872 carries frames 7502088 and 7502089) and frame - 7501217 from image 873.
+  - reliability_note and used_for: the 0.7/0.5 rule of this pass and the new use appended (old text kept).
+  - Reason: the 1940 items of the roll, not cited before, are now cited.
+
 ## 2 December 2026 — NARA T-314 roll 238 entry (branch nara-1939-t314-238)
 
 **Scope (Scott, 2 December 2026: delete the roll 238 scan and enter the findings as a new branch).** The supported findings of the full read of NARA T-314 roll 238 (`R2346`, Generalkommando V. A.K., Abt. Ia, August 1939-January 1940; all 859 PDF pages read from the page images, blind spot-check of 50 frames) are entered from the private English full-read notes of the German original. The scan is deleted. Confidence: 0.7 for order or war-diary text naming the place, 0.5 for maps, sketches, undated charts, intentions and places carried from another date. Every candidate was checked against the existing claims and relations. No published start date is changed: where the roll shows an earlier start, a new relation carries the earlier span and ends the day before the published start. Relations are closed by valid_to only. No conflict group was needed.

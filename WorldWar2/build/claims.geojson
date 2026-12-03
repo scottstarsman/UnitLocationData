@@ -68806,6 +68806,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     7.1696,
+     49.467
+    ]
+   },
+   "properties": {
+    "claim_id": "C14850",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-ARMY-001A",
+    "unit_name": "First Army (Germany)",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1940-06-08",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Erwin von Witzleben",
+    "commander_on_date_person_id": "PE0735",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "narrative",
+    "place_id": "PL5382",
+    "location_name": "St. Wendel, Saarland",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Ia conference with three corps and five division Ias at the A.H.Qu. St. Wendel, 18.30",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-06-08",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2343;R002",
+    "source_locator": "R2343: image 838 (frame 7502054)-image 839 (frame 7502055), item E 379, war-diary extract of 6-9 June 1940 and its Anlage 152 of 9 June 1940, and image 919 (frame 7502136), item E 397/2, Ic Tätigkeitsbericht of June 1940, page 5, margin",
+    "sidc": "10061000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      3.0983,
      49.4853
     ]
@@ -69006,6 +69056,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     7.0,
+     49.2333
+    ]
+   },
+   "properties": {
+    "claim_id": "C14851",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-ARMY-001A",
+    "unit_name": "First Army (Germany)",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1940-06-15",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Erwin von Witzleben",
+    "commander_on_date_person_id": "PE0735",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "narrative",
+    "place_id": "PL0576",
+    "location_name": "Saarbrücken, Saarland",
+    "location_represents": "headquarters",
+    "precision_km": 5,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Army headquarters at Saarbrücken during the attack on the Maginot Line",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-06-15",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2343;R001",
+    "source_locator": "R2343: image 922 (frame 7502139), item E 397/2, Ic Tätigkeitsbericht 1 June-18 July 1940, page 8, handwritten margin \"Armeehauptquartier Saarbrücken\"",
+    "sidc": "10061000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      2.6999,
      48.4021
     ]
@@ -69099,6 +69199,56 @@
     "reference_ids": "R2347;R002",
     "source_locator": "R2347: PDF page 1131 (frame 0125), item W 5781/2, Kriegstagebuch Nr. 3 b (Abt. Ia) of the Generalkommando V. A.K., 10 May-25 June 1940 (the cover reads \"3 a [b?]\"), entries of 17-18 June 1940",
     "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.7206,
+     48.8128
+    ]
+   },
+   "properties": {
+    "claim_id": "C14852",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-ARMY-001A",
+    "unit_name": "First Army (Germany)",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1940-06-18",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Erwin von Witzleben",
+    "commander_on_date_person_id": "PE0735",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "narrative",
+    "place_id": "PL5317",
+    "location_name": "Dieuze, Moselle",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Army headquarters at Dieuze after the crossing of the Marne-Rhine canal",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-06-18",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2343;R001",
+    "source_locator": "R2343: image 926 (frame 7502143), item E 397/2, Ic Tätigkeitsbericht 1 June-18 July 1940, page 10, handwritten margin \"Armeehauptquartier: Dieuze\"",
+    "sidc": "10061000231210000000"
    }
   },
   {

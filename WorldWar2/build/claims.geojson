@@ -46106,6 +46106,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     7.259,
+     49.5268
+    ]
+   },
+   "properties": {
+    "claim_id": "C14847",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-023D",
+    "unit_name": "23rd Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-10-02",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5406",
+    "location_name": "Oberkirchen, Saarland",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Division staff quarter at Oberkirchen (12 km SSW of Baumholder), telephone via the XII. A.K.",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-10-02",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2343;R002",
+    "source_locator": "R2343: image 592 (frame 7501808)-image 593 (frame 7501809), item E 238/1, Armee-Befehl Nr. 18 of 2 October 1939 (Ia Nr. 526/39 geh.), section III 2",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      6.8409,
      50.2055
     ]
@@ -46798,6 +46848,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2343;R002",
     "source_locator": "R2343: image 584 (frame 7501800)-image 590 (frame 7501806), item E 238/1, Armee-Befehl Nr. 20 of 5 October 1939, with the handwritten time 6.10. 18.00",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.9007,
+     49.4888
+    ]
+   },
+   "properties": {
+    "claim_id": "C14848",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-076D",
+    "unit_name": "76th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-10-06",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL2812",
+    "location_name": "Enkenbach-Alsenborn, Rhineland-Palatinate",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Staff quarter at Alsenborn (telephone Alsenborn 70)",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-10-06",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2343;R002",
+    "source_locator": "R2343: image 579 (frame 7501795)-image 583 (frame 7501799), item E 238/1, Armee-Befehl Nr. 20 of 6 October 1939 (Ia Nr. 593/39 geh.), section VII",
     "sidc": "10061000211211000000"
    }
   },
@@ -48249,6 +48349,56 @@
     "reference_ids": "R2347;R002",
     "source_locator": "R2347: PDF page 11 (frame 5), item W 168 d/2 (Anlage 26 z. K.T.B., Karten 8-12), Lagenkarte 1:100 000 of the Generalkommando V, Stand 12.X.39",
     "sidc": "10061000161211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.9007,
+     49.4888
+    ]
+   },
+   "properties": {
+    "claim_id": "C14849",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-216D",
+    "unit_name": "216th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-10-12",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL2812",
+    "location_name": "Enkenbach-Alsenborn, Rhineland-Palatinate",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "subordinate_assignment",
+    "current_activity": "Placed under the XXIV. A.K.; division staff quarter at Alsenborn",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-10-12",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2343;R2342;R002",
+    "source_locator": "R2343: image 561 (frame 7501777)-image 563 (frame 7501779), item E 238/1, Armee-Befehl Nr. 23 of 12 October 1939 (Ia Nr. 689/39 geh.), section III; R2342: p30 (frame 22), item E 262, Korpsbefehl Nr. 29 of the XXIV. A.K. of 12 October 1939, item 3",
+    "sidc": "10061000211211000000"
    }
   },
   {

@@ -12906,6 +12906,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.2456,
+     51.5803
+    ]
+   },
+   "properties": {
+    "claim_id": "C14824",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-254D",
+    "unit_name": "254th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-02",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0761",
+    "location_name": "Kevelaer, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 5,
+    "confidence": 0.7,
+    "event_type": "subordinate_assignment",
+    "current_activity": "Ordered to secure the Dutch border in the Geldern sector under the Gen.Kdo. V; division staff Kevelaer",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-02",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2346;R002",
+    "source_locator": "R2346: PDF page 645 (frame 000640), item W 168 c, Anlagen zum Kriegstagebuch (Abt. Ia) of the Generalkommando V. A.K., 21 August-31 December 1939, order Ia Nr. 61/39 geh. of the Gen.Kdo. V of 2 September 1939, items 6-10, and PDF page 148 (frame 000143), item E 93/18, Geheime Kommandosachen of the Generalkommando V. A.K., Abt. Ia, 23 August-21 December 1939 (second copy)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      19.1167,
      50.8
     ]
@@ -15448,6 +15498,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2347;R002",
     "source_locator": "R2347: PDF page 310 (frame 304), item W 168 e, order Ia Nr. 47 [?]/39 geh. (about 2 September 1939), item 3, and PDF pages 1015-1017 (frames 1009-1011), item W 1938/b, order Ia Nr. 61/39 geh. of 2 September 1939, item 10",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.6507,
+     50.4368
+    ]
+   },
+   "properties": {
+    "claim_id": "C14823",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-022D",
+    "unit_name": "22nd Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-03",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5385",
+    "location_name": "Blankenheim, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "Division staff at Blankenheim (Gen.Maj. Graf Sponeck), holding the Schleiden-Nord and Schleiden-Süd sectors under the Gen.Kdo. V",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-03",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2346;R002",
+    "source_locator": "R2346: PDF page 858 (frame 000853), item W 168 d/1, Lagenkarten 1-6 of the Generalkommando V. A.K., 1-30 September 1939 (filed with map 6), sector chart \"Abschnittseinteilung Gen. Kdo V.\" (undated), with PDF page 656 (frame 000651), item W 168 c, Anlagen zum Kriegstagebuch (Abt. Ia) of the Generalkommando V. A.K., 21 August-31 December 1939, hand sketch of about 5-6 September 1939, and PDF page 837 (frame 000832), situation map of early September (item 1a of the same map file)",
     "sidc": "10061000211211000000"
    }
   },
@@ -22756,6 +22856,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.5641,
+     50.6712
+    ]
+   },
+   "properties": {
+    "claim_id": "C14826",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-251D",
+    "unit_name": "251st Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-06",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL2482",
+    "location_name": "Wollersheim, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "subordinate_assignment",
+    "current_activity": "Comes under the Gen.Kdo. V from 6 September on arrival by rail; receives the position documents for its sector",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-06",
+    "location_basis": "nearest_later_command_post",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2346;R002",
+    "source_locator": "R2346: PDF page 852 (frame 000847), item W 168 d/1, Lagenkarten 1-6 of the Generalkommando V. A.K., 1-30 September 1939, map 5 \"Stand vom 17.9.39\", and PDF page 656 (frame 000651), item W 168 c, Anlagen zum Kriegstagebuch (Abt. Ia) of the Generalkommando V. A.K., 21 August-31 December 1939, hand sketch of about 5-6 September 1939, with PDF page 480 (frame 000475), item W 168 a, Kriegstagebuch Nr. 1 (Abt. Ia) of the Generalkommando V. A.K., 24 August-30 September 1939 (photostat of the fire-damaged original), entries of 6-7 September 1939",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      22.0731,
      53.1764
     ]
@@ -24606,6 +24756,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.4195,
+     51.3642
+    ]
+   },
+   "properties": {
+    "claim_id": "C14825",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-254D",
+    "unit_name": "254th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-07",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL3613",
+    "location_name": "Kempen, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Division staff remains at Kempen; the division closes up into the area Brüggen - Viersen - Kempen - Geldern after the Gen.Kdo. XXX took over the sector Kleve - Brüggen",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-07",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2346;R002",
+    "source_locator": "R2346: PDF page 666 (frame 000661), item W 168 c, Anlagen zum Kriegstagebuch (Abt. Ia) of the Generalkommando V. A.K., 21 August-31 December 1939, Korpsbefehl Nr. 8 für den 7.9. (Gen.Kdo. V Abt. Ia Nr. 106/39 geh., K.H.Qu. Euskirchen, 6 September 1939), item 1, and PDF page 480 (frame 000475), item W 168 a, Kriegstagebuch Nr. 1 (Abt. Ia) of the Generalkommando V. A.K., 24 August-30 September 1939 (photostat of the fire-damaged original), entry of 7 September 1939",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      22.370278,
      52.951111
     ]
@@ -25948,6 +26148,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2345;R002",
     "source_locator": "R2345: PDF page 191 (frame 7542752), item W 6c (Teil II, Operationsakten, 9-28 September 1939), order of the A.O.K. 5, Mayen, 8 September 1939",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.5667,
+     51.3333
+    ]
+   },
+   "properties": {
+    "claim_id": "C14827",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-269D",
+    "unit_name": "269th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-08",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0420",
+    "location_name": "Krefeld, North Rhine-Westphalia",
+    "location_represents": "main_body",
+    "precision_km": 25,
+    "confidence": 0.5,
+    "event_type": "subordinate_assignment",
+    "current_activity": "Under the Gen.Kdo. XXX. A.K. from 8 September in the Krefeld - Neuss - Düsseldorf strip (map)",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-08",
+    "location_basis": "representative_point",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2346;R001",
+    "source_locator": "R2346: PDF page 852 (frame 000847), item W 168 d/1, Lagenkarten 1-6 of the Generalkommando V. A.K., 1-30 September 1939, map 5 \"Stand vom 17.9.39\", with PDF page 656 (frame 000651), item W 168 c, Anlagen zum Kriegstagebuch (Abt. Ia) of the Generalkommando V. A.K., 21 August-31 December 1939, hand sketch of about 5-6 September 1939, and PDF page 152 (frame 000147), item E 93/18, Geheime Kommandosachen of the Generalkommando V. A.K., Abt. Ia, 23 August-21 December 1939, A.O.K. 5 order Ia op. Nr. 90/39 g.Kdos. of 4 September 1939, item IV",
     "sidc": "10061000211211000000"
    }
   },
@@ -43956,6 +44206,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.7636,
+     50.5545
+    ]
+   },
+   "properties": {
+    "claim_id": "C14821",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-231D",
+    "unit_name": "231st Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-26",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL3652",
+    "location_name": "Bad Münstereifel, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Division staff quarters at Münstereifel; directly under the Armee-Abteilung A as its reserve, under the V. A.K. for supply",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-26",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2346;R002",
+    "source_locator": "R2346: PDF pages 211-214 and 220 (frames 000206-000209 and 000215), item E 93/18, Geheime Kommandosachen of the Generalkommando V. A.K., Abt. Ia, 23 August-21 December 1939, teleprinter messages Nr. 98 and Nr. 102 of 23 September 1939 to the Gen.Kdo. V. A.K., order of the Armee-Abteilung A Ia Nr. 529/39 geh. of 24 September 1939 to the 231. Division, and correction Ia Nr. 86/39 g.Kdos. II. Ang. of 26 September 1939 to the Kriegsgliederung of the Armee-Abteilung A",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      21.0111,
      52.23
     ]
@@ -47148,6 +47448,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
     "source_locator": "R2348: PDF page 177, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 10 October 1939, item 3",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.7425,
+     50.5956
+    ]
+   },
+   "properties": {
+    "claim_id": "C14822",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-005C",
+    "unit_name": "V Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-10-10",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5450",
+    "location_name": "Wachendorf (Mechernich), North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "subordinate_assignment",
+    "current_activity": "The A.O.K. 4 takes over at 14.00 the former sector of the Armee-Abteilung A with its commands; the corps (K.H.Qu. Wachendorf) comes under it",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-10-10",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2346;R002",
+    "source_locator": "R2346: PDF page 735 (frame 000730), item W 168 c, Anlagen zum Kriegstagebuch (Abt. Ia) of the Generalkommando V. A.K., 21 August-31 December 1939, Korpsbefehl Nr. 28 (Gen.Kdo. V Abt. Ia Nr. 437/39 geh., K.H.Qu. Wachendorf, about 9 October 1939), item 1, and PDF page 515 (frame 000510), Kriegstagebuch vol. II (Abt. Ia) of the Generalkommando V. A.K., 30 September-31 December 1939 (item W 168 a 2, photostat of the fire-damaged original), entry of 10 October 1939",
     "sidc": "10061000221210000000"
    }
   },
@@ -59756,6 +60106,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.7636,
+     50.5545
+    ]
+   },
+   "properties": {
+    "claim_id": "C14828",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-211D",
+    "unit_name": "211th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-10-24",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL3652",
+    "location_name": "Bad Münstereifel, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_move",
+    "current_activity": "Division staff quarter moving to Münstereifel as the division marches from Schönecken - Pronsfeld into the V. A.K. area; daily report to the Gen.Kdo. V",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-10-24",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2346;R002",
+    "source_locator": "R2346: PDF page 85 (frame 000080), item E 93/17, Operationsakte of the Generalkommando V. A.K., Abt. Ia, 1 October-31 December 1939, daily report of the 211. Division (Ia op., Div.Gef.Stand) of 24 October 1939 to the Gen.Kdo. V, Wachendorf, with PDF page 750 (frame 000745), item W 168 c, Anlagen zum Kriegstagebuch (Abt. Ia) of the Generalkommando V. A.K., 21 August-31 December 1939, march order Ia Nr. 510/39 geh. of the Gen.Kdo. V of 22 October 1939, and PDF page 278 (frame 000273), item E 93/18, Geheime Kommandosachen of the Generalkommando V. A.K., Abt. Ia, 23 August-21 December 1939, A.O.K. 4 message of 21 October 1939, item 5",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      7.4345,
      49.2808
     ]
@@ -65456,6 +65856,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.27,
+     50.1883
+    ]
+   },
+   "properties": {
+    "claim_id": "C14829",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-087D",
+    "unit_name": "87th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-11-20",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5490",
+    "location_name": "Habscheid (Prüm), Rheinland-Pfalz",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "Division staff quarter Habscheid in the order of battle of the Gen.Kdo. V",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-11-20",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2346;R002",
+    "source_locator": "R2346: PDF page 792 (frame 000787), item W 168 c, Anlagen zum Kriegstagebuch (Abt. Ia) of the Generalkommando V. A.K., 21 August-31 December 1939, order-of-battle chart of the Gen.Kdo. V (undated, about 20-24 November 1939), with PDF page 797 (frame 000792), order Ia Nr. 759/39 geh. of about 1-3 December 1939 (flight routes and flare points)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      6.96,
      50.9384
     ]
@@ -66306,6 +66756,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.6225,
+     50.3208
+    ]
+   },
+   "properties": {
+    "claim_id": "C14830",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-087D",
+    "unit_name": "87th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-12-14",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5451",
+    "location_name": "Birgel (Gerolstein), Rheinland-Pfalz",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "relocation",
+    "current_activity": "Division staff quarter fixed at Birgel as the 263. Division is withdrawn (62. Division staff to Blankenheim)",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-12-14",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2346;R002",
+    "source_locator": "R2346: PDF pages 801-802 (frames 000796-000797), item W 168 c, Anlagen zum Kriegstagebuch (Abt. Ia) of the Generalkommando V. A.K., 21 August-31 December 1939, order Ia Nr. 259/39 g.Kdos. of the Gen.Kdo. V, K.H.Qu. 14 December 1939, \"Befehl für die Umgliederung im Abschnitt des Gen.Kdo. V\", item 7",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      6.7425,
      50.5956
     ]
@@ -66398,6 +66898,206 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2344;R002",
     "source_locator": "R2344: PDF pages 125 and 127, item W 544/b, Kriegstagebuch Nr. 2 of the Generalkommando XII. A.K., 12 September-31 December 1939, entries of 24 December 1939",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.96,
+     50.9384
+    ]
+   },
+   "properties": {
+    "claim_id": "C14831",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-005C",
+    "unit_name": "V Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1940-01-04",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0591",
+    "location_name": "Cologne (Köln), North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 10,
+    "confidence": 0.7,
+    "event_type": "hq_move",
+    "current_activity": "Corps staff (with Art.Kdr. 103) moves to Köln; the Gen.Kdo. II. A.K. takes over its former Eifel sector at 15.00",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-01-04",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2346;R002",
+    "source_locator": "R2346: PDF page 816 (frame 000811), item W 168 c, Anlagen zum Kriegstagebuch (Abt. Ia) of the Generalkommando V. A.K., 21 August-31 December 1939, Korpsbefehl Nr. 43 (Gen.Kdo. V Abt. Ia Nr. 3/40 g., K.H.Q. 2 January 1940), item 1, and PDF page 446 (frame 000441), item E 93/18, Geheime Kommandosachen of the Generalkommando V. A.K., Abt. Ia, 23 August-21 December 1939, Armeebefehl Nr. 10 of the A.O.K. 4 (Ia Nr. 173/39 g.Kdos., 30 December 1939), item 1",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.6507,
+     50.4368
+    ]
+   },
+   "properties": {
+    "claim_id": "C14832",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-062D",
+    "unit_name": "62nd Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1940-01-04",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5385",
+    "location_name": "Blankenheim, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "subordinate_assignment",
+    "current_activity": "Comes under the Gen.Kdo. II. A.K. at 15.00 with the former V. A.K. sector",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-12-13",
+    "location_basis": "nearest_earlier_command_post",
+    "location_temporal_offset_days": -22,
+    "reference_ids": "R2346;R002",
+    "source_locator": "R2346: PDF page 816 (frame 000811), item W 168 c, Anlagen zum Kriegstagebuch (Abt. Ia) of the Generalkommando V. A.K., 21 August-31 December 1939, Korpsbefehl Nr. 43 (Gen.Kdo. V Abt. Ia Nr. 3/40 g., 2 January 1940), item 1, and PDF page 446 (frame 000441), item E 93/18, Geheime Kommandosachen of the Generalkommando V. A.K., Abt. Ia, 23 August-21 December 1939, Armeebefehl Nr. 10 of the A.O.K. 4 of 30 December 1939, item 1",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.6225,
+     50.3208
+    ]
+   },
+   "properties": {
+    "claim_id": "C14833",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-087D",
+    "unit_name": "87th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1940-01-04",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5451",
+    "location_name": "Birgel (Gerolstein), Rheinland-Pfalz",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "subordinate_assignment",
+    "current_activity": "Comes under the Gen.Kdo. II. A.K. at 15.00 with the former V. A.K. sector",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-12-14",
+    "location_basis": "nearest_earlier_command_post",
+    "location_temporal_offset_days": -21,
+    "reference_ids": "R2346;R002",
+    "source_locator": "R2346: PDF page 816 (frame 000811), item W 168 c, Anlagen zum Kriegstagebuch (Abt. Ia) of the Generalkommando V. A.K., 21 August-31 December 1939, Korpsbefehl Nr. 43 (Gen.Kdo. V Abt. Ia Nr. 3/40 g., 2 January 1940), item 1, and PDF page 446 (frame 000441), item E 93/18, Geheime Kommandosachen of the Generalkommando V. A.K., Abt. Ia, 23 August-21 December 1939, Armeebefehl Nr. 10 of the A.O.K. 4 of 30 December 1939, item 1",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.7636,
+     50.5545
+    ]
+   },
+   "properties": {
+    "claim_id": "C14834",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-211D",
+    "unit_name": "211th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1940-01-04",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL3652",
+    "location_name": "Bad Münstereifel, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "subordinate_assignment",
+    "current_activity": "Comes under the Gen.Kdo. II. A.K. at 15.00 with the former V. A.K. sector",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-12-11",
+    "location_basis": "nearest_earlier_command_post",
+    "location_temporal_offset_days": -24,
+    "reference_ids": "R2346;R002",
+    "source_locator": "R2346: PDF page 816 (frame 000811), item W 168 c, Anlagen zum Kriegstagebuch (Abt. Ia) of the Generalkommando V. A.K., 21 August-31 December 1939, Korpsbefehl Nr. 43 (Gen.Kdo. V Abt. Ia Nr. 3/40 g., 2 January 1940), item 1, and PDF page 446 (frame 000441), item E 93/18, Geheime Kommandosachen of the Generalkommando V. A.K., Abt. Ia, 23 August-21 December 1939, Armeebefehl Nr. 10 of the A.O.K. 4 of 30 December 1939, item 1",
     "sidc": "10061000211211000000"
    }
   },

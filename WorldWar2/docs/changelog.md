@@ -28,6 +28,69 @@
   - reliability_note and used_for: the 0.7/0.5 rule of this pass and the new use appended (old text kept).
   - Reason: the 1940 items of the roll, not cited before, are now cited.
 
+### 1940 positions from the Ic reports and the situation maps
+
+One commit for the two groups below because the new units `GER-COR-037C` and `GER-COR-045C` (needed as parents in the report rows) have their own claims only in the map rows, and the validator rejects an active unit without a claim file.
+
+New units: `GER-COR-037C` Höheres Kommando XXXVII and `GER-COR-045C` Höheres Kommando XXXXV (corps-level commands of the 1. Armee named in the reports and maps; no formation date or commander read), `GER-INF-060D`, `GER-INF-093D`, `GER-INF-095D`, `GER-INF-167D` (the 167. Volksgrenadier-Division of 1944 stays the separate record `GER-VG-167D`) and `GER-INF-168D`. Old value none for each; reason: dated German reports and maps of the AOK 1 name them.
+
+New places (Nominatim, R002, queried 3 December 2026): `PL5493` Berviller-en-Moselle, `PL5494` Heining-lès-Bouzonville, `PL5495` Grosbliederstroff, `PL5496` Varangéville, `PL5497` Badonviller, `PL5498` Gleisweiler, `PL5499` Landonvillers, `PL5500` Dabo, `PL5501` Wasselonne, `PL5502` Cirey-sur-Vezouze, `PL5503` Thaon-les-Vosges, `PL5504` Senones, `PL5505` Fougerolles.
+
+New SIDC rule `HK01` in `data/sidc_function_map.csv`: "Höheres Kommando" maps to combined arms like GH01 (old value none; reason: without it the two H.K. records fell through to GZ99 with a validator warning).
+
+#### Report and document positions (items E 397/1-3)
+
+- **`C14853`** (new): `GER-INF-093D`, 1940-05-13, Berviller-en-Moselle, Moselle (`PL5493`) at 3 km, 0.7, front_line_point. Source: image 890 (frame 7502107), item E 397/1, Ic Tätigkeitsbericht of the AOK 1 for May 1940, page 3, entry of 13 May 1940 The entry gives the attacks of the 79., 95. and 93. Divisions after "own attack by XXX. and XXIV. A.K." without saying which corps each division was under, so the parent is blank.
+- **`C14854`** (new): `GER-INF-095D`, 1940-05-14, Heining-lès-Bouzonville, Moselle (`PL5494`) at 3 km, 0.7, front_line_point. Source: image 890 (frame 7502107)-image 891 (frame 7502108), item E 397/1, Ic Tätigkeitsbericht of the AOK 1 for May 1940, pages 3-4, entries of 13 and 14 May 1940 The pin is the village; Höhe 340 lies north-west of it.
+- **`C14855`** (new): `GER-INF-075D`, 1940-05-22, Grosbliederstroff, Moselle (`PL5495`) at 5 km, 0.7, front_line_point, parent `GER-COR-012C`. Source: image 899 (frame 7502116)-image 900 (frame 7502117), item E 397/1, Ic Tätigkeitsbericht of the AOK 1 for May 1940, pages 12-13, entry of 22 May 1940 Linked to `CR4131` (observed_during, dates unchanged).
+- **`C14856`** (new): `GER-INF-262D`, 1940-05-23, Sturzelbronn, Moselle (`PL2527`) at 10 km, 0.5, front_line_point, parent `GER-COR-037C`. Source: image 902 (frame 7502119), item E 397/1, Ic Tätigkeitsbericht of the AOK 1 for May 1940, page 15, entry of 23 May 1940 Confidence 0.5: the places are the enemy line in front of the division. New relation `CR4289` (262. Division under H.K. XXXVII, start 23 May 1940 = claim date, open_at_last_claim, observed_during).
+- **`C14857`** (new): `GER-INF-168D`, 1940-06-18, Varangéville, Meurthe-et-Moselle (`PL5496`) at 3 km, 0.7, front_line_point. Source: image 926 (frame 7502143), item E 397/2, Ic Tätigkeitsbericht of the AOK 1, 1 June-18 July 1940, page 10, entry of 18 June 1940 The report does not name the corps, so the parent is blank.
+- **`C14858`** (new): `GER-INF-095D`, 1940-06-18, Faulquemont, Moselle (`PL2166`) at 5 km, 0.5, approach_route, parent `GER-COR-045C`. Source: image 926 (frame 7502143), item E 397/2, Ic Tätigkeitsbericht of the AOK 1, 1 June-18 July 1940, page 10, entry of 18 June 1940 Confidence 0.5: the division is moving through Falkenberg. New relation `CR4290` (start 18 June 1940 = claim date).
+- **`C14859`** (new): `GER-INF-257D`, 1940-06-18, Sarralbe, Moselle (`PL0401`) at 5 km, 0.7, approach_route, parent `GER-COR-037C`. Source: image 926 (frame 7502143), item E 397/2, Ic Tätigkeitsbericht of the AOK 1, 1 June-18 July 1940, page 10, entry of 18 June 1940 New relation `CR4291` (start 18 June 1940 = claim date).
+- **`C14860`** (new): `GER-COR-024C`, 1940-06-30, Badonviller, Meurthe-et-Moselle (`PL5497`) at 3 km, 0.5, headquarters. Source: image 984 (frame 7502201), item E 397/3, German translation of a French report on the surrender of the 43e corps d'armée, page 3 Confidence 0.5: the place of the commanding general in a translated French account, not stated to be the corps headquarters.
+- **`C14861`** (new): `GER-AG-00CG`, 1940-06-30, Lunéville, Meurthe-et-Moselle (`PL0199`) at 5 km, 0.5, headquarters. Source: image 984 (frame 7502201), item E 397/3, German translation of a French report on the surrender of the 43e corps d'armée, page 3 Confidence 0.5: a translated French account; "Armee-Gruppe C" read as the Heeresgruppe C.
+- **`C14862`** (new): `GER-INF-257D`, 1940-06-30, Bitche, Moselle (`PL1050`) at 10 km, 0.5, sector_center. Source: image 1026 (frame 7502243)-image 1027 (frame 7502244), item E 397/3, Übergabeverhandlung of the fortress works Bitsch-Ost of 30 June 1940 Signed "Gefechtsstand des Abschnitts Bitsch-Ost" by Generalleutnant von Viebahn; confidence 0.5 because it gives a sector, not a town.
+
+#### Situation-map positions (item E 397/4), confidence 0.5, from map, approximate
+
+All parents blank: the maps show no bracket that ties a symbol to a higher headquarters.
+
+- **`C14863`** (new): `GER-COR-045C`, 1940-05-31, Wadern, Saarland (`PL2022`) at 10 km, 0.5, headquarters. Source: image 1077 (frame 7502294), item E 397/4, Lagenkarte of the AOK 1 "vom 30. Mai 1940 bis 31. [Mai] 12.00 Uhr", section I
+- **`C14864`** (new): `GER-INF-079D`, 1940-05-31, Merzig, Saarland (`PL1054`) at 10 km, 0.5, sector_center. Source: image 1077 (frame 7502294), item E 397/4, Lagenkarte of the AOK 1 "vom 30. Mai 1940 bis 31. [Mai] 12.00 Uhr", section I
+- **`C14865`** (new): `GER-COR-012C`, 1940-05-31, Saarbrücken, Saarland (`PL0576`) at 10 km, 0.5, headquarters. Source: image 1079 (frame 7502296), item E 397/4, Lagenkarte of the AOK 1 "vom 30. Mai 1940 bis 31. [Mai] 12.00 Uhr", section 3 (title on image 1077)
+- **`C14866`** (new): `GER-INF-075D`, 1940-05-31, Saarbrücken, Saarland (`PL0576`) at 10 km, 0.5, sector_center. Source: image 1079 (frame 7502296), item E 397/4, Lagenkarte of the AOK 1 "vom 30. Mai 1940 bis 31. [Mai] 12.00 Uhr", section 3 (title on image 1077)
+- **`C14867`** (new): `GER-INF-262D`, 1940-05-31, Ruppertsweiler, Rheinland-Pfalz (`PL5413`) at 10 km, 0.5, sector_center. Source: image 1080 (frame 7502297), item E 397/4, Lagenkarte of the AOK 1 "vom 30. Mai 1940 bis 31. [Mai] 12.00 Uhr", section 4 (title on image 1077)
+- **`C14868`** (new): `GER-COR-037C`, 1940-05-31, Gleisweiler, Rheinland-Pfalz (`PL5498`) at 10 km, 0.5, headquarters. Source: image 1080 (frame 7502297), item E 397/4, Lagenkarte of the AOK 1 "vom 30. Mai 1940 bis 31. [Mai] 12.00 Uhr", section 4 (title on image 1077)
+- **`C14869`** (new): `GER-COR-045C`, 1940-06-23, Landonvillers (Courcelles-Chaussy), Moselle (`PL5499`) at 5 km, 0.5, headquarters. Source: image 1083 (frame 7502300), item E 397/4, Feind-Lagenkarte of the AOK 1 "vom 23.6.40", section I
+- **`C14870`** (new): `GER-INF-095D`, 1940-06-23, Courcelles-Chaussy, Moselle (`PL2259`) at 5 km, 0.5, sector_center. Source: image 1083 (frame 7502300), item E 397/4, Feind-Lagenkarte of the AOK 1 "vom 23.6.40", section I
+- **`C14871`** (new): `GER-INF-167D`, 1940-06-23, Saint-Avold, Moselle (`PL0944`) at 5 km, 0.5, sector_center. Source: image 1083 (frame 7502300), item E 397/4, Feind-Lagenkarte of the AOK 1 "vom 23.6.40", section I
+- **`C14872`** (new): `GER-COR-024C`, 1940-06-23, Sarrebourg, Moselle (`PL0920`) at 5 km, 0.5, headquarters. Source: image 1084 (frame 7502301), item E 397/4, Feind-Lagenkarte of the AOK 1 "vom 23.6.40", section 2 (title on image 1083)
+- **`C14873`** (new): `GER-INF-168D`, 1940-06-23, Dabo, Moselle (`PL5500`) at 10 km, 0.5, sector_center. Source: image 1084 (frame 7502301)-image 1085 (frame 7502302), item E 397/4, Feind-Lagenkarte of the AOK 1 "vom 23.6.40", sections 2-3 (title on image 1083)
+- **`C14874`** (new): `GER-INF-215D`, 1940-06-23, Wasselonne, Bas-Rhin (`PL5501`) at 10 km, 0.5, sector_center. Source: image 1084 (frame 7502301)-image 1085 (frame 7502302), item E 397/4, Feind-Lagenkarte of the AOK 1 "vom 23.6.40", sections 2-3 (title on image 1083)
+- **`C14875`** (new): `GER-INF-252D`, 1940-06-23, Cirey-sur-Vezouze, Meurthe-et-Moselle (`PL5502`) at 10 km, 0.5, sector_center. Source: image 1084 (frame 7502301), item E 397/4, Feind-Lagenkarte of the AOK 1 "vom 23.6.40", section 2 (title on image 1083)
+- **`C14876`** (new): `GER-INF-258D`, 1940-06-23, Charmes, Vosges (`PL0079`) at 10 km, 0.5, sector_center. Source: image 1086 (frame 7502303), item E 397/4, Feind-Lagenkarte of the AOK 1 "vom 23.6.40", section 4 (title on image 1083)
+- **`C14877`** (new): `GER-COR-030C39`, 1940-06-23, Thaon-les-Vosges, Vosges (`PL5503`) at 10 km, 0.5, headquarters. Source: image 1086 (frame 7502303), item E 397/4, Feind-Lagenkarte of the AOK 1 "vom 23.6.40", section 4 (title on image 1083)
+- **`C14878`** (new): `GER-INF-060D`, 1940-06-23, Senones, Vosges (`PL5504`) at 10 km, 0.5, sector_center. Source: image 1087 (frame 7502304), item E 397/4, Feind-Lagenkarte of the AOK 1 "vom 23.6.40", section 5 (title on image 1083)
+- **`C14879`** (new): `GER-INF-079D`, 1940-06-23, Épinal, Vosges (`PL0133`) at 10 km, 0.5, sector_center. Source: image 1089 (frame 7502306), item E 397/4, Feind-Lagenkarte of the AOK 1 "vom 23.6.40", section 7 (title on image 1083), also at the lower edge of section 4 (image 1086)
+- **`C14880`** (new): `GER-INF-268D`, 1940-06-23, Plombieres, Vosges (`PL0277`) at 10 km, 0.5, sector_center. Source: image 1089 (frame 7502306), item E 397/4, Feind-Lagenkarte of the AOK 1 "vom 23.6.40", section 7 (title on image 1083)
+- **`C14881`** (new): `GER-COR-012C`, 1940-06-23, Plombieres, Vosges (`PL0277`) at 10 km, 0.5, headquarters. Source: image 1089 (frame 7502306), item E 397/4, Feind-Lagenkarte of the AOK 1 "vom 23.6.40", section 7 (title on image 1083)
+- **`C14882`** (new): `GER-INF-198D`, 1940-06-23, Fougerolles (Fougerolles-Saint-Valbert), Haute-Saône (`PL5505`) at 10 km, 0.5, sector_center. Source: image 1089 (frame 7502306), item E 397/4, Feind-Lagenkarte of the AOK 1 "vom 23.6.40", section 7 (title on image 1083)
+
+#### Not entered (page note quoted or summarised)
+
+- 79. Division, 13 May 1940, "operation at Wölscher [?] and Grossenwald": a wood and a doubtful name.
+- 93. and 95. Divisions under XXXXV on 24 May 1940: no place, and the note reads "92. [?]".
+- 95. Division, 22 June 1940: no division command post named (A.R. 195 is a regiment).
+- XXIV. A.K. and 60. Division at Le Donon: a visit or document, not a position.
+- 215. Division, 18 June 1940, "ready to attack toward Reichshofen": not a position.
+- 168. Division parent: not stated.
+- Map of 30-31 May 1940: 95. ("near Hargarten/Hilbringen [?]"), 258. ("Klarenthal/Gersweiler [?]"), 252. and 257. ("near Limbach/Kirrberg [?]"), 215. ("W of Annweiler (Wilgartswiesen/Hauenstein [?])"), 246. ("near Insheim/Herxheim [?]").
+- Map of 23 June 1940: 197. ("pennant "197." [?] at Abreschviller").
+- Ausgangslage of 14 June, Lagenkarte of 16-18 June (a date range; XXXXV "between Les Étangs and Glatigny [?]") and Feind-Lagenkarte of 21 June: every own position carries a [?].
+- Verm.Abt. 613: number marked [?].
+
+No new claim has the same unit and date as an existing claim, so no alternates or conflict groups were needed.
+
 ## 2 December 2026 — NARA T-314 roll 238 entry (branch nara-1939-t314-238)
 
 **Scope (Scott, 2 December 2026: delete the roll 238 scan and enter the findings as a new branch).** The supported findings of the full read of NARA T-314 roll 238 (`R2346`, Generalkommando V. A.K., Abt. Ia, August 1939-January 1940; all 859 PDF pages read from the page images, blind spot-check of 50 frames) are entered from the private English full-read notes of the German original. The scan is deleted. Confidence: 0.7 for order or war-diary text naming the place, 0.5 for maps, sketches, undated charts, intentions and places carried from another date. Every candidate was checked against the existing claims and relations. No published start date is changed: where the roll shows an earlier start, a new relation carries the earlier span and ends the day before the published start. Relations are closed by valid_to only. No conflict group was needed.

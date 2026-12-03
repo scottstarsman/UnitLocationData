@@ -1,3 +1,128 @@
+## 2 December 2026 — NARA T-314 roll 238 entry (branch nara-1939-t314-238)
+
+**Scope (Scott, 2 December 2026: delete the roll 238 scan and enter the findings as a new branch).** The supported findings of the full read of NARA T-314 roll 238 (`R2346`, Generalkommando V. A.K., Abt. Ia, August 1939-January 1940; all 859 PDF pages read from the page images, blind spot-check of 50 frames) are entered from the private English full-read notes of the German original. The scan is deleted. Confidence: 0.7 for order or war-diary text naming the place, 0.5 for maps, sketches, undated charts, intentions and places carried from another date. Every candidate was checked against the existing claims and relations. No published start date is changed: where the roll shows an earlier start, a new relation carries the earlier span and ends the day before the published start. Relations are closed by valid_to only. No conflict group was needed.
+
+### Follow-up before merge (Scott pt756u, 2 December 2026: agreed to the recommendations on the judgment items)
+
+This commit supersedes the "Checked, not entered" items it takes up below (II. A.K. quarters, 253. Division at Erkelenz, 254. Division at Ameln, V. A.K. command post at Wachendorf, the VII. A.K. chart, the 225. Division split). No published start date is changed; the VI. A.K. relations keep their dates.
+
+- **Places (2; old value none, new value the row; OpenStreetMap Nominatim, `R002`):**
+  - `PL5491` Broicher Hof (Haus Broich, Kreuzweingarten-Rheder, Euskirchen), 50.6061, 6.7757: identified from Korpsbefehl Nr. 34 ("Broicherhof, 6 km N of Münstereifel", PDF page 779) and a 211. Division exercise "Broicher Hof - Antweiler - Lessenich" (PDF page 68); a direct query finds only farms of that name near Aachen.
+  - `PL5492` Ameln (Titz), 50.9853, 6.4336.
+- **Units (2; old value none, new value the row; rule 26, attachments, units.csv parent blank, claim parents blank):**
+  - `GER-ARKO-103B` Artillerie-Kommandeur 103, echelon `brigade` (a brigade-level artillery command staff; no closer echelon value; judgment item, roadmap 438 (ix)).
+  - `GER-MGB-008` Maschinengewehr-Bataillon 8, echelon `battalion`.
+  - Neither unit had a record. They have claims, so they are `active`, not placeholders.
+- **II. A.K. quarters, 4 January 1940:** `C14835` (new), Wachendorf (`PL5450`), 0.7, parent A.O.K. 4, linked to `CR4204` (observed_during). Armeebefehl Nr. 10 (PDF page 446) names "Wachendorf and Münstereifel". Convention for a headquarters in two places: the place named first in the row, the other place (Bad Münstereifel, about 5 km away) in the note only, no second row and no conflict (precedent: the Pitreavie Castle / Donibristle row).
+- **62. Division staff Blankenheim, 14 December 1939:** `C14836` (new), 0.7, order Ia Nr. 259/39 g.Kdos. item 7 (PDF pages 801-802), linked to `CR4224`. `C14715` (13 December, army order, 0.5) is kept unchanged with a note; the two rows are one move.
+- **`C14830`** (87. Division to Birgel, same order): confidence old value 0.5, new value 0.7 (Scott pt756u). `C14823` and `C14829` stay 0.5.
+- **253. Division staff Erkelenz, 22 September 1939:** `C14837` (new), 0.7, parent XXVII. A.K., organisation of the Armee-Abteilung A as of 22 September (PDF pages 195-198). Agrees with the Lage West rows near Erkelenz (`C14336`, `C14420`, `C14507`, 0.3), unchanged. Linked to `CR4184`.
+- **254. Division staff Ameln from 2 October 1939:** `C14843` (new), 0.7, parent XXVII. A.K., orders Ia Nr. 669/39 of 27 September and Ia Nr. 1012/39 of 5 October (PDF pages 224 and 233). It notes the reading "Amern" and "XXX" in a handwritten note on PDF page 196. It agrees with `C14659` and `C14662` (Kranenburg - Geldern from 7 October, XXII. A.K. from 10 October). Linked to `CR4185`, with a note that the orders say "under XXVII from 2.10" while the relation starts 10 September.
+- **Arko 103:** `C14838` (new; Broicher Hof, 6 November 1939, Korpsbefehl Nr. 34, 0.7) and `C14839` (new; Broicher Hof, 31 December 1939, "Sofortfall" special arrangements PDF page 819, 0.7). `CR4283` (new): attached to the V. A.K. from 4 November 1939 (order; ordered_date blank because the order of 5 November is dated after the effective day), open_at_last_claim, end_unknown true.
+- **M.G.Btl. 8:** `C14840` (new; Hürtgen - Germeter - Vossenack billets, 13 November 1939, order Ia Nr. 653/39 and Korpsbefehl Nr. 36, PDF pages 787 and 789, war diary PDF page 525, 0.7) and `C14841` (new; Hürtgen, 31 December 1939, PDF pages 811-812 and 819-820, 0.7). `CR4284` (new): attached to the V. A.K. from 12 November 1939 (order), open_at_last_claim, end_unknown true.
+- **V. A.K. command post to Wachendorf, 19 September 1939:** `C14842` (new), parent Armee-Abteilung A, linked to `CR4218`. First entered at 0.5 on about 18 September from the war diary (PDF page 496, day burnt). Corrected before merge (Scott, 2 December 2026): date and location_date old value 1939-09-18, new value 1939-09-19; confidence old value 0.5, new value 0.7. Reason: Korpsbefehl Nr. 16 (Ia Nr. 242/39 geh., K.H.Qu. Euskirchen, 18 September 1939, PDF page 687) moves the Führungsabteilung to Wachendorf on the afternoon of 19 September and sends all mail there, while the Stabsvermittlung stays at Euskirchen. The place name on PDF page 687 was partly uncertain in the reading; PDF pages 496 and 195 confirm Wachendorf. It is a separate row: `C14648` (Euskirchen, 26 September) is unchanged and there is no conflict group, though it likely refers to the same headquarters, because the army organisation of 22 September (PDF page 195) calls the quarters "Euskirchen (Schloss Wachendorf)". Wachendorf is about 8 km from Euskirchen (the order says 6 km SW) and about 5 km from Münstereifel. Notes are added on `C14822` and `C14665`, no value changed.
+- **valid_to_earliest raised to the new last listing** (an end inferred from the next claim keeps valid_to_earliest at the last listing; valid_from, valid_to and valid_to_basis unchanged):
+  - `CR4184`: old value 1939-09-07, new value 1939-09-22 (`C14837`);
+  - `CR4185`: old value 1939-09-10, new value 1939-10-02 (`C14843`);
+  - `CR4218`: old value 1939-09-15, new value 1939-09-19 (`C14842`; 1939-09-18 at first, moved with the date of `C14842` under the same rule).
+- **Notes only (no value changed):**
+  - `CR4282`: the order of 12 January 1940 (roll 239 PDF page 962) is addressed only to the 251. Division; Ia Nr. 9/40 of 18 January (PDF page 965) lists the 211. Division on its distribution, which does not reverse the take-over of 4 January. Settles roadmap 438 (ii).
+  - `CR4232` and `CR4197`: the A.O.K. 5 order of 4 September 1939 (PDF pages 150-154) sends the 225. Division staff and two thirds to the XXVII. A.K.; one third stays with the V. A.K. until the 251. Division arrives and then goes to the XXVII. A.K. Dates kept.
+- **VII. A.K. chart of 25 September 1939 (alternates, nothing closed or replaced):** Annex 1 to the A.O.K. 5 order of 26 September (PDF pages 215 and 218-219) lists the 211., 87. and 216. Divisions under the VII. A.K. (H.Qu. Lissingen, `C14645`), and the 16. and 69. Divisions under the VI. A.K. (as `CR4181` and `CR4180` already have).
+  - New alternate claims, each dated 26 September 1939, 0.5, place carried from the last row: `C14844` (87.), `C14845` (211.), `C14846` (216.).
+  - New alternate relations: `CR4285`, `CR4286`, `CR4287` (VII. A.K. from 26 September, ends inferred: 28 September and 17 October).
+  - New conflict groups `G332` (`C14727` preferred / `C14844`), `G333` (`C14634` / `C14845`), `G334` (`C14633` / `C14846`).
+  - `C14727`, `C14634` and `C14633`: conflict_group_id old value blank, new value `G332`, `G333` and `G334`; still preferred, no other value changed.
+  - `CR4176`, `CR4183` and `CR4177` keep their dates. The VI. A.K. war diary (`C14727`) still has the 87. Division under the VI. A.K. from 29 September, moved in between the 216. and 211. Divisions, so the annex looks like the planned hand-over.
+- **Kept out:** the 267. Division map note (PDF pages 852 and 656 against PDF pages 666 and 486); the Grenzwacht regiments, I.R. 47, I.R. 78 and the Kdtr. d. Bef. b. Aachen from the undated sector chart. The 253. Division V. A.K. then XXVII. A.K. is already `CR4269`/`CR4184`. The Armee-Abteilung A and the A.O.K. 4 stay separate.
+- Scenario 389 (new); scenario 388 updated (`C14830` 0.7; the II. A.K. row of 4 January 1940 now entered).
+- **Next free ids:** claim `C14847`, relation `CR4288`, place `PL5493`, conflict group `G335`, scenario 390, roadmap 439.
+
+### Reference
+
+- **`R2346` (references_meta):**
+  - full_citation: old value ended "items W 168 a and W 168 a 2, Kriegstagebuch I-II (handwritten, fire-damaged, not used)."; new value describes item W 168 a (war diary vols. I-II, PDF pages 454-544), W 168 b (Fall West, pages 545-619), W 168 c (Anlagen, pages 620-820) and W 168 d/1 (Lagenkarten 1-6, pages 821-858), and the full-read pass of 2 December 2026.
+  - reliability_note: the 0.7/0.5 rule for the war diary, annexes, sketches and maps is appended (old text kept).
+  - used_for: "roll 238 full-read entries of September 1939-January 1940" appended.
+  - Reason: the war diary and its annexes, which earlier passes did not use, are now cited.
+
+### 231. Division in the Eifel (roadmap 437 (ii) settled)
+
+- **`C14821`** (new): 231. Division staff at Bad Münstereifel (`PL3652`), 26 September 1939, under the Armee-Abteilung A, 0.7. PDF pages 211-214 and 220: teleprinter messages Nr. 98 and 102 of 23 September, order Ia Nr. 529/39 of 24 September, correction of the Kriegsgliederung of 26 September.
+- **`CR4272`** (new): 231. Division under the Armee-Abteilung A (`GER-AA-00AAA`), 24 September (order, ordered 23 September) to 5 October 1939 (order: struck from the organisation, PDF page 233; transported out from 6 October, Korpsbefehl Nr. 29, PDF page 706).
+- **`CR4126`** (231. Division under the XXIV. A.K. from 11 September 1939), closed by valid_to only:
+  - valid_to old value blank, new value 1939-09-23;
+  - valid_to_earliest old value blank, new value 1939-09-12 (the last linked claim, `C14572`);
+  - valid_to_basis old value open_at_last_claim, new value inferred_from_next_claim;
+  - valid_from (1939-09-11) unchanged.
+  - Reason: the division is quartered in the Eifel at the disposal of the Armee-Abteilung A from the evening of 24 September; the day it left the Saarpfalz is not read, so the end is the day before.
+
+### V. A.K. from the Armee-Abteilung A to the A.O.K. 4 (10 October 1939, 14.00)
+
+- **`C14822`** (new): V. A.K., 10 October 1939, Wachendorf (`PL5450`), parent A.O.K. 4, 0.7. Korpsbefehl Nr. 28 (PDF page 735) and the war diary (PDF page 515).
+- **`CR4170`** (V. A.K. under the Armee-Abteilung A from 26 September 1939):
+  - valid_to old value 1939-10-09, new value 1939-10-10;
+  - valid_to_time old value blank, new value 14:00;
+  - valid_to_basis old value inferred_from_next_claim, new value order;
+  - valid_to_earliest (1939-09-26) and valid_from unchanged;
+  - new link `C14822` asserts_end.
+- **`CR4273`** (new): V. A.K. under the A.O.K. 4 from 10 October 1939 14.00 (order) to 19 October (inferred_from_next_claim), the day before the published `CR4219` (from 20 October, unchanged) starts.
+- **Overlap** `CR4170`/`CR4273` on 1939-10-10 (transfer_dates_differ, hand-over at 14.00).
+- **`CR4218`** (V. A.K. under the Armee-Abteilung A, 15-25 September 1939): note only, no value changed. Roll 238 keeps the Armee-Abteilung A over the V. A.K. until the A.O.K. 4 took over on 10 October. Treatment: the Armee-Abteilung A is not recorded as renamed to the A.O.K. 4, because the data keeps them as separate units (the A.O.K. 4 commanded in Poland in September 1939, e.g. `CR3984`, the II. A.K. under it to 28 September; the Armee-Abteilung A staff went to the Grenzabschnittskommando Süd, `C14233`) and the 4. Armee chart of 11 October (PDF page 235) takes over the sector rather than renaming the staff. So `CR4218` and `CR4170` stay one continuous subordination, `CR4170` is closed on 10 October at 14.00, and the new `CR4273` starts then. This is the same pattern as other parent hand-overs (close by valid_to, new row, overlap row).
+
+### Confirming notes (no value changed)
+
+- **`CR4231`** (263. Division under the II. A.K.): note only. Armeebefehl Nr. 8 of the A.O.K. 4 of 13 December 1939 (PDF page 433) and the V. A.K. order of 14 December (PDF pages 430 and 801) confirm the start; the end stays open as roadmap 437 (iii).
+- **253. Division, `C14809` (Kempen, 3 September 1939) and `C14628` (Viersen, 4 September 1939)**: notes only. Roll 238 confirms the staff at Kempen from 3 September and the move to Viersen.
+
+### Early-September border organisation
+
+- **`C14823`** (new): 22. Division staff at Blankenheim (`PL5385`), about 3 September 1939, under the V. A.K., 0.5 (undated sector chart, PDF page 858, with the sketch PDF page 656 and the map PDF page 837). **`CR4274`** (new): 22. Division under the V. A.K., 3-8 September 1939, the day before the published `CR4190` (from 9 September, unchanged).
+- **`C14824`** (new): 254. Division staff at Kevelaer (`PL0761`), 2 September 1939, under the V. A.K., 0.7 (order Ia Nr. 61/39 of 2 September, PDF pages 645 and 148). **`CR4275`** (new): 254. Division under the V. A.K., 2 September (order) to 6 September 18.00 (order).
+- **`C14825`** (new): 254. Division staff at Kempen (`PL3613`), 7 September 1939, under the XXX. A.K. (`GER-COR-030C39`), 0.7 (Korpsbefehl Nr. 8, PDF page 666; war diary PDF page 480, where the burnt page reads "XXI" for the XXX. A.K.). **`CR4276`** (new): 254. Division under the XXX. A.K., 6 September 18.00 (order, ordered 4 September, A.O.K. 5 order PDF pages 150-152) to 9 September, the day before the published `CR4185` (XXVII. A.K. from 10 September, unchanged). **Overlap** `CR4275`/`CR4276` on 1939-09-06.
+- **`C14826`** (new): 251. Division under the V. A.K. from 6 September 1939, at Wollersheim (`PL2482`, the staff place of `C14792`, location_basis nearest_later_command_post), 0.5 (map 5 "ab 6./9.", PDF page 852; sketch PDF page 656). **`CR4277`** (new): 251. Division under the V. A.K., 6-8 September 1939, the day before the published `CR4188` (from 9 September, unchanged).
+- **`C14827`** (new): 269. Division under the XXX. A.K. from 8 September 1939, Krefeld (`PL0420`) as a representative point for the Krefeld - Düsseldorf strip, precision 25 km, 0.5 (map 5, PDF page 852; sketch PDF page 656; A.O.K. 5 order PDF page 152). **`CR4278`** (new): 269. Division under the XXX. A.K., 8-9 September 1939, the day before the published `CR4186` (XXVII. A.K. from 10 September, unchanged).
+
+### 211. Division from 23 October 1939 (earlier start of the V. A.K. tenure)
+
+- **`C14828`** (new): 211. Division staff quarter moving to Bad Münstereifel (`PL3652`), 24 October 1939, under the V. A.K., 0.5 (an intention in the daily report, PDF page 85; march order PDF page 750; A.O.K. 4 message PDF page 278).
+- **`CR4279`** (new): 211. Division under the V. A.K., 23 October 1939 (order, ordered 22 October: "under the Gen.Kdo. V on starting from Schönecken - Pronsfeld" in the night of 23/24 October) to 28 October, the day before the published `CR4253` (from 29 October, unchanged).
+- Choice for the earlier start: the roll shows the division under the V. A.K. from 23 October, earlier than `CR4253` (29 October) and `CR4226` (1 December). Their published starts are not moved; the earlier span is a new relation, as in scenario 380.
+- **`CR4176`** (211. Division under the VI. A.K.): valid_to old value 1939-10-28, new value 1939-10-22 (the day before `CR4279`); valid_to_earliest, valid_to_basis and valid_from unchanged.
+
+### 87. Division staff places
+
+- **Place `PL5490`** (new): Habscheid (Prüm), Rheinland-Pfalz, 50.1883, 6.2700, precision 3 km, OpenStreetMap Nominatim (`R002`, OSM relation 1108056).
+- **`C14829`** (new): 87. Division staff at Habscheid (`PL5490`), about 20 November 1939, under the V. A.K., 0.5 (undated order-of-battle chart, PDF page 792; flight-route order PDF page 797). Linked to `CR4225` (observed_during).
+- **`C14830`** (new): 87. Division staff quarter fixed at Birgel (`PL5451`), 14 December 1939, under the V. A.K., 0.5 (order Ia Nr. 259/39 g.Kdos., PDF pages 801-802, an order for a move). Linked to `CR4225` (observed_during). The 62. Division at Blankenheim in the same order is already `C14715`; not entered again.
+
+### V. A.K. to Köln; the II. A.K. takes over the sector (4 January 1940, 15.00)
+
+- **`C14831`** (new): V. A.K. staff moves to Köln (`PL0591`), 4 January 1940, 0.7 (Korpsbefehl Nr. 43 of 2 January 1940, PDF page 816; Armeebefehl Nr. 10 of the A.O.K. 4 of 30 December 1939, PDF page 446). No parent (no relation of the corps covers January 1940).
+- **`C14832`** (62. Division, Blankenheim `PL5385`, place from 13 December 1939), **`C14833`** (87. Division, Birgel `PL5451`, place from 14 December 1939), **`C14834`** (211. Division, Bad Münstereifel `PL3652`, place from 11 December 1939): each 4 January 1940, under the II. A.K. (`GER-COR-002C`), 0.5 (dated orders, place carried forward, location_basis nearest_earlier_command_post).
+- **`CR4280`** (62.), **`CR4281`** (87.), **`CR4282`** (211.) (new): under the II. A.K. from 4 January 1940 15.00 (order, ordered 30 December 1939). `CR4280` and `CR4281` end 20 May 1940, the day before the published `CR4264`/`CR4265` (V. A.K. from 21 May 1940, unchanged); `CR4282` is open_at_last_claim.
+- Closed by valid_to only (valid_from and valid_to_earliest unchanged), each with a new asserts_end link from the 4 January claim:
+  - **`CR4224`** (62. Division under the V. A.K.): valid_to old value 1940-05-20, new value 1940-01-04; valid_to_time old value blank, new value 15:00; valid_to_basis old value inferred_from_next_claim, new value order.
+  - **`CR4225`** (87. Division under the V. A.K.): the same old and new values.
+  - **`CR4226`** (211. Division under the V. A.K.): valid_to old value blank, new value 1940-01-04; valid_to_time old value blank, new value 15:00; valid_to_basis old value open_at_last_claim, new value order.
+- **Overlaps** `CR4224`/`CR4280`, `CR4225`/`CR4281`, `CR4226`/`CR4282` on 1940-01-04 (hand-over at 15.00).
+
+### Checked, not entered (roadmap 438)
+
+- The II. A.K. quarters "Wachendorf and Münstereifel" from 4 January 1940: only in Armeebefehl Nr. 10 (PDF page 446), not in the corps order (PDF page 816); not entered.
+- The 267. Division "ab 7./9. zu XXVII" on the maps (PDF pages 852 and 656): contradicted by Korpsbefehl Nr. 8 (PDF page 666) and the war diary (PDF page 486); not entered.
+- The V. A.K. command post moved to Wachendorf about 18 September 1939 (war diary, PDF page 496), against `C14648` (Euskirchen, 26 September) and `C14665` (Münstereifel, 10 October); not entered.
+- The 211. Division under the VII. A.K. in late September 1939 (PDF page 219) against `CR4176` (VI. A.K.); not entered.
+- The 225. Division staff and two thirds of the division to the XXVII. A.K. from 4 September 1939 (A.O.K. 5 order) against `CR4232`; not entered.
+- The 253. Division at Erkelenz on 22 September (PDF page 198) and the 254. Division at Ameln on 2 October 1939 (PDF pages 224 and 233); not entered.
+- The VII. A.K. at Lissingen on 26 September 1939 confirms `C14645`; the VI. A.K. on the map of 17 September has no place.
+- Grenzwacht regiments, Arko 103, M.G.Btl. 8, Kdt. d. Befest. Aachen, I.R. 47, I.R. 78, s.Art.Abt. 607 and other units without unit records.
+
+### Tests and ids
+
+- Scenario 388 (new) covers the rows above. Scenarios 380 and 386 pinned the old valid_to of `CR4126`, `CR4224`, `CR4225` and `CR4226`; their expectations are updated with the old and new values in comments (starts unchanged).
+- **Next free ids (before the follow-up):** claim `C14835`, relation `CR4283`, place `PL5491`, conflict group `G332`, scenario 389, roadmap 439.
+
 ## 2 December 2026 — NARA 1940 V and VI A.K. positions, T-314 rolls 239 and 270 (branch nara-1940-v-vi-ak-positions)
 
 **Scope (Scott, 2 December 2026: enter the 1940 positions from rolls 239 and 270 as a new branch).** The 1940 papers of the two corps rolls read in the full-read pass (`R2347`, V. A.K.; `R2350`, VI. A.K.) are entered from the private English full-read notes of the German original, with the spot-check corrections and the A7 fix-up applied. The scans of roll 239 (apart from the map pages 748-797) and of roll 270 are deleted; the independent checkers confirmed the V. A.K. command posts of 1940 (PDF pages 1054-1138) and the VI. A.K. trail of 9-16 May 1940 against the page images before deletion. One commit per roll. Confidence: 0.7 for war-diary or order text naming the place, 0.5 for maps, places carried from an earlier day, or a reading the spot-check left uncertain. Every candidate was checked against the existing claims and relations; conflicts are recorded, not overwritten; no published start date is changed.

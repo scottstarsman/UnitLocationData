@@ -9176,7 +9176,7 @@ def scenario_388_nara_t314_238_entry():
 def scenario_389_nara_t314_238_followup():
     """NARA T-314 roll 238 follow-up (branch nara-1939-t314-238, 2 December 2026; Scott pt756u agreed to the recommendations on the judgment items): the II. A.K.
     quarters of 4 January 1940, the 62. Division staff at Blankenheim and the 87. at Birgel (0.7), the 253. Division at Erkelenz and the 254. at Ameln, the
-    Arko 103 and the M.G.Btl. 8 as attached army troops, the V. A.K. command post at Wachendorf about 18 September 1939 (0.5, no conflict group), and the
+    Arko 103 and the M.G.Btl. 8 as attached army troops, the V. A.K. command post at Wachendorf from 19 September 1939 (0.7, no conflict group), and the
     VII. A.K. chart of 25 September 1939 as alternates (G332-G334) that leave the VI. A.K. relations unchanged."""
     s = 'scenario 389'
     claims = {}
@@ -9186,7 +9186,7 @@ def scenario_389_nara_t314_238_followup():
     want = {'C14835': ('GER-COR-002C', '1940-01-04', 'PL5450', '0.7', 'GER-ARMY-004A', 'preferred'), 'C14836': ('GER-INF-062D', '1939-12-14', 'PL5385', '0.7', 'GER-COR-005C', 'preferred'),
             'C14837': ('GER-INF-253D', '1939-09-22', 'PL0634', '0.7', 'GER-COR-027C', 'preferred'), 'C14838': ('GER-ARKO-103B', '1939-11-06', 'PL5491', '0.7', '', 'preferred'),
             'C14839': ('GER-ARKO-103B', '1939-12-31', 'PL5491', '0.7', '', 'preferred'), 'C14840': ('GER-MGB-008', '1939-11-13', 'PL0586', '0.7', '', 'preferred'),
-            'C14841': ('GER-MGB-008', '1939-12-31', 'PL0586', '0.7', '', 'preferred'), 'C14842': ('GER-COR-005C', '1939-09-18', 'PL5450', '0.5', 'GER-AA-00AAA', 'preferred'),
+            'C14841': ('GER-MGB-008', '1939-12-31', 'PL0586', '0.7', '', 'preferred'), 'C14842': ('GER-COR-005C', '1939-09-19', 'PL5450', '0.7', 'GER-AA-00AAA', 'preferred'),  # old 1939-09-18 / 0.5; Korpsbefehl Nr. 16 (Scott, 2 December 2026)
             'C14843': ('GER-INF-254D', '1939-10-02', 'PL5492', '0.7', 'GER-COR-027C', 'preferred'), 'C14844': ('GER-INF-087D', '1939-09-26', 'PL5440', '0.5', 'GER-COR-007C', 'alternate'),
             'C14845': ('GER-INF-211D', '1939-09-26', 'PL5334', '0.5', 'GER-COR-007C', 'alternate'), 'C14846': ('GER-INF-216D', '1939-09-26', 'PL5334', '0.5', 'GER-COR-007C', 'alternate')}
     for cid, (unit, date, place, conf, parent, status) in want.items():
@@ -9222,7 +9222,7 @@ def scenario_389_nara_t314_238_followup():
             for r in ('CR4176', 'CR4183', 'CR4177', 'CR4184', 'CR4185', 'CR4218', 'CR4232', 'CR4197', 'CR4282')]
     expect(s + ': VI. A.K. relations, CR4184, CR4185, CR4218, CR4232, CR4197 and CR4282 keep their start and end dates', kept,
            [('1939-09-01', '1939-10-22', '1939-09-07', 'preferred'), ('1939-09-23', '1939-10-17', '1939-10-05', 'preferred'), ('1939-09-04', '1939-10-17', '1939-09-07', 'preferred'),
-            ('1939-09-04', '1939-10-17', '1939-09-22', 'preferred'), ('1939-09-10', '1939-10-06', '1939-10-02', 'preferred'), ('1939-09-15', '1939-09-25', '1939-09-18', 'preferred'),
+            ('1939-09-04', '1939-10-17', '1939-09-22', 'preferred'), ('1939-09-10', '1939-10-06', '1939-10-02', 'preferred'), ('1939-09-15', '1939-09-25', '1939-09-19', 'preferred'),
             ('1939-09-02', '1939-09-08', '1939-09-04', 'preferred'), ('1939-09-09', '1939-10-17', '1939-09-09', 'preferred'), ('1940-01-04', '', '', 'preferred')])
 
 

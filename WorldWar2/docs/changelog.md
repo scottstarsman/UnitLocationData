@@ -91,6 +91,12 @@ All parents blank: the maps show no bracket that ties a symbol to a higher headq
 
 No new claim has the same unit and date as an existing claim, so no alternates or conflict groups were needed.
 
+### Roadmap and test
+
+- Roadmap item 439 added (old value none): done ids and open points (`C14574` 216/246, `C14613` Armee-Befehl Nr. 19/20, the 26 August 1939 A.H.Qu. before the theater floor, the Ic staff move, the positions marked [?]).
+- Semantic scenario 390 (`scenario_390_nara_t312_002_positions`) added (old value none): checks the 36 new claims, `CR4288`-`CR4291` and their links, the unchanged dates of `CR4102`, `CR4131` and `CR4177`, the new units, and that `C14601`-`C14613`, `C14648` and `C14574` are unchanged.
+- **Next free ids after this pass:** claim `C14883`, relation `CR4292`, place `PL5506`, conflict group `G335`, scenario 391, roadmap 440.
+
 ## 2 December 2026 — NARA T-314 roll 238 entry (branch nara-1939-t314-238)
 
 **Scope (Scott, 2 December 2026: delete the roll 238 scan and enter the findings as a new branch).** The supported findings of the full read of NARA T-314 roll 238 (`R2346`, Generalkommando V. A.K., Abt. Ia, August 1939-January 1940; all 859 PDF pages read from the page images, blind spot-check of 50 frames) are entered from the private English full-read notes of the German original. The scan is deleted. Confidence: 0.7 for order or war-diary text naming the place, 0.5 for maps, sketches, undated charts, intentions and places carried from another date. Every candidate was checked against the existing claims and relations. No published start date is changed: where the roll shows an earlier start, a new relation carries the earlier span and ends the day before the published start. Relations are closed by valid_to only. No conflict group was needed.

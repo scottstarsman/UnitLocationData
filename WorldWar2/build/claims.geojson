@@ -46847,7 +46847,7 @@
     "location_basis": "representative_point",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2343;R002",
-    "source_locator": "R2343: image 584 (frame 7501800)-image 590 (frame 7501806), item E 238/1, Armee-Befehl Nr. 20 of 5 October 1939, with the handwritten time 6.10. 18.00",
+    "source_locator": "R2343: image 584 (frame 7501800)-image 590 (frame 7501806), item E 238/1, Armee-Befehl Nr. 19 of 5 October 1939 (typed 18, corrected by hand to 19), with the handwritten time 6.10. 18.00",
     "sidc": "10061000211211000000"
    }
   },
@@ -47999,56 +47999,6 @@
     "reference_ids": "R2270;R001",
     "source_locator": "R2270: leaf 0052 (image 54), Korpsbefehl Nr. 31, handover of command on 13 October 1939 00:00",
     "sidc": "10061000221205000000"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     7.9007,
-     49.4888
-    ]
-   },
-   "properties": {
-    "claim_id": "C14574",
-    "conflict_group_id": null,
-    "claim_status": "preferred",
-    "unit_id": "GER-INF-246D",
-    "unit_name": "246th Infantry Division",
-    "nationality": "Germany",
-    "domain": "ground",
-    "theater": "western_europe",
-    "sub_theater": null,
-    "echelon": "division",
-    "branch": "Army",
-    "date": "1939-10-12",
-    "commander": "unknown",
-    "commander_person_id": null,
-    "commander_on_date": null,
-    "commander_on_date_person_id": null,
-    "commander_on_date_source": null,
-    "commander_on_date_basis": null,
-    "place_id": "PL2812",
-    "location_name": "Enkenbach-Alsenborn, Rhineland-Palatinate",
-    "location_represents": "headquarters",
-    "precision_km": 3,
-    "confidence": 0.7,
-    "event_type": "subordinate_assignment",
-    "current_activity": "Under XXIV. A.K.; division staff quarter at Alsenborn",
-    "operation_id": "OP-CAMP-SAAR-1939",
-    "operation": "Saar offensive (Opération Sarre), France against Germany",
-    "operation_type": "campaign",
-    "campaign": null,
-    "operation_name": "Pre-invasion",
-    "sub_operation_name": "Saar offensive",
-    "strength_status": "unknown",
-    "location_date": "1939-10-12",
-    "location_basis": "documented_on_date",
-    "location_temporal_offset_days": 0,
-    "reference_ids": "R2342;R002",
-    "source_locator": "R2342: p30 (frame 22), item E 262, Korpsbefehl Nr. 29 of 12 October 1939",
-    "sidc": "10061000211211000000"
    }
   },
   {

@@ -9816,8 +9816,8 @@
     "precision_km": 5,
     "country": "DE",
     "region": "Saarland",
-    "claims_count": 10,
-    "claims_ground": 10,
+    "claims_count": 11,
+    "claims_ground": 11,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -12323,8 +12323,8 @@
     "precision_km": 5,
     "country": "DE",
     "region": "Rheinland-Pfalz",
-    "claims_count": 3,
-    "claims_ground": 3,
+    "claims_count": 4,
+    "claims_ground": 4,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -21316,8 +21316,8 @@
     "precision_km": 3,
     "country": "DE",
     "region": "Rheinland-Pfalz",
-    "claims_count": 5,
-    "claims_ground": 5,
+    "claims_count": 6,
+    "claims_ground": 6,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -22098,8 +22098,8 @@
     "precision_km": 3,
     "country": "DE",
     "region": "Saarland",
-    "claims_count": 5,
-    "claims_ground": 5,
+    "claims_count": 6,
+    "claims_ground": 6,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -46156,8 +46156,8 @@
     "precision_km": 3,
     "country": "DE",
     "region": "Saarland",
-    "claims_count": 3,
-    "claims_ground": 3,
+    "claims_count": 4,
+    "claims_ground": 4,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -91581,8 +91581,8 @@
     "precision_km": 3,
     "country": "DE",
     "region": "Rheinland-Pfalz",
-    "claims_count": 4,
-    "claims_ground": 4,
+    "claims_count": 5,
+    "claims_ground": 5,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -123229,8 +123229,8 @@
     "precision_km": 3,
     "country": "DE",
     "region": "Saarland",
-    "claims_count": 6,
-    "claims_ground": 6,
+    "claims_count": 8,
+    "claims_ground": 8,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -123505,8 +123505,8 @@
     "precision_km": 3,
     "country": "DE",
     "region": "Saarland",
-    "claims_count": 3,
-    "claims_ground": 3,
+    "claims_count": 4,
+    "claims_ground": 4,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -123528,8 +123528,8 @@
     "precision_km": 3,
     "country": "DE",
     "region": "Rheinland-Pfalz",
-    "claims_count": 4,
-    "claims_ground": 4,
+    "claims_count": 5,
+    "claims_ground": 5,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -124080,8 +124080,8 @@
     "precision_km": 3,
     "country": "DE",
     "region": "Rheinland-Pfalz",
-    "claims_count": 2,
-    "claims_ground": 2,
+    "claims_count": 4,
+    "claims_ground": 4,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -125161,8 +125161,8 @@
     "precision_km": 3,
     "country": "DE",
     "region": "Saarland",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -126058,6 +126058,190 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Bourgogne-Franche-Comté",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.1705,
+     49.4633
+    ]
+   },
+   "properties": {
+    "place_id": "PL5506",
+    "name": "Bad Dürkheim, Rheinland-Pfalz",
+    "alt_names": "Dürkheim",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "DE",
+    "region": "Rheinland-Pfalz",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.1123,
+     49.1983
+    ]
+   },
+   "properties": {
+    "place_id": "PL5507",
+    "name": "Landau in der Pfalz, Rheinland-Pfalz",
+    "alt_names": "Landau",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "DE",
+    "region": "Rheinland-Pfalz",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.5515,
+     49.6242
+    ]
+   },
+   "properties": {
+    "place_id": "PL5508",
+    "name": "Offenbach am Glan (Offenbach-Hundheim), Rheinland-Pfalz",
+    "alt_names": "Offenbach",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "DE",
+    "region": "Rheinland-Pfalz",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.4404,
+     49.4725
+    ]
+   },
+   "properties": {
+    "place_id": "PL5509",
+    "name": "Glan-Münchweiler, Rheinland-Pfalz",
+    "alt_names": "Glanmünchweiler",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "DE",
+    "region": "Rheinland-Pfalz",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.6176,
+     49.4172
+    ]
+   },
+   "properties": {
+    "place_id": "PL5510",
+    "name": "Kindsbach, Rheinland-Pfalz",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 3,
+    "country": "DE",
+    "region": "Rheinland-Pfalz",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.652,
+     49.7844
+    ]
+   },
+   "properties": {
+    "place_id": "PL5511",
+    "name": "Bad Sobernheim, Rheinland-Pfalz",
+    "alt_names": "Sobernheim",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "DE",
+    "region": "Rheinland-Pfalz",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.8933,
+     49.5284
+    ]
+   },
+   "properties": {
+    "place_id": "PL5512",
+    "name": "Dagstuhl (Wadern), Saarland",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 3,
+    "country": "DE",
+    "region": "Saarland",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.5868,
+     49.5503
+    ]
+   },
+   "properties": {
+    "place_id": "PL5513",
+    "name": "Taben-Rodt, Rheinland-Pfalz",
+    "alt_names": "Taben",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "DE",
+    "region": "Rheinland-Pfalz",
     "claims_count": 1,
     "claims_ground": 1,
     "claims_air": 0,

@@ -1,3 +1,102 @@
+## 4 December 2026 — NARA T-312 roll 5 positions (branch nara-t312-005-positions)
+
+**Scope (Scott pt777u, 4 December 2026: "Let's review the notes and enter claims as appropriate").** The army, corps and division headquarters positions of the full read of NARA T-312 roll 5 (`R2349`, Armeeoberkommando 1, September 1939-May 1940; all 1,340 images read, with a spot-check) are entered from the private every-page English notes of the German original. Every date, place and parent was checked against the page note of the cited image and on the image itself, never from the private roll index alone. Where the image differs from the note, the row follows the image. `C14601`-`C14612`, `C14648`, `C14718`-`C14724`, `C14848` and `C14849` are unchanged, and no `R2349` is added to them. No published relation start or end date is changed, no conflict group is opened and nothing is demoted or retired. Confidence: 0.7 for dated order, report or war-diary text naming the place; 0.5 for a report of a move that had not yet taken place, an undated order dated from its filing, or a place or unit read by inference. Image n = NARA frame − 7505185. Only army, corps and division rows are entered, and no French, British or other enemy formations.
+
+### September 1939 (items W 564 m 1 and m 3)
+
+- **`C14883`** (new): `GER-INF-246D`, 1939-09-02, Bad Dürkheim (`PL5506`) at 3 km, 0.7, headquarters. Source: image 871 (frame 7506056), report of the 246. Infanterie-Division headed Bad Dürkheim, received by the A.O.K. 1 on 2 September 1939 ("Arbeitsbereitschaft des Div.Stabes hergestellt"), and image 781 (frame 7505966), the army evening report listing the division among the reserves with "Div.St.Qu. Bad Dürkheim". The typed day is burnt after "den 1."; the date is the receiving stamp. Parent blank.
+- **`C14884`** (new): `GER-COR-009C`, 1939-09-02, Neustadt an der Weinstraße (`PL5419`) at 3 km, 0.7, headquarters. Source: image 870 (frame 7506055), Fernschreiben of the A.O.K. 1, Ia, to the "Korps-Kdo. IX in Neustadt, XII in St. Wendel, Saarpfalz in Landst[uhl]", received 2.9.1939 at 19.39, with image 867 (frame 7506052; note of 3 September to Landstuhl, Neustadt and St. Wendel). Parent `GER-ARMY-001A`, linked to `CR4118` (observed_during; dates unchanged).
+- **`C14885`** (new): `GER-COR-012C`, 1939-09-02, St. Wendel (`PL5382`) at 3 km, 0.7, headquarters. Same source as `C14884`. Parent blank, because `CR4104` (XII. A.K. under the 1. Armee) begins on 12 September 1939 and its start is not changed.
+- **`C14886`** (new): `GER-COR-009C`, 1939-09-06, Neustadt an der Weinstraße (`PL5419`) at 3 km, 0.7, headquarters. Source: image 818 (frame 7506003), distribution slip "IX. A.K. Neustadt, A.K. Saarpfalz Landst[uhl], am 6.9.39". The sender is burnt off, so the parent is blank. The XII. A.K. place on the same slip is half burnt and is not entered.
+- **`C14887`** (new): `GER-INF-231D`, 1939-09-07, Offenbach am Glan (`PL5508`) at 5 km, 0.5, headquarters. Source: image 915 (frame 7506100), morning report of 7 September 1939 ("Division Offenbach 5.55 Uhr"), with image 826 (frame 7506011; "231. Div. Offenbach", 9 September) and the signal sketch map, image 851 (frame 7506036; "Offenbach" north of Kusel). The confidence is 0.5 because the division number is only on the 9 September page and the Glan is read from the sketch, which writes just "Offenbach". Not Offenbach an der Queich (`PL2758`). Parent blank.
+- **`C14888`** (new): `GER-INF-075D`, 1939-09-11, Wolfersweiler (`PL5466`) at 3 km, 0.7, headquarters (arrival). Source: image 489 (frame 7505674), Abendmeldung of the A.O.K. 1 to the Heeres-Gruppe C, 11 September 1939: "Die 75. J.D. ist in dem befohl[enen Raum] eingetroffen. Div.-Stabsquartier ist Wolfersweiler." Parent blank (`CR4131` begins on 14 September). `C14775` (14 September) is unchanged.
+- **`C14889`** (new): `GER-COR-012C`, 1939-09-13, St. Wendel (`PL5382`) at 3 km, 0.7, headquarters. Source: image 514 (frame 7505699), Befehl Nr. 1 of the Art.Stab z.b.V. 720, entered at the A.O.K. 1 on 13 September 1939 (image 512): "679 dem XII. A.K. St. Wendel". Also image 508 (frame 7505693), A.O.K. 1 Ia Fernschreiben of 13 September to the Korps-Kdos. IX, XII, Saarpfalz and XXX. Parent `GER-ARMY-001A`, linked to `CR4104` (observed_during; dates unchanged).
+- **`C14890`** (new): `GER-COR-030C39`, 1939-09-13, Wadern (`PL2022`) at 3 km, 0.7, headquarters. Source: image 511 (frame 7505696), message sent on 13 September 1939 to the "XXX. Gen.Kdo., Wadern", with image 514 ("681 XXX. A.K. Wadern"). Parent blank. **Relation-date finding for Scott:** the A.O.K. 1 already addresses the Korps-Kdo. XXX on 13 September (images 508, 511, 514), while `CR4240` keeps the corps under the 5. Armee until 13 September (inferred from the next claim) and `CR4254` starts under the 1. Armee on 14 September. Neither relation is changed. `C14774` and conflict group `G331` are unchanged.
+- **`C14891`** (new): `GER-INF-246D`, 1939-09-16, Landau in der Pfalz (`PL5507`) at 5 km, 0.5, headquarters (move). Source: image 544 (frame 7505729), IX. A.K. Morgen-Meldung of 15 September 1939: "der Div.Stab am 15. oder 16.9. nach Landau". Confidence 0.5 because this reports a move that had not yet taken place. Parent `GER-COR-009C`, linked to `CR4127` (observed_during; dates unchanged). `C14573` (Speyer, 21 September) is unchanged.
+- **`C14892`** (new): `GER-INF-073D`, 1939-09-17, Glan-Münchweiler (`PL5509`) at 3 km, 0.7, headquarters (arrival). Source: image 591 (frame 7505776), Abend-Meldung of 17 September 1939, sheet 101: "73. Div. (19.55 Uhr) Div.-Gefechtsstand Glanmünchweiler … Div. hat heute mit den letzten Teilen den befohlenen Unterkunftsraum bezogen". Parent blank: `CR4084` ends on 16 September and `CR4165` begins on 25 September. A speed exception was added to `data/coordinate_exceptions.csv` (old value none) for `C14011` (Konitz, 12 September) to `C14892`, about 841 km in five days, because this was a rail transfer (entrained 14-16 September).
+
+### November 1939-January 1940 (items W 564 n 1 and h)
+
+- **`C14893`** (new): `GER-INF-093D`, 1939-11-17, Neunkirchen (`PL0974`) at 3 km, 0.5, headquarters (arrival). Source: image 998 (frame 7506183), evening report of 16 November 1939 (date from the filing order): "93. I.D. rollt mit ersten Zügen in der Nacht vom 17.11. an … beiderseits Neunkirchen; Div.-Stabsquartier Neunkirchen". Also image 1059 (frame 7506244), army evening report of 21 November: arrived with its last transports. The corps numeral is burnt, so the parent is blank.
+- **`C14894`** (new): `GER-INF-095D`, 1940-01-15, Bad Dürkheim (`PL5506`) at 3 km, 0.7, headquarters (arrival). Source: image 439 (frame 7505624), army war diary (KTB Nr. 8), 20.00 entry of 15 January 1940: "Div.-Stab der 95. I.D. ist in Dürkheim ein[getroffen]". Also image 438 (unloading in the Bad Dürkheim area from 14 January). Parent blank.
+- **`C14895`** (new): `GER-INF-060D`, 1940-01-28, Worms (`PL0940`) at 3 km, 0.7, headquarters. Source: image 448 (frame 7505633), KTB Nr. 8, evening entry of 28 January 1940, item d: "Div.-Stabs-Quartier der 60. I.D. Worms". Parent blank.
+- **`C14896`** (new): `GER-INF-071D`, 1940-01-29, Idar-Oberstein (`PL3997`) at 3 km, 0.7, headquarters (arrival). Source: image 448, KTB Nr. 8, 20.00 entry of 29 January 1940: "71. I.D. mit der Masse im Raum [..] eingetroffen. Stabsquartier Idar-Oberstein". Parent blank. `CR4113` is unchanged.
+- **`C14614`** (supporting citation only): `GER-COR-012C`, 1939-10-04, St. Wendel, "Harschbergerhof near St. Wendel". Source: image 689 (frame 7505874), Armee-Befehl of the A.O.K. 1, Ia Nr. 575/39 geh., A.H.Qu. 5 October 1939 (typed Nr. 18; the roll 2 copy has the hand correction to Nr. 19), section VII: "Die Führungsstaffel des Gen.Kdo. XII ist ab 4.10. nach Kurhaus, 3 km westl. St. Wendel verlegt worden." The Kurhaus Harschberg stands at the Harschbergerhof, so this is the same move as the corps war diary records. Changes:
+  - source: old value `https://catalog.archives.gov/id/316965497 | https://nominatim.openstreetmap.org/`; new value with the `R2349` frame URL inserted.
+  - reference_ids: old value `R2344;R002`; new value `R2344;R2349;R002`.
+  - source_locator: the old value, followed by the `R2349` part.
+  - notes: a Review sentence is added.
+  - Date, place, qualifier, parent and confidence are unchanged.
+
+### 19-20 May 1940 (item W 564 g 1)
+
+- **`C14897`** (new): `GER-COR-024C`, 1940-05-19, Kindsbach (`PL5510`) at 3 km, 0.7, headquarters. Source: image 313 (frame 7505498), XXIV. A.K. Abendmeldung of 19 May 1940: "verbleibt Stab Korps-Kdo. XXIV bis zum Abtrans[port] in Kindsbach". Also image 310 (army report, "Kin[..]" before the burn) and image 328 ("K.Kdo. XXIV (Kindsbach)"). The private note had "Kirn" for image 310; the image reads only "Kin", so there is no conflict. Parent blank.
+- **`C14898`** (new): `GER-COR-030C39`, 1940-05-19, Bad Sobernheim (`PL5511`) at 3 km, 0.7, headquarters. Source: image 310 (frame 7505495), Abendmeldung of the A.O.K. 1, 19 May 1940: "Korps-Kdo. XXX erwartet in Sobernheim … neuen Einsatzbefehl". Parent blank.
+- **`C14899`** (new): `GER-ARMY-001A`, 1940-05-20, Bad Kreuznach (`PL0544`) at 5 km, 0.7, headquarters. Source: image 362 (frame 7505547), Fernschreiben of the A.O.K. 1, Ia, Abgangstag 20.5.1940: "Bis 11.00 Uhr am 21.5. haben sämtliche Teilnehmer beim A.O.K. 1 in Kreuznach einzutreffen". Also image 309 (frame 7505494), Heeresgruppe A to "AOK 1, KREUZNACH", 18 May 1940, 23.15. Parent blank. This is the army headquarters, not the Ic staff of roadmap 439 (iv).
+- **`C14900`** (new): `GER-COR-045C`, 1940-05-20, Dagstuhl (Wadern) (`PL5512`) at 3 km, 0.5, headquarters. Source: image 338 (frame 7505523), Armeebefehl Nr. 74 (Ia Nr. 2365/40, undated; filed with the papers of 20 May; reports transfers of 19 May as made): "Vorkommandos voraus zu H.K. XXXXV in Dagstuhl". Parent blank. `C14863` (near Wadern, 31 May) is unchanged.
+- **`C14901`** (new): `GER-INF-058D`, 1940-05-20, Taben-Rodt (`PL5513`; qualifier Taben) at 3 km, 0.7, headquarters. Source: image 329 (frame 7505514), Abendmeldung of the A.O.K. 1 for the Heeresgruppe C, 20 May 1940: "58. Div. in Freudenburg – Kreuzweiler – Nennig – Oberleuken, Stabsquartier Taben, Fernruf Saarburg 328". Parent blank.
+- **`C14902`** (new): `GER-INF-093D`, 1940-05-20, Saarlouis (Saarlautern) (`PL0433`) at 5 km, 0.7, headquarters. Source: image 329 ("93. Div. in und um Saarlautern"), with image 328 (frame 7505513; "93. Div. (Stab Saarlautern)"). Parent blank.
+- **`C14903`** (new): `GER-INF-060D`, 1940-05-20, Sulzbach/Saar (`PL5394`) at 5 km, 0.5, headquarters. Source: image 328, A.O.K. 1 order on the training of the divisions not in line (undated; filed with the papers of 20 May): "60. Div. (Stab Sulzbach)". Confidence 0.5 because the order is undated and Saar Sulzbach is inferred. Parent blank.
+- **`C14904`** (new): `GER-INF-268D`, 1940-05-20, Landstuhl (`PL5395`) at 3 km, 0.7, headquarters. Source: image 329 ("268. Div. im Raum um Landstuhl, Fernruf Heeresvermittlung Land[stuhl]"), with image 300 (frame 7505485; XXIV. A.K. report of 18 May: "Div.-Kdo. rückt am 19.5. … nach Landstuhl, Kaserne") and image 324 ("Div.St. in Landstuhl"; the division is not named on that page). The training order (image 328) gives "268. Div. (Stab Waldmohr)"; no Waldmohr row is entered. Parent blank.
+- **Held, not entered as relations:** image 328 puts the 268., 60. and 93. Divisions under the Korps-Kdo. XXIV for training. No relation was entered and the parents are blank.
+
+### New places (OpenStreetMap Nominatim, `R002`, queried 4 December 2026; old value none)
+
+`PL5506` Bad Dürkheim (OSM relation 907045), `PL5507` Landau in der Pfalz (relation 62391), `PL5508` Offenbach am Glan (Offenbach-Hundheim) (relation 9315565), `PL5509` Glan-Münchweiler (relation 1246492), `PL5510` Kindsbach (relation 1253742), `PL5511` Bad Sobernheim (relation 1244160), `PL5512` Dagstuhl (Wadern) (node 287831695), `PL5513` Taben-Rodt (relation 1256021).
+
+### Not entered (page note quoted or summarised)
+
+- **III. A.K. Korps-Gefechtsstand Waldmohr** (image 669, Armee-Befehl Nr. 16 of 26 September 1939). This was an order for a future command post, and by 8 October the Korps-Kdo. III had left the army area (image 698). The same order in roll 2 was left out as a planned move that did not take place.
+- **94. Division at Neustadt** (image 755, Armee-Befehl Nr. 32 of 29 October 1939): the same order as `C14604`, which is protected, so no citation was added.
+- **Already in the dataset:**
+  - 33. Division at Ludwigshafen (`C14721`).
+  - The 14 October 1939 rows `C14718`-`C14720`.
+  - 223. Division at Simmern (`C14601`).
+  - 214. Division at Baumholder (`C14724`).
+  - A.O.K. 1 at Kreuznach on 5 September 1939 (near-duplicate of `C14723`).
+  - Saarpfalz at Landstuhl on 2 September 1939 (near-duplicate of `C14722`).
+- **76. and 216. Divisions at Alsenborn:** held, with no new row (`C14848`, `C14849` unchanged).
+- **XII. A.K. at the Saarbrücken-Nord Bunker 139a** (image 417): undated, May 1940.
+- **75., 6. and 36. Division headquarters "Faulenberg", "Taubental", "Mörsbach"** (image 677): possibly cover names, uncertain.
+- **36. Division "Meisen[heim?]"** on 14 January 1940 (image 438): the reading is uncertain.
+- **Orders and plans for future areas:** the A.O.K. 4 at Bad Dürkheim (a plan, and not an A.O.K. 1 unit) and the X. A.K. area (a plan).
+- **Units with no record in the dataset:** the 98. Division under the IX. A.K. (image 1063), and the 96., 161., 162., 169. and 205. Divisions.
+- **Other 95. Division items:** its unloading stations at Dillingen/Saarlautern (image 1325) are not a headquarters. The relief of the 214. by the 95. (image 465) has a bracketed corps numeral.
+- **Corps-to-division line-ups** of November 1939 and January-February 1940: no place on the page.
+- **Area or main-body arrivals** (22., 212., 205., 216. at Grünstadt, 9. at Wörrstadt, 73. at Eiweiler, 76. at Langmeil) and front-line patrol positions: outside the headquarters scope of this pass.
+
+No new claim has the same unit and date as an existing claim, so no alternates or conflict groups were needed.
+
+### Reference
+
+- **`R2349`** (`data/references_meta.csv` and the generated `data/references.csv`):
+  - short_title:
+    - old value "NARA T-312 roll 5, AOK 1 war diary annexes (daily reports Sep 1939, Armeebefehle 3-34), Sep-Nov 1939"
+    - new value the same, followed by "; also Nov 1939-Jan 1940 and May 1940"
+  - full_citation:
+    - old value: items W 564 m 1, m 2 and m 3 only, ending "All three folders were damaged in the Heeresarchiv fire …"
+    - new value: the same items, then "Also used from 4 December 2026 (full read of all 1,340 images): item W 564 n 1 … (first frame 7506146); item W 564 h, Kriegstagebuch Nr. 8 … (first frame 7505608); item W 564 g 1, Anlage Nr. 1 zum Kriegstagebuch Nr. 11 … (first frame 7505468). All these folders were damaged …"
+  - reliability_note: the old value, with a sentence added on the handwritten January 1940 diary, the burnt May 1940 reports and undated orders kept at 0.5.
+  - used_for: the old value, with "; NARA T-312 roll 5 positions: … (branch nara-t312-005-positions)" added.
+  - No other `R2349` text changed. No new reference.
+
+### Roadmap and test
+
+- Roadmap item 440 added (old value none): lists the done ids and the open points:
+  - The `CR4240`/`CR4254` date finding for the XXX. A.K.
+  - The XII. A.K. under the A.O.K. 1 before 12 September 1939.
+  - The training subordination of 20 May 1940.
+  - The Waldmohr reading for the 268. Division.
+  - The held items.
+- Semantic scenario 392 (`scenario_392_nara_t312_005_positions`) added (old value none). It checks:
+  - The 22 new claims and the 8 new places.
+  - The `C14614` citation.
+  - The three relation links.
+  - The unchanged relation dates.
+  - The protected rows, including that `C14601`-`C14612` do not cite `R2349` and that there is no new Alsenborn row.
+  - The `R2349` items.
+- **Next free ids after this pass:** claim `C14905`, relation `CR4292`, place `PL5514`, conflict group `G335`, scenario 393, roadmap 441.
+
 ## 3 December 2026 — NARA T-312 roll 2 positions (branch nara-t312-002-positions)
 
 **Scope (Scott, 3 December 2026, 3:15 PM ET: enter the new positions from T-312 roll 2 as a new branch).** The new positions of the full read of NARA T-312 roll 2 (`R2343`, Armeeoberkommando 1, August 1939-June 1940; all 1,120 images read, blind spot-check of 40 frames) are entered from the private every-page English notes of the German original; every date, place and parent was checked against the page note of the cited image, never from the private roll index alone. `C14601`-`C14613` and `C14648` are unchanged; no published relation start date is changed; no existing claim or relation date is rewritten. Confidence: 0.7 for order, war-diary or Ic-report text naming the place; 0.5 for situation maps (from map, approximate), for places of the enemy line or a route, and for translated French accounts. Image n = NARA frame − 7501216 for images 1-872 and − 7501217 from image 873. Division, corps, army and army group rows only; French, British and other enemy formations are not entered.

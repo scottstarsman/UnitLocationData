@@ -1,10 +1,12 @@
 # WWII Unit Locations
 
-A local React / TypeScript / MapLibre web app for the WWII Unit Locations dataset. The surveyed focus of the current data is the Western Front, June 1944 to May 1945, but the atlas is not limited to that front. The map still *opens* on Western Europe when more than one theater is present, so a Pacific increment does not stretch the first view across the globe. Choose a theater (or fit visible observations) to move the viewport; the default filter stays “All theaters,” and off-screen markers remain in the data. The visual design takes its warm paper, muted blue water, subdued geography and compact military symbols from Scott's June 23, 1944 situation-map reference. The scan itself is not copied into the app.
+A local React / TypeScript / MapLibre web app for exploring sourced WWII unit locations. The current build contains 14,877 claims for 3,199 observed units out of 3,325 catalogued units. Recorded claim dates span August 1, 1939 through May 31, 1945. Western Europe accounts for most observations. The build also covers the Eastern Front, Pacific, home Germany, Mediterranean and Scandinavia. See [Data notes](DATA_NOTES.md) for counts and input files.
+
+The default date is June 23, 1944, within the loaded date range. The initial map frames Western Europe when its data is available, with “All theaters” still selected. Scott's June 23, 1944 situation map inspired the palette and compact symbols.
 
 ## Run
 
-Requires Node.js 22.12+ (developed with Node 22.20) and npm.
+Use Node.js 22.12 or newer and npm.
 
 ```powershell
 cd WebUI
@@ -16,17 +18,17 @@ Open the local URL printed by Vite, normally `http://127.0.0.1:5173/`. Keep that
 
 ```powershell
 npm run build       # prepare the data, type-check, and build dist/
-npm test            # temporal behavior and real-data contract checks
+npm test            # map-bound and initial-theater tests
 npm run preview     # serve the built application locally
 ```
 
-`npm run dev` and `npm run build` regenerate the app's data package. `npm test` uses that prepared package; run `npm run data:prepare` first if testing in a fresh checkout. Dependencies are pinned in package.json and package-lock.json; use `npm ci` for repeatable installs.
+`npm run dev` and `npm run build` regenerate the app's data package. `npm run data:prepare` regenerates it on its own. The current tests use fixtures and can run after `npm ci` without a prepared data package. Dependencies are pinned in `package.json` and `package-lock.json`.
 
 ## Using the atlas
 
 - **Situation:** scrub the daily slider, type/pick a date, step one day, jump to the next/previous observation date, or play at 1–10 days per second. Playback stops at the end. Next/previous observation dates respect active filters and, in history mode, the selected formations/range.
-- **Opening view:** the first map extent is the `western_europe` claims, not the bounding box of every theater. Selecting a theater fits that theater. The heading follows the selected theater, or says Western Europe while the filter is All theaters.
-- **Formation list:** search names or IDs; filter by nation, echelon and operation. Operation filters include descendants. The list is a catalogue, so it can include units without a visible observation on the selected date. Enable the catalogue's placeholder checkbox to include units with no claims.
+- **Opening view:** the map starts at the extent of the `western_europe` claims, falling back to the theater with the most observations if Western Europe is absent. Selecting a theater requests a fit to the currently visible observations. If none match the date and other filters, the viewport stays in place.
+- **Formation list:** search by name, ID or nationality. Filter by nation, echelon, theater and operation. Operation filters include descendants. The list is a catalogue, so it can include units without a visible observation on the selected date. Enable the catalogue's placeholder checkbox to include units with no claims.
 - **Observation age:** the default map includes the latest observations within 30 days. Choose same-day-only, 7 days, 14 days, 30 days, or any earlier observation. Dashed symbols and `−Nd` labels distinguish older observations. This is a display of last recorded positions, not a claim that the units stayed there.
 - **History:** check formations in the list or add them from their detail panel. Switch to Movement history, choose the date range, and optionally fit the map. By default, points are revealed only up to the slider date. “Show entire range” also displays later points in the chosen range. Each selected unit has a color; points are inspectable and labels show dates where space permits. The observation-age limit applies to current symbols, not the past points in a selected history range.
 - **Details:** select a unit symbol, formation name, history point/date label, or chronology record. Inspect point meaning, precision, location provenance, confidence, command entries, strength where recorded, source links and locators, and original caveats. The chronology includes all that unit's claims, including alternatives and later records. Inspecting a record does not change the slider date; “Go to date” does.
@@ -48,7 +50,7 @@ Infantry, armor and headquarters symbols are compact visual conventions inspired
 - `../WorldWar2/data/references.csv`
 - `../WorldWar2/data/nationalities.csv`
 
-It writes ignored, deterministic `public/data/atlas.json` and `manifest.json`, which Vite copies into the production build. The package includes typed booleans/numbers, ID arrays, parsed relationship/strength JSON, all source metadata and input hashes. The manifest derives date bounds from actual claims (currently through May 10, 1945). The script validates IDs and required joins, but does not replace the dataset's own Python validators or determine build freshness.
+The script writes deterministic `public/data/atlas.json` and `public/data/manifest.json`. Vite copies them into the production build. The package includes typed booleans and numbers, ID arrays, parsed relationship and strength JSON, reference metadata and input hashes. Its manifest derives date bounds from the claim rows and uses a hash of the inputs as the web package version. Use the WWII Python validators and build freshness check for upstream verification.
 
 Neither app generation nor the UI edits anything in WorldWar2. Regenerate the dataset upstream using its documented workflow before rebuilding the app when source data changes.
 
@@ -66,6 +68,6 @@ The web viewer, like the rest of the repository, is licensed under **CC BY-SA 4.
 
 ## Verification
 
-The first implementation was checked with a production build, TypeScript and nine regression/data-contract tests. Browser QA covers map rendering, formation search/selection, multi-unit history, range controls, daily/event stepping, playback, evidence details and responsive layouts. See `DEVELOPMENT_NOTES.md` for the final verification record and current limitations.
+The current automated suite contains seven fixture-based cases for map bounds and opening theater selection. See [Development notes](DEVELOPMENT_NOTES.md) for the original implementation's build and browser checks and the scope of the December 2026 documentation review.
 
 This is a local viewer; there is no hosted deployment in this release.

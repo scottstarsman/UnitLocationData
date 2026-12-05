@@ -1,6 +1,14 @@
 # Implementation and verification
 
-November 1, 2026. Local implementation on `codex/webui-situation-map`. No hosted publication, push, merge or dataset edits.
+## December 5, 2026 documentation review
+
+- The checked-in WWII exports contain 14,877 claims and 3,325 catalogued units. [Data notes](DATA_NOTES.md) records the input inventory and claim date range.
+- The checked-in WebUI test suite has seven cases in `tests/bounds.test.ts`. They cover coordinate bounds, theater selection and fallback behavior using fixtures. The original implementation's broader test and browser results below describe its November snapshot.
+- This review inspected the code and data inputs. A fresh app build, browser QA and upstream dataset validation were outside the documentation review.
+
+## November 1, 2026 implementation record
+
+Local implementation on `codex/webui-situation-map`. The numbers and verification results in the remaining sections refer to that implementation snapshot.
 
 ## Delivered
 

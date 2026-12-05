@@ -117,6 +117,34 @@ export function claimBounds(claims: { longitude: number; latitude: number }[]): 
   return [west, south, east, north];
 }
 
+export function operationView<T extends { longitude: number; latitude: number; operation_id: string; date: string }>(
+  claims: T[],
+  operations: Operation[],
+  operationId: string,
+  selectedDate: string,
+  isDateCandidate: (claim: T) => boolean = () => true,
+  hasVisibleObservations = true,
+): { bounds: MapBounds; date: string } | null {
+  const ids = operationSet(operations, operationId);
+  if (!ids) return null;
+  const points = claims.filter(c => ids.has(c.operation_id)
+    && Number.isFinite(c.longitude) && Number.isFinite(c.latitude));
+  const bounds = claimBounds(points);
+  if (!bounds) return null;
+
+  let firstDate = '';
+  let lastDate = '';
+  for (const point of points) {
+    if (!isDateCandidate(point)) continue;
+    if (!firstDate || point.date < firstDate) firstDate = point.date;
+    if (point.date > lastDate) lastDate = point.date;
+  }
+  const date = firstDate && (!hasVisibleObservations || selectedDate < firstDate || selectedDate > lastDate)
+    ? firstDate
+    : selectedDate;
+  return { bounds, date };
+}
+
 /**
  * Opening map extent when more than one theater is in the atlas.
  * Uses the selected theater when one is set; otherwise `western_europe` if that

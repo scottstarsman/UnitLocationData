@@ -27,16 +27,17 @@ npm run preview     # serve the built application locally
 ## Using the atlas
 
 - **Situation:** scrub the daily slider, type/pick a date, step one day, jump to the next/previous observation date, or play at 1–10 days per second. Playback stops at the end. Next/previous observation dates respect active filters and, in history mode, the selected formations/range.
-- **Opening view:** the map starts at the extent of the `western_europe` claims, falling back to the theater with the most observations if Western Europe is absent. Selecting a theater requests a fit to the currently visible observations. If none match the date and other filters, the viewport stays in place.
+- **Theater view:** selecting a theater moves the map to the extent of its recorded observations, even if the selected date or other filters leave it with no visible markers. Selecting “All theaters” returns to the opening view, which frames Western Europe when available and otherwise frames the theater with the most observations. Use “Fit visible observations” to zoom to the points currently shown.
+- **Campaign / operation view:** selecting an operation fits all recorded locations for it and its descendants. A theater filter clears if the operation has no observations in that theater. If the selected date is outside the range of matching observations or shows no matching markers, the timeline jumps to the first matching observation. Other filters stay active. In Movement history, the range expands when needed to include the jump. If there are no matching observations, the date stays in place. Selecting “All operations” returns to the selected theater's view, or the opening view if all theaters are selected, and keeps the date.
 - **Formation list:** search by name, ID or nationality. Filter by nation, echelon, theater and operation. Operation filters include descendants. The list is a catalogue, so it can include units without a visible observation on the selected date. Enable the catalogue's placeholder checkbox to include units with no claims.
-- **Observation age:** the default map includes the latest observations within 30 days. Choose same-day-only, 7 days, 14 days, 30 days, or any earlier observation. Dashed symbols and `−Nd` labels distinguish older observations. This is a display of last recorded positions, not a claim that the units stayed there.
+- **Observation age:** the default map includes the latest observations within 30 days. Choose same-day-only, 7 days, 14 days, 30 days, or any earlier observation. Older ground markers use dashed outlines. Older naval and aviation symbols use lighter fills. The `−Nd` label gives the observation's age in days. These are last recorded positions.
 - **History:** check formations in the list or add them from their detail panel. Switch to Movement history, choose the date range, and optionally fit the map. By default, points are revealed only up to the slider date. “Show entire range” also displays later points in the chosen range. Each selected unit has a color; points are inspectable and labels show dates where space permits. The observation-age limit applies to current symbols, not the past points in a selected history range.
 - **Details:** select a unit symbol, formation name, history point/date label, or chronology record. Inspect point meaning, precision, location provenance, confidence, command entries, strength where recorded, source links and locators, and original caveats. The chronology includes all that unit's claims, including alternatives and later records. Inspecting a record does not change the slider date; “Go to date” does.
 - **Interpretation:** the guide explains point meanings, competing claims and attribution. Keyboard users can tab through controls; `/` focuses formation search and Escape closes the guide/formation drawer.
 
 Multiple observations on a unit's latest day are retained rather than reduced to an arbitrary single position. Preferred and disputed claims are enabled by default; alternate claims are optional. History connectors are straight dashed links between successive unambiguous preferred observations, with direction arrows. Conflicts, ambiguous same-day records, and filtered-out intervening observations break connectors. These lines are not sourced routes, speed measurements or continuous locations. No interpolation or front lines are invented.
 
-Infantry, armor and headquarters symbols are compact visual conventions inspired by the reference, not a complete implementation of a formal military symbology standard. Echelon marks, country labels, tooltips and full formation details accompany them.
+Ground markers use compact infantry, armor and headquarters symbols inspired by the reference. Naval and aviation markers use the claim's military symbol code (SIDC), rendered by [milsymbol](https://github.com/spatialillusions/milsymbol). Air formations use aviation unit symbols. Missing or unsupported codes use a generic symbol for that domain.
 
 ## Data flow
 
@@ -68,6 +69,6 @@ The web viewer, like the rest of the repository, is licensed under **CC BY-SA 4.
 
 ## Verification
 
-The current automated suite contains seven fixture-based cases for map bounds and opening theater selection. See [Development notes](DEVELOPMENT_NOTES.md) for the original implementation's build and browser checks and the scope of the December 2026 documentation review.
+The automated suite covers map bounds, opening theater selection and naval/aviation symbol rendering and fallbacks. See [Development notes](DEVELOPMENT_NOTES.md) for the original implementation's build and browser checks.
 
 This is a local viewer; there is no hosted deployment in this release.

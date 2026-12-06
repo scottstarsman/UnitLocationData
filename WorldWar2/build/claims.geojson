@@ -21306,6 +21306,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.333,
+     49.9446
+    ]
+   },
+   "properties": {
+    "claim_id": "C14916",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-016D39",
+    "unit_name": "16th Infantry Division (16. Infanterie-Division, 1939)",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-05",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5455",
+    "location_name": "Mettendorf, Rheinland-Pfalz",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Division command post at Mettendorf",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-05",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2345;R002",
+    "source_locator": "R2345: PDF page 347 (frame 7542596), item W 6b (Anlagenmappe I, Teil I, Lagenkarten und Berichte, 25 August-8 September 1939), Fernspruch of the A.O.K. 5 to the Gen.Kdo. VI. A.K. and 1./Pi. 46, 5 September 1939, 14.45 (Anlage I/143a)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      19.9372,
      50.0614
     ]
@@ -23198,6 +23248,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2345;R002",
     "source_locator": "R2345: PDF page 621 (frame 7542322), item W 6a (Kriegstagebuch Nr. 1 of the A.O.K. 5, 25 August-10 October 1939, handwritten), entry of 6 September 1939, 19.55, daily report of the Gen.Kdo. XXVII. A.K. by telephone",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.3161,
+     51.081
+    ]
+   },
+   "properties": {
+    "claim_id": "C14917",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-253D",
+    "unit_name": "253rd Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-06",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0634",
+    "location_name": "Erkelenz, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "Division staff remains at Erkelenz on 6 September while the division moves to the line Waldniel-Lövenich",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-06",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2345;R002",
+    "source_locator": "R2345: PDF page 625 (frame 7542318), item W 6a (Kriegstagebuch Nr. 1 of the A.O.K. 5, 25 August-10 October 1939, handwritten), entry of 5 September 1939, daily report of the Gen.Kdo. V. A.K. by teleprinter, item 3",
     "sidc": "10061000211211000000"
    }
   },

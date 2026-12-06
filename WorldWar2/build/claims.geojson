@@ -20456,6 +20456,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.7138,
+     50.4743
+    ]
+   },
+   "properties": {
+    "claim_id": "C14915",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-216D",
+    "unit_name": "216th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-04",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5515",
+    "location_name": "Tondorf (Nettersheim), North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "relocation",
+    "current_activity": "Ordered forward into the area Münstereifel-Blankenheim-Ahrdorf-Ahrweiler, division staff Tondorf (handwritten correction)",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-04",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2345;R002",
+    "source_locator": "R2345: PDF page 378 (frame 7542565), item W 6b (Anlagenmappe I, Teil I, Lagenkarten und Berichte, 25 August-8 September 1939), daily report of the A.O.K. 5 to the Heeresgruppe C, 3 September 1939 (20.35), item 1",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      19.686667,
      52.546389
     ]
@@ -23099,6 +23149,56 @@
     "reference_ids": "R2349;R002",
     "source_locator": "R2349: image 818 (frame 7506003), item W 564 m 3, Anlage 2 zu den Kriegstagebüchern 1-4, Tagesmeldungen u.a., A.O.K. 1, Führungsabteilung, 1-10 September 1939 (fire-damaged), handwritten distribution slip of 6 September 1939 (\"an XII. A.K. [..], IX. A.K. Neustadt, A.K. Saarpfalz Landst[uhl], am 6.9.39\")",
     "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.3249,
+     50.7685
+    ]
+   },
+   "properties": {
+    "claim_id": "C14912",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-225D",
+    "unit_name": "225th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-06",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0559",
+    "location_name": "Schevenhütte, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Division battle headquarters at Schevenhütte; takes command in sector Aachen-Süd on 7 September at 12.00",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-06",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2345;R002",
+    "source_locator": "R2345: PDF page 621 (frame 7542322), item W 6a (Kriegstagebuch Nr. 1 of the A.O.K. 5, 25 August-10 October 1939, handwritten), entry of 6 September 1939, 19.55, daily report of the Gen.Kdo. XXVII. A.K. by telephone",
+    "sidc": "10061000211211000000"
    }
   },
   {
@@ -26656,6 +26756,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.6507,
+     50.4368
+    ]
+   },
+   "properties": {
+    "claim_id": "C14914",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-022D",
+    "unit_name": "22nd Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-08",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5385",
+    "location_name": "Blankenheim, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "Division command post Blankenheim, sector Schleiden-Süd",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-08",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2345;R002",
+    "source_locator": "R2345: PDF page 295 (frame 7542648), item W 6b (Anlagenmappe I, Teil I, Lagenkarten und Berichte, 25 August-8 September 1939), V. A.K. annex on the boundaries of the sectors Schleiden-Nord, -Mitte and -Süd, header burnt, filed about 8 September 1939 (Anlage I/169g)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      18.25,
      54.6
     ]
@@ -28698,6 +28848,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R001",
     "source_locator": "R2348: PDF page 248, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of the Generalkommando XXVII (Ia Nr. 21/39 g.), K.H.Qu. Jülich, 7 September 1939, item 3",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.4195,
+     51.3642
+    ]
+   },
+   "properties": {
+    "claim_id": "C14913",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-254D",
+    "unit_name": "254th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-09",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL3613",
+    "location_name": "Kempen, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Division staff quarter Kempen for 9/10 September, moving to Bergheim from 10/11 September",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-09",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2345;R002",
+    "source_locator": "R2345: PDF page 192 (frame 7542751), item W 6c (Teil II, Operationsakten, 9-28 September 1939), Fernspruch evening report of the Gen.Kdo. XXVII. A.K., 9 September 1939, 19.45 (Anlage I/172)",
     "sidc": "10061000211211000000"
    }
   },

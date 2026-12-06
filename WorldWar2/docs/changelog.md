@@ -1,3 +1,15 @@
+## 5 December 2026 — NARA T-312 roll 34 claims pass (branch nara-t312-034-claims)
+
+**Scope (Scott pt818u, 5 December 2026: "Break the work into smaller commits so you can check usage as you go").** Corrections to the existing `R2345` claims (NARA T-312 roll 34, Armeeoberkommando 5, August-October 1939) after the full read of all 688 PDF pages. Each frame was re-read on the frame counter of the page image. Frame rule for this roll: frame = 7542943 − PDF page for pages 688-191, frame = 7542942 − PDF page for pages 189-1 (page 190 is a blank strip).
+
+### Frame citation corrections (batch 1)
+
+- **`C14625`** (`GER-INF-211D`, 1939-09-01, Wallersheim): source_locator and notes: old value "PDF page 405 (frame 7542536)", new value "PDF page 405 (frame 7542538)". Reason: the counter on page 405 reads 7542538 (7542536 is page 407). Nothing else changed.
+- **`C14628`** (`GER-INF-253D`, 1939-09-04, Viersen): source_locator and notes: old value "frames 7542570 and 7542565", new value "frames 7542576 and 7542565". Reason: the counter on page 367 reads 7542576 (7542570 is page 373). Nothing else changed.
+- **`C14630`** (`GER-INF-087D`, 1939-09-05, Manderscheid): source_locator and notes: old value "frames 7542569 and 7542567", new value "frames 7542571 and 7542567". Reason: the counter on page 372 reads 7542571 (7542569 is page 374). Nothing else changed.
+- **`C14638`** (`GER-INF-251D`, 1939-09-09, Nideggen): source_locator and notes: old value "PDF page 194 (frame 7542745)", new value "PDF page 194 (frame 7542749)". Reason: the counter on page 194 reads 7542749 (7542745 is page 198). Nothing else changed.
+- **`C14639`** (`GER-INF-267D`, 1939-09-09, Burg Vogelsang) and **`C14640`** (`GER-INF-022D`, 1939-09-09, Schleiden): source_locator and notes: old value "frames 7542745 and 7542630", new value "frames 7542749 and 7542630". Reason: as for `C14638`; page 313 is frame 7542630 as given. Nothing else changed.
+
 ## 5 December 2026 — Private Drive primary copy moved (branch drive-move-gmail)
 
 The private primary copy of the `WWII Unit Locations` Drive folder was moved on 5 December 2026 to the owner's 5 TB Google account. The previous copy is kept until the owner approves removal. rclone now uses the owner's own Google client ID (the client secret is not in the repository). The Google Drive connector switch and the upload of the T-311 roll 2 maps are still pending. The internal operating manual (`docs/HANDOFF.md`, gitignored) records the remotes, accounts, old and new values, and the reason. No claim, unit, or other data row was changed.

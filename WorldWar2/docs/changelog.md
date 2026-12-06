@@ -1,3 +1,76 @@
+## 5 December 2026 — NARA T-312 roll 34 claims pass (branch nara-t312-034-claims)
+
+**Scope (Scott pt818u, 5 December 2026: "Break the work into smaller commits so you can check usage as you go").** Corrections to the existing `R2345` claims (NARA T-312 roll 34, Armeeoberkommando 5, August-October 1939) after the full read of all 688 PDF pages. Each frame was re-read on the frame counter of the page image. Frame rule for this roll: frame = 7542943 − PDF page for pages 688-191, frame = 7542942 − PDF page for pages 189-1 (page 190 is a blank strip).
+
+### Frame citation corrections (batch 1)
+
+- **`C14625`** (`GER-INF-211D`, 1939-09-01, Wallersheim): source_locator and notes: old value "PDF page 405 (frame 7542536)", new value "PDF page 405 (frame 7542538)". Reason: the counter on page 405 reads 7542538 (7542536 is page 407). Nothing else changed.
+- **`C14628`** (`GER-INF-253D`, 1939-09-04, Viersen): source_locator and notes: old value "frames 7542570 and 7542565", new value "frames 7542576 and 7542565". Reason: the counter on page 367 reads 7542576 (7542570 is page 373). Nothing else changed.
+- **`C14630`** (`GER-INF-087D`, 1939-09-05, Manderscheid): source_locator and notes: old value "frames 7542569 and 7542567", new value "frames 7542571 and 7542567". Reason: the counter on page 372 reads 7542571 (7542569 is page 374). Nothing else changed.
+- **`C14638`** (`GER-INF-251D`, 1939-09-09, Nideggen): source_locator and notes: old value "PDF page 194 (frame 7542745)", new value "PDF page 194 (frame 7542749)". Reason: the counter on page 194 reads 7542749 (7542745 is page 198). Nothing else changed.
+- **`C14639`** (`GER-INF-267D`, 1939-09-09, Burg Vogelsang) and **`C14640`** (`GER-INF-022D`, 1939-09-09, Schleiden): source_locator and notes: old value "frames 7542745 and 7542630", new value "frames 7542749 and 7542630". Reason: as for `C14638`; page 313 is frame 7542630 as given. Nothing else changed.
+
+### Frame and item citation corrections (batch 2)
+
+- **`C14641`** (`GER-INF-269D`, 1939-09-10) and **`C14642`** (`GER-INF-254D`, 1939-09-10): source_locator and notes: old value "frames 7542750 and 7542742", new value "frames 7542751 and 7542743". Reason: the counters on pages 192 and 200 read 7542751 and 7542743. Nothing else changed.
+- **`C14643`** (`GER-INF-062D`, 1939-09-17): source_locator and notes: old value "frames 7542710 and 7542703", new value "frames 7542711 and 7542704". Reason: the counters on pages 232 and 239 read 7542711 and 7542704. Nothing else changed.
+- **`C14644`** (`GER-INF-087D`, 1939-09-23): source_locator and notes: old value "PDF page 252 (frame 7542690)", new value "PDF page 252 (frame 7542691)". Reason: the counter on page 252 reads 7542691. Nothing else changed.
+- **`C14649`** (`GER-COR-006C`, 1939-09-26): source_locator and notes: old value "PDF pages 270-271 (frames 7542673-7542674)", new value "PDF pages 270-271 (frames 7542672-7542673)". Reason: the counters on pages 270 and 271 read 7542673 and 7542672 (7542674 is page 269). Nothing else changed. `C14645` (pages 269-271, frames 7542672-7542674) is correct and unchanged.
+- **`C14620`** (`GER-ARMY-005A`, 1939-09-06, Mayen): source_locator and notes item: old value "item W 6b (Anlagenmappe I, Teil I, Lagenkarten und Berichte, 25 August-8 September 1939)", new value "item W 6g (Anlagenmappe IV, Karten, Skizzen, Flugblätter z. K.T.B., 25 August-10 October 1939)". Reason: page 4 (frame 7542938) lies in item W 6g (folder cover page 23, target card page 24); item W 6b ends at page 293. Nothing else changed.
+
+### Item citation corrections (batch 3)
+
+- **`C14631`** (`GER-INF-227D`), **`C14632`** (`GER-INF-026D`), **`C14633`** (`GER-INF-216D`), **`C14634`** (`GER-INF-211D`), **`C14635`** (`GER-INF-069D`) and **`C14636`** (`GER-INF-016D39`), all 1939-09-07, "Eifel": source_locator and notes item: old value "item W 6b (Anlagenmappe I, Teil I, Lagenkarten und Berichte, 25 August-8 September 1939)", new value "item W 6e (Anlagenmappe II, Kriegsgliederungen und Lagekarten z. K.T.B., 25 August-10 October 1939, filmed with W 6f under one cover)". Reason: page 56 (frame 7542886) is the Kriegsgliederung chart "zum Befehl vom 7.9.39", marked Anlage II/3, under the W 6e+f folder cover (page 65); item W 6b ends at page 293. The chart supports the subordinations as entered. Nothing else changed.
+
+### `C14640` headquarters caveat (batch 4)
+
+- **`C14640`** (`GER-INF-022D`, 1939-09-09, Schleiden sector point): no value changed; a Review sentence in notes records that the headquarters was not at Schleiden. The V. A.K. boundary annex of about 8 September (page 295, frame 7542648, Anlage I/169g) reads "Gefechtsstand 22.Div. Blankenheim" for sector Schleiden-Süd, and the V. A.K. teleprinter of 3 September (page 391, frame 7542552) puts the Div.Stab around Schmidtheim-Blankenheim from 5 September 20.00. place_id, precision_km and location_represents: old value `PL3634`, 10, `sector_center`; new value the same. Reason: the row is a sector point that the reports support ("Schleiden" is the sector name); the headquarters place, Blankenheim (`PL5385`), belongs in a separate headquarters row.
+
+### Caveats on partly supported rows (batch 5)
+
+- **`C14629`** (`GER-INF-225D`, 1939-09-03, Düren at 10 km, main body): no value changed; a Location caveat is added to notes. Page 378 (frame 7542565, re-read) says only "225. Div. verbleibt mit nicht eingesetzten Truppen am 4.9. um und südl. Düren": the uncommitted troops, on 4 September, with no division staff named. The war-diary entry of 5 September (page 625, frame 7542318) puts the troops around Düren after early 6 September and the division staff at Schevenhütte. Date, place, precision, location_represents and confidence: old value = new value. Reason: the area statement is supported for the troops; the row is not a headquarters row.
+- **`C14655`** (`GER-INF-062D`, 1939-10-10, Prüm at 10 km, sector point): no value changed; a Location caveat is added to notes. Page 182 (frame 7542760, re-read) says only "Antransport 62. Div. beendet. Befehlsübernahme im Abschnitt Schneeifel am 10.10., 12.00 Uhr"; it names no headquarters and no town, so Prüm is an editorial point for the sector, and the take-over is announced, not reported as done. Date, place, precision and confidence 0.5: old value = new value. Reason: the sector and date are supported; the pin is a representative point only.
+
+### New division headquarters rows, 7 September 1939 (batch 6)
+
+Source for all four: page 327 (frame 7542616, re-read on the page image), item W 6b, Fernspruch of the Gen.Kdo. VI. A.K. (Oblt. Smend) to the A.O.K. 5, 7 September 1939, 13.15 (Anlage I/164): "Gefechts-Stände: 216. Div. ab 7.9. abds. Kl. Langenfeld, 211. Div. Pronsfeld, 69. Div. Arzfeld (2,5 km westl. davon), 16. Div. Niehl." Each row: old value none, new value the row; parent `GER-COR-006C` (old value none), linked to the existing relation as `observed_during`; event_type `hq_observation`, so the rows sit beside the "Eifel" sector rows of the same day (`C14633`-`C14636`) without a key clash.
+
+- **`C14905`** (new): `GER-INF-216D`, 1939-09-07, Kleinlangenfeld (`PL5514`, new place, OSM relation 1108058) at 3 km, 0.7, headquarters (from the evening of 7 September). Relation `CR4177`.
+- **`C14906`** (new): `GER-INF-211D`, 1939-09-07, Pronsfeld (`PL2247`) at 3 km, 0.7, headquarters. Relation `CR4176`.
+- **`C14907`** (new): `GER-INF-069D`, 1939-09-07, Arzfeld (`PL3849`), qualifier "2.5 km west of", at 5 km, 0.7, headquarters. Relation `CR4180`.
+- **`C14908`** (new): `GER-INF-016D39`, 1939-09-07, Niehl (`PL2619`) at 3 km, 0.7, headquarters. Relation `CR4181`.
+- **`PL5514`** (new place): "Kleinlangenfeld, Rheinland-Pfalz" (alt name "Kl. Langenfeld"), 50.2694, 6.4787, OpenStreetMap Nominatim, queried 5 December 2026.
+
+### New division headquarters rows, September-October 1939 (batch 7)
+
+- **`C14909`** (new; old value none): `GER-INF-086D`, 1939-09-22, Saarburg (`PL2667`) at 3 km, 0.7, headquarters. Source: page 243 (frame 7542700, re-read), item W 6c, daily report of the XXIII. A.K. of 22 September 1939: "Die Einrichtung des Gef.Std. der 86. Div. in Saarburg ist erfolgt." Parent blank. **Relation-date finding for Scott:** the report comes from the XXIII. A.K. on 22 September, but `CR4122` has the division under the A.O.K. 5 until 14 October and `CR4123` under the XXIII. A.K. only from 15 October; not changed.
+- **`C14910`** (new; old value none): `GER-INF-028D`, 1939-10-03, Bendorf (`PL5403`) at 3 km, 0.5, headquarters (order). Source: page 112 (frame 7542830, re-read), item W 6d, A.O.K. 5 order of 3 October 1939: the 28. Division is reserve of the Heeresgruppe C, quartered Bendorf-Vallendar-Ehrenbreitstein, "Div.St.Quartier: Bendorf". Confidence 0.5 because it is an order; `C14667` has the staff at Euskirchen on 13 October. Parent blank. **Relation finding for Scott:** `CR4045` (VIII. A.K. from 1 September 1939, open-ended) does not show the Heeresgruppe C reserve status; not changed.
+
+### A.O.K. 6 take-over of the 5. Armee front (batch 8, 6 December 2026, Scott t819u)
+
+- **`C14911`** (new; old value none): `GER-ARMY-006A`, 1939-10-10, Eifel (`PL5334`) at 50 km, 0.5, sector_center, event_type `command_change` (as `C14677`). Source: page 182 (frame 7542760, re-read), item W 6d, last daily report of the A.O.K. 5, 9 October 1939 20.25: "A.O.K. 6 übernimmt am 10.10., 9 Uhr Befehl über bisherige 5. Armee." No headquarters or place is named, so the pin is the area point of the front taken over. Parent blank. **Relation finding for Scott:** the report goes to the Heeresgruppe C, while `CR4235` has the A.O.K. 6 under the Heeresgruppe B from 10 October 1939; not changed.
+- Not added, because they already exist: the A.O.K. 5 HQ at Mayen on 6 September 1939 (page 4) is `C14620`, and the VII. A.K. ordered to Lissingen on 26 September 1939 (pages 269-271, confidence 0.5 as an order) is `C14645`. A new row would duplicate them (same unit, date and event).
+
+### Division headquarters rows (batch 9, 6 December 2026, Scott t820u)
+
+Each row: old value none, new value the row; re-read on the page image. Checked first for an existing row with the same unit, date and event.
+
+- **`C14912`** (new): `GER-INF-225D`, 1939-09-06, Schevenhütte (`PL0559`) at 3 km, 0.7, headquarters. Source: page 621 (frame 7542322), war diary W 6a, 6 September 19.55, XXVII. A.K. report: division command post Schevenhütte, takes command in sector Aachen-Süd on 7 September at 12.00. Parent blank. **Relation-date finding:** the report is from the XXVII. A.K. on 6 September, but `CR4232` has the division under the V. A.K. until 8 September and `CR4197` under the XXVII. A.K. from 9 September; not changed.
+- **`C14913`** (new): `GER-INF-254D`, 1939-09-09, Kempen (`PL3613`) at 3 km, 0.7, headquarters. Source: page 192 (frame 7542751), XXVII. A.K. evening report of 9 September: "Div. Stabsquartier Kempen (vom 10./11.9.) Bergheim". Parent blank. **Relation-date finding:** `CR4276` (XXX. A.K.) runs to 9 September and `CR4185` (XXVII. A.K.) from 10 September; not changed.
+- **`C14914`** (new): `GER-INF-022D`, 1939-09-08, Blankenheim (`PL5385`) at 3 km, 0.5, headquarters, parent `GER-COR-005C` (linked to `CR4274`). Source: page 295 (frame 7542648), V. A.K. sector-boundary annex: "Gefechtsstand 22.Div. Blankenheim". Confidence 0.5 because the header is burnt and the date comes from the filing order (Anlage I/169g).
+- **`C14915`** (new): `GER-INF-216D`, 1939-09-04, Tondorf (`PL5515`, new place) at 3 km, 0.5, headquarters, event `relocation` (a report of a move for 4-5 September). Source: page 378 (frame 7542565), A.O.K. 5 daily report of 3 September: "Div.Stab" typed Münstereifel, struck through and corrected by hand to Tondorf (probable reading). Parent blank (`CR4177`, VI. A.K. from 4 September, is not named on the page).
+- **`CR4274`** (`GER-INF-022D` under `GER-COR-005C`, 3-8 September 1939): valid_to_earliest old value 1939-09-03, new value 1939-09-08. Reason: `C14914` now lists the relation on 8 September, so the last listing equals the inferred end (semantic test scenario 0).
+
+### Division headquarters rows (batch 10, 6 December 2026, Scott t820u)
+
+Each row: old value none, new value the row; re-read on the page image; no existing row with the same unit, date and event.
+
+- **`C14916`** (new): `GER-INF-016D39`, 1939-09-05, Mettendorf (`PL5455`) at 3 km, 0.7, headquarters. Source: page 347 (frame 7542596), A.O.K. 5 Fernspruch of 5 September 14.45: the company commander of 1./Pi. 46 goes ahead "zum Gefechts-Stand 16. Div. in Mettendorf". Parent blank. **Relation-date finding:** the message puts the company under the VI. A.K. for the 16. Division on 5 September, but `CR4181` starts on 7 September; not changed.
+- **`C14917`** (new): `GER-INF-253D`, 1939-09-06, Erkelenz (`PL0634`) at 3 km, 0.5, headquarters, parent `GER-COR-027C` (linked to `CR4184`). Source: page 625 (frame 7542318), war diary W 6a, V. A.K. report of 5 September: "Stab bleibt 6.9. Erkelenz". Confidence 0.5 because it is the arrangement for the next day.
+- Not entered (conflicts left as notes or no headquarters named): 227. Div. Holsthum (NE/NW of Holsthum), 269. Div. Aldenhoven, 267. Div. Gemünd/Schleiden, 251. Div. "Wallersheim" on 5.9 (page 625; probably Wollersheim, and `C14792`/`C14826` already cover 6.9).
+- **`PL5515`** (new place): "Tondorf (Nettersheim), North Rhine-Westphalia", 50.4743, 6.7138, OpenStreetMap Nominatim, queried 6 December 2026.
+- Skipped as already present (same unit, date and event): 254. Div. Bergheim 10.9 (`C14642`), 58. Div. Wittlich 8.9 (`C14637`), 263. Div. Blankenheim 26.9 (`C14646`), 69. Div. Arzfeld 26.9 (`C14647`), 30. Div. Manderscheid 7.10 (`C14650`), 56. Div. Ahrweiler 8.10 (`C14651`), 3. Div. Daun 12.10 (`C14653`), 23. Div. Manderscheid 11.10 (`C14654`), 251. Div. Nideggen 9.9 (`C14638`), 253. Div. Kempen 3.9 (`C14809`) and Viersen 4.9 (`C14628`). The 87. Div. take-over of sector Brandscheid on 1.10 (page 87) names no headquarters and is not entered.
+
 ## 5 December 2026 — Private Drive primary copy moved (branch drive-move-gmail)
 
 The private primary copy of the `WWII Unit Locations` Drive folder was moved on 5 December 2026 to the owner's 5 TB Google account. The previous copy is kept until the owner approves removal. rclone now uses the owner's own Google client ID (the client secret is not in the repository). The Google Drive connector switch and the upload of the T-311 roll 2 maps are still pending. The internal operating manual (`docs/HANDOFF.md`, gitignored) records the remotes, accounts, old and new values, and the reason. No claim, unit, or other data row was changed.

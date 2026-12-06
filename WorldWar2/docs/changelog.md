@@ -41,6 +41,11 @@ Source for all four: page 327 (frame 7542616, re-read on the page image), item W
 - **`C14908`** (new): `GER-INF-016D39`, 1939-09-07, Niehl (`PL2619`) at 3 km, 0.7, headquarters. Relation `CR4181`.
 - **`PL5514`** (new place): "Kleinlangenfeld, Rheinland-Pfalz" (alt name "Kl. Langenfeld"), 50.2694, 6.4787, OpenStreetMap Nominatim, queried 5 December 2026.
 
+### New division headquarters rows, September-October 1939 (batch 7)
+
+- **`C14909`** (new; old value none): `GER-INF-086D`, 1939-09-22, Saarburg (`PL2667`) at 3 km, 0.7, headquarters. Source: page 243 (frame 7542700, re-read), item W 6c, daily report of the XXIII. A.K. of 22 September 1939: "Die Einrichtung des Gef.Std. der 86. Div. in Saarburg ist erfolgt." Parent blank. **Relation-date finding for Scott:** the report comes from the XXIII. A.K. on 22 September, but `CR4122` has the division under the A.O.K. 5 until 14 October and `CR4123` under the XXIII. A.K. only from 15 October; not changed.
+- **`C14910`** (new; old value none): `GER-INF-028D`, 1939-10-03, Bendorf (`PL5403`) at 3 km, 0.5, headquarters (order). Source: page 112 (frame 7542830, re-read), item W 6d, A.O.K. 5 order of 3 October 1939: the 28. Division is reserve of the Heeresgruppe C, quartered Bendorf-Vallendar-Ehrenbreitstein, "Div.St.Quartier: Bendorf". Confidence 0.5 because it is an order; `C14667` has the staff at Euskirchen on 13 October. Parent blank. **Relation finding for Scott:** `CR4045` (VIII. A.K. from 1 September 1939, open-ended) does not show the Heeresgruppe C reserve status; not changed.
+
 ## 5 December 2026 — Private Drive primary copy moved (branch drive-move-gmail)
 
 The private primary copy of the `WWII Unit Locations` Drive folder was moved on 5 December 2026 to the owner's 5 TB Google account. The previous copy is kept until the owner approves removal. rclone now uses the owner's own Google client ID (the client secret is not in the repository). The Google Drive connector switch and the upload of the T-311 roll 2 maps are still pending. The internal operating manual (`docs/HANDOFF.md`, gitignored) records the remotes, accounts, old and new values, and the reason. No claim, unit, or other data row was changed.

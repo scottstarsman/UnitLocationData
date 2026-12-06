@@ -31,6 +31,16 @@
 - **`C14629`** (`GER-INF-225D`, 1939-09-03, Düren at 10 km, main body): no value changed; a Location caveat is added to notes. Page 378 (frame 7542565, re-read) says only "225. Div. verbleibt mit nicht eingesetzten Truppen am 4.9. um und südl. Düren": the uncommitted troops, on 4 September, with no division staff named. The war-diary entry of 5 September (page 625, frame 7542318) puts the troops around Düren after early 6 September and the division staff at Schevenhütte. Date, place, precision, location_represents and confidence: old value = new value. Reason: the area statement is supported for the troops; the row is not a headquarters row.
 - **`C14655`** (`GER-INF-062D`, 1939-10-10, Prüm at 10 km, sector point): no value changed; a Location caveat is added to notes. Page 182 (frame 7542760, re-read) says only "Antransport 62. Div. beendet. Befehlsübernahme im Abschnitt Schneeifel am 10.10., 12.00 Uhr"; it names no headquarters and no town, so Prüm is an editorial point for the sector, and the take-over is announced, not reported as done. Date, place, precision and confidence 0.5: old value = new value. Reason: the sector and date are supported; the pin is a representative point only.
 
+### New division headquarters rows, 7 September 1939 (batch 6)
+
+Source for all four: page 327 (frame 7542616, re-read on the page image), item W 6b, Fernspruch of the Gen.Kdo. VI. A.K. (Oblt. Smend) to the A.O.K. 5, 7 September 1939, 13.15 (Anlage I/164): "Gefechts-Stände: 216. Div. ab 7.9. abds. Kl. Langenfeld, 211. Div. Pronsfeld, 69. Div. Arzfeld (2,5 km westl. davon), 16. Div. Niehl." Each row: old value none, new value the row; parent `GER-COR-006C` (old value none), linked to the existing relation as `observed_during`; event_type `hq_observation`, so the rows sit beside the "Eifel" sector rows of the same day (`C14633`-`C14636`) without a key clash.
+
+- **`C14905`** (new): `GER-INF-216D`, 1939-09-07, Kleinlangenfeld (`PL5514`, new place, OSM relation 1108058) at 3 km, 0.7, headquarters (from the evening of 7 September). Relation `CR4177`.
+- **`C14906`** (new): `GER-INF-211D`, 1939-09-07, Pronsfeld (`PL2247`) at 3 km, 0.7, headquarters. Relation `CR4176`.
+- **`C14907`** (new): `GER-INF-069D`, 1939-09-07, Arzfeld (`PL3849`), qualifier "2.5 km west of", at 5 km, 0.7, headquarters. Relation `CR4180`.
+- **`C14908`** (new): `GER-INF-016D39`, 1939-09-07, Niehl (`PL2619`) at 3 km, 0.7, headquarters. Relation `CR4181`.
+- **`PL5514`** (new place): "Kleinlangenfeld, Rheinland-Pfalz" (alt name "Kl. Langenfeld"), 50.2694, 6.4787, OpenStreetMap Nominatim, queried 5 December 2026.
+
 ## 5 December 2026 — Private Drive primary copy moved (branch drive-move-gmail)
 
 The private primary copy of the `WWII Unit Locations` Drive folder was moved on 5 December 2026 to the owner's 5 TB Google account. The previous copy is kept until the owner approves removal. rclone now uses the owner's own Google client ID (the client secret is not in the repository). The Google Drive connector switch and the upload of the T-311 roll 2 maps are still pending. The internal operating manual (`docs/HANDOFF.md`, gitignored) records the remotes, accounts, old and new values, and the reason. No claim, unit, or other data row was changed.

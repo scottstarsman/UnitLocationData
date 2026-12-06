@@ -10,6 +10,14 @@
 - **`C14638`** (`GER-INF-251D`, 1939-09-09, Nideggen): source_locator and notes: old value "PDF page 194 (frame 7542745)", new value "PDF page 194 (frame 7542749)". Reason: the counter on page 194 reads 7542749 (7542745 is page 198). Nothing else changed.
 - **`C14639`** (`GER-INF-267D`, 1939-09-09, Burg Vogelsang) and **`C14640`** (`GER-INF-022D`, 1939-09-09, Schleiden): source_locator and notes: old value "frames 7542745 and 7542630", new value "frames 7542749 and 7542630". Reason: as for `C14638`; page 313 is frame 7542630 as given. Nothing else changed.
 
+### Frame and item citation corrections (batch 2)
+
+- **`C14641`** (`GER-INF-269D`, 1939-09-10) and **`C14642`** (`GER-INF-254D`, 1939-09-10): source_locator and notes: old value "frames 7542750 and 7542742", new value "frames 7542751 and 7542743". Reason: the counters on pages 192 and 200 read 7542751 and 7542743. Nothing else changed.
+- **`C14643`** (`GER-INF-062D`, 1939-09-17): source_locator and notes: old value "frames 7542710 and 7542703", new value "frames 7542711 and 7542704". Reason: the counters on pages 232 and 239 read 7542711 and 7542704. Nothing else changed.
+- **`C14644`** (`GER-INF-087D`, 1939-09-23): source_locator and notes: old value "PDF page 252 (frame 7542690)", new value "PDF page 252 (frame 7542691)". Reason: the counter on page 252 reads 7542691. Nothing else changed.
+- **`C14649`** (`GER-COR-006C`, 1939-09-26): source_locator and notes: old value "PDF pages 270-271 (frames 7542673-7542674)", new value "PDF pages 270-271 (frames 7542672-7542673)". Reason: the counters on pages 270 and 271 read 7542673 and 7542672 (7542674 is page 269). Nothing else changed. `C14645` (pages 269-271, frames 7542672-7542674) is correct and unchanged.
+- **`C14620`** (`GER-ARMY-005A`, 1939-09-06, Mayen): source_locator and notes item: old value "item W 6b (Anlagenmappe I, Teil I, Lagenkarten und Berichte, 25 August-8 September 1939)", new value "item W 6g (Anlagenmappe IV, Karten, Skizzen, Flugblätter z. K.T.B., 25 August-10 October 1939)". Reason: page 4 (frame 7542938) lies in item W 6g (folder cover page 23, target card page 24); item W 6b ends at page 293. Nothing else changed.
+
 ## 5 December 2026 — Private Drive primary copy moved (branch drive-move-gmail)
 
 The private primary copy of the `WWII Unit Locations` Drive folder was moved on 5 December 2026 to the owner's 5 TB Google account. The previous copy is kept until the owner approves removal. rclone now uses the owner's own Google client ID (the client secret is not in the repository). The Google Drive connector switch and the upload of the T-311 roll 2 maps are still pending. The internal operating manual (`docs/HANDOFF.md`, gitignored) records the remotes, accounts, old and new values, and the reason. No claim, unit, or other data row was changed.

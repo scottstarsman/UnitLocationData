@@ -51331,8 +51331,8 @@
     "precision_km": 3,
     "country": "DE",
     "region": "Rhineland-Palatinate",
-    "claims_count": 7,
-    "claims_ground": 7,
+    "claims_count": 8,
+    "claims_ground": 8,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -59887,8 +59887,8 @@
     "precision_km": 3,
     "country": "DE",
     "region": "Rhineland-Palatinate",
-    "claims_count": 0,
-    "claims_ground": 0,
+    "claims_count": 1,
+    "claims_ground": 1,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -60991,8 +60991,8 @@
     "precision_km": 3,
     "country": "DE",
     "region": "Rhineland-Palatinate",
-    "claims_count": 5,
-    "claims_ground": 5,
+    "claims_count": 6,
+    "claims_ground": 6,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -88177,8 +88177,8 @@
     "precision_km": 3,
     "country": "DE",
     "region": "Rhineland-Palatinate",
-    "claims_count": 2,
-    "claims_ground": 2,
+    "claims_count": 3,
+    "claims_ground": 3,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -123712,8 +123712,8 @@
     "precision_km": 3,
     "country": "DE",
     "region": "Rheinland-Pfalz",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -126238,6 +126238,29 @@
     "place_id": "PL5513",
     "name": "Taben-Rodt, Rheinland-Pfalz",
     "alt_names": "Taben",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "DE",
+    "region": "Rheinland-Pfalz",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.4787,
+     50.2694
+    ]
+   },
+   "properties": {
+    "place_id": "PL5514",
+    "name": "Kleinlangenfeld, Rheinland-Pfalz",
+    "alt_names": "Kl. Langenfeld",
     "kind": "point",
     "precision_km": 3,
     "country": "DE",

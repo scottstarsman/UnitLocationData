@@ -48706,6 +48706,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.87,
+     50.39
+    ]
+   },
+   "properties": {
+    "claim_id": "C14911",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-ARMY-006A",
+    "unit_name": "Sixth Army (Germany)",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-10-10",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Walter von Reichenau",
+    "commander_on_date_person_id": "PE0738",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "narrative",
+    "place_id": "PL5334",
+    "location_name": "Eifel, Rheinland-Pfalz",
+    "location_represents": "sector_center",
+    "precision_km": 50,
+    "confidence": 0.5,
+    "event_type": "command_change",
+    "current_activity": "Takes command over the former 5. Armee at 09.00",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-10-10",
+    "location_basis": "operational_area",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2345;R002",
+    "source_locator": "R2345: PDF page 182 (frame 7542760), item W 6d (Anlagenmappe I, Teil III, Operationsakten, 29 September-10 October 1939), daily report of the A.O.K. 5 to the Heeresgruppenkommando C, 9 October 1939 (20.25, Anlage I/420)",
+    "sidc": "10061000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      6.8126,
      50.0929
     ]

@@ -33,6 +33,22 @@ Source for all rows: `R2348`, read on the page images during the full read. Each
 - **`CR4171`** (XXVII. A.K. under the A.O.K. 5): valid_from old value 1939-09-04, new value 1939-09-03 (valid_from_time old value none, new value 19:00; ordered_date old value 1939-09-04, new value 1939-09-03); reason: the corps order of 3 September 19.00 (`C14925`). valid_to old value 1939-10-17, new value 1939-09-10 (still `inferred_from_next_claim`, valid_to_earliest 1939-09-06); reason: the next claim of the corps is now `C14926` (Armee-Abteilung A), and the war diary dates that change at 24.00 on 10 September.
 - **Overlap** `CR4294`/`CR4295` on 1939-10-10 documented in `data/command_relation_overlaps.csv` (`transfer_dates_differ`: hand-over at 14.00).
 
+### Division headquarters rows, September-October 1939, and caveats (batch 3)
+
+Each new row: old value none, new value the row; read on the page image during the full read; parent as stated, linked to the existing relation as `observed_during` unless said otherwise.
+
+- **`C14931`** (new): `GER-INF-269D`, 1939-09-12, Aldenhoven (`PL3865`), headquarters, 0.7; report of the 269. Division headed Aldenhoven 12.9.1939 (page 953, frame 948). `CR4186`.
+- **`C14932`** (new): `GER-INF-269D`, 1939-10-12, Eschweiler (`PL0137`), headquarters, `hq_move`, 0.7; corps war diary of 12 October (page 45, frame 40): "Gef.St. 269. Div. moved to Eschweiler". `CR4186`.
+- **`C14933`** (new): `GER-INF-225D`, 1939-09-18, Schevenhütte (`PL0559`), headquarters, 0.7; report headed "Div.Gef.St. Schevenhütte 18.9.1939" (page 1006, frame 1001). `CR4197`.
+- **`C14934`** (new): `GER-INF-225D`, 1939-10-01, Schevenhütte, headquarters, 0.7; note headed "Div.St.Qu. Schevenhütte, 1.10.39" (page 478, frame 473). `CR4197`.
+- **`C14935`** (new): `GER-INF-022D`, 1939-09-14, Blankenheim (`PL5385`), headquarters, 0.5; XXVII. A.K. order of 13 September (page 950, frame 945): the s.Art.Abt. 408 goes on 14 September "to 22. Div. (V. A.K.) at Blankenheim". `CR4190`.
+- **`C14936`** (new): `GER-INF-263D`, 1939-09-08, Tondorf (`PL5515`), headquarters, `relocation`, 0.5; V. A.K. Korpsbefehl Nr. 6 of 5 September (page 795, frame 790): army reserve, "Div.-Stabsquartier Tondorf" by 8 September. Parent blank (army reserve on one order; the Armee-Abteilung A chart of 10 September has it directly under the Armee-Abteilung); no relation.
+- **`C14937`** (new): `GER-INF-267D`, 1939-09-10, Gemünd (`PL5518`, new place, OSM node 860233774), headquarters, `relocation`, 0.5; V. A.K. order of 7 September (pages 867-868, frames 862-863): Schleiden-Mitte by the evening of 10 September, "Div.Stab Gemünd". `CR4189`. Conflicts with Schleiden / Burg Vogelsang (`C14922`, `C14639`); left for review.
+- **`PL5518`** (new place): "Gemünd (Schleiden), North Rhine-Westphalia", 50.5721, 6.4995, OpenStreetMap Nominatim, queried 7 December 2026.
+- **`CR4186`** valid_to_earliest: old value 1939-09-10, new value 1939-10-12 (`C14931`, `C14932`). **`CR4197`** valid_to_earliest: old value 1939-09-09, new value 1939-10-01 (`C14933`, `C14934`). **`CR4190`** valid_to_earliest: old value 1939-09-09, new value 1939-09-14 (`C14935`). Reason in each case: the new claims list the relation; valid_to unchanged.
+- **`CR4185`** (254. Division under the XXVII. A.K.) and **`C14642`**: caveat in the note, no value changed: R2348 pages 248, 877, 238 and 190 have the division at the disposal of the army or the Armee-Abteilung A in September, attached to the corps for supply; the kind of relation before 2 October is left for review.
+- **`C14922`**: caveat in notes, no value changed: the V. A.K. order of 7 September names Div.Stab Gemünd (`C14937`).
+
 ## 5 December 2026 — NARA T-312 roll 34 claims pass (branch nara-t312-034-claims)
 
 **Scope (Scott pt818u, 5 December 2026: "Break the work into smaller commits so you can check usage as you go").** Corrections to the existing `R2345` claims (NARA T-312 roll 34, Armeeoberkommando 5, August-October 1939) after the full read of all 688 PDF pages. Each frame was re-read on the frame counter of the page image. Frame rule for this roll: frame = 7542943 − PDF page for pages 688-191, frame = 7542942 − PDF page for pages 189-1 (page 190 is a blank strip).

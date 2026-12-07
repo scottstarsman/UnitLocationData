@@ -15,6 +15,24 @@ The 32 `R2348` claims of pass 1 cited the PDF page only. Each was re-checked aga
 - **`C14658`**: old value "PDF page 248", new value "PDF page 248 (frame 243)".
 - **`C14659`**: old value "PDF page 185", new value "PDF page 185 (frame 180)".
 
+### XXVII. A.K. headquarters and command chain, September-December 1939 (batch 2)
+
+Source for all rows: `R2348`, read on the page images during the full read. Each row: old value none, new value the row (confidence 0.7, a dated German order or war-diary entry naming the unit and the place). `operation_id` is `OP-CAMP-SAAR-1939` from 7 September to 24 October 1939 and `OP-PRE-INVASION` outside those dates, as for the other 1939 rows.
+
+- **`C14924`** (new): `GER-COR-027C`, 1939-09-01, Wiesbaden (`PL3993`), headquarters, `hq_observation`; orders of 1 September (pages 730-731, frames 725-726) headed Wiesbaden; the "Korps-Kommando Prager" stays at the disposal of the Heeresgruppe. Parent `GER-AG-00CG`, relation **`CR4293`** (new).
+- **`C14925`** (new): `GER-COR-027C`, 1939-09-03, Wiesbaden, `relocation`; Korps-Befehl of 3 September 19.00 (pages 736-737, frames 731-732): placed under the 5. Armee, road march to Jülich (Zitadelle) on 4 September. Parent `GER-ARMY-005A`; ends `CR4293` and starts `CR4171`.
+- **`C14926`** (new): `GER-COR-027C`, 1939-09-11, Jülich (`PL0590`), `subordinate_assignment`; war diary of 10 September (page 39, frame 34): "24.00 the corps comes under Armee-Abt. A (Köln)", announced by the corps order of about 8 September (page 877, frame 872). Parent `GER-AA-00AAA`, relation **`CR4294`** (new).
+- **`C14927`** (new): `GER-COR-027C`, 1939-09-20, Jülich, `hq_observation`; order headed K.H.Qu. Jülich 20.9.1939 (page 215, frame 210). `CR4294`.
+- **`C14928`** (new): `GER-COR-027C`, 1939-10-10, Jülich, `subordinate_assignment`; war diary (page 45, frame 40) and Korpsbefehl (page 177, frame 172): the A.O.K. 4 (Köln) takes command at 14.00. Parent `GER-ARMY-004A`, relation **`CR4295`** (new); ends `CR4294`.
+- **`C14929`** (new): `GER-COR-027C`, 1939-11-05, Jülich, `subordinate_assignment`; A.O.K. 6 order of 2 November (page 123, frame 118) and its chart (page 130, frame 125): Abschnitt Aachen from 5 November 12.00 with the 225., 61., 269. and 253. Division. Parent `GER-ARMY-006A`, relation **`CR4296`** (new).
+- **`C14930`** (new): `GER-COR-027C`, 1939-12-24, Jülich, `hq_observation`; war diary (page 60, frame 55): staff Christmas party in the Zitadelle Jülich. `CR4296`.
+- **`CR4293`** (new): XXVII. A.K. under Heeresgruppe C, 1939-09-01 (claim date) to 1939-09-03 19:00 (order).
+- **`CR4294`** (new): XXVII. A.K. under the Armee-Abteilung A, 1939-09-11 00:00 (war diary "10.9. 24.00"; ordered_date 1939-09-08) to 1939-10-10 14:00 (order).
+- **`CR4295`** (new): XXVII. A.K. under the A.O.K. 4 from 1939-10-10 14:00 (order); end 1939-10-17 inferred from the next claim (Lage West of 18 October names no higher command), valid_to_earliest 1939-10-10.
+- **`CR4296`** (new): XXVII. A.K. under the A.O.K. 6 from 1939-11-05 (claim date), open at the last claim; a separate row from `CR4208` because the Lage West claim of 25 October (`C14479`) names no higher command.
+- **`CR4171`** (XXVII. A.K. under the A.O.K. 5): valid_from old value 1939-09-04, new value 1939-09-03 (valid_from_time old value none, new value 19:00; ordered_date old value 1939-09-04, new value 1939-09-03); reason: the corps order of 3 September 19.00 (`C14925`). valid_to old value 1939-10-17, new value 1939-09-10 (still `inferred_from_next_claim`, valid_to_earliest 1939-09-06); reason: the next claim of the corps is now `C14926` (Armee-Abteilung A), and the war diary dates that change at 24.00 on 10 September.
+- **Overlap** `CR4294`/`CR4295` on 1939-10-10 documented in `data/command_relation_overlaps.csv` (`transfer_dates_differ`: hand-over at 14.00).
+
 ## 5 December 2026 — NARA T-312 roll 34 claims pass (branch nara-t312-034-claims)
 
 **Scope (Scott pt818u, 5 December 2026: "Break the work into smaller commits so you can check usage as you go").** Corrections to the existing `R2345` claims (NARA T-312 roll 34, Armeeoberkommando 5, August-October 1939) after the full read of all 688 PDF pages. Each frame was re-read on the frame counter of the page image. Frame rule for this roll: frame = 7542943 − PDF page for pages 688-191, frame = 7542942 − PDF page for pages 189-1 (page 190 is a blank strip).

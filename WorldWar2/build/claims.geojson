@@ -11806,6 +11806,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     8.2417,
+     50.082
+    ]
+   },
+   "properties": {
+    "claim_id": "C14924",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-027C",
+    "unit_name": "XXVII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-09-01",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL3993",
+    "location_name": "Wiesbaden, Hessen",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Corps staff (Korps-Kommando Prager) at Wiesbaden with its corps troops, at the disposal of the Heeresgruppe",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-09-01",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF pages 730 and 731 (frames 725 and 726), item W 6194/14a (1. Bündel Kriegsakten zum Kriegstagebuch Nr. 1, Ia, August-September 1939), orders of the Gen.Kdo. XXVII. A.K. (Ia 3/39, Wiesbaden, 1 September 1939, 11.10, and Korpsbefehl of the Korps-Kommando Prager, Ia 5/39 g., Wiesbaden, 1 September 1939)",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      20.3667,
      53.1167
     ]
@@ -15699,6 +15749,56 @@
     "reference_ids": "R2346;R002",
     "source_locator": "R2346: PDF page 858 (frame 000853), item W 168 d/1, Lagenkarten 1-6 of the Generalkommando V. A.K., 1-30 September 1939 (filed with map 6), sector chart \"Abschnittseinteilung Gen. Kdo V.\" (undated), with PDF page 656 (frame 000651), item W 168 c, Anlagen zum Kriegstagebuch (Abt. Ia) of the Generalkommando V. A.K., 21 August-31 December 1939, hand sketch of about 5-6 September 1939, and PDF page 837 (frame 000832), situation map of early September (item 1a of the same map file)",
     "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.2417,
+     50.082
+    ]
+   },
+   "properties": {
+    "claim_id": "C14925",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-027C",
+    "unit_name": "XXVII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-09-03",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL3993",
+    "location_name": "Wiesbaden, Hessen",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "relocation",
+    "current_activity": "Placed under the 5. Armee; ordered to march by road from Wiesbaden to Jülich (Zitadelle) on 4 September",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-09-03",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF pages 736 and 737 (frames 731 and 732), item W 6194/14a (1. Bündel Kriegsakten zum Kriegstagebuch Nr. 1, Ia, August-September 1939), Korps-Befehl of the Korps-Kommando XXVII (Ia 7/39 g.), Wiesbaden, 3 September 1939, 19.00",
+    "sidc": "10061000221210000000"
    }
   },
   {
@@ -23147,7 +23247,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF page 255, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of the Korps-Kommando XXVII (Ia 16/39 g.), Jülich, 6 September 1939",
+    "source_locator": "R2348: PDF page 255 (frame 250), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of the Korps-Kommando XXVII (Ia 16/39 g.), Jülich, 6 September 1939",
     "sidc": "10061000221210000000"
    }
   },
@@ -25197,7 +25297,7 @@
     "location_basis": "representative_point",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF page 255, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 6 September 1939, item 4",
+    "source_locator": "R2348: PDF page 255 (frame 250), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 6 September 1939, item 4",
     "sidc": "10061000211211000000"
    }
   },
@@ -27098,6 +27198,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2345;R002",
     "source_locator": "R2345: PDF page 308 (frame 7542635), item W 6b (Anlagenmappe I, Teil I, Lagenkarten und Berichte, 25 August-8 September 1939), message of the A.O.K. 5 on the visit of the Oberbefehlshaber, header burnt, filed about 8 September 1939 (Anlage I/170)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.7138,
+     50.4743
+    ]
+   },
+   "properties": {
+    "claim_id": "C14936",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-263D",
+    "unit_name": "263rd Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-08",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5515",
+    "location_name": "Tondorf (Nettersheim), North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "relocation",
+    "current_activity": "Army reserve, unloading 7-8 September around Blankenheim-Jünkerath-Lissendorf; division staff quarter Tondorf",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-08",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF page 795 (frame 790), item W 6194/14a (1. Bündel Kriegsakten zum Kriegstagebuch Nr. 1, Ia, August-September 1939), Korpsbefehl Nr. 6 of the Gen.Kdo. V (Ia Nr. 95/39 geh.), K.H.Qu. Euskirchen, 5 September 1939 (copy to the XXVII. A.K.)",
     "sidc": "10061000211211000000"
    }
   },
@@ -29147,7 +29297,7 @@
     "location_basis": "representative_point",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R001",
-    "source_locator": "R2348: PDF page 248, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of the Generalkommando XXVII (Ia Nr. 21/39 g.), K.H.Qu. Jülich, 7 September 1939, item 3",
+    "source_locator": "R2348: PDF page 248 (frame 243), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of the Generalkommando XXVII (Ia Nr. 21/39 g.), K.H.Qu. Jülich, 7 September 1939, item 3",
     "sidc": "10061000211211000000"
    }
   },
@@ -30806,6 +30956,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.4995,
+     50.5721
+    ]
+   },
+   "properties": {
+    "claim_id": "C14937",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-267D",
+    "unit_name": "267th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-10",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5518",
+    "location_name": "Gemünd (Schleiden), North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "relocation",
+    "current_activity": "Ordered into the Schleiden-Mitte sector by the evening of 10 September, division staff Gemünd",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-10",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF pages 867 and 868 (frames 862 and 863), item W 6194/14a (1. Bündel Kriegsakten zum Kriegstagebuch Nr. 1, Ia, August-September 1939), order of the Gen.Kdo. V (Ia Nr. 118/39 geh.), K.H.Qu. Euskirchen, 7 September 1939, \"Befehl für die Neugliederung im Abschnitt Schleiden\" (received by the XXVII. A.K. on 8 September)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      19.3667,
      52.2333
     ]
@@ -32356,6 +32556,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.3611,
+     50.9221
+    ]
+   },
+   "properties": {
+    "claim_id": "C14926",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-027C",
+    "unit_name": "XXVII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-09-11",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0590",
+    "location_name": "Jülich, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "subordinate_assignment",
+    "current_activity": "Comes under the Armee-Abteilung A (Köln) at 24.00 on 10 September; corps headquarters Jülich",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-11",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF pages 39 and 877 (frames 34 and 872), item W 6194/1 (Kriegstagebuch I of the Gen.Kdo. XXVII. A.K., Abt. Ia, 25 August-31 December 1939), war diary entry of 10 September 1939, with the Korpsbefehl Ia Nr. 38/39 g. of the Generalkommando XXVII, K.H.Qu. Jülich, [8 September 1939] (item W 6194/14a)",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      24.0322,
      49.8425
     ]
@@ -33399,6 +33649,56 @@
     "reference_ids": "R2356;R002",
     "source_locator": "R2356: PDF pages 806-807, item W 5872/a, Korpsbefehl Nr. 21 of the Gen.Kdo. XII. A.K., Abt. Ia, K.H.Qu. 12.9.39, with PDF pages 756 and 758, item W 5872/a, Korpsbefehl Nr. 1 of 27 August 1939 and its sequel, which give K.H.Qu. Langenfelderhof, 2.5 km ostw. St. Wendel",
     "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.2828,
+     50.8963
+    ]
+   },
+   "properties": {
+    "claim_id": "C14931",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-269D",
+    "unit_name": "269th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-12",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL3865",
+    "location_name": "Aldenhoven, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Division headquarters at Aldenhoven",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-12",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF page 953 (frame 948), item W 6194/14a (1. Bündel Kriegsakten zum Kriegstagebuch Nr. 1, Ia, August-September 1939), report of the 269. Division (Ia op. Nr. 18/39) to the Gen.Kdo. XXVII, Aldenhoven, 12 September 1939",
+    "sidc": "10061000211211000000"
    }
   },
   {
@@ -35449,6 +35749,56 @@
     "reference_ids": "R2357;R001",
     "source_locator": "R2357: B.I.25/d, Kopański compilation (PDF p. 68)",
     "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.6507,
+     50.4368
+    ]
+   },
+   "properties": {
+    "claim_id": "C14935",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-022D",
+    "unit_name": "22nd Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-14",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5385",
+    "location_name": "Blankenheim, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "Division at Blankenheim (V. A.K.) receives the s.Art.Abt. 408 from the 225. Division on 14 September",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-14",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF pages 950 and 39 (frames 945 and 34), item W 6194/14a (1. Bündel Kriegsakten zum Kriegstagebuch Nr. 1, Ia, August-September 1939), Korpsbefehl of the Korps-Kommando XXVII (Ia Nr. 66/39 geh.), K.H.Qu. Jülich, 13 September 1939, with the war diary entries of 12-13 September",
+    "sidc": "10061000211211000000"
    }
   },
   {
@@ -41656,6 +42006,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.3249,
+     50.7685
+    ]
+   },
+   "properties": {
+    "claim_id": "C14933",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-225D",
+    "unit_name": "225th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-18",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0559",
+    "location_name": "Schevenhütte, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Division battle headquarters (Div.Gef.St.) at Schevenhütte",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-18",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF page 1006 (frame 1001), item W 6194/14a (1. Bündel Kriegsakten zum Kriegstagebuch Nr. 1, Ia, August-September 1939), report of the Kommando 225. Inf.Div. (Abt. Ia Nr. 219/39 geh.) to the Gen.Kdo. XXVII, Div.Gef.St. Schevenhütte, 18 September 1939",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      18.5446,
      54.548
     ]
@@ -43299,6 +43699,56 @@
     "reference_ids": "R2342;R002",
     "source_locator": "R2342: p52 (frame 44), item E 262, Korpsbefehl Nr. 12 of 20 September 1939",
     "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.3611,
+     50.9221
+    ]
+   },
+   "properties": {
+    "claim_id": "C14927",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-027C",
+    "unit_name": "XXVII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-09-20",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0590",
+    "location_name": "Jülich, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Corps headquarters (K.H.Qu.) at Jülich",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-20",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF page 215 (frame 210), item W 6194/2 (Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen, August-November 1939), order of the Gen.Kdo. XXVII (Ia Nr. 104/39 geh.), K.H.Qu. Jülich, 20 September 1939",
+    "sidc": "10061000221210000000"
    }
   },
   {
@@ -47406,6 +47856,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.3249,
+     50.7685
+    ]
+   },
+   "properties": {
+    "claim_id": "C14934",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-225D",
+    "unit_name": "225th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-10-01",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0559",
+    "location_name": "Schevenhütte, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Division staff quarters (Div.St.Qu.) at Schevenhütte",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-10-01",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF page 478 (frame 473), item W 6194/7 (mobilisation experience reports of the corps units, 22 September-15 October 1939), forwarding note of the 225. Inf. Div., Div.St.Qu. Schevenhütte, 1 October 1939, to the Gen.Kdo. XXVII. A.K. Jülich",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      6.4336,
      50.9853
     ]
@@ -48447,7 +48947,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF page 185, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), order of the Gen.Kdo. XXVII. A.K. (Ia 215/39 geh.), K.H.Qu. 7 October 1939",
+    "source_locator": "R2348: PDF page 185 (frame 180), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), order of the Gen.Kdo. XXVII. A.K. (Ia 215/39 geh.), K.H.Qu. 7 October 1939",
     "sidc": "10061000211211000000"
    }
   },
@@ -49097,7 +49597,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF page 177, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of the Gen.Kdo. XXVII. A.K. (Ia 85/39 g.Kdos.), K.H.Qu. 10 October 1939, item 1",
+    "source_locator": "R2348: PDF page 177 (frame 172), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of the Gen.Kdo. XXVII. A.K. (Ia 85/39 g.Kdos.), K.H.Qu. 10 October 1939, item 1",
     "sidc": "10061000231210000000"
    }
   },
@@ -49147,7 +49647,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R001",
-    "source_locator": "R2348: PDF page 177, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 10 October 1939, item 2",
+    "source_locator": "R2348: PDF page 177 (frame 172), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 10 October 1939, item 2",
     "sidc": "10061000221210000000"
    }
   },
@@ -49197,7 +49697,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF page 177, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 10 October 1939, item 2",
+    "source_locator": "R2348: PDF page 177 (frame 172), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 10 October 1939, item 2",
     "sidc": "10061000211211000000"
    }
   },
@@ -49247,7 +49747,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF page 177, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 10 October 1939, item 3",
+    "source_locator": "R2348: PDF page 177 (frame 172), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 10 October 1939, item 3",
     "sidc": "10061000221210000000"
    }
   },
@@ -49349,6 +49849,56 @@
     "reference_ids": "R2345;R002",
     "source_locator": "R2345: PDF page 182 (frame 7542760), item W 6d (Anlagenmappe I, Teil III, Operationsakten, 29 September-10 October 1939), daily report of the A.O.K. 5 to the Heeresgruppenkommando C, 9 October 1939 (20.25, Anlage I/420)",
     "sidc": "10061000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.3611,
+     50.9221
+    ]
+   },
+   "properties": {
+    "claim_id": "C14928",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-027C",
+    "unit_name": "XXVII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-10-10",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0590",
+    "location_name": "Jülich, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "subordinate_assignment",
+    "current_activity": "Comes under the A.O.K. 4 (Köln), which takes command of the Armee-Abteilung A sector at 14.00",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-10-10",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF pages 45 and 177 (frames 40 and 172), item W 6194/1 (Kriegstagebuch I of the Gen.Kdo. XXVII. A.K., Abt. Ia, 25 August-31 December 1939), war diary entry of 10 October 1939, with the Korpsbefehl of the Gen.Kdo. XXVII. A.K. (Ia 85/39 g.Kdos), K.H.Qu. 10 October 1939",
+    "sidc": "10061000221210000000"
    }
   },
   {
@@ -49806,6 +50356,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.2833,
+     50.8167
+    ]
+   },
+   "properties": {
+    "claim_id": "C14932",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-269D",
+    "unit_name": "269th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-10-12",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0137",
+    "location_name": "Eschweiler, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_move",
+    "current_activity": "Division command post moved to Eschweiler",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-10-12",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF page 45 (frame 40), item W 6194/1 (Kriegstagebuch I of the Gen.Kdo. XXVII. A.K., Abt. Ia, 25 August-31 December 1939), war diary entry of 12 October 1939",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      6.96,
      50.9384
     ]
@@ -49897,7 +50497,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF page 177, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 10 October 1939, item 2",
+    "source_locator": "R2348: PDF page 177 (frame 172), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 10 October 1939, item 2",
     "sidc": "10061000211211000000"
    }
   },
@@ -49947,7 +50547,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF page 177, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 10 October 1939, item 4c",
+    "source_locator": "R2348: PDF page 177 (frame 172), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 10 October 1939, item 4c",
     "sidc": "10061000211211000000"
    }
   },
@@ -49997,7 +50597,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF page 177, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 10 October 1939, item 4c",
+    "source_locator": "R2348: PDF page 177 (frame 172), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 10 October 1939, item 4c",
     "sidc": "10061000211211000000"
    }
   },
@@ -50047,7 +50647,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R001",
-    "source_locator": "R2348: PDF page 177, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 10 October 1939, item 4c",
+    "source_locator": "R2348: PDF page 177 (frame 172), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 10 October 1939, item 4c",
     "sidc": "10061000221210000000"
    }
   },
@@ -50097,7 +50697,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R001",
-    "source_locator": "R2348: PDF page 177, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 10 October 1939, item 4d",
+    "source_locator": "R2348: PDF page 177 (frame 172), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 10 October 1939, item 4d",
     "sidc": "10061000211211000027"
    }
   },
@@ -50547,7 +51147,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF page 177, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 10 October 1939, item 2",
+    "source_locator": "R2348: PDF page 177 (frame 172), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of 10 October 1939, item 2",
     "sidc": "10061000211211000000"
    }
   },
@@ -50897,7 +51497,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF pages 168-169, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), order (Befehl Nr. 1) of the A.O.K. 4 (Ia Nr. 40/39 g.Kdos.), A.H.Qu. 16 October 1939",
+    "source_locator": "R2348: PDF pages 168-169 (frames 163-164), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), order (Befehl Nr. 1) of the A.O.K. 4 (Ia Nr. 40/39 g.Kdos.), A.H.Qu. 16 October 1939",
     "sidc": "10061000221210000000"
    }
   },
@@ -50947,7 +51547,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF pages 168-169, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), order (Befehl Nr. 1) of the A.O.K. 4 (Ia Nr. 40/39 g.Kdos.), A.H.Qu. 16 October 1939",
+    "source_locator": "R2348: PDF pages 168-169 (frames 163-164), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), order (Befehl Nr. 1) of the A.O.K. 4 (Ia Nr. 40/39 g.Kdos.), A.H.Qu. 16 October 1939",
     "sidc": "10061000211211000000"
    }
   },
@@ -50997,7 +51597,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R001",
-    "source_locator": "R2348: PDF pages 168-169, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), order (Befehl Nr. 1) of the A.O.K. 4 (Ia Nr. 40/39 g.Kdos.), A.H.Qu. 16 October 1939",
+    "source_locator": "R2348: PDF pages 168-169 (frames 163-164), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), order (Befehl Nr. 1) of the A.O.K. 4 (Ia Nr. 40/39 g.Kdos.), A.H.Qu. 16 October 1939",
     "sidc": "10061000211211000000"
    }
   },
@@ -51047,7 +51647,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF pages 168-169, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), order (Befehl Nr. 1) of the A.O.K. 4 (Ia Nr. 40/39 g.Kdos.), A.H.Qu. 16 October 1939",
+    "source_locator": "R2348: PDF pages 168-169 (frames 163-164), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), order (Befehl Nr. 1) of the A.O.K. 4 (Ia Nr. 40/39 g.Kdos.), A.H.Qu. 16 October 1939",
     "sidc": "10061000221210000000"
    }
   },
@@ -51097,7 +51697,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF pages 168-169, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), order (Befehl Nr. 1) of the A.O.K. 4 (Ia Nr. 40/39 g.Kdos.), A.H.Qu. 16 October 1939",
+    "source_locator": "R2348: PDF pages 168-169 (frames 163-164), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), order (Befehl Nr. 1) of the A.O.K. 4 (Ia Nr. 40/39 g.Kdos.), A.H.Qu. 16 October 1939",
     "sidc": "10061000211211000000"
    }
   },
@@ -51147,7 +51747,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF pages 168-169, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), order (Befehl Nr. 1) of the A.O.K. 4 (Ia Nr. 40/39 g.Kdos.), A.H.Qu. 16 October 1939",
+    "source_locator": "R2348: PDF pages 168-169 (frames 163-164), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), order (Befehl Nr. 1) of the A.O.K. 4 (Ia Nr. 40/39 g.Kdos.), A.H.Qu. 16 October 1939",
     "sidc": "10061000221210000000"
    }
   },
@@ -51197,7 +51797,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF pages 168-169, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), order (Befehl Nr. 1) of the A.O.K. 4 (Ia Nr. 40/39 g.Kdos.), A.H.Qu. 16 October 1939",
+    "source_locator": "R2348: PDF pages 168-169 (frames 163-164), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), order (Befehl Nr. 1) of the A.O.K. 4 (Ia Nr. 40/39 g.Kdos.), A.H.Qu. 16 October 1939",
     "sidc": "10061000211211000000"
    }
   },
@@ -61097,7 +61697,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF page 160, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Armeebefehl Nr. 1 of the A.O.K. 6 (Abt. Ia/op), October 1939",
+    "source_locator": "R2348: PDF page 160 (frame 155), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Armeebefehl Nr. 1 of the A.O.K. 6 (Abt. Ia/op), October 1939",
     "sidc": "10061000231210000000"
    }
   },
@@ -61147,7 +61747,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF page 160, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Armeebefehl Nr. 1 of the A.O.K. 6 (Abt. Ia/op), October 1939",
+    "source_locator": "R2348: PDF page 160 (frame 155), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Armeebefehl Nr. 1 of the A.O.K. 6 (Abt. Ia/op), October 1939",
     "sidc": "10061000221210000000"
    }
   },
@@ -61197,7 +61797,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF page 160, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Armeebefehl Nr. 1 of the A.O.K. 6 (Abt. Ia/op), October 1939",
+    "source_locator": "R2348: PDF page 160 (frame 155), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Armeebefehl Nr. 1 of the A.O.K. 6 (Abt. Ia/op), October 1939",
     "sidc": "10061000221210000000"
    }
   },
@@ -61247,7 +61847,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R001",
-    "source_locator": "R2348: PDF page 160, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Armeebefehl Nr. 1 of the A.O.K. 6 (Abt. Ia/op), October 1939",
+    "source_locator": "R2348: PDF page 160 (frame 155), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Armeebefehl Nr. 1 of the A.O.K. 6 (Abt. Ia/op), October 1939",
     "sidc": "10061000211211000000"
    }
   },
@@ -61297,7 +61897,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF page 160, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Armeebefehl Nr. 1 of the A.O.K. 6 (Abt. Ia/op), October 1939",
+    "source_locator": "R2348: PDF page 160 (frame 155), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Armeebefehl Nr. 1 of the A.O.K. 6 (Abt. Ia/op), October 1939",
     "sidc": "10061000211211000000"
    }
   },
@@ -61347,7 +61947,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R001",
-    "source_locator": "R2348: PDF page 160, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Armeebefehl Nr. 1 of the A.O.K. 6 (Abt. Ia/op), October 1939",
+    "source_locator": "R2348: PDF page 160 (frame 155), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Armeebefehl Nr. 1 of the A.O.K. 6 (Abt. Ia/op), October 1939",
     "sidc": "10061000211211000000"
    }
   },
@@ -61397,7 +61997,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF page 160, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Armeebefehl Nr. 1 of the A.O.K. 6 (Abt. Ia/op), October 1939",
+    "source_locator": "R2348: PDF page 160 (frame 155), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Armeebefehl Nr. 1 of the A.O.K. 6 (Abt. Ia/op), October 1939",
     "sidc": "10061000211211000000"
    }
   },
@@ -61447,7 +62047,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF page 160, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Armeebefehl Nr. 1 of the A.O.K. 6 (Abt. Ia/op), October 1939",
+    "source_locator": "R2348: PDF page 160 (frame 155), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Armeebefehl Nr. 1 of the A.O.K. 6 (Abt. Ia/op), October 1939",
     "sidc": "10061000221210000000"
    }
   },
@@ -61497,7 +62097,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF page 160, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Armeebefehl Nr. 1 of the A.O.K. 6 (Abt. Ia/op), October 1939",
+    "source_locator": "R2348: PDF page 160 (frame 155), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Armeebefehl Nr. 1 of the A.O.K. 6 (Abt. Ia/op), October 1939",
     "sidc": "10061000211211000000"
    }
   },
@@ -66556,6 +67156,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.5875,
+     51.0883
+    ]
+   },
+   "properties": {
+    "claim_id": "C14938",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-018D",
+    "unit_name": "18th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-10-25",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0446",
+    "location_name": "Grevenbroich, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "subordinate_assignment",
+    "current_activity": "Placed under the XXVII. A.K. for training and supply from 25 October (division at Grevenbroich)",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-10-25",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF pages 158 and 166 (frames 153 and 161), item W 6194/2 (Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen, August-November 1939), Korpsbefehl of the Gen.Kdo. XXVII. A.K. (Ia 272/39 geh.), K.H.Qu. 25 October 1939, with the Armeebefehl Nr. 3 of the A.O.K. 6 (Abt. Ia/op), A.H.Qu. 24 October 1939, 19.00",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      6.6414,
      49.7567
     ]
@@ -66647,7 +67297,7 @@
     "location_basis": "representative_point",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF page 162, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of the Gen.Kdo. XXVII. A.K. (Ia 266/39 geh.), K.H.Qu. 24 October 1939",
+    "source_locator": "R2348: PDF page 162 (frame 157), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), Korpsbefehl of the Gen.Kdo. XXVII. A.K. (Ia 266/39 geh.), K.H.Qu. 24 October 1939",
     "sidc": "10061000211211000000"
    }
   },
@@ -66806,6 +67456,106 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.509,
+     51.3734
+    ]
+   },
+   "properties": {
+    "claim_id": "C14940",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-030D",
+    "unit_name": "30th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-10-27",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Kurt von Briesen",
+    "commander_on_date_person_id": "PE0690",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "inferred_start",
+    "place_id": "PL5445",
+    "location_name": "Hüls (Krefeld), North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "subordinate_assignment",
+    "current_activity": "Sector of the division taken over by the Gen.Kdo. XXVI. A.K. (Viersen) at 09.00 on 27 October",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-10-23",
+    "location_basis": "nearest_earlier_command_post",
+    "location_temporal_offset_days": -4,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF pages 158 and 166 and 163 (frames 153 and 161 and 158), item W 6194/2 (Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen, August-November 1939), Korpsbefehl of the Gen.Kdo. XXVII. A.K. (Ia 272/39 geh.), K.H.Qu. 25 October 1939, with the Armeebefehl Nr. 3 of the A.O.K. 6 of 24 October 1939 and the corps order Ia 259/39 geh. of 23 October 1939",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.3905,
+     51.2562
+    ]
+   },
+   "properties": {
+    "claim_id": "C14941",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-026C",
+    "unit_name": "XXVI Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-10-27",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL3647",
+    "location_name": "Viersen, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_move",
+    "current_activity": "Takes over the northern sector of the 6. Armee at 09.00 on 27 October, Korps-Hauptquartier Viersen",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-10-27",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF pages 166 and 158 (frames 161 and 153), item W 6194/2 (Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen, August-November 1939), Armeebefehl Nr. 3 of the A.O.K. 6 (Abt. Ia/op), A.H.Qu. 24 October 1939, 19.00, with the Korpsbefehl of the XXVII. A.K. of 25 October 1939",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      6.8494,
      51.2973
     ]
@@ -66847,7 +67597,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2348;R002",
-    "source_locator": "R2348: PDF page 147, item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), order Nr. 5 of the A.O.K. 6 (Abt. Ia/op), A.H.Qu. 27 October 1939, 11.30",
+    "source_locator": "R2348: PDF page 147 (frame 142), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), order Nr. 5 of the A.O.K. 6 (Abt. Ia/op), A.H.Qu. 27 October 1939, 11.30",
     "sidc": "10061000211211000000"
    }
   },
@@ -67256,6 +68006,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.3161,
+     51.081
+    ]
+   },
+   "properties": {
+    "claim_id": "C14943",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-253D",
+    "unit_name": "253rd Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-11-02",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0634",
+    "location_name": "Erkelenz, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Division staff quarters (Div.St.Qu.) at Erkelenz; stays under the XXVII. A.K.",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-11-02",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF page 124 (frame 119), item W 6194/2 (Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen, August-November 1939), order of the A.O.K. 6 for the reorganisation of the army (Ia/op Nr. 171/39 geh.Kdos), A.H.Qu. 2 November 1939, section VI",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      17.5982,
      52.5247
     ]
@@ -67349,6 +68149,556 @@
     "reference_ids": "R2347;R002",
     "source_locator": "R2347: PDF page 562 (frame 556), Abt. Qu. papers of the Generalkommando V. A.K. (Besondere Anordnungen für die Versorgung and Tagesmeldungen to the A.O.K. 4), 28 October-4 November 1939, Besondere Anordnungen für die Versorgung of 4 November 1939",
     "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.3249,
+     50.7685
+    ]
+   },
+   "properties": {
+    "claim_id": "C14942",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-225D",
+    "unit_name": "225th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-11-04",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0559",
+    "location_name": "Schevenhütte, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "subordinate_assignment",
+    "current_activity": "Back under the XXVII. A.K. from 4 November 18.00, deployed in sector Aachen-Süd-Rötgen (Schevenhütte)",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-11-04",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF pages 121 and 136 (frames 116 and 131), item W 6194/2 (Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen, August-November 1939), Korpsbefehl of the Gen.Kdo. XXVII. A.K. (Ia 121/39 g.Kdos), K.H.Qu. 4 November 1939, with the Korpsbefehl Ia Nr. 299/39 geh. of 2 November 1939",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.3611,
+     50.9221
+    ]
+   },
+   "properties": {
+    "claim_id": "C14929",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-027C",
+    "unit_name": "XXVII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-11-05",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0590",
+    "location_name": "Jülich, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "subordinate_assignment",
+    "current_activity": "Holds the Abschnitt Aachen of the 6. Armee from 5 November 12.00 with the 225., 61., 269. and 253. Division",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-11-05",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF pages 123 and 130 (frames 118 and 125), item W 6194/2 (Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen, August-November 1939), order of the A.O.K. 6 for the reorganisation of the army (Ia/op Nr. 171/39 geh.Kdos), A.H.Qu. 2 November 1939, with its Anlage 4 (chart XXVII. A.K.)",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.5875,
+     51.0883
+    ]
+   },
+   "properties": {
+    "claim_id": "C14939",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-018D",
+    "unit_name": "18th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-11-05",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0446",
+    "location_name": "Grevenbroich, North Rhine-Westphalia",
+    "location_represents": "main_body",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "subordinate_assignment",
+    "current_activity": "Under the IV. A.K. (Abschnitt Grevenbroich) from 5 November 12.00, quartered around Holzheim-Grevenbroich-Pulheim",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-11-05",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF pages 129 and 105 (frames 124 and 100), item W 6194/2 (Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen, August-November 1939), Anlage 3 (chart IV. A.K.) of the A.O.K. 6 order Ia/op Nr. 171/39 geh.Kdos of 2 November 1939, with the quarters table Anl. 1a of the A.O.K. 6 order Ia Nr. 207/39 g.K. of 4 November 1939",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.2828,
+     50.8963
+    ]
+   },
+   "properties": {
+    "claim_id": "C14946",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-061D",
+    "unit_name": "61st Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-11-05",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL3865",
+    "location_name": "Aldenhoven, North Rhine-Westphalia",
+    "location_represents": "main_body",
+    "precision_km": 10,
+    "confidence": 0.7,
+    "event_type": "arrival",
+    "current_activity": "Unloading from 5 November at Ameln-Jülich-Düren-Elsdorf, quartered Aldenhoven-Warden-Hastenrath-Gressenich-Jülich",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-11-05",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF pages 122 and 130 (frames 117 and 125), item W 6194/2 (Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen, August-November 1939), Korpsbefehl of the Gen.Kdo. XXVII. A.K. (Ia 121/39 g.Kdos), K.H.Qu. 4 November 1939, item 5, with Anlage 4 (chart XXVII. A.K.) of the A.O.K. 6 order of 2 November 1939",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.6006,
+     51.5467
+    ]
+   },
+   "properties": {
+    "claim_id": "C14948",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-022C",
+    "unit_name": "XXII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-11-05",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0440",
+    "location_name": "Rheinberg, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "subordinate_assignment",
+    "current_activity": "XXII. A.K. (Abschnitt Wesel), Gen.Kdo. at Rheinberg, under the A.O.K. 6 from 5 November 12.00",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-11-05",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF page 123 (frame 118), item W 6194/2 (Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen, August-November 1939), order of the A.O.K. 6 for the reorganisation of the army (Abt. Ia/op Nr. 171/39 geh.Kdos), A.H.Qu. 2 November 1939",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.7763,
+     51.2254
+    ]
+   },
+   "properties": {
+    "claim_id": "C14949",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-016C",
+    "unit_name": "XVI Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-11-05",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL3804",
+    "location_name": "Düsseldorf",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "subordinate_assignment",
+    "current_activity": "XVI. A.K. (Abschnitt M.-Gladbach), Gen.Kdo. at Düsseldorf, under the A.O.K. 6 from 5 November 12.00",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-11-05",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF page 123 (frame 118), item W 6194/2 (Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen, August-November 1939), order of the A.O.K. 6 for the reorganisation of the army (Abt. Ia/op Nr. 171/39 geh.Kdos), A.H.Qu. 2 November 1939",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.6916,
+     51.1982
+    ]
+   },
+   "properties": {
+    "claim_id": "C14950",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-004C",
+    "unit_name": "IV Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-11-05",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0945",
+    "location_name": "Neuss, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "subordinate_assignment",
+    "current_activity": "IV. A.K. (Abschnitt Grevenbroich), Gen.Kdo. at Neuss, under the A.O.K. 6 from 5 November 12.00",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-11-05",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF page 123 (frame 118), item W 6194/2 (Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen, August-November 1939), order of the A.O.K. 6 for the reorganisation of the army (Abt. Ia/op Nr. 171/39 geh.Kdos), A.H.Qu. 2 November 1939",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.7596,
+     51.435
+    ]
+   },
+   "properties": {
+    "claim_id": "C14951",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-011C",
+    "unit_name": "XI Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-11-05",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL3745",
+    "location_name": "Duisburg, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "subordinate_assignment",
+    "current_activity": "XI. A.K. with 19. and 31. I.D., K.H.Qu. Duisburg, directly under the A.O.K. 6 from 5 November 12.00",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-11-05",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF pages 125 and 123 (frames 120 and 118), item W 6194/2 (Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen, August-November 1939), order of the A.O.K. 6 for the reorganisation of the army (Abt. Ia/op Nr. 171/39 geh.Kdos), A.H.Qu. 2 November 1939",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.2791,
+     51.8284
+    ]
+   },
+   "properties": {
+    "claim_id": "C14952",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-010C",
+    "unit_name": "X Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-11-05",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5519",
+    "location_name": "Dülmen",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "Reserve of the Heeresgruppe B at Dülmen with the 227. I.D., under the A.O.K. 6 for supply and movement only",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-11-05",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF page 125 (frame 120), item W 6194/2 (Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen, August-November 1939), order of the A.O.K. 6 for the reorganisation of the army (Abt. Ia/op Nr. 171/39 geh.Kdos), A.H.Qu. 2 November 1939, section VIII",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.0846,
+     51.1722
+    ]
+   },
+   "properties": {
+    "claim_id": "C14953",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-001C",
+    "unit_name": "I Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-11-05",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL3055",
+    "location_name": "Solingen, Nordrhein-Westfalen",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "Reserve of the Heeresgruppe B at Solingen with the 1. and 11. I.D., under the A.O.K. 6 for supply and movement only",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-11-05",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF page 125 (frame 120), item W 6194/2 (Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen, August-November 1939), order of the A.O.K. 6 for the reorganisation of the army (Abt. Ia/op Nr. 171/39 geh.Kdos), A.H.Qu. 2 November 1939, section VIII",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.15,
+     50.6833
+    ]
+   },
+   "properties": {
+    "claim_id": "C14954",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-AG-00BG39",
+    "unit_name": "Army Group B (Heeresgruppe B, 1939-1941)",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "army_group",
+    "branch": "Army",
+    "date": "1939-11-05",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0443",
+    "location_name": "Bad Godesberg, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Headquarters at Bad Godesberg, passing on lessons from the Oberbefehlshaber des Heeres",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-11-05",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF page 98 (frame 93), item W 6194/2 (Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen, August-November 1939), letter of the Chef des Generalstabes der Heeresgruppe B (Ia Nr. 648/39 geh.Kdos), H.Qu. Bad Godesberg, 5 November 1939, to the chiefs of staff of the armies and corps",
+    "sidc": "10061000241210000000"
    }
   },
   {
@@ -67998,6 +69348,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2346;R002",
     "source_locator": "R2346: PDF page 404, item E 93/18, Geheime Kommandosachen of the Generalkommando V. A.K., Abt. Ia, 23 August-21 December 1939, order of the A.O.K. 4 (Ia Nr. 121/39 g.Kdos.), A.H.Qu. 27 November 1939, item 1",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.3161,
+     51.081
+    ]
+   },
+   "properties": {
+    "claim_id": "C14944",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-253D",
+    "unit_name": "253rd Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-11-28",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0634",
+    "location_name": "Erkelenz, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Division staff quarters (Div.St.Qu.) at Erkelenz; to come directly under the A.O.K. 6 on the attack day",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-11-28",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF page 299 (frame 294), item W 6194/3 (Anlagen zum Kriegstagebuch Nr. 1, Ia, 1. Teil, 10-28 November 1939), order of the Gen.Kdo. XXVII. A.K. (Ia 189/39 g.Kdos) of 28 November 1939 for the attack, Blatt 5",
     "sidc": "10061000211211000000"
    }
   },
@@ -68856,6 +70256,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.2833,
+     50.8167
+    ]
+   },
+   "properties": {
+    "claim_id": "C14947",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-061D",
+    "unit_name": "61st Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-12-14",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0137",
+    "location_name": "Eschweiler, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Division staff stays in Eschweiler while the quarters are thinned out to the rear",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-12-14",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF pages 396 and 382 (frames 391 and 377), item W 6194/4 (Anlagen zum Kriegstagebuch Nr. 1, Ia, 2. Teil, December 1939-January 1940), Korpsbefehl of the Gen.Kdo. XXVII. A.K. (Ia 41[4]/39 geh.), K.H.Qu. 14 December 1939, on thinning out the quarters",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      6.7425,
      50.5956
     ]
@@ -68948,6 +70398,106 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2344;R002",
     "source_locator": "R2344: PDF pages 125 and 127, item W 544/b, Kriegstagebuch Nr. 2 of the Generalkommando XII. A.K., 12 September-31 December 1939, entries of 24 December 1939",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.3611,
+     50.9221
+    ]
+   },
+   "properties": {
+    "claim_id": "C14930",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-027C",
+    "unit_name": "XXVII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-12-24",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0590",
+    "location_name": "Jülich, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Corps staff in the Zitadelle Jülich (Christmas party of the staff, 24 December)",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-12-24",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF page 60 (frame 55), item W 6194/1 (Kriegstagebuch I of the Gen.Kdo. XXVII. A.K., Abt. Ia, 25 August-31 December 1939), war diary entries of 21-28 December 1939",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.3161,
+     51.081
+    ]
+   },
+   "properties": {
+    "claim_id": "C14945",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-253D",
+    "unit_name": "253rd Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-12-29",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0634",
+    "location_name": "Erkelenz, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "subordinate_assignment",
+    "current_activity": "Placed under the Gen.Kdo. XXVI. A.K. in every respect from 29 December 12.00 until the attack day",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-11-28",
+    "location_basis": "nearest_earlier_command_post",
+    "location_temporal_offset_days": -31,
+    "reference_ids": "R2348;R002",
+    "source_locator": "R2348: PDF page 369 (frame 364), item W 6194/4 (Anlagen zum Kriegstagebuch Nr. 1, Ia, 2. Teil, December 1939-January 1940), order of the A.O.K. 6 (Abt. Ia/op Nr. 851/39 g.K.), A.H.Qu. 23 December 1939, \"Neugliederung der Unterkunft\", item 6",
     "sidc": "10061000211211000000"
    }
   },

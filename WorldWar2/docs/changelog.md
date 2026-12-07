@@ -1,3 +1,88 @@
+## 7 December 2026 — NARA T-314 roll 765 claims pass (branch nara-t314-765-claims)
+
+**Scope (Scott, 7 December 2026: "Ok, let's do 765").** Corrections, caveats and new rows from the full read of all 1008 PDF pages of `R2348` (NARA T-314 roll 765, Generalkommando XXVII. A.K., August 1939 to January 1940, with a Lille folder of May 1940). Frame rule for this roll: the stamped frame counter = PDF page − 5 (pages 1-5 carry no counter). Division level and up only; the Kommandantur der Befestigungen bei Aachen ("Division Spang") and the Festungs-Pionier-Stäbe have no unit records and stay in the notes, as in the roll 34 pass.
+
+### Frame citations added to the pass-1 rows (batch 1)
+
+The 32 `R2348` claims of pass 1 cited the PDF page only. Each was re-checked against the full-read note of its page and is confirmed as entered; the frame is added to source_locator and notes, with a Review sentence in notes. Nothing else changed.
+
+- **`C14660`**, **`C14665`**, **`C14668`**, **`C14661`**, **`C14669`**, **`C14666`**, **`C14667`**, **`C14664`**, **`C14663`**, **`C14662`**: old value "PDF page 177", new value "PDF page 177 (frame 172)".
+- **`C14677`**, **`C14679`**, **`C14684`**, **`C14678`**, **`C14681`**, **`C14680`**, **`C14682`**, **`C14683`**, **`C14685`**: old value "PDF page 160", new value "PDF page 160 (frame 155)".
+- **`C14673`**, **`C14670`**, **`C14675`**, **`C14672`**, **`C14671`**, **`C14676`**, **`C14674`**: old value "PDF pages 168-169", new value "PDF pages 168-169 (frames 163-164)".
+- **`C14656`**, **`C14657`**: old value "PDF page 255", new value "PDF page 255 (frame 250)".
+- **`C14686`**: old value "PDF page 162", new value "PDF page 162 (frame 157)".
+- **`C14687`**: old value "PDF page 147", new value "PDF page 147 (frame 142)".
+- **`C14658`**: old value "PDF page 248", new value "PDF page 248 (frame 243)".
+- **`C14659`**: old value "PDF page 185", new value "PDF page 185 (frame 180)".
+
+### XXVII. A.K. headquarters and command chain, September-December 1939 (batch 2)
+
+Source for all rows: `R2348`, read on the page images during the full read. Each row: old value none, new value the row (confidence 0.7, a dated German order or war-diary entry naming the unit and the place). `operation_id` is `OP-CAMP-SAAR-1939` from 7 September to 24 October 1939 and `OP-PRE-INVASION` outside those dates, as for the other 1939 rows.
+
+- **`C14924`** (new): `GER-COR-027C`, 1939-09-01, Wiesbaden (`PL3993`), headquarters, `hq_observation`; orders of 1 September (pages 730-731, frames 725-726) headed Wiesbaden; the "Korps-Kommando Prager" stays at the disposal of the Heeresgruppe. Parent `GER-AG-00CG`, relation **`CR4293`** (new).
+- **`C14925`** (new): `GER-COR-027C`, 1939-09-03, Wiesbaden, `relocation`; Korps-Befehl of 3 September 19.00 (pages 736-737, frames 731-732): placed under the 5. Armee, road march to Jülich (Zitadelle) on 4 September. Parent `GER-AG-00CG`; ends `CR4293` (the 5. Armee row `CR4171` keeps its published start of 4 September, see below).
+- **`C14926`** (new): `GER-COR-027C`, 1939-09-11, Jülich (`PL0590`), `subordinate_assignment`; war diary of 10 September (page 39, frame 34): "24.00 the corps comes under Armee-Abt. A (Köln)", announced by the corps order of about 8 September (page 877, frame 872). Parent `GER-AA-00AAA`, relation **`CR4294`** (new).
+- **`C14927`** (new): `GER-COR-027C`, 1939-09-20, Jülich, `hq_observation`; order headed K.H.Qu. Jülich 20.9.1939 (page 215, frame 210). `CR4294`.
+- **`C14928`** (new): `GER-COR-027C`, 1939-10-10, Jülich, `subordinate_assignment`; war diary (page 45, frame 40) and Korpsbefehl (page 177, frame 172): the A.O.K. 4 (Köln) takes command at 14.00. Parent `GER-ARMY-004A`, relation **`CR4295`** (new); ends `CR4294`.
+- **`C14929`** (new): `GER-COR-027C`, 1939-11-05, Jülich, `subordinate_assignment`; A.O.K. 6 order of 2 November (page 123, frame 118) and its chart (page 130, frame 125): Abschnitt Aachen from 5 November 12.00 with the 225., 61., 269. and 253. Division. Parent `GER-ARMY-006A`, relation **`CR4296`** (new).
+- **`C14930`** (new): `GER-COR-027C`, 1939-12-24, Jülich, `hq_observation`; war diary (page 60, frame 55): staff Christmas party in the Zitadelle Jülich. `CR4296`.
+- **`CR4293`** (new): XXVII. A.K. under Heeresgruppe C, 1939-09-01 (claim date) to 1939-09-03 19:00 (order).
+- **`CR4294`** (new): XXVII. A.K. under the Armee-Abteilung A, 1939-09-11 00:00 (war diary "10.9. 24.00"; ordered_date 1939-09-08) to 1939-10-10 14:00 (order).
+- **`CR4295`** (new): XXVII. A.K. under the A.O.K. 4 from 1939-10-10 14:00 (order); end 1939-10-17 inferred from the next claim (Lage West of 18 October names no higher command), valid_to_earliest 1939-10-10.
+- **`CR4296`** (new): XXVII. A.K. under the A.O.K. 6 from 1939-11-05 (claim date), open at the last claim; a separate row from `CR4208` because the Lage West claim of 25 October (`C14479`) names no higher command.
+- **`CR4171`** (XXVII. A.K. under the A.O.K. 5): valid_from unchanged at 1939-09-04 (the published start is part of the row identity for the id checks); the corps order of 3 September 19.00 (`C14925`) places the corps under the 5. Armee a few hours earlier, noted in the relation and left for review. `C14925` therefore has parent `GER-AG-00CG` (linked to `CR4293`, which that order ends), not the 5. Armee. valid_to old value 1939-10-17, new value 1939-09-10 (still `inferred_from_next_claim`, valid_to_earliest 1939-09-06); reason: the next claim of the corps is now `C14926` (Armee-Abteilung A), and the war diary dates that change at 24.00 on 10 September.
+- **Overlap** `CR4294`/`CR4295` on 1939-10-10 documented in `data/command_relation_overlaps.csv` (`transfer_dates_differ`: hand-over at 14.00).
+
+### Division headquarters rows, September-October 1939, and caveats (batch 3)
+
+Each new row: old value none, new value the row; read on the page image during the full read; parent as stated, linked to the existing relation as `observed_during` unless said otherwise.
+
+- **`C14931`** (new): `GER-INF-269D`, 1939-09-12, Aldenhoven (`PL3865`), headquarters, 0.7; report of the 269. Division headed Aldenhoven 12.9.1939 (page 953, frame 948). `CR4186`.
+- **`C14932`** (new): `GER-INF-269D`, 1939-10-12, Eschweiler (`PL0137`), headquarters, `hq_move`, 0.7; corps war diary of 12 October (page 45, frame 40): "Gef.St. 269. Div. moved to Eschweiler". `CR4186`.
+- **`C14933`** (new): `GER-INF-225D`, 1939-09-18, Schevenhütte (`PL0559`), headquarters, 0.7; report headed "Div.Gef.St. Schevenhütte 18.9.1939" (page 1006, frame 1001). `CR4197`.
+- **`C14934`** (new): `GER-INF-225D`, 1939-10-01, Schevenhütte, headquarters, 0.7; note headed "Div.St.Qu. Schevenhütte, 1.10.39" (page 478, frame 473). `CR4197`.
+- **`C14935`** (new): `GER-INF-022D`, 1939-09-14, Blankenheim (`PL5385`), headquarters, 0.5; XXVII. A.K. order of 13 September (page 950, frame 945): the s.Art.Abt. 408 goes on 14 September "to 22. Div. (V. A.K.) at Blankenheim". `CR4190`.
+- **`C14936`** (new): `GER-INF-263D`, 1939-09-08, Tondorf (`PL5515`), headquarters, `relocation`, 0.5; V. A.K. Korpsbefehl Nr. 6 of 5 September (page 795, frame 790): army reserve, "Div.-Stabsquartier Tondorf" by 8 September. Parent blank (army reserve on one order; the Armee-Abteilung A chart of 10 September has it directly under the Armee-Abteilung); no relation.
+- **`C14937`** (new): `GER-INF-267D`, 1939-09-10, Gemünd (`PL5518`, new place, OSM node 860233774), headquarters, `relocation`, 0.5; V. A.K. order of 7 September (pages 867-868, frames 862-863): Schleiden-Mitte by the evening of 10 September, "Div.Stab Gemünd". `CR4189`. Conflicts with Schleiden / Burg Vogelsang (`C14922`, `C14639`); left for review.
+- **`PL5518`** (new place): "Gemünd (Schleiden), North Rhine-Westphalia", 50.5721, 6.4995, OpenStreetMap Nominatim, queried 7 December 2026.
+- **`CR4186`** valid_to_earliest: old value 1939-09-10, new value 1939-10-12 (`C14931`, `C14932`). **`CR4197`** valid_to_earliest: old value 1939-09-09, new value 1939-10-01 (`C14933`, `C14934`). **`CR4190`** valid_to_earliest: old value 1939-09-09, new value 1939-09-14 (`C14935`). Reason in each case: the new claims list the relation; valid_to unchanged.
+- **`CR4185`** (254. Division under the XXVII. A.K.) and **`C14642`**: caveat in the note, no value changed: R2348 pages 248, 877, 238 and 190 have the division at the disposal of the army or the Armee-Abteilung A in September, attached to the corps for supply; the kind of relation before 2 October is left for review.
+- **`C14922`**: caveat in notes, no value changed: the V. A.K. order of 7 September names Div.Stab Gemünd (`C14937`).
+
+### Divisions of the XXVII. A.K. area, October-December 1939 (batch 4)
+
+Each new row: old value none, new value the row; read on the page image during the full read. Rows dated after 24 October use `OP-PRE-INVASION`.
+
+- **`C14938`** (new): `GER-INF-018D`, 1939-10-25, Grevenbroich (`PL0446`), headquarters, 0.7; A.O.K. 6 Armeebefehl Nr. 3 of 24 October (page 166, frame 161) and XXVII. A.K. order of 25 October (page 158, frame 153): under the XXVII. A.K. for training and supply from 25 October. Relation **`CR4297`** (new; end 1939-11-04 inferred from the next claim).
+- **`C14939`** (new): `GER-INF-018D`, 1939-11-05, Grevenbroich, main body at 10 km, 0.5; chart of the IV. A.K. (page 129, frame 124) attached to the A.O.K. 6 order of 2 November (sectors from 5 November 12.00), quarters table of 4 November (page 105, frame 100). Parent `GER-COR-004C`, relation **`CR4298`** (new, open).
+- **`C14940`** (new): `GER-INF-030D`, 1939-10-27, Hüls (`PL5445`), headquarters, 0.7; XXVI. A.K. takes over the sector of the reinforced 30. Division at 09.00 on 27 October (pages 166 and 158). location_basis `nearest_earlier_command_post`, location_date 1939-10-23 (corps order of 23 October, page 163). Parent `GER-COR-026C`, relation **`CR4299`** (new, open).
+- **`CR4216`** (30. Division under the XXVII. A.K.): valid_to old value none (open at the last claim), new value 1939-10-27 09:00 (valid_to_basis old value `open_at_last_claim`, new value `order`); reason: the same orders (`C14940`). Overlap `CR4216`/`CR4299` on 1939-10-27 documented (`transfer_dates_differ`).
+- **`C14941`** (new): `GER-COR-026C`, 1939-10-27, Viersen (`PL3647`), headquarters, `hq_move`, 0.7; Armeebefehl Nr. 3: "Korps-Hauptquartier Viersen" from 27 October 09.00 (was Solingen, `C14684`). `CR4210`.
+- **`C14942`** (new): `GER-INF-225D`, 1939-11-04, Schevenhütte (`PL0559`), headquarters, 0.7; corps orders of 2 and 4 November (pages 136, 121): back under the XXVII. A.K. from 4 November 18.00. Relation **`CR4300`** (new, open).
+- **`C14943`** (new): `GER-INF-253D`, 1939-11-02, Erkelenz (`PL0634`), headquarters, 0.7; A.O.K. 6 order of 2 November (page 124, frame 119): "253. I.D. (Div.St.Qu. Erkelenz) stays under XXVII. A.K.". Relation **`CR4301`** (new).
+- **`C14944`** (new): `GER-INF-253D`, 1939-11-28, Erkelenz, headquarters, 0.7; corps attack order of 28 November (page 299, frame 294). `CR4301`.
+- **`C14945`** (new): `GER-INF-253D`, 1939-12-29, Erkelenz, headquarters, 0.5; A.O.K. 6 order of 23 December (page 369, frame 364): under the XXVI. A.K. "in every respect" from 29 December 12.00. The order names no place (the new quarters map is not filmed): location_basis `nearest_earlier_command_post`, location_date 1939-11-28. Parent `GER-COR-026C`, relation **`CR4302`** (new, open); ends `CR4301` at 1939-12-29 12:00 (order). Overlap `CR4301`/`CR4302` documented.
+- **`C14946`** (new): `GER-INF-061D`, 1939-11-05, Aldenhoven (`PL3865`), main body at 10 km, `arrival`, 0.7; corps order of 4 November (page 122, frame 117): unloading from 5 November at Ameln-Jülich-Düren-Elsdorf, quarters Aldenhoven-Warden-Gressenich-Jülich; chart page 130. Relation **`CR4303`** (new, open).
+- **`C14947`** (new): `GER-INF-061D`, 1939-12-14, Eschweiler (`PL0137`), headquarters, 0.7; corps orders of 14 December (pages 396, 382): "Division staff stays in Eschweiler". `CR4303`. The signals annex of late November (page 291) puts the division under the IV. A.K. for the attack only; not entered (left for review).
+- **`CR4014`** (61. Division under the I. A.K., Kennedy Chart 4): valid_to old value none (open at the last claim), new value 1939-09-16 (valid_to_earliest old value none, new value 1939-09-01; valid_to_basis old value `open_at_last_claim`, new value `inferred_from_next_claim`); reason: the next claim of the division (`C13767`, 17 September) does not list the I. A.K., and the open row would contradict `CR4303`.
+
+### CR4171 start restored (after batch 5)
+
+The id checks treat `valid_from` as part of a command-relation row's identity. `CR4171.valid_from` is restored to the published 1939-09-04 (valid_from_time and ordered_date likewise). `C14925` parent old value `GER-ARMY-005A`, new value `GER-AG-00CG` (linked only to `CR4293`, which that order ends). The earlier 3 September 19.00 start is noted on the relation and left for review. Semantic test 389: `CR4197.valid_to_earliest` expectation updated from 1939-09-09 to 1939-10-01 (`C14934`).
+
+### Corps of the 6. Armee and the Heeresgruppe B, 5 November 1939 (batch 5)
+
+New rows (old value none, new value the row), from the A.O.K. 6 order Ia/op Nr. 171/39 geh.Kdos of 2 November 1939 (new organisation from 5 November 12.00, pages 123 and 125, frames 118 and 120) and the Heeresgruppe B letter of 5 November (page 98, frame 93). All rows use `OP-PRE-INVASION`.
+
+- **`C14948`** `GER-COR-022C` Rheinberg (`PL0440`), relation **`CR4304`** (to `GER-ARMY-006A`, from 1939-11-05 12:00, order, open).
+- **`C14949`** `GER-COR-016C` Düsseldorf (`PL3804`), relation **`CR4305`** (same).
+- **`C14950`** `GER-COR-004C` Neuss (`PL0945`), relation **`CR4306`** (same).
+- **`C14951`** `GER-COR-011C` Duisburg (`PL3745`), relation **`CR4307`** (same; directly under the army).
+- **`C14952`** `GER-COR-010C` Dülmen (new place **`PL5519`**, OpenStreetMap) and **`C14953`** `GER-COR-001C` Solingen (`PL3055`), 0.5: reserves of the Heeresgruppe B, under the A.O.K. 6 for supply and movement only; parent blank, no relation.
+- **`C14954`** `GER-AG-00BG39` Bad Godesberg (`PL0443`), headquarters, 0.7: letter head "H.Qu. Bad Godesberg"; parent blank as in `C14743`-`C14745`.
+- **`CR3989`** (XVI. A.K. under the 10. Armee) and **`CR3990`** (IV. A.K. under the 10. Armee): valid_to old value none (open at the last claim), new values 1939-09-07 and 1939-09-14 (valid_to_earliest old value none, new value 1939-09-01; valid_to_basis old value `open_at_last_claim`, new value `inferred_from_next_claim`); reason: the next claims (`C13731`, 8 September, and `C13734`, 15 September) do not list the 10. Armee, and the open rows would contradict `CR4305` and `CR4306`.
+- **`C14938`**: note added that `C14501` (map R2341) has the same unit, day and place: an independent confirmation, not a duplicate. The duplicate check (unit and date) found no other pair among the new rows.
+
 ## 5 December 2026 — NARA T-312 roll 34 claims pass (branch nara-t312-034-claims)
 
 **Scope (Scott pt818u, 5 December 2026: "Break the work into smaller commits so you can check usage as you go").** Corrections to the existing `R2345` claims (NARA T-312 roll 34, Armeeoberkommando 5, August-October 1939) after the full read of all 688 PDF pages. Each frame was re-read on the frame counter of the page image. Frame rule for this roll: frame = 7542943 − PDF page for pages 688-191, frame = 7542942 − PDF page for pages 189-1 (page 190 is a blank strip).

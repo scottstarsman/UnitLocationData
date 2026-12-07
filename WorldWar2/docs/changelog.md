@@ -66,6 +66,19 @@ Each new row: old value none, new value the row; read on the page image during t
 - **`C14947`** (new): `GER-INF-061D`, 1939-12-14, Eschweiler (`PL0137`), headquarters, 0.7; corps orders of 14 December (pages 396, 382): "Division staff stays in Eschweiler". `CR4303`. The signals annex of late November (page 291) puts the division under the IV. A.K. for the attack only; not entered (left for review).
 - **`CR4014`** (61. Division under the I. A.K., Kennedy Chart 4): valid_to old value none (open at the last claim), new value 1939-09-16 (valid_to_earliest old value none, new value 1939-09-01; valid_to_basis old value `open_at_last_claim`, new value `inferred_from_next_claim`); reason: the next claim of the division (`C13767`, 17 September) does not list the I. A.K., and the open row would contradict `CR4303`.
 
+### Corps of the 6. Armee and the Heeresgruppe B, 5 November 1939 (batch 5)
+
+New rows (old value none, new value the row), from the A.O.K. 6 order Ia/op Nr. 171/39 geh.Kdos of 2 November 1939 (new organisation from 5 November 12.00, pages 123 and 125, frames 118 and 120) and the Heeresgruppe B letter of 5 November (page 98, frame 93). All rows use `OP-PRE-INVASION`.
+
+- **`C14948`** `GER-COR-022C` Rheinberg (`PL0440`), relation **`CR4304`** (to `GER-ARMY-006A`, from 1939-11-05 12:00, order, open).
+- **`C14949`** `GER-COR-016C` Düsseldorf (`PL3804`), relation **`CR4305`** (same).
+- **`C14950`** `GER-COR-004C` Neuss (`PL0945`), relation **`CR4306`** (same).
+- **`C14951`** `GER-COR-011C` Duisburg (`PL3745`), relation **`CR4307`** (same; directly under the army).
+- **`C14952`** `GER-COR-010C` Dülmen (new place **`PL5519`**, OpenStreetMap) and **`C14953`** `GER-COR-001C` Solingen (`PL3055`), 0.5: reserves of the Heeresgruppe B, under the A.O.K. 6 for supply and movement only; parent blank, no relation.
+- **`C14954`** `GER-AG-00BG39` Bad Godesberg (`PL0443`), headquarters, 0.7: letter head "H.Qu. Bad Godesberg"; parent blank as in `C14743`-`C14745`.
+- **`CR3989`** (XVI. A.K. under the 10. Armee) and **`CR3990`** (IV. A.K. under the 10. Armee): valid_to old value none (open at the last claim), new values 1939-09-07 and 1939-09-14 (valid_to_earliest old value none, new value 1939-09-01; valid_to_basis old value `open_at_last_claim`, new value `inferred_from_next_claim`); reason: the next claims (`C13731`, 8 September, and `C13734`, 15 September) do not list the 10. Armee, and the open rows would contradict `CR4305` and `CR4306`.
+- **`C14938`**: note added on `C14501` (map R2341, same day and place): independent confirmation, not a duplicate. The duplicate check (unit and date) found no other pair among the new rows.
+
 ## 5 December 2026 — NARA T-312 roll 34 claims pass (branch nara-t312-034-claims)
 
 **Scope (Scott pt818u, 5 December 2026: "Break the work into smaller commits so you can check usage as you go").** Corrections to the existing `R2345` claims (NARA T-312 roll 34, Armeeoberkommando 5, August-October 1939) after the full read of all 688 PDF pages. Each frame was re-read on the frame counter of the page image. Frame rule for this roll: frame = 7542943 − PDF page for pages 688-191, frame = 7542942 − PDF page for pages 189-1 (page 190 is a blank strip).

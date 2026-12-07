@@ -9220,12 +9220,13 @@ def scenario_389_nara_t314_238_followup():
             ('GER-INF-216D', 'GER-COR-007C', 'unspecified_subordination', '1939-09-26', '1939-10-17', 'alternate')])
     # published starts and ends kept; valid_to_earliest of inferred ends follows the last listing (old values in the changelog).
     # CR4176 valid_to_earliest: 1939-09-07 in the T-314 roll 238 follow-up, raised to 1939-09-24 by C14918 (T-312 roll 34 conflicts review, 7 December 2026).
+    # CR4197 valid_to_earliest: 1939-09-09, raised to 1939-10-01 by C14934 (225. Division at Schevenhuette on 1 October, NARA T-314 roll 765 claims pass, 7 December 2026).
     kept = [(rels[r]['valid_from'], rels[r]['valid_to'], rels[r]['valid_to_earliest'], rels[r]['status'])
             for r in ('CR4176', 'CR4183', 'CR4177', 'CR4184', 'CR4185', 'CR4218', 'CR4232', 'CR4197', 'CR4282')]
     expect(s + ': VI. A.K. relations, CR4184, CR4185, CR4218, CR4232, CR4197 and CR4282 keep their start and end dates', kept,
            [('1939-09-01', '1939-10-22', '1939-09-24', 'preferred'), ('1939-09-23', '1939-10-17', '1939-10-05', 'preferred'), ('1939-09-04', '1939-10-17', '1939-09-07', 'preferred'),
             ('1939-09-04', '1939-10-17', '1939-09-22', 'preferred'), ('1939-09-10', '1939-10-06', '1939-10-02', 'preferred'), ('1939-09-15', '1939-09-25', '1939-09-19', 'preferred'),
-            ('1939-09-02', '1939-09-08', '1939-09-04', 'preferred'), ('1939-09-09', '1939-10-17', '1939-09-09', 'preferred'), ('1940-01-04', '', '', 'preferred')])
+            ('1939-09-02', '1939-09-08', '1939-09-04', 'preferred'), ('1939-09-09', '1939-10-17', '1939-10-01', 'preferred'), ('1940-01-04', '', '', 'preferred')])
 
 
 def scenario_390_nara_t312_002_positions():

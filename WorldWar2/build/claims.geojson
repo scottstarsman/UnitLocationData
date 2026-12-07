@@ -20506,6 +20506,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.4142,
+     49.8912
+    ]
+   },
+   "properties": {
+    "claim_id": "C14919",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-227D",
+    "unit_name": "227th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-04",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5516",
+    "location_name": "\"Holsthum, Rhineland-Palatinate\"",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "Division battle headquarters Holsthumer Berg, 2 km north-east of Holsthum",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-04",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2345;R002",
+    "source_locator": "R2345: PDF page 365 (frame 7542578), item W 6b (Anlagenmappe I, Teil I, Lagenkarten und Berichte, 25 August-8 September 1939), Fernspruch of the Gen.Kdo. Eifel to the A.O.K. 5, 4 September 1939, 11.00 (Anlage I/126)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      19.686667,
      52.546389
     ]
@@ -21348,6 +21398,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2345;R002",
     "source_locator": "R2345: PDF page 347 (frame 7542596), item W 6b (Anlagenmappe I, Teil I, Lagenkarten und Berichte, 25 August-8 September 1939), Fernspruch of the A.O.K. 5 to the Gen.Kdo. VI. A.K. and 1./Pi. 46, 5 September 1939, 14.45 (Anlage I/143a)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.5641,
+     50.6712
+    ]
+   },
+   "properties": {
+    "claim_id": "C14923",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-251D",
+    "unit_name": "251st Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-05",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL2482",
+    "location_name": "Wollersheim, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "Division staff from 5 September at \"Wallersheim\" (read as Wollersheim)",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-05",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2345;R002",
+    "source_locator": "R2345: PDF page 625 (frame 7542318), item W 6a (Kriegstagebuch Nr. 1 of the A.O.K. 5, 25 August-10 October 1939, handwritten), entry of 5 September 1939, daily report of the Gen.Kdo. V. A.K. by teleprinter, item 5",
     "sidc": "10061000211211000000"
    }
   },
@@ -25456,6 +25556,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.2828,
+     50.8963
+    ]
+   },
+   "properties": {
+    "claim_id": "C14921",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-269D",
+    "unit_name": "269th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-07",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL3865",
+    "location_name": "Aldenhoven, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "Division battle headquarters (Div.Gef.Stand) Aldenhoven",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-07",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2345;R002",
+    "source_locator": "R2345: PDF page 617 (frame 7542326), item W 6a (Kriegstagebuch Nr. 1 of the A.O.K. 5, 25 August-10 October 1939, handwritten), entry of 7 September 1939, daily report of the Gen.Kdo. XXVII. A.K. by telephone, item 3",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      22.370278,
      52.951111
     ]
@@ -26898,6 +27048,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2345;R002",
     "source_locator": "R2345: PDF page 295 (frame 7542648), item W 6b (Anlagenmappe I, Teil I, Lagenkarten und Berichte, 25 August-8 September 1939), V. A.K. annex on the boundaries of the sectors Schleiden-Nord, -Mitte and -Süd, header burnt, filed about 8 September 1939 (Anlage I/169g)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.4142,
+     49.8912
+    ]
+   },
+   "properties": {
+    "claim_id": "C14920",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-227D",
+    "unit_name": "227th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-08",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5516",
+    "location_name": "\"Holsthum, Rhineland-Palatinate\"",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "Division staff quarter (Div.St.Quartier) Holsthum",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-08",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2345;R002",
+    "source_locator": "R2345: PDF page 308 (frame 7542635), item W 6b (Anlagenmappe I, Teil I, Lagenkarten und Berichte, 25 August-8 September 1939), message of the A.O.K. 5 on the visit of the Oberbefehlshaber, header burnt, filed about 8 September 1939 (Anlage I/170)",
     "sidc": "10061000211211000000"
    }
   },
@@ -28998,6 +29198,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2345;R002",
     "source_locator": "R2345: PDF page 192 (frame 7542751), item W 6c (Teil II, Operationsakten, 9-28 September 1939), Fernspruch evening report of the Gen.Kdo. XXVII. A.K., 9 September 1939, 19.45 (Anlage I/172)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.4762,
+     50.5286
+    ]
+   },
+   "properties": {
+    "claim_id": "C14922",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-267D",
+    "unit_name": "267th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-09",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL3634",
+    "location_name": "Schleiden, North Rhine-Westphalia",
+    "location_represents": "headquarters",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "Division battle headquarters (Div.Gef.Stand) Schleiden; staff quarter Burg Vogelsang",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-09",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2345;R002",
+    "source_locator": "R2345: PDF page 194 (frame 7542749), item W 6c (Teil II, Operationsakten, 9-28 September 1939), evening report of the Gen.Kdo. V. A.K., 9 September 1939, 19.30 (Anlage I/173b)",
     "sidc": "10061000211211000000"
    }
   },
@@ -44599,6 +44849,56 @@
     "reference_ids": "R2326;R001",
     "source_locator": "R2326: B.I.19/b, Schmidt-Borucki report (PDF pp. 104, 171 and 172) and Mayer report (PDF p. 14)",
     "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.3615,
+     50.1835
+    ]
+   },
+   "properties": {
+    "claim_id": "C14918",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-211D",
+    "unit_name": "211th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-24",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5517",
+    "location_name": "\"Watzerath, Rhineland-Palatinate\"",
+    "location_represents": "sector_center",
+    "precision_km": 10,
+    "confidence": 0.3,
+    "event_type": "other",
+    "current_activity": "IV./A.R. 257 in position with the 211. Division west of Watzerath",
+    "operation_id": "OP-CAMP-SAAR-1939",
+    "operation": "Saar offensive (Opération Sarre), France against Germany",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": "Saar offensive",
+    "strength_status": "unknown",
+    "location_date": "1939-09-24",
+    "location_basis": "inferred",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2345;R002",
+    "source_locator": "R2345: PDF page 252 (frame 7542691), item W 6c (Teil II, Operationsakten, 9-28 September 1939), Fernschreiben of the Gen.Kdo. VI. A.K. to the A.O.K. 5, daily report of 23 September 1939, 19.30 (Anlage I/291)",
+    "sidc": "10061000211211000000"
    }
   },
   {

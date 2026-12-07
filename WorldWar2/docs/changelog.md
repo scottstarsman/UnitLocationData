@@ -1,3 +1,20 @@
+## 7 December 2026 — NARA T-314 roll 765 claims pass (branch nara-t314-765-claims)
+
+**Scope (Scott, 7 December 2026: "Ok, let's do 765").** Corrections, caveats and new rows from the full read of all 1008 PDF pages of `R2348` (NARA T-314 roll 765, Generalkommando XXVII. A.K., August 1939 to January 1940, with a Lille folder of May 1940). Frame rule for this roll: the stamped frame counter = PDF page − 5 (pages 1-5 carry no counter). Division level and up only; the Kommandantur der Befestigungen bei Aachen ("Division Spang") and the Festungs-Pionier-Stäbe have no unit records and stay in the notes, as in the roll 34 pass.
+
+### Frame citations added to the pass-1 rows (batch 1)
+
+The 32 `R2348` claims of pass 1 cited the PDF page only. Each was re-checked against the full-read note of its page and is confirmed as entered; the frame is added to source_locator and notes, with a Review sentence in notes. Nothing else changed.
+
+- **`C14660`**, **`C14665`**, **`C14668`**, **`C14661`**, **`C14669`**, **`C14666`**, **`C14667`**, **`C14664`**, **`C14663`**, **`C14662`**: old value "PDF page 177", new value "PDF page 177 (frame 172)".
+- **`C14677`**, **`C14679`**, **`C14684`**, **`C14678`**, **`C14681`**, **`C14680`**, **`C14682`**, **`C14683`**, **`C14685`**: old value "PDF page 160", new value "PDF page 160 (frame 155)".
+- **`C14673`**, **`C14670`**, **`C14675`**, **`C14672`**, **`C14671`**, **`C14676`**, **`C14674`**: old value "PDF pages 168-169", new value "PDF pages 168-169 (frames 163-164)".
+- **`C14656`**, **`C14657`**: old value "PDF page 255", new value "PDF page 255 (frame 250)".
+- **`C14686`**: old value "PDF page 162", new value "PDF page 162 (frame 157)".
+- **`C14687`**: old value "PDF page 147", new value "PDF page 147 (frame 142)".
+- **`C14658`**: old value "PDF page 248", new value "PDF page 248 (frame 243)".
+- **`C14659`**: old value "PDF page 185", new value "PDF page 185 (frame 180)".
+
 ## 5 December 2026 — NARA T-312 roll 34 claims pass (branch nara-t312-034-claims)
 
 **Scope (Scott pt818u, 5 December 2026: "Break the work into smaller commits so you can check usage as you go").** Corrections to the existing `R2345` claims (NARA T-312 roll 34, Armeeoberkommando 5, August-October 1939) after the full read of all 688 PDF pages. Each frame was re-read on the frame counter of the page image. Frame rule for this roll: frame = 7542943 − PDF page for pages 688-191, frame = 7542942 − PDF page for pages 189-1 (page 190 is a blank strip).

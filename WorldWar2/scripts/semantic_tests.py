@@ -9138,7 +9138,8 @@ def scenario_388_nara_t314_238_entry():
     want = {'C14821': ('GER-INF-231D', '1939-09-26', 'PL3652', '0.7', 'GER-AA-00AAA'), 'C14822': ('GER-COR-005C', '1939-10-10', 'PL5450', '0.7', 'GER-ARMY-004A'),
             'C14823': ('GER-INF-022D', '1939-09-03', 'PL5385', '0.5', 'GER-COR-005C'), 'C14824': ('GER-INF-254D', '1939-09-02', 'PL0761', '0.7', 'GER-COR-005C'),
             'C14825': ('GER-INF-254D', '1939-09-07', 'PL3613', '0.7', 'GER-COR-030C39'), 'C14826': ('GER-INF-251D', '1939-09-06', 'PL2482', '0.5', 'GER-COR-005C'),
-            'C14827': ('GER-INF-269D', '1939-09-08', 'PL0420', '0.5', 'GER-COR-030C39'), 'C14828': ('GER-INF-211D', '1939-10-24', 'PL3652', '0.5', 'GER-COR-005C'),
+            'C14827': ('GER-INF-269D', '1939-09-08', 'PL0420', '0.3', 'GER-COR-030C39'),  # confidence old 0.5, new 0.3 (roll 34 relation decisions, Scott t823s3741)
+            'C14828': ('GER-INF-211D', '1939-10-24', 'PL3652', '0.5', 'GER-COR-005C'),
             'C14829': ('GER-INF-087D', '1939-11-20', 'PL5490', '0.5', 'GER-COR-005C'), 'C14830': ('GER-INF-087D', '1939-12-14', 'PL5451', '0.7', 'GER-COR-005C'),  # confidence old 0.5, new 0.7 (follow-up, Scott pt756u; scenario 389)
             'C14831': ('GER-COR-005C', '1940-01-04', 'PL0591', '0.7', ''), 'C14832': ('GER-INF-062D', '1940-01-04', 'PL5385', '0.5', 'GER-COR-002C'),
             'C14833': ('GER-INF-087D', '1940-01-04', 'PL5451', '0.5', 'GER-COR-002C'), 'C14834': ('GER-INF-211D', '1940-01-04', 'PL3652', '0.5', 'GER-COR-002C')}
@@ -9217,11 +9218,12 @@ def scenario_389_nara_t314_238_followup():
             ('GER-INF-087D', 'GER-COR-007C', 'unspecified_subordination', '1939-09-26', '1939-09-28', 'alternate'),
             ('GER-INF-211D', 'GER-COR-007C', 'unspecified_subordination', '1939-09-26', '1939-10-17', 'alternate'),
             ('GER-INF-216D', 'GER-COR-007C', 'unspecified_subordination', '1939-09-26', '1939-10-17', 'alternate')])
-    # published starts and ends kept; only valid_to_earliest of three inferred ends raised to the new last listing (old values in the changelog)
+    # published starts and ends kept; valid_to_earliest of inferred ends follows the last listing (old values in the changelog).
+    # CR4176 valid_to_earliest: 1939-09-07 in the T-314 roll 238 follow-up, raised to 1939-09-24 by C14918 (T-312 roll 34 conflicts review, 7 December 2026).
     kept = [(rels[r]['valid_from'], rels[r]['valid_to'], rels[r]['valid_to_earliest'], rels[r]['status'])
             for r in ('CR4176', 'CR4183', 'CR4177', 'CR4184', 'CR4185', 'CR4218', 'CR4232', 'CR4197', 'CR4282')]
     expect(s + ': VI. A.K. relations, CR4184, CR4185, CR4218, CR4232, CR4197 and CR4282 keep their start and end dates', kept,
-           [('1939-09-01', '1939-10-22', '1939-09-07', 'preferred'), ('1939-09-23', '1939-10-17', '1939-10-05', 'preferred'), ('1939-09-04', '1939-10-17', '1939-09-07', 'preferred'),
+           [('1939-09-01', '1939-10-22', '1939-09-24', 'preferred'), ('1939-09-23', '1939-10-17', '1939-10-05', 'preferred'), ('1939-09-04', '1939-10-17', '1939-09-07', 'preferred'),
             ('1939-09-04', '1939-10-17', '1939-09-22', 'preferred'), ('1939-09-10', '1939-10-06', '1939-10-02', 'preferred'), ('1939-09-15', '1939-09-25', '1939-09-19', 'preferred'),
             ('1939-09-02', '1939-09-08', '1939-09-04', 'preferred'), ('1939-09-09', '1939-10-17', '1939-09-09', 'preferred'), ('1940-01-04', '', '', 'preferred')])
 

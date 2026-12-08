@@ -31,6 +31,20 @@ Source for all rows: `R2344`, item W 544/a (KTB Nr. 1 of the Korps-Kdo. XII, 25 
 - **`CR4310`** (new): 34. Division under the XII. A.K., 1939-09-01 to 1939-09-13 (same basis; `CR4255` starts 14 September).
 - **`CR4311`** (new): 15. Division under the XII. A.K., 1939-09-01 to 1939-09-11 (narrative); `CR4256` (same pair from 12 September 1939) keeps its published start.
 
+### XII. A.K. on the Saar front, November 1939-May 1940, and the 60. and 257. Division (batch 3)
+
+Each new row: old value none, new value the row; read on the page image during the full read; `operation_id` `OP-PRE-INVASION`.
+
+- **`C14959`** (new): `GER-COR-012C`, 1939-11-29, St. Wendel (`PL5382`, Harschberger Hof), headquarters, 0.7; Korpsbefehl Nr. 84 (R2356 page 979, frame 983). Parent `GER-ARMY-001A`, `CR4104` (observed_during).
+- **`C14960`** (new): `GER-COR-012C`, 1940-01-01, St. Wendel, headquarters, 0.7; KTB Nr. 3 margin "O.U. St. Wendel 1.1.-11.5.40" (R2344 page 140, frame 134). `CR4104`.
+- **`C14962`** (new): `GER-COR-012C`, 1940-05-12, Saarbrücken (`PL0576`), headquarters (Korpsgefechtsstand), `hq_move`, 0.7; KTB Nr. 4 margin "O.U. Saarbrücken" (R2344 page 237, frame 231) and the Korpsbefehl of 12 May 1940 (R2356 page 1147, frame 1153). `CR4104`.
+- **`C14961`** (new): `GER-INF-060D`, 1940-04-11, Sulzbach (`PL5394`), headquarters, `subordinate_assignment`, 0.7; Korpsbefehl Nr. 155 of 10 April 1940 (R2356 page 1117, frame 1123). Parent `GER-COR-012C`, relation **`CR4312`** (new, asserts_start).
+- **`C14963`** (new): `GER-INF-257D`, 1940-05-19, Mörsbach (`PL5412`), headquarters, `subordinate_assignment`, 0.7; Korpsbefehl Nr. 177 (R2356 page 1161, frame 1167). Parent `GER-COR-012C`, relation **`CR4313`** (new, asserts_start).
+- **`CR4312`** (new): 60. Division under the XII. A.K., 1940-04-11 (order, ordered_date 1940-04-10) to 1940-05-17 09:00 (order: relief order of 15 May, R2356 page 1150, frame 1156; Korpsbefehl Nr. 176 of 17 May, page 1159, frame 1165, hands the division directly to the A.O.K. 1). `C14903` (20 May, Sulzbach, no parent) unchanged.
+- **`CR4313`** (new): 257. Division under the XII. A.K., 1940-05-19 20:00 (order) to 1940-05-30 (inferred; valid_to_earliest 1940-05-25, the Lagebericht overlay, R2344 page 439, frame 434). The war diary of 31 May (page 481, frame 477) names only the 268. and 75. Division as now under the corps; left for review.
+- **Reference metadata** (`data/references_meta.csv`): `R2344` full_citation old value "... item W 544/b, Kriegstagebuch Nr. 2 der Abt. Ia, 12 September-31 December 1939.", new value adds "also the other war diaries and Anlagen on the roll: W 544/a, W 544/c, W 544/d, W 544/e-f, W 3028/a, W 3028/b and W 3028/d ..., PDF pages 8-750"; `R2356` full_citation old value "item W 5872/a ... (Korpsbefehle Nr. 1 ff. ..., 27 August-December 1939), PDF pages 752-995", new value "items W 5872/a and W 5872/b ... (Korpsbefehle Nr. 1-181 and special orders ..., 27 August 1939-24 May 1940), PDF pages 751-1173". Reason: the rows of this pass cite those items; short titles unchanged.
+- Batch 2 rows `C14955`-`C14958`: the source URL is the `R2344` catalog page (as for `C14614`), and the Wikipedia coordinate URL is the API form used by `R001`; corrected in this batch before publication (rows new on this branch).
+
 ## 7 December 2026 — NARA T-314 roll 765 claims pass (branch nara-t314-765-claims)
 
 **Scope (Scott, 7 December 2026: "Ok, let's do 765").** Corrections, caveats and new rows from the full read of all 1008 PDF pages of `R2348` (NARA T-314 roll 765, Generalkommando XXVII. A.K., August 1939 to January 1940, with a Lille folder of May 1940). Frame rule for this roll: the stamped frame counter = PDF page − 5 (pages 1-5 carry no counter). Division level and up only; the Kommandantur der Befestigungen bei Aachen ("Division Spang") and the Festungs-Pionier-Stäbe have no unit records and stay in the notes, as in the roll 34 pass.

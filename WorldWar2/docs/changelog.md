@@ -18,6 +18,19 @@ The 8 `R2344` claims and the 5 `R2356` claims cited the PDF page only. Each was 
 - **`C14775`**, **`C14777`**: old value "PDF page 816", new value "PDF page 816 (frame 818)".
 - **`C14776`**: old value "PDF pages 813-815", new value "PDF pages 813-815 (frames 815-817)".
 
+### XII. A.K. and its divisions on 1 September 1939, from the Kriegstagebuch Nr. 1 (batch 2)
+
+Source for all rows: `R2344`, item W 544/a (KTB Nr. 1 of the Korps-Kdo. XII, 25 August-11 September 1939), read on the page images during the full read. Each row: old value none, new value the row; `operation_id` `OP-PRE-INVASION` (before 7 September). Facts dated before 1 September are cited for the start but the rows start on 1 September, as for the other western_europe rows.
+
+- **`C14955`** (new): `GER-COR-012C`, 1939-09-01, St. Wendel (`PL5382`, Langenfelderhof 2.5 km east), headquarters, 0.7; KTB 1 of 26 August (page 25, frame 19; margin "O.U. St. Wendel bis 11.5.40"), Korpsbefehl Nr. 2 (page 758, frame 759), KTB title page (page 17, frame 11). Parent `GER-ARMY-001A`, relation **`CR4308`** (new).
+- **`C14956`** (new): `GER-INF-079D`, 1939-09-01, Merzig sector (`PL1054`), sector_center, 0.5; takes command of the sector on 31 August 13.00 (pages 31 and 33, frames 25 and 27). Parent `GER-COR-012C`, relation **`CR4309`** (new).
+- **`C14957`** (new): `GER-INF-034D`, 1939-09-01, Saarlautern sector (`PL0433`), sector_center, 0.5; under the corps from 27 August 20.00 (pages 26 and 28, frames 20 and 22). Parent `GER-COR-012C`, relation **`CR4310`** (new).
+- **`C14958`** (new): `GER-INF-015D`, 1939-09-01, Saarbrücken and Warndt sector (`PL0576`), sector_center, 0.5; under the corps from 27 August 20.00 (page 28, frame 22), line in the Warndt on 9 September (page 49, frame 43). Parent `GER-COR-012C`, relation **`CR4311`** (new).
+- **`CR4308`** (new): XII. A.K. under the A.O.K. 1, 1939-09-01 (claim date) to 1939-09-11 (narrative: the KTB title page, "subordinated from 26.8.39 to 11.9.39 to A.O.K. 1"). `CR4104` (same pair from 12 September 1939) keeps its published start; the two rows meet without a gap. `C14885` (2 September 1939, no parent) is not changed.
+- **`CR4309`** (new): 79. Division under the XII. A.K., 1939-09-01 to 1939-09-13 (narrative; valid_to_earliest 1939-09-11, the A.O.K. 1 regrouping on page 53, frame 47; `CR4249` to the XXX. A.K. starts 14 September).
+- **`CR4310`** (new): 34. Division under the XII. A.K., 1939-09-01 to 1939-09-13 (same basis; `CR4255` starts 14 September).
+- **`CR4311`** (new): 15. Division under the XII. A.K., 1939-09-01 to 1939-09-11 (narrative); `CR4256` (same pair from 12 September 1939) keeps its published start.
+
 ## 7 December 2026 — NARA T-314 roll 765 claims pass (branch nara-t314-765-claims)
 
 **Scope (Scott, 7 December 2026: "Ok, let's do 765").** Corrections, caveats and new rows from the full read of all 1008 PDF pages of `R2348` (NARA T-314 roll 765, Generalkommando XXVII. A.K., August 1939 to January 1940, with a Lille folder of May 1940). Frame rule for this roll: the stamped frame counter = PDF page − 5 (pages 1-5 carry no counter). Division level and up only; the Kommandantur der Befestigungen bei Aachen ("Division Spang") and the Festungs-Pionier-Stäbe have no unit records and stay in the notes, as in the roll 34 pass.

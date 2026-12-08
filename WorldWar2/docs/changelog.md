@@ -45,6 +45,30 @@ Each new row: old value none, new value the row; read on the page image during t
 - **Reference metadata** (`data/references_meta.csv`): `R2344` full_citation old value "... item W 544/b, Kriegstagebuch Nr. 2 der Abt. Ia, 12 September-31 December 1939.", new value adds "also the other war diaries and Anlagen on the roll: W 544/a, W 544/c, W 544/d, W 544/e-f, W 3028/a, W 3028/b and W 3028/d ..., PDF pages 8-750"; `R2356` full_citation old value "item W 5872/a ... (Korpsbefehle Nr. 1 ff. ..., 27 August-December 1939), PDF pages 752-995", new value "items W 5872/a and W 5872/b ... (Korpsbefehle Nr. 1-181 and special orders ..., 27 August 1939-24 May 1940), PDF pages 751-1173". Reason: the rows of this pass cite those items; short titles unchanged.
 - Batch 2 rows `C14955`-`C14958`: the source URL is the `R2344` catalog page (as for `C14614`), and the Wikipedia coordinate URL is the API form used by `R001`; corrected in this batch before publication (rows new on this branch).
 
+### Maginot Line breakthrough, pursuit to the Vosges and occupation, May-July 1940 (batch 4)
+
+Source: `R2344`, item W 3028/a (Kriegstagebuch Nr. 1 der Abt. Ia, French campaign) and W 3028/b (Anlagen), read on the page images during the full read (fire-damaged sheets read at zoom). Each new row: old value none, new value the row; `operation_id` `OP-PRE-INVASION`, as for the other 1940 West rows. The corps battle-headquarters rows carry the time of the move in notes; the XII. A.K. rows of 15-22 June are linked to `CR4104` (observed_during). The 23 June row at Plombières is already `C14881` and was not repeated.
+
+- **`C14964`** (new): `GER-INF-268D`, 1940-06-01, Klarenthal (`PL5523`, new), headquarters, `arrival`, 0.7; Div.-St.Qu. Klarenthal (page 483, frame 479; page 481, frame 477). Parent `GER-COR-012C`, relation **`CR4314`** (new, asserts_start).
+- **`C14965`** (new): `GER-INF-198D`, 1940-06-15, Forbach (`PL0971`), headquarters, `subordinate_assignment`, 0.7; war diary 15 June 15.00 (page 503, frame 499) and message Anlage 13 "Div. Stabsquartier Forbach" (page 588, frame 586). Parent `GER-COR-012C`, relation **`CR4315`** (new, asserts_start).
+- **`C14966`** (new): `GER-COR-012C`, 1940-06-15, Saint-Jean-Rohrbach (`PL5520`, new), K.Gef.Std. from 18.00 (page 505, frame 501).
+- **`C14967`** (new): `GER-COR-012C`, 1940-06-16, Bassing (`PL5521`, new), K.Gef.Std. from 22.00 (page 507, frame 503; page 619, frame 617).
+- **`C14968`** (new): `GER-COR-012C`, 1940-06-18, Hellocourt (`PL5522`, new; the war diary writes "Hellecourt"), K.Gef.Std. in the Schloss from 15.45 (page 513, frame 509; page 619, frame 617; page 604, frame 602).
+- **`C14969`** (new): `GER-COR-012C`, 1940-06-20, Herbéviller (`PL2030`), K.Gef.Std. (Mairie) from 10.00 (page 518, frame 514).
+- **`C14970`** (new): `GER-COR-012C`, 1940-06-21, Baccarat (`PL0025`), K.Gef.Std. (château) from 10.00 (page 520, frame 516).
+- **`C14974`** (new): `GER-COR-012C`, 1940-06-22, Rambervillers (`PL0829`), K.Gef.Std. (château) from 14.00 (page 522, frame 518).
+- **`C14971`** (new): `GER-INF-268D`, 1940-06-21, Thaon-les-Vosges (`PL5503`), Div.Gef.Std. (page 522, frame 518). `CR4314`.
+- **`C14972`** (new): `GER-INF-198D`, 1940-06-21, north of Rambervillers (`PL0829`), Div.Gef.Std., precision 5 km (page 522, frame 518). `CR4315`.
+- **`C14973`** (new): `GER-INF-075D`, 1940-06-21, Grandvillers (`PL1965`), Div.Gef.Std. (page 522, frame 518). `CR4131`.
+- **`C14975`** (new): `GER-COR-012C`, 1940-07-10, Vittel (`PL3894`), K.H.Qu., occupation force in the Vosges and Haute-Marne (page 534, frame 530; page 536, frame 532). Parent `GER-ARMY-001A`, relation **`CR4316`** (new, asserts_start).
+- **`CR4314`** (new): 268. Division under the XII. A.K. from 1940-05-31 (narrative, ordered_date 1940-05-30; war diary page 481, frame 477), open at the last claim.
+- **`CR4315`** (new): 198. Division under the XII. A.K. from 1940-06-15 15:00 (narrative; the message gives "probably 21.00"), open at the last claim.
+- **`CR4316`** (new): XII. A.K. under the A.O.K. 1 from 1940-07-08 (narrative; activity report page 536, frame 532), open at the last claim. A separate row from `CR4104`, whose inferred end of 30 June 1940 (from `C8887`, no higher unit) is not changed.
+- **`CR4130`** (268. Division under the XXIV. A.K.): valid_to old value blank, new value 1940-05-30; valid_to_earliest old value blank, new value 1939-11-07; valid_to_basis old value open_at_last_claim, new value inferred; reason: the division is under the XII. A.K. from 31 May 1940 (`CR4314`); the roll does not date its departure from the XXIV. A.K.; left for review. valid_from unchanged.
+- **`CR4131`** (75. Division under the XII. A.K.): valid_to old value blank, new value 1940-06-23; valid_to_basis old value open_at_last_claim, new value narrative; reason: war diary of 23 June 1940 (page 524, frame 520), the 75. Division leaves the corps for the time being and comes directly under the Armee. valid_from unchanged.
+- **Places** (new, OpenStreetMap Nominatim `R002`, searched 7 December 2026): **`PL5520`** Saint-Jean-Rohrbach (49.0252, 6.8831), **`PL5521`** Bassing (48.8684, 6.8014), **`PL5522`** Hellocourt, Maizières-lès-Vic (48.6993, 6.8017), **`PL5523`** Klarenthal, Saarbrücken (49.2307, 6.8974).
+- **Left open (not changed):** `CR4164` (252. Division) and `CR4167` (258. Division) under the XII. A.K.: both divisions are in the corps in the Korpsbefehle to 24 May 1940, but the war diary of 31 May names only the 268. and 75. Division; no page of the roll says where they went.
+
 ## 7 December 2026 — NARA T-314 roll 765 claims pass (branch nara-t314-765-claims)
 
 **Scope (Scott, 7 December 2026: "Ok, let's do 765").** Corrections, caveats and new rows from the full read of all 1008 PDF pages of `R2348` (NARA T-314 roll 765, Generalkommando XXVII. A.K., August 1939 to January 1940, with a Lille folder of May 1940). Frame rule for this roll: the stamped frame counter = PDF page − 5 (pages 1-5 carry no counter). Division level and up only; the Kommandantur der Befestigungen bei Aachen ("Division Spang") and the Festungs-Pionier-Stäbe have no unit records and stay in the notes, as in the roll 34 pass.

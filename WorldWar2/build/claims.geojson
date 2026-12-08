@@ -11856,6 +11856,206 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     7.1696,
+     49.467
+    ]
+   },
+   "properties": {
+    "claim_id": "C14955",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-012C",
+    "unit_name": "XII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-09-01",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Walter Schroth",
+    "commander_on_date_person_id": "PE0732",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "narrative",
+    "place_id": "PL5382",
+    "location_name": "St. Wendel, Saarland (Langenfelderhof, 2.5 km east of St. Wendel)",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Corps headquarters (K.H.Qu.) at the Langenfelderhof east of St. Wendel, under the A.O.K. 1, with the 79., 34., 15. and 52. Division in the Saar position",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-09-01",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2344;R002",
+    "source_locator": "R2344: PDF page 25 (frame 19), item W 544/a, Kriegstagebuch Nr. 1 of the Korps-Kdo. XII (fair copy), 26 August-11 September 1939, entries of 25-26 August 1939 with the margin note \"O.U. St. Wendel bis 11.5.40\", and PDF page 17 (frame 11), title page of the KTB, and PDF page 758 (frame 759), item W 5872/a, Korpsbefehl Nr. 2, point 6",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.6375,
+     49.4427
+    ]
+   },
+   "properties": {
+    "claim_id": "C14956",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-079D",
+    "unit_name": "79th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-01",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL1054",
+    "location_name": "Merzig, Saarland",
+    "location_represents": "sector_center",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "Division in the Merzig sector of the Saar position (right wing of the XII. A.K.)",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-09-01",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2344;R002",
+    "source_locator": "R2344: PDF pages 31 and 33 (frames 25 and 27), item W 544/a, Kriegstagebuch Nr. 1 of the Korps-Kdo. XII (fair copy), 26 August-11 September 1939, entries of 30-31 August 1939, and PDF page 53 (frame 47), entry of 11 September 1939",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.75,
+     49.3167
+    ]
+   },
+   "properties": {
+    "claim_id": "C14957",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-034D",
+    "unit_name": "34th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-01",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Hans Behlendorff",
+    "commander_on_date_person_id": "PE0726",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "narrative",
+    "place_id": "PL0433",
+    "location_name": "Saarlouis, Saarland",
+    "location_represents": "sector_center",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "Division in the centre of the corps between Merzig and Saarlautern",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-09-01",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2344;R001",
+    "source_locator": "R2344: PDF pages 26 and 28 (frames 20 and 22), item W 544/a, Kriegstagebuch Nr. 1 of the Korps-Kdo. XII (fair copy), 26 August-11 September 1939, entries of 26-27 August 1939, and PDF page 53 (frame 47), entry of 11 September 1939",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.0,
+     49.2333
+    ]
+   },
+   "properties": {
+    "claim_id": "C14958",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-015D",
+    "unit_name": "15th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-09-01",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Walter Behschnitt",
+    "commander_on_date_person_id": "PE0724",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "narrative",
+    "place_id": "PL0576",
+    "location_name": "Saarbrücken, Saarland",
+    "location_represents": "sector_center",
+    "precision_km": 10,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "Division in the centre of the corps, sector in front of Saarbrücken and the Warndt",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-09-01",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2344;R001",
+    "source_locator": "R2344: PDF pages 26 and 28 (frames 20 and 22), item W 544/a, Kriegstagebuch Nr. 1 of the Korps-Kdo. XII (fair copy), 26 August-11 September 1939, entries of 26-27 August 1939, and PDF page 49 (frame 43), entry of 9 September 1939",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      20.3667,
      53.1167
     ]
@@ -33647,7 +33847,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2356;R002",
-    "source_locator": "R2356: PDF pages 806-807, item W 5872/a, Korpsbefehl Nr. 21 of the Gen.Kdo. XII. A.K., Abt. Ia, K.H.Qu. 12.9.39, with PDF pages 756 and 758, item W 5872/a, Korpsbefehl Nr. 1 of 27 August 1939 and its sequel, which give K.H.Qu. Langenfelderhof, 2.5 km ostw. St. Wendel",
+    "source_locator": "R2356: PDF pages 806-807 (frames 808-809), item W 5872/a, Korpsbefehl Nr. 21 of the Gen.Kdo. XII. A.K., Abt. Ia, K.H.Qu. 12.9.39, with PDF pages 756 and 758 (frames 757 and 759), item W 5872/a, Korpsbefehl Nr. 1 of 27 August 1939 and its sequel, which give K.H.Qu. Langenfelderhof, 2.5 km ostw. St. Wendel",
     "sidc": "10061000221210000000"
    }
   },
@@ -35597,7 +35797,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2356;R002",
-    "source_locator": "R2356: PDF pages 806-807, item W 5872/a, Korpsbefehl Nr. 21 of the Gen.Kdo. XII. A.K., Abt. Ia, K.H.Qu. 12.9.39, with PDF pages 809-810, item W 5872/a, Korpsbefehl Nr. 23 of the Gen.Kdo. XII. A.K., 13.9.39 (sheet 2, item 5: Befehlsübernahme durch XXX. A.K.)",
+    "source_locator": "R2356: PDF pages 806-807 (frames 808-809), item W 5872/a, Korpsbefehl Nr. 21 of the Gen.Kdo. XII. A.K., Abt. Ia, K.H.Qu. 12.9.39, with PDF pages 809-810 (frames 811-812), item W 5872/a, Korpsbefehl Nr. 23 of the Gen.Kdo. XII. A.K., 13.9.39 (sheet 2, item 5: Befehlsübernahme durch XXX. A.K.)",
     "sidc": "10061000221210000000"
    }
   },
@@ -35647,7 +35847,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2356;R002",
-    "source_locator": "R2356: PDF page 816, item W 5872/a, Korpsbefehl Nr. 24 of the Gen.Kdo. XII. A.K., 14 September 1939",
+    "source_locator": "R2356: PDF page 816 (frame 818), item W 5872/a, Korpsbefehl Nr. 24 of the Gen.Kdo. XII. A.K., 14 September 1939",
     "sidc": "10061000211211000000"
    }
   },
@@ -35697,7 +35897,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2356;R002",
-    "source_locator": "R2356: PDF page 816, item W 5872/a, Korpsbefehl Nr. 24 of the Gen.Kdo. XII. A.K., 14 September 1939",
+    "source_locator": "R2356: PDF page 816 (frame 818), item W 5872/a, Korpsbefehl Nr. 24 of the Gen.Kdo. XII. A.K., 14 September 1939",
     "sidc": "10061000211211000000"
    }
   },
@@ -36897,7 +37097,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2356;R002",
-    "source_locator": "R2356: PDF pages 813-815, item W 5872/a, order Ia Nr. 151/39 geh. of the Gen.Kdo. XII. A.K., 14.9.1939, Einsatz der 75. Division",
+    "source_locator": "R2356: PDF pages 813-815 (frames 815-817), item W 5872/a, order Ia Nr. 151/39 geh. of the Gen.Kdo. XII. A.K., 14.9.1939, Einsatz der 75. Division",
     "sidc": "10061000211211000000"
    }
   },
@@ -42897,7 +43097,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2344;R002",
-    "source_locator": "R2344: p75, item W 544/b, Kriegstagebuch Nr. 2 of the Gen.Kdo. XII. A.K., entry of 19 September 1939",
+    "source_locator": "R2344: p75 (frame 69), item W 544/b, Kriegstagebuch Nr. 2 of the Gen.Kdo. XII. A.K., entry of 19 September 1939",
     "sidc": "10061000211211000000"
    }
   },
@@ -47597,7 +47797,7 @@
     "location_basis": "representative_point",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2344;R002",
-    "source_locator": "R2344: p81, item W 544/b, Kriegstagebuch Nr. 2 of the Gen.Kdo. XII. A.K., entry of 29 September 1939",
+    "source_locator": "R2344: p81 (frame 75), item W 544/b, Kriegstagebuch Nr. 2 of the Gen.Kdo. XII. A.K., entry of 29 September 1939",
     "sidc": "10061000211211000000"
    }
   },
@@ -48197,7 +48397,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2344;R2349;R002",
-    "source_locator": "R2344: p85, item W 544/b, Kriegstagebuch Nr. 2 of the Gen.Kdo. XII. A.K., entry of 4 October 1939; R2349: image 689 (frame 7505874), item W 564 m 2, Armeebefehle Nr. 3-34, A.O.K. 1, Ia, September-3 November 1939 (fire-damaged), Armee-Befehl of the A.O.K. 1, Ia Nr. 575/39 geh., A.H.Qu. 5 October 1939 (typed Nr. 18, image 686 (frame 7505871)), sheet 4, section VII",
+    "source_locator": "R2344: p85 (frame 79), item W 544/b, Kriegstagebuch Nr. 2 of the Gen.Kdo. XII. A.K., entry of 4 October 1939; R2349: image 689 (frame 7505874), item W 564 m 2, Armeebefehle Nr. 3-34, A.O.K. 1, Ia, September-3 November 1939 (fire-damaged), Armee-Befehl of the A.O.K. 1, Ia Nr. 575/39 geh., A.H.Qu. 5 October 1939 (typed Nr. 18, image 686 (frame 7505871)), sheet 4, section VII",
     "sidc": "10061000221210000000"
    }
   },
@@ -52747,7 +52947,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2344;R002",
-    "source_locator": "R2344: p96, item W 544/b, Kriegstagebuch Nr. 2 of the Gen.Kdo. XII. A.K., entry of 17 October 1939",
+    "source_locator": "R2344: p96 (frame 90), item W 544/b, Kriegstagebuch Nr. 2 of the Gen.Kdo. XII. A.K., entry of 17 October 1939",
     "sidc": "10061000211211000000"
    }
   },
@@ -67947,7 +68147,7 @@
     "location_basis": "representative_point",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2344;R002",
-    "source_locator": "R2344: p107, item W 544/b, Kriegstagebuch Nr. 2 of the Gen.Kdo. XII. A.K., entry of 31 October 1939",
+    "source_locator": "R2344: p107 (frame 101), item W 544/b, Kriegstagebuch Nr. 2 of the Gen.Kdo. XII. A.K., entry of 31 October 1939",
     "sidc": "10061000211211000000"
    }
   },
@@ -67997,7 +68197,7 @@
     "location_basis": "representative_point",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2344;R002",
-    "source_locator": "R2344: p107, item W 544/b, Kriegstagebuch Nr. 2 of the Gen.Kdo. XII. A.K., entries of 31 October and 2 November 1939",
+    "source_locator": "R2344: p107 (frame 101), item W 544/b, Kriegstagebuch Nr. 2 of the Gen.Kdo. XII. A.K., entries of 31 October and 2 November 1939",
     "sidc": "10061000211211000000"
    }
   },
@@ -69406,6 +69606,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     7.1696,
+     49.467
+    ]
+   },
+   "properties": {
+    "claim_id": "C14959",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-012C",
+    "unit_name": "XII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-11-29",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Walter Schroth",
+    "commander_on_date_person_id": "PE0732",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "narrative",
+    "place_id": "PL5382",
+    "location_name": "St. Wendel, Saarland (Harschberger Hof near St. Wendel)",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Corps headquarters (K.H.Qu.) at the Harschberger Hof near St. Wendel",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-11-29",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2356;R002",
+    "source_locator": "R2356: PDF page 979 (frame 983), item W 5872/a, Korpsbefehl Nr. 84 of the Gen.Kdo. XII. A.K., Ia, K.H.Qu., 29 November 1939, item 5",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      6.6507,
      50.4368
     ]
@@ -70147,7 +70397,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2344;R002",
-    "source_locator": "R2344: PDF page 121, item W 544/b, Kriegstagebuch Nr. 2 of the Generalkommando XII. A.K., 12 September-31 December 1939, entry of 13 December 1939",
+    "source_locator": "R2344: PDF page 121 (frame 115), item W 544/b, Kriegstagebuch Nr. 2 of the Generalkommando XII. A.K., 12 September-31 December 1939, entry of 13 December 1939",
     "sidc": "10061000211211000000"
    }
   },
@@ -70397,7 +70647,7 @@
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
     "reference_ids": "R2344;R002",
-    "source_locator": "R2344: PDF pages 125 and 127, item W 544/b, Kriegstagebuch Nr. 2 of the Generalkommando XII. A.K., 12 September-31 December 1939, entries of 24 December 1939",
+    "source_locator": "R2344: PDF pages 125 and 127 (frames 119 and 121), item W 544/b, Kriegstagebuch Nr. 2 of the Generalkommando XII. A.K., 12 September-31 December 1939, entries of 24 December 1939",
     "sidc": "10061000211211000000"
    }
   },
@@ -70599,6 +70849,56 @@
     "reference_ids": "R2346;R002",
     "source_locator": "R2346: PDF pages 819-820 (frames 000814-000815), item W 168 c, Anlagen zum Kriegstagebuch (Abt. Ia) of the Generalkommando V. A.K., 21 August-31 December 1939, \"Besondere Anordnungen zum Korpsbefehl für die Vorbereitungen im Sofortfall\", item 1, with PDF pages 811-812 (frames 000806-000807), Ia Nr. 280/39 g.K. of 25 December 1939, items 4-6",
     "sidc": "10061000161211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.1696,
+     49.467
+    ]
+   },
+   "properties": {
+    "claim_id": "C14960",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-012C",
+    "unit_name": "XII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1940-01-01",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Walter Schroth",
+    "commander_on_date_person_id": "PE0732",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "narrative",
+    "place_id": "PL5382",
+    "location_name": "St. Wendel, Saarland",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Corps headquarters (O.U.) at St. Wendel; quiet front",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-01-01",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2344;R002",
+    "source_locator": "R2344: PDF page 140 (frame 134), item W 544/c, Kriegstagebuch Nr. 3 of the Gen.Kdo. XII. A.K., 1 January-29 February 1940, first text page, margin \"O.U. St. Wendel 1.1.-11.5.40\"",
+    "sidc": "10061000221210000000"
    }
   },
   {
@@ -71156,6 +71456,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     7.0614,
+     49.2996
+    ]
+   },
+   "properties": {
+    "claim_id": "C14961",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-060D",
+    "unit_name": "60th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1940-04-11",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5394",
+    "location_name": "Sulzbach/Saar, Saarland",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "subordinate_assignment",
+    "current_activity": "Division placed under the XII. A.K.; in the night 10/11 April it moves into the area Friedrichsthal - Neunkirchen, ready to relieve a division; Div. Stabsquartier Sulzbach",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-04-11",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2356;R002",
+    "source_locator": "R2356: PDF page 1117 (frame 1123), item W 5872/b, Korpsbefehle of the Generalkommando XII. A.K., Abt. Ia, December 1939-May 1940, Korpsbefehl Nr. 155, K.H.Qu., 10 April 1940, item 1, and PDF page 1150 (frame 1156), Korpsbefehl for the relief of the 60. Division (Ia Nr. 1408/40 geh.), 15 May 1940, item 6, and PDF page 1159 (frame 1165), Korpsbefehl Nr. 176, 17 May 1940, item 1",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      6.2604,
      49.9239
     ]
@@ -71556,6 +71906,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     7.0,
+     49.2333
+    ]
+   },
+   "properties": {
+    "claim_id": "C14962",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-012C",
+    "unit_name": "XII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1940-05-12",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0576",
+    "location_name": "Saarbrücken, Saarland",
+    "location_represents": "headquarters",
+    "precision_km": 5,
+    "confidence": 0.7,
+    "event_type": "hq_move",
+    "current_activity": "Corps battle headquarters (Korpsgefechtsstand) moved forward from St. Wendel to Saarbrücken for the attack of 12 May 1940 (60., 75. and 258. Division)",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-05-12",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2344;R2356;R001",
+    "source_locator": "R2344: PDF page 237 (frame 231), item W 544/d, Kriegstagebuch Nr. 4, Darstellung of 11-12 May 1940 (margin \"O.U. Saarbrücken\"); R2356: PDF page 1147 (frame 1153), item W 5872/b, Korpsbefehl of 12 May 1940, item 7 (\"Korpsgefechtsstand bleibt Saarbrücken\")",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      6.6465,
      49.2716
     ]
@@ -71899,6 +72299,56 @@
     "reference_ids": "R2349;R002",
     "source_locator": "R2349: image 310 (frame 7505495), item W 564 g 1, Anlage Nr. 1 zum Kriegstagebuch Nr. 11, Tagesmeldungen, A.O.K. 1, Führungsabteilung, 18-28 May 1940 (fire-damaged), Abendmeldung of the A.O.K. 1, 19 May 1940",
     "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.3938,
+     49.2998
+    ]
+   },
+   "properties": {
+    "claim_id": "C14963",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-257D",
+    "unit_name": "257th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1940-05-19",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5412",
+    "location_name": "Mörsbach (Zweibrücken), Rheinland-Pfalz",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "subordinate_assignment",
+    "current_activity": "Division (Gefechtsstand Mörsbach) placed under the XII. A.K. from 19 May 1940 20.00, on the left wing of the corps next to the Höheres Kommando XXXVII",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-05-19",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2356;R002",
+    "source_locator": "R2356: PDF page 1161 (frame 1167), item W 5872/b, Korpsbefehle of the Generalkommando XII. A.K., Abt. Ia, December 1939-May 1940, Korpsbefehl Nr. 177, K.Gef.Std., 19 May 1940, item 1",
+    "sidc": "10061000211211000000"
    }
   },
   {
@@ -72806,6 +73256,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.8974,
+     49.2307
+    ]
+   },
+   "properties": {
+    "claim_id": "C14964",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-268D",
+    "unit_name": "268th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1940-06-01",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5523",
+    "location_name": "Klarenthal (Saarbrücken), Saarland",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "arrival",
+    "current_activity": "Division moved into quarters around Habach - Dilsburg - Güchenbach - Altenkessel - Klarenthal - Krughütte for the Maginot Line breakthrough; Div.-St.Qu. Klarenthal",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-06-01",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2344;R002",
+    "source_locator": "R2344: PDF page 483 (frame 479), item W 3028/a, Kriegstagebuch Nr. 1 der Abt. Ia of the Gen.Kdo. XII. A.K. (French campaign), entry of 1 June 1940, and PDF page 481 (frame 477), entry of 31 May 1940",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      3.3422,
      49.8969
     ]
@@ -73156,6 +73656,106 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.8959,
+     49.1863
+    ]
+   },
+   "properties": {
+    "claim_id": "C14965",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-198D",
+    "unit_name": "198th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1940-06-15",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0971",
+    "location_name": "Forbach, Moselle",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "subordinate_assignment",
+    "current_activity": "Division placed under the XII. A.K. during the Maginot Line breakthrough, in its quarters area; Div. Stabsquartier Forbach; to be ready to move south on 16 June",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-06-15",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2344;R002",
+    "source_locator": "R2344: PDF page 503 (frame 499), item W 3028/a, Kriegstagebuch Nr. 1 der Abt. Ia of the Gen.Kdo. XII. A.K. (French campaign), entry of 15 June 1940, 15.00, and PDF page 588 (frame 586), item W 3028/b, Anlagen zum KTB Nr. 1 Ia, Band I Anlage 13, message of the XII. A.K. to the 198. Div., 15 June 1940",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.8831,
+     49.0252
+    ]
+   },
+   "properties": {
+    "claim_id": "C14966",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-012C",
+    "unit_name": "XII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1940-06-15",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5520",
+    "location_name": "Saint-Jean-Rohrbach, Moselle",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_move",
+    "current_activity": "Corps battle headquarters moved to St. Jean-Rohrbach during the breakthrough of the Maginot Line and the pursuit to the Albe",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-06-15",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2344;R002",
+    "source_locator": "R2344: PDF page 505 (frame 501), item W 3028/a, Kriegstagebuch Nr. 1 der Abt. Ia of the Gen.Kdo. XII. A.K. (French campaign), entry of 15 June 1940, 18.00 (margin \"K.Gef.Std. St. Jean Rohrbach\"), and PDF page 503 (frame 499), same day",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      2.6999,
      48.4021
     ]
@@ -73198,6 +73798,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2347;R002",
     "source_locator": "R2347: PDF page 1128 (frame 0122), item W 5781/2, Kriegstagebuch Nr. 3 b (Abt. Ia) of the Generalkommando V. A.K., 10 May-25 June 1940 (the cover reads \"3 a [b?]\"), entries of 16-17 June 1940",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.8014,
+     48.8684
+    ]
+   },
+   "properties": {
+    "claim_id": "C14967",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-012C",
+    "unit_name": "XII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1940-06-16",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5521",
+    "location_name": "Bassing, Moselle",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_move",
+    "current_activity": "Corps battle headquarters moved to Bassing in the pursuit towards Dieuze",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-06-16",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2344;R002",
+    "source_locator": "R2344: PDF page 507 (frame 503), item W 3028/a, Kriegstagebuch Nr. 1 der Abt. Ia of the Gen.Kdo. XII. A.K. (French campaign), entry of 16 June 1940, 22.00 (margin \"K.Gef.Std. Bassing\"), and PDF page 619 (frame 617), item W 3028/b, Anlagen zum KTB Nr. 1 Ia, Anlage 30a, report on the corps headquarters",
     "sidc": "10061000221210000000"
    }
   },
@@ -73456,6 +74106,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     6.8017,
+     48.6993
+    ]
+   },
+   "properties": {
+    "claim_id": "C14968",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-012C",
+    "unit_name": "XII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1940-06-18",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5522",
+    "location_name": "Hellocourt (Maizières-lès-Vic), Moselle (Schloss Hellecourt)",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_move",
+    "current_activity": "Corps battle headquarters moved to the Schloss Hellecourt during the attack across the Rhine-Marne canal",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-06-18",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2344;R002",
+    "source_locator": "R2344: PDF page 513 (frame 509), item W 3028/a, Kriegstagebuch Nr. 1 der Abt. Ia of the Gen.Kdo. XII. A.K. (French campaign), entry of 18 June 1940, 15.45 (margin \"K.Gef.Std. Hellecourt\"), and PDF page 619 (frame 617), item W 3028/b, Anlagen zum KTB Nr. 1 Ia, Anlage 30a, and PDF page 604 (frame 602), Anlage 22, Korpsbefehl headed K.Gef.Std. Hellecourt, 19 June 1940",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      7.5865,
      48.2644
     ]
@@ -73598,6 +74298,306 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2347;R002",
     "source_locator": "R2347: PDF page 1140 (frame 0134), item W 5781/2, Kriegstagebuch Nr. 3 b (Abt. Ia) of the Generalkommando V. A.K., 10 May-25 June 1940 (the cover reads \"3 a [b?]\"), entries of 20-21 June 1940",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.7535,
+     48.5591
+    ]
+   },
+   "properties": {
+    "claim_id": "C14969",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-012C",
+    "unit_name": "XII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1940-06-20",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL2030",
+    "location_name": "Herbéviller, Meurthe-et-Moselle (Mairie)",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_move",
+    "current_activity": "Corps battle headquarters moved to Herbéviller for the attack across the Meurthe with the 268., 198. and 75. Division",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-06-20",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2344;R002",
+    "source_locator": "R2344: PDF page 518 (frame 514), item W 3028/a, Kriegstagebuch Nr. 1 der Abt. Ia of the Gen.Kdo. XII. A.K. (French campaign), entry of 20 June 1940, 10.00 (margin \"K.Gef.Std. Herbéviller - Mairie -\")",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.7389,
+     48.4492
+    ]
+   },
+   "properties": {
+    "claim_id": "C14970",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-012C",
+    "unit_name": "XII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1940-06-21",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0025",
+    "location_name": "Baccarat, Meurthe-et-Moselle (Château)",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_move",
+    "current_activity": "Corps battle headquarters moved to Baccarat (château) in the pursuit to the Moselle",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-06-21",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2344;R001",
+    "source_locator": "R2344: PDF page 520 (frame 516), item W 3028/a, Kriegstagebuch Nr. 1 der Abt. Ia of the Gen.Kdo. XII. A.K. (French campaign), entry of 21 June 1940, 10.00 (margin \"K.Gef.Std. Baccarat Château\")",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.4193,
+     48.2505
+    ]
+   },
+   "properties": {
+    "claim_id": "C14971",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-268D",
+    "unit_name": "268th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1940-06-21",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5503",
+    "location_name": "Thaon-les-Vosges, Vosges",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Division battle headquarters at Thaon after reaching the Moselle",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-06-21",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2344;R002",
+    "source_locator": "R2344: PDF page 522 (frame 518), item W 3028/a, Kriegstagebuch Nr. 1 der Abt. Ia of the Gen.Kdo. XII. A.K. (French campaign), entry of 21 June 1940 (Div.Gef.Stände)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.6361,
+     48.3466
+    ]
+   },
+   "properties": {
+    "claim_id": "C14972",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-198D",
+    "unit_name": "198th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1940-06-21",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0829",
+    "location_name": "Rambervillers, Vosges (north of)",
+    "location_represents": "headquarters",
+    "precision_km": 5,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Division battle headquarters north of Rambervillers",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-06-21",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2344;R002",
+    "source_locator": "R2344: PDF page 522 (frame 518), item W 3028/a, Kriegstagebuch Nr. 1 der Abt. Ia of the Gen.Kdo. XII. A.K. (French campaign), entry of 21 June 1940 (Div.Gef.Stände)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.6614,
+     48.2401
+    ]
+   },
+   "properties": {
+    "claim_id": "C14973",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-075D",
+    "unit_name": "75th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1940-06-21",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL1965",
+    "location_name": "Grandvillers, Vosges",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_observation",
+    "current_activity": "Division battle headquarters at Grandvillers, on the line Aydoilles - Vimenil - Grandvillers on the left wing of the corps",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-06-21",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2344;R002",
+    "source_locator": "R2344: PDF page 522 (frame 518), item W 3028/a, Kriegstagebuch Nr. 1 der Abt. Ia of the Gen.Kdo. XII. A.K. (French campaign), entry of 21 June 1940 (Div.Gef.Stände), and PDF page 520 (frame 516), same day, and PDF page 524 (frame 520), entry of 23 June 1940",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.6361,
+     48.3466
+    ]
+   },
+   "properties": {
+    "claim_id": "C14974",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-012C",
+    "unit_name": "XII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1940-06-22",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0829",
+    "location_name": "Rambervillers, Vosges (Château)",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_move",
+    "current_activity": "Corps battle headquarters moved to Rambervillers (château); the divisions reorganise and clear the ground won",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-06-22",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2344;R002",
+    "source_locator": "R2344: PDF page 522 (frame 518), item W 3028/a, Kriegstagebuch Nr. 1 der Abt. Ia of the Gen.Kdo. XII. A.K. (French campaign), entry of 22 June 1940, 14.00 (margin \"K.Gef.Std. Rambervillers Château\")",
     "sidc": "10061000221210000000"
    }
   },
@@ -74648,6 +75648,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R255;R002",
     "source_locator": "R255: Einsatz und Unterstellung",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.9419,
+     48.2021
+    ]
+   },
+   "properties": {
+    "claim_id": "C14975",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-012C",
+    "unit_name": "XII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1940-07-10",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL3894",
+    "location_name": "Vittel, Vosges",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.7,
+    "event_type": "hq_move",
+    "current_activity": "Corps headquarters (K.H.Qu.) at Vittel; occupation force in the Départements Vosges and Haute-Marne within the 1. Armee with the SS-Polizei-Division, 268. and 198. Division",
+    "operation_id": "OP-PRE-INVASION",
+    "operation": "Western Europe before the Normandy landings",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Pre-invasion",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-07-10",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2344;R002",
+    "source_locator": "R2344: PDF page 534 (frame 530), item W 3028/a, Kriegstagebuch Nr. 1 der Abt. Ia of the Gen.Kdo. XII. A.K. (French campaign), entry of 10 July 1940 (K.H.Qu. Vittel), and PDF page 536 (frame 532), Tätigkeitsbericht 11 July-9 August 1940, K.H.Qu. Vittel",
     "sidc": "10061000221210000000"
    }
   },

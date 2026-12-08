@@ -1,3 +1,88 @@
+## 7 December 2026 — NARA T-314 roll 500 claims pass (branch nara-t314-500-claims)
+
+**Scope (Scott, 7 December 2026: Phase 2 after the full read of roll 500).** Corrections, frames and new rows from the full read of all 1173 PDF pages of NARA T-314 roll 500 (Generalkommando XII. A.K.: Kriegstagebücher Nr. 1-4 and the war diary of the French campaign with Anlagen, August 1939 to October 1940, `R2344`; Korpsbefehle W 5872/a-b, August 1939 to May 1940, `R2356`). Frame rule for this roll: the stamped counter skips numbers, so the offset changes along the film (PDF page − 6 for pages 7-363, − 5 for 364-458, − 4 for 459-542, − 3 for 543-546, − 2 for 547-694, − 1 for 695, = for 696-733, + 1 for 734-793, + 2 for 794-911, + 3 for 912-964, + 4 for 965-1031, + 5 for 1032-1104, + 6 for 1105-1173; pages 1-6 carry no counter). Headquarters locations and command relations at division level and above only.
+
+### Frame citations added to the pass-1 and pass-2 rows (batch 1)
+
+The 8 `R2344` claims and the 5 `R2356` claims cited the PDF page only. Each was re-checked against the full-read note of its page and is confirmed as entered; the frame is added to source_locator (and to the same citation in notes), with a Review sentence in notes. Nothing else changed.
+
+- **`C14614`**: old value "p85", new value "p85 (frame 79)".
+- **`C14615`**: old value "p75", new value "p75 (frame 69)".
+- **`C14616`**: old value "p96", new value "p96 (frame 90)".
+- **`C14617`**: old value "p81", new value "p81 (frame 75)".
+- **`C14618`**, **`C14619`**: old value "p107", new value "p107 (frame 101)".
+- **`C14735`**: old value "PDF page 121", new value "PDF page 121 (frame 115)".
+- **`C14736`**: old value "PDF pages 125 and 127", new value "PDF pages 125 and 127 (frames 119 and 121)".
+- **`C14773`**: old value "PDF pages 806-807 ... PDF pages 756 and 758", new value "PDF pages 806-807 (frames 808-809) ... PDF pages 756 and 758 (frames 757 and 759)".
+- **`C14774`**: old value "PDF pages 806-807 ... PDF pages 809-810", new value "PDF pages 806-807 (frames 808-809) ... PDF pages 809-810 (frames 811-812)".
+- **`C14775`**, **`C14777`**: old value "PDF page 816", new value "PDF page 816 (frame 818)".
+- **`C14776`**: old value "PDF pages 813-815", new value "PDF pages 813-815 (frames 815-817)".
+
+### XII. A.K. and its divisions on 1 September 1939, from the Kriegstagebuch Nr. 1 (batch 2)
+
+Source for all rows: `R2344`, item W 544/a (KTB Nr. 1 of the Korps-Kdo. XII, 25 August-11 September 1939), read on the page images during the full read. Each row: old value none, new value the row; `operation_id` `OP-PRE-INVASION` (before 7 September). Facts dated before 1 September are cited for the start but the rows start on 1 September, as for the other western_europe rows.
+
+- **`C14955`** (new): `GER-COR-012C`, 1939-09-01, St. Wendel (`PL5382`, Langenfelderhof 2.5 km east), headquarters, 0.7; KTB 1 of 26 August (page 25, frame 19; margin "O.U. St. Wendel bis 11.5.40"), Korpsbefehl Nr. 2 (page 758, frame 759), KTB title page (page 17, frame 11). Parent `GER-ARMY-001A`, relation **`CR4308`** (new).
+- **`C14956`** (new): `GER-INF-079D`, 1939-09-01, Merzig sector (`PL1054`), sector_center, 0.5; takes command of the sector on 31 August 13.00 (pages 31 and 33, frames 25 and 27). Parent `GER-COR-012C`, relation **`CR4309`** (new).
+- **`C14957`** (new): `GER-INF-034D`, 1939-09-01, Saarlautern sector (`PL0433`), sector_center, 0.5; under the corps from 27 August 20.00 (pages 26 and 28, frames 20 and 22). Parent `GER-COR-012C`, relation **`CR4310`** (new).
+- **`C14958`** (new): `GER-INF-015D`, 1939-09-01, Saarbrücken and Warndt sector (`PL0576`), sector_center, 0.5; under the corps from 27 August 20.00 (page 28, frame 22), line in the Warndt on 9 September (page 49, frame 43). Parent `GER-COR-012C`, relation **`CR4311`** (new).
+- **`CR4308`** (new): XII. A.K. under the A.O.K. 1, 1939-09-01 (claim date) to 1939-09-11 (narrative: the KTB title page, "subordinated from 26.8.39 to 11.9.39 to A.O.K. 1"). `CR4104` (same pair from 12 September 1939) keeps its published start; the two rows meet without a gap. `C14885` (2 September 1939, no parent) is not changed.
+- **`CR4309`** (new): 79. Division under the XII. A.K., 1939-09-01 to 1939-09-13 (narrative; valid_to_earliest 1939-09-11, the A.O.K. 1 regrouping on page 53, frame 47; `CR4249` to the XXX. A.K. starts 14 September).
+- **`CR4310`** (new): 34. Division under the XII. A.K., 1939-09-01 to 1939-09-13 (same basis; `CR4255` starts 14 September).
+- **`CR4311`** (new): 15. Division under the XII. A.K., 1939-09-01 to 1939-09-11 (narrative); `CR4256` (same pair from 12 September 1939) keeps its published start.
+
+### XII. A.K. on the Saar front, November 1939-May 1940, and the 60. and 257. Division (batch 3)
+
+Each new row: old value none, new value the row; read on the page image during the full read; `operation_id` `OP-PRE-INVASION`.
+
+- **`C14959`** (new): `GER-COR-012C`, 1939-11-29, St. Wendel (`PL5382`, Harschberger Hof), headquarters, 0.7; Korpsbefehl Nr. 84 (R2356 page 979, frame 983). Parent `GER-ARMY-001A`, `CR4104` (observed_during).
+- **`C14960`** (new): `GER-COR-012C`, 1940-01-01, St. Wendel, headquarters, 0.7; KTB Nr. 3 margin "O.U. St. Wendel 1.1.-11.5.40" (R2344 page 140, frame 134). `CR4104`.
+- **`C14962`** (new): `GER-COR-012C`, 1940-05-12, Saarbrücken (`PL0576`), headquarters (Korpsgefechtsstand), `hq_move`, 0.7; KTB Nr. 4 margin "O.U. Saarbrücken" (R2344 page 237, frame 231) and the Korpsbefehl of 12 May 1940 (R2356 page 1147, frame 1153). `CR4104`.
+- **`C14961`** (new): `GER-INF-060D`, 1940-04-11, Sulzbach (`PL5394`), headquarters, `subordinate_assignment`, 0.7; Korpsbefehl Nr. 155 of 10 April 1940 (R2356 page 1117, frame 1123). Parent `GER-COR-012C`, relation **`CR4312`** (new, asserts_start).
+- **`C14963`** (new): `GER-INF-257D`, 1940-05-19, Mörsbach (`PL5412`), headquarters, `subordinate_assignment`, 0.7; Korpsbefehl Nr. 177 (R2356 page 1161, frame 1167). Parent `GER-COR-012C`, relation **`CR4313`** (new, asserts_start).
+- **`CR4312`** (new): 60. Division under the XII. A.K., 1940-04-11 (order, ordered_date 1940-04-10) to 1940-05-17 09:00 (order: relief order of 15 May, R2356 page 1150, frame 1156; Korpsbefehl Nr. 176 of 17 May, page 1159, frame 1165, hands the division directly to the A.O.K. 1). `C14903` (20 May, Sulzbach, no parent) unchanged.
+- **`CR4313`** (new): 257. Division under the XII. A.K., 1940-05-19 20:00 (order) to 1940-05-30 (inferred; valid_to_earliest 1940-05-25, the Lagebericht overlay, R2344 page 439, frame 434). The war diary of 31 May (page 481, frame 477) names only the 268. and 75. Division as now under the corps; left for review.
+- **Reference metadata** (`data/references_meta.csv`): `R2344` full_citation old value "... item W 544/b, Kriegstagebuch Nr. 2 der Abt. Ia, 12 September-31 December 1939.", new value adds "also the other war diaries and Anlagen on the roll: W 544/a, W 544/c, W 544/d, W 544/e-f, W 3028/a, W 3028/b and W 3028/d ..., PDF pages 8-750"; `R2356` full_citation old value "item W 5872/a ... (Korpsbefehle Nr. 1 ff. ..., 27 August-December 1939), PDF pages 752-995", new value "items W 5872/a and W 5872/b ... (Korpsbefehle Nr. 1-181 and special orders ..., 27 August 1939-24 May 1940), PDF pages 751-1173". Reason: the rows of this pass cite those items; short titles unchanged.
+- Batch 2 rows `C14955`-`C14958`: the source URL is the `R2344` catalog page (as for `C14614`), and the Wikipedia coordinate URL is the API form used by `R001`; corrected in this batch before publication (rows new on this branch).
+
+### Maginot Line breakthrough, pursuit to the Vosges and occupation, May-July 1940 (batch 4)
+
+Source: `R2344`, item W 3028/a (Kriegstagebuch Nr. 1 der Abt. Ia, French campaign) and W 3028/b (Anlagen), read on the page images during the full read (fire-damaged sheets read at zoom). Each new row: old value none, new value the row; `operation_id` `OP-PRE-INVASION`, as for the other 1940 West rows. The corps battle-headquarters rows carry the time of the move in notes; the XII. A.K. rows of 15-22 June are linked to `CR4104` (observed_during). The 23 June row at Plombières is already `C14881` and was not repeated.
+
+- **`C14964`** (new): `GER-INF-268D`, 1940-06-01, Klarenthal (`PL5523`, new), headquarters, `arrival`, 0.7; Div.-St.Qu. Klarenthal (page 483, frame 479; page 481, frame 477). Parent `GER-COR-012C`, relation **`CR4314`** (new, asserts_start).
+- **`C14965`** (new): `GER-INF-198D`, 1940-06-15, Forbach (`PL0971`), headquarters, `subordinate_assignment`, 0.7; war diary 15 June 15.00 (page 503, frame 499) and message Anlage 13 "Div. Stabsquartier Forbach" (page 588, frame 586). Parent `GER-COR-012C`, relation **`CR4315`** (new, asserts_start).
+- **`C14966`** (new): `GER-COR-012C`, 1940-06-15, Saint-Jean-Rohrbach (`PL5520`, new), K.Gef.Std. from 18.00 (page 505, frame 501).
+- **`C14967`** (new): `GER-COR-012C`, 1940-06-16, Bassing (`PL5521`, new), K.Gef.Std. from 22.00 (page 507, frame 503; page 619, frame 617).
+- **`C14968`** (new): `GER-COR-012C`, 1940-06-18, Hellocourt (`PL5522`, new; the war diary writes "Hellecourt"), K.Gef.Std. in the Schloss from 15.45 (page 513, frame 509; page 619, frame 617; page 604, frame 602).
+- **`C14969`** (new): `GER-COR-012C`, 1940-06-20, Herbéviller (`PL2030`), K.Gef.Std. (Mairie) from 10.00 (page 518, frame 514).
+- **`C14970`** (new): `GER-COR-012C`, 1940-06-21, Baccarat (`PL0025`), K.Gef.Std. (château) from 10.00 (page 520, frame 516).
+- **`C14974`** (new): `GER-COR-012C`, 1940-06-22, Rambervillers (`PL0829`), K.Gef.Std. (château) from 14.00 (page 522, frame 518).
+- **`C14971`** (new): `GER-INF-268D`, 1940-06-21, Thaon-les-Vosges (`PL5503`), Div.Gef.Std. (page 522, frame 518). `CR4314`.
+- **`C14972`** (new): `GER-INF-198D`, 1940-06-21, north of Rambervillers (`PL0829`), Div.Gef.Std., precision 5 km (page 522, frame 518). `CR4315`.
+- **`C14973`** (new): `GER-INF-075D`, 1940-06-21, Grandvillers (`PL1965`), Div.Gef.Std. (page 522, frame 518). `CR4131`.
+- **`C14975`** (new): `GER-COR-012C`, 1940-07-10, Vittel (`PL3894`), K.H.Qu., occupation force in the Vosges and Haute-Marne (page 534, frame 530; page 536, frame 532). Parent `GER-ARMY-001A`, relation **`CR4316`** (new, asserts_start).
+- **`CR4314`** (new): 268. Division under the XII. A.K. from 1940-05-31 (narrative, ordered_date 1940-05-30; war diary page 481, frame 477), open at the last claim.
+- **`CR4315`** (new): 198. Division under the XII. A.K. from 1940-06-15 15:00 (narrative; the message gives "probably 21.00"), open at the last claim.
+- **`CR4316`** (new): XII. A.K. under the A.O.K. 1 from 1940-07-08 (narrative; activity report page 536, frame 532), open at the last claim. A separate row from `CR4104`, whose inferred end of 30 June 1940 (from `C8887`, no higher unit) is not changed.
+- **`CR4130`** (268. Division under the XXIV. A.K.; superseded in batch 5, final valid_to 1940-05-19): valid_to old value blank, new value 1940-05-30; valid_to_earliest old value blank, new value 1939-11-07; valid_to_basis old value open_at_last_claim, new value inferred; reason: the division is under the XII. A.K. from 31 May 1940 (`CR4314`); the roll does not date its departure from the XXIV. A.K.; left for review. valid_from unchanged.
+- **`CR4131`** (75. Division under the XII. A.K.): valid_to old value blank, new value 1940-06-23; valid_to_basis old value open_at_last_claim, new value narrative; reason: war diary of 23 June 1940 (page 524, frame 520), the 75. Division leaves the corps for the time being and comes directly under the Armee. valid_from unchanged.
+- **Places** (new, OpenStreetMap Nominatim `R002`, searched 7 December 2026): **`PL5520`** Saint-Jean-Rohrbach (49.0252, 6.8831), **`PL5521`** Bassing (48.8684, 6.8014), **`PL5522`** Hellocourt, Maizières-lès-Vic (48.6993, 6.8017), **`PL5523`** Klarenthal, Saarbrücken (49.2307, 6.8974).
+- **Left open (not changed):** `CR4164` (252. Division) and `CR4167` (258. Division) under the XII. A.K.: both divisions are in the corps in the Korpsbefehle to 24 May 1940, but the war diary of 31 May names only the 268. and 75. Division; no page of the roll says where they went.
+
+### Fixes after the checks (batch 5)
+
+`run_checks.sh` on batches 1-4 failed (validate, semantic_tests, review_sample_check). Fixed; all rows below are new on this branch unless named as published.
+
+- New claims `C14955`-`C14975`: notes filled (the generator had left them empty), rows sorted by date then claim_id, second citations within one reference joined with ", and" (the ";" separator is for references only), activity_status removed (it needs an activity_span), `C14958` precision_km 15 → 10 (vocabulary); `C14975` definition reworded (no "Vittel:" label). `C14961` also cites the relief order of 15 May (page 1150, frame 1156) and Korpsbefehl Nr. 176 (page 1159, frame 1165); `C14973` also cites the war diary of 23 June (page 524, frame 520).
+- Relation ends need a linked claim that states the end, unless inferred from the next claim: `CR4308` (`C14955`), `CR4309` (`C14956`), `CR4310` (`C14957`), `CR4312` (`C14961`, 17 May 09:00) and `CR4131` (`C14973`) now carry stated_effective_to on the link (roles asserts_end / asserts_start_and_end).
+- `CR4311`: valid_to_basis narrative → inferred_from_next_claim (valid_to_earliest 1939-09-01).
+- `CR4313`: valid_to 1940-05-30 → 1940-06-17, valid_to_earliest 1940-05-25 → 1940-05-19, basis inferred → inferred_from_next_claim (next claim `C14859`, 18 June, under the XXXVII); the war diary hint of a departure on 30 May stays in the note, left for review.
+- `CR4314`, `CR4315`: open → valid_to 1940-06-22, valid_to_earliest 1940-06-21, inferred_from_next_claim (`C14880` / `C14882` of 23 June name no higher unit); open ends overlapped the 1944 rows of the 198. Division (`CR0643`, `CR0728`). `CR4316`: open → valid_to 1940-09-14, valid_to_earliest 1940-07-10 (`C8888`, 15 September 1940, no higher unit).
+- **`CR4130`** (published): the batch 4 value is replaced; final change against main: valid_to old value blank, new value 1940-05-19; valid_to_earliest old value blank, new value 1939-11-07; valid_to_basis old value open_at_last_claim, new value inferred_from_next_claim; reason: the next claim of the division, `C14904` (20 May 1940), names no higher unit, and from 31 May the division is under the XII. A.K. (`CR4314`); left for review.
+- **`CR4104`** (published): valid_to_earliest old value 1939-10-04, new value 1940-06-22; reason: `C14974` (22 June 1940) is now the last claim linked to the relation. valid_from and valid_to unchanged.
+- `scripts/semantic_tests.py`: the two snapshots of `CR4131` (scenarios 390 and 392) now expect valid_to 1940-06-23 instead of blank, with a comment.
+- **Checks:** run_checks.sh ALL CHECKS PASSED; check_claim_ids.py OK (new C14955..C14975, CR4308..CR4316, PL5520..PL5523). **Grid** (`wc_grid_fast.py`, main `b2ec0530` baseline versus this branch): 23,090 answers, 0 changed, 0 new keys.
+
 ## 7 December 2026 — NARA T-314 roll 765 claims pass (branch nara-t314-765-claims)
 
 **Scope (Scott, 7 December 2026: "Ok, let's do 765").** Corrections, caveats and new rows from the full read of all 1008 PDF pages of `R2348` (NARA T-314 roll 765, Generalkommando XXVII. A.K., August 1939 to January 1940, with a Lille folder of May 1940). Frame rule for this roll: the stamped frame counter = PDF page − 5 (pages 1-5 carry no counter). Division level and up only; the Kommandantur der Befestigungen bei Aachen ("Division Spang") and the Festungs-Pionier-Stäbe have no unit records and stay in the notes, as in the roll 34 pass.

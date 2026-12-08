@@ -9304,7 +9304,7 @@ def scenario_390_nara_t312_002_positions():
             for r in ('CR4288', 'CR4289', 'CR4290', 'CR4291', 'CR4102', 'CR4131', 'CR4177')],
            [('GER-INF-216D', 'GER-COR-024C', '1939-10-12', '1939-10-17', 'preferred'), ('GER-INF-262D', 'GER-COR-037C', '1940-05-23', '', 'preferred'),
             ('GER-INF-095D', 'GER-COR-045C', '1940-06-18', '', 'preferred'), ('GER-INF-257D', 'GER-COR-037C', '1940-06-18', '', 'preferred'),
-            ('GER-ARMY-001A', 'GER-AG-00CG', '1939-09-01', '1940-10-26', 'preferred'), ('GER-INF-075D', 'GER-COR-012C', '1939-09-14', '', 'preferred'),
+            ('GER-ARMY-001A', 'GER-AG-00CG', '1939-09-01', '1940-10-26', 'preferred'), ('GER-INF-075D', 'GER-COR-012C', '1939-09-14', '1940-06-23', 'preferred'),  # CR4131 valid_to '' -> 1940-06-23 (T-314 roll 500 pass, war diary 23 June 1940)
             ('GER-INF-216D', 'GER-COR-006C', '1939-09-04', '1939-10-17', 'preferred')])
     links = {(r['relation_id'], r['claim_id']): r['role'] for r in common.read_dicts(os.path.join(common.ROOT, 'data', 'command_relation_claims.csv'))[1]}
     expect(s + ': relation-claim links of the parented rows',
@@ -9429,7 +9429,7 @@ def scenario_392_nara_t312_005_positions():
             for r in ('CR4084', 'CR4104', 'CR4113', 'CR4118', 'CR4127', 'CR4131', 'CR4165', 'CR4240', 'CR4254')],
            [('CR4084', 'GER-INF-073D', 'GER-OKH-000H', '1939-09-10', '1939-09-16'), ('CR4104', 'GER-COR-012C', 'GER-ARMY-001A', '1939-09-12', '1940-06-30'),
             ('CR4113', 'GER-INF-071D', 'GER-COR-024C', '1939-09-02', ''), ('CR4118', 'GER-COR-009C', 'GER-ARMY-001A', '1939-09-01', '1940-04-30'),
-            ('CR4127', 'GER-INF-246D', 'GER-COR-009C', '1939-09-11', ''), ('CR4131', 'GER-INF-075D', 'GER-COR-012C', '1939-09-14', ''),
+            ('CR4127', 'GER-INF-246D', 'GER-COR-009C', '1939-09-11', ''), ('CR4131', 'GER-INF-075D', 'GER-COR-012C', '1939-09-14', '1940-06-23'),  # CR4131 valid_to '' -> 1940-06-23 (T-314 roll 500 pass)
             ('CR4165', 'GER-INF-073D', 'GER-COR-012C', '1939-09-25', ''), ('CR4240', 'GER-COR-030C39', 'GER-ARMY-005A', '1939-09-04', '1939-09-13'),
             ('CR4254', 'GER-COR-030C39', 'GER-ARMY-001A', '1939-09-14', '1939-10-14')])
     links = {(r['relation_id'], r['claim_id']): r['role'] for r in common.read_dicts(os.path.join(common.ROOT, 'data', 'command_relation_claims.csv'))[1]}

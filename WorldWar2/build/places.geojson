@@ -570,8 +570,8 @@
     "precision_km": 5,
     "country": "FR",
     "region": "Lorraine",
-    "claims_count": 3,
-    "claims_ground": 3,
+    "claims_count": 4,
+    "claims_ground": 4,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -9816,8 +9816,8 @@
     "precision_km": 5,
     "country": "DE",
     "region": "Saarland",
-    "claims_count": 11,
-    "claims_ground": 11,
+    "claims_count": 12,
+    "claims_ground": 12,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -13036,8 +13036,8 @@
     "precision_km": 5,
     "country": "DE",
     "region": "Saarland",
-    "claims_count": 19,
-    "claims_ground": 19,
+    "claims_count": 21,
+    "claims_ground": 21,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -18832,8 +18832,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Grand Est",
-    "claims_count": 2,
-    "claims_ground": 2,
+    "claims_count": 4,
+    "claims_ground": 4,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -22029,8 +22029,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Lorraine",
-    "claims_count": 3,
-    "claims_ground": 3,
+    "claims_count": 4,
+    "claims_ground": 4,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -23938,8 +23938,8 @@
     "precision_km": 3,
     "country": "DE",
     "region": "Saarland",
-    "claims_count": 7,
-    "claims_ground": 7,
+    "claims_count": 8,
+    "claims_ground": 8,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -44845,8 +44845,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Grand Est",
-    "claims_count": 2,
-    "claims_ground": 2,
+    "claims_count": 3,
+    "claims_ground": 3,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -46340,8 +46340,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Grand Est",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -89212,8 +89212,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Grand Est",
-    "claims_count": 7,
-    "claims_ground": 7,
+    "claims_count": 8,
+    "claims_ground": 8,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -123229,8 +123229,8 @@
     "precision_km": 3,
     "country": "DE",
     "region": "Saarland",
-    "claims_count": 8,
-    "claims_ground": 8,
+    "claims_count": 11,
+    "claims_ground": 11,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -123505,8 +123505,8 @@
     "precision_km": 3,
     "country": "DE",
     "region": "Saarland",
-    "claims_count": 4,
-    "claims_ground": 4,
+    "claims_count": 5,
+    "claims_ground": 5,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -123919,8 +123919,8 @@
     "precision_km": 3,
     "country": "DE",
     "region": "Rheinland-Pfalz",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -126012,8 +126012,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Grand Est",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -126380,6 +126380,98 @@
     "precision_km": 3,
     "country": "DE",
     "region": "North Rhine-Westphalia",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.8831,
+     49.0252
+    ]
+   },
+   "properties": {
+    "place_id": "PL5520",
+    "name": "Saint-Jean-Rohrbach, Moselle",
+    "alt_names": "St. Jean-Rohrbach; St. Jean Rohrbach",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "FR",
+    "region": "Grand Est",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.8014,
+     48.8684
+    ]
+   },
+   "properties": {
+    "place_id": "PL5521",
+    "name": "Bassing, Moselle",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 3,
+    "country": "FR",
+    "region": "Grand Est",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.8017,
+     48.6993
+    ]
+   },
+   "properties": {
+    "place_id": "PL5522",
+    "name": "Hellocourt (Maizières-lès-Vic), Moselle",
+    "alt_names": "Hellecourt; Schloss Hellecourt",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "FR",
+    "region": "Grand Est",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.8974,
+     49.2307
+    ]
+   },
+   "properties": {
+    "place_id": "PL5523",
+    "name": "Klarenthal (Saarbrücken), Saarland",
+    "alt_names": "Clarenthal",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "DE",
+    "region": "Saarland",
     "claims_count": 1,
     "claims_ground": 1,
     "claims_air": 0,

@@ -1,3 +1,23 @@
+## 7 December 2026 — NARA T-314 roll 500 claims pass (branch nara-t314-500-claims)
+
+**Scope (Scott, 7 December 2026: Phase 2 after the full read of roll 500).** Corrections, frames and new rows from the full read of all 1173 PDF pages of NARA T-314 roll 500 (Generalkommando XII. A.K.: Kriegstagebücher Nr. 1-4 and the war diary of the French campaign with Anlagen, August 1939 to October 1940, `R2344`; Korpsbefehle W 5872/a-b, August 1939 to May 1940, `R2356`). Frame rule for this roll: the stamped counter skips numbers, so the offset changes along the film (PDF page − 6 for pages 7-363, − 5 for 364-458, − 4 for 459-542, − 3 for 543-546, − 2 for 547-694, − 1 for 695, = for 696-733, + 1 for 734-793, + 2 for 794-911, + 3 for 912-964, + 4 for 965-1031, + 5 for 1032-1104, + 6 for 1105-1173; pages 1-6 carry no counter). Headquarters locations and command relations at division level and above only.
+
+### Frame citations added to the pass-1 and pass-2 rows (batch 1)
+
+The 8 `R2344` claims and the 5 `R2356` claims cited the PDF page only. Each was re-checked against the full-read note of its page and is confirmed as entered; the frame is added to source_locator (and to the same citation in notes), with a Review sentence in notes. Nothing else changed.
+
+- **`C14614`**: old value "p85", new value "p85 (frame 79)".
+- **`C14615`**: old value "p75", new value "p75 (frame 69)".
+- **`C14616`**: old value "p96", new value "p96 (frame 90)".
+- **`C14617`**: old value "p81", new value "p81 (frame 75)".
+- **`C14618`**, **`C14619`**: old value "p107", new value "p107 (frame 101)".
+- **`C14735`**: old value "PDF page 121", new value "PDF page 121 (frame 115)".
+- **`C14736`**: old value "PDF pages 125 and 127", new value "PDF pages 125 and 127 (frames 119 and 121)".
+- **`C14773`**: old value "PDF pages 806-807 ... PDF pages 756 and 758", new value "PDF pages 806-807 (frames 808-809) ... PDF pages 756 and 758 (frames 757 and 759)".
+- **`C14774`**: old value "PDF pages 806-807 ... PDF pages 809-810", new value "PDF pages 806-807 (frames 808-809) ... PDF pages 809-810 (frames 811-812)".
+- **`C14775`**, **`C14777`**: old value "PDF page 816", new value "PDF page 816 (frame 818)".
+- **`C14776`**: old value "PDF pages 813-815", new value "PDF pages 813-815 (frames 815-817)".
+
 ## 7 December 2026 — NARA T-314 roll 765 claims pass (branch nara-t314-765-claims)
 
 **Scope (Scott, 7 December 2026: "Ok, let's do 765").** Corrections, caveats and new rows from the full read of all 1008 PDF pages of `R2348` (NARA T-314 roll 765, Generalkommando XXVII. A.K., August 1939 to January 1940, with a Lille folder of May 1940). Frame rule for this roll: the stamped frame counter = PDF page − 5 (pages 1-5 carry no counter). Division level and up only; the Kommandantur der Befestigungen bei Aachen ("Division Spang") and the Festungs-Pionier-Stäbe have no unit records and stay in the notes, as in the roll 34 pass.

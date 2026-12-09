@@ -1,3 +1,285 @@
+## 9 December 2026 — T-311 roll 4 image 1044: First Parachute Army takes five corps at 12:00 on 23 September (branch nara-t311-004-fullread)
+
+Scott approved at about 5:09 PM ET ("Yes", pt845u). Re-read on a zoomed crop of image 1044 (stamped page 468, frame 7,004,379), Mittagsmeldung of 23 September 1944, under "Fallsch.AOK 1 (Gef.Stand Terborg)": the army at 12.00 took over command of the **II SS Panzer Corps** (`GER-SSPZ-002C`), the **II Parachute Corps** (`GER-FJ-002C`), the **LXXXVI Corps** (`GER-COR-086C`), **Korps Feldt** (`GER-COR-FELDT`) and the **XII SS Corps** (`GER-SSCOR-012C`). The same report gives the LXXXVIII Corps to the Fifteenth Army at 12.00 (`C15060`, `CR4320`); it is not one of the five, so there is no conflict with `CR4320`.
+
+- **New claims** `C15070`-`C15074` (command_change, 1944-09-23, parent `GER-FJA-001A`, confidence 0.3 because no place is stated): `C15070` II SS Panzer Corps (Arnhem `PL0553`, inferred from `C0855`), `C15071` II Parachute Corps (Nijmegen `PL0554`, inferred from `C0856`), `C15072` LXXXVI Corps (Swalmen `PL5549`, nearest later command post `C15038`), `C15073` Korps Feldt (near Kervenheim `PL0760`, nearest later `C3133`), `C15074` XII SS Corps (Driesprong `PL3298`, nearest later `C7110`). Each note has old value none, new value this claim and the reason.
+- **New relations** (assigned, valid_from 1944-09-23 12:00 narrative, evidence asserts_start, end inferred from the next relation of the corps, joining it without a gap): `CR4323` LXXXVI Corps under `GER-FJA-001A` to 1944-11-13 (next `CR0735`); `CR4324` Korps Feldt to 1944-11-11 (next `CR0734`); `CR4325` XII SS Corps to 1944-10-14 (next `CR0664`).
+- **`CR0586`** (LXXXVI Corps under Panzer Group West, unspecified_subordination): valid_to old value 1944-11-13, new value 1944-09-22 (basis inferred_from_next_claim and valid_to_earliest 1944-07-18 unchanged), reason: `CR4323` is now the next relation of the corps and the day before it is used, as for the earlier inferred ends. The boundary is inferred; the report does not say who held the corps before.
+- **`CR0605`** (II SS Panzer Corps) and **`CR0606`** (II Parachute Corps) already put the corps under `GER-FJA-001A` from 1944-09-23 (CMH Siegfried ch. 8 p. 193), so no duplicate relation is added: valid_from_time old value blank, new value 12:00 (valid_from and its basis unchanged), and `C15070`/`C15071` are linked as asserts_start.
+- **Overlaps:** none needed (the only same-class relation that overlapped, `CR0586`, is closed above). **Conflicts left for review:** `CR0586`'s end is an inference; `C7872` (FMS B-156) still says about 20 September for the LXXXVIII Corps (already noted under `CR4320`).
+- Next free ids: claim `C15075`, relation `CR4326`, place `PL5555`, conflict group `G338`.
+
+## 9 December 2026 — T-311 roll 4: fix 5 applied, seven rows retired and re-entered (branch nara-t311-004-fullread)
+
+Scott approved at about 5:09 PM ET ("Yes", pt845u) the retire-and-re-enter of the seven rows whose date was the dispatch day instead of the day the report describes (the route that `scripts/test_renumber_new_ids_stress.py` and `check_claim_ids.py` require, because the date is part of a published claim's identity key; precedent `C7082` -> `C15054`). Each old id is in `data/retired_claims.csv` with `replaced_by_claim_id`; each new row keeps unit, place, confidence, sources and text, and its note carries old value, new value and reason. Zoomed crops of images 807, 808, 810, 811, 926 and 930 were re-checked for the report day and the dispatch line.
+
+| Retired | New | Unit | Date old value | Date new value | Report |
+|---|---|---|---|---|---|
+| `C7078` | `C15063` | `GER-INF-085D` | 1944-09-08 | 1944-09-07 | Tagesmeldung of 7 September (image 807), sent 8 September |
+| `C7079` | `C15064` | `GER-INF-176D` | 1944-09-08 | 1944-09-07 | same |
+| `C7080` | `C15065` | `GER-COR-081C` | 1944-09-08 | 1944-09-07 | same |
+| `C7081` | `C15066` | `GER-COR-067C` | 1944-09-09 | 1944-09-08 | Tagesmeldung of 8 September (image 810), sent 9 September 1.30 |
+| `C7092` | `C15067` | `GER-COR-086C` | 1944-10-09 | 1944-10-08 | Tagesmeldung of 8 October (image 926), sent 9 October 1.15 |
+| `C7093` | `C15068` | `GER-INF-084D` | 1944-10-09 | 1944-10-08 | same |
+| `C7094` | `C15069` | `GER-COR-081C` | 1944-10-10 | 1944-10-09 | Tagesmeldung of 9 October (image 930), sent 10 October 00.05 |
+
+- `location_date` follows the date. For `C15063`-`C15065` the source_locator old value "sent 8 September about 02.00", new value "sent 8 September, handwritten hour about 02.00 or 03.00" (the hour is partly illegible on a zoomed crop).
+- `C15066` carries the FMS B-236 (`R836`) and B-596 (`R838`) corroborations unchanged; `R836` is for 9 September, one day after the new date.
+- No conflict group, claim_key_exceptions row, command relation or reference table refers to the seven old ids (checked); no published `valid_from` changed.
+- **Tests:** `scenario_97` in `scripts/semantic_tests.py`: the batch rule now also includes `C15063`-`C15069` so it still counts 25 claims (18 left in `C7069`-`C7094` plus 7), old latest date 1944-10-10, new value 1944-10-09 (`C15069`). `scenario_164` and `scenario_166` (FMS corroborations): the expectations that named `C7081` now name `C15066`, old value `C7081`, reason: retired.
+- Next free claim id after this section: `C15070`.
+
+## 9 December 2026 — T-311 roll 4: five approved fixes (branch nara-t311-004-fullread)
+
+Scott approved the five fixes at 4:16 PM ET ("Yes"). Fixes 1 to 3 are done, fix 4 is done except the closing of `CR0626` (contradicted by `C1036`), and fix 5 was first blocked by the published-claim identity rule and then applied by retire-and-re-enter (section above). Every source reading was re-checked on a zoomed crop of the page image on 9 December 2026 (images 1331, 1166, 789, 1144, 1080, 1044, 1018, 808, 811, 926, 930). No published `valid_from` changed. Next free ids after this section: claim `C15063`, relation `CR4323`, place `PL5555`, conflict group `G338` (unchanged by the blocked fix 5).
+
+### Fix 1: key clashes (commit `c8a40217`)
+
+- **New places** `PL5553` (Maison-Ponthieu, Somme) and `PL5554` (Ingelmunster, West Flanders): old value none, new value the rows (OpenStreetMap Nominatim, `R002`, precision 3 km).
+- **`C15056`** (LXVII Corps, 2 September 1944, `PL5553`, image 1166, Mittagsmeldung of 2 September) preferred; **`C8251`** (FMS B-596, Crécy `PL3727`): conflict_group_id old value blank, new value `G335`; claim_status old value preferred, new value alternate.
+- **`C15057`** (LXXXVIII Corps, 4 September 1944, Tilburg `PL0568`, image 789, Tagesmeldung of 4 September) preferred; **`C7851`** (FMS B-156, Bilthoven `PL2291`): conflict_group_id old value blank, new value `G336`; claim_status old value preferred, new value alternate; confidence old value 0.7, new value 0.5, reason: an alternate may not exceed 0.5 (the 0.7 came from de Jong agreeing on Bilthoven on 4 September; both can be true at different hours, the manuscript gives the arrival about 13:00).
+- **`C15058`** (LXXXVI Corps, 6 September 1944, `PL5554`, image 1144, Mittagsmeldung of 6 September) preferred; **`C8268`** (FMS B-249, Waregem `PL3741`): conflict_group_id old value blank, new value `G337`; claim_status old value preferred, new value alternate.
+- **`C15055`** (LXXXIV Corps, 1 August 1944, Champ-du-Boult `PL1364`, image 1331, Mittagsmeldung 1.8. sent at a handwritten hour of 13.00 or 13.15), confidence 0.5. **`C2637`** (12th Army Group situation map, 1200 hrs, near Le Petit-Celland `PL1243`, 0.3) is unchanged except its note. The hours differ (12:00 against about 13:00), so by Scott's rule both rows are kept as positions at two different times and listed in `data/claim_key_exceptions.csv` (`C15055`, `C2637`; the lower-id-first rule is a string comparison). Caveat recorded in both notes and the exception reason: the two places are about 18 km apart, so a real move within an hour is doubtful and the map symbol (an intelligence estimate) is probably a misplaced reading of the same command post.
+
+### Fix 2: Erdmann (commit `334f9ba5`)
+
+- **`C15059`** (new, LXXXVI Corps, 18 September 1944, command_change, Roermond `PL0949`, location_basis nearest_later_command_post with location_date 1944-09-19, `composing_units` Erdmann and the 176th; confidence 0.3 because the place is not stated) from image 1080 (Vormittagsmeldung of 18 September: LXXXVI A.K. took command of Fallschirm-Division Erdmann and Div.z.b.V. 176 at 00.00 on 18 September).
+- **`CR4319`** (new): `GER-FJ-ERDMD` under `GER-COR-086C`, unspecified_subordination, from 1944-09-18 00:00 (narrative), valid_to 1944-09-26 (inferred_from_next_claim, valid_to_earliest 1944-09-18), evidence `C15059` as listed_by_higher_unit. `CR1209` (from 27 September, `C7086`) is unchanged; the two rows join without a gap.
+
+### Fix 3: CR0607 (commit `a7c55049`)
+
+- **`CR0607`** (`GER-COR-088C` under `GER-FJA-001A`): valid_to old value 1944-11-09, new value 1944-09-23; valid_to_time old value blank, new value 12:00; valid_to_basis old value inferred_from_next_claim, new value narrative; valid_to_earliest old value 1944-09-23, new value blank; reason: image 1044 (Mittagsmeldung of 23 September): the A.O.K. 15 took over command of LXXXVIII A.K. at 12.00 on 23 September.
+- **`C15060`** (new, LXXXVIII Corps, 23 September 1944, command_change, Moergestel `PL1057` inferred from `C2166`, parent `GER-ARMY-015A`, confidence 0.3): evidence, asserts_end of `CR0607` and asserts_start of `CR4320`.
+- **`CR4320`** (new): `GER-COR-088C` under `GER-ARMY-015A`, assigned, from 1944-09-23 12:00, valid_to 1944-11-09 (inferred_from_next_claim from `CR0736`, valid_to_earliest 1944-09-23).
+- **Overlap** `CR0607`/`CR4320` on 1944-09-23 added to `data/command_relation_overlaps.csv` (transfer_dates_differ; same-day handover at 12:00).
+- **Contradiction:** `C7872` (FMS B-156) says the corps passed to the Fifteenth Army about 20 September; the contemporary hour (23 September 12:00) is preferred and `C7872` is not changed.
+
+### Fix 4: image 1018 (commit `7e83dd7f`)
+
+- **`C15061`** (new, 64th Division, 27 September 1944, command_change, Breskens `PL0569`, parent `GER-COR-067C`, 0.3) and **`C15062`** (new, 70th Division, 27 September 1944, command_change, Walcheren `PL0549`, parent `GER-COR-067C`, 0.3) from image 1018 (Abendmeldung of 27 September: Gen.Kdo. LXVII A.K. additionally took over command of the 64. and 70. Division at 14.00). Places inferred from `C0892`/`C7328` and `C0891`/`C7329`.
+- **`CR0627`** (64th Division under `GER-ARMY-015A`): valid_to old value 1944-10-14, new value 1944-09-27; valid_to_time old value blank, new value 14:00; valid_to_basis old value inferred_from_next_claim, new value narrative; valid_to_earliest old value 1944-09-17, new value blank.
+- **`CR0626`** (70th Division under `GER-ARMY-015A`): **not closed**; no value changed (valid_to blank, open_at_last_claim kept), reason: `C1036` (6 November 1944, confidence 0.9, parent `GER-ARMY-015A`) and `scenario_10` (70th Division under the Fifteenth Army on 6 November, certain) contradict the closing proposed from image 1018, so by Scott's rule it is reported, not forced. Its note carries this annotation; `CR4322` runs beside it (army and corps relations are concurrent by design).
+- **`CR4321`** (new): 64th Division under `GER-COR-067C`, assigned, from 1944-09-27 14:00, valid_to 1944-10-14 (inferred, joins `CR0655` from 15 October). **`CR4322`** (new): 70th Division under `GER-COR-067C`, assigned, from 1944-09-27 14:00, open_at_last_claim (concurrent with the still-open `CR0626`).
+- **Contradictions left for review (not forced):** (a) `C1036` against the proposed closing of `CR0626` (above; `CR0626` stays open, `C1036` and `CR4322` carry notes); (b) the `CR0626`/`CR0627` notes quote CMH Siegfried ch. 9 ("fortress divisions operate through no corps headquarters"), which image 1018 contradicts for the end of September (`CR0627` is closed because `CR0655` continues under LXVII Corps).
+- Also seen in image 1044 (not entered): the Fallschirm-Armee 1 took over command of LXXXVI A.K., II SS Panzer Corps, II Parachute Corps, Korps Feldt and XII SS Corps at 12.00 on 23 September; the dataset has no matching relation for LXXXVI Corps (open question).
+
+### Fix 5
+
+- Applied afterwards by retire-and-re-enter: see the section above this one (written 5:09 PM ET, same day).
+- **Test:** `scenario_233` in `scripts/semantic_tests.py`: expected confidence of `C7851` old value 0.7, new value 0.5, reason: `C7851` became an alternate of conflict group `G336` (fix 1; alternates stay at 0.5 or less).
+
+## 9 December 2026 — C7082 retired and re-entered as C15054 under LXXXVI Corps (branch nara-t311-004-fullread)
+
+Scott approved at 3:51 PM ET ("Yes"), following the precedent of `C7968` -> `C9453`. This replaces the same-id move of commit `cd4f725e` (section below), which made `check_claim_ids` fail.
+
+- **`C7082`** (LXXXIX Corps, `GER-COR-089C`, 9 September 1944, Boekhoute `PL3288`): old value claim in `GER-COR-089C.csv` (as on main, plus the locator frame added on this branch), new value retired in `data/retired_claims.csv` with `replaced_by_claim_id` `C15054`. It is no longer in any claims file, as for `C7968`.
+- **`C15054`** (new, `data/claims/germany/GER-COR-086C.csv`): old value none, new value LXXXVI Corps (`GER-COR-086C`), 9 September 1944, hq_observation, "Bouchauterhaven (harbour of Boekhoute), 24 km north of Ghent (corps command post)", place `PL3288`, confidence 0.5, `R784;R002`, locator "R784: image 810 (NAID 271848586), stamped page 1208, frame 7,004,145, HGr B Ia Tagesmeldung of 8 September 1944 (Ia 7139/44 g.Kdos, sent 9 September 01.30)".
+- **Reason:** the first pass on 2 November 2026 (commit `959072a9`, working mostly from OCR text) misread the corps number; the zoomed re-read of image 810 on 9 December 2026 reads "LXXXVI.A.K.: (Gef.Stand Bouchauterhaven (24 km nördl. Gent))", with Kampfgruppen of the 59. and 70. Division. A claim id is never reused for another unit (CONTRIBUTING.md rule 6), so `C7082` is retired and the corrected row re-entered under a new id.
+- **Place `PL3288`** and coordinates kept: Bouchauterhaven is the harbour of Boekhoute about 1.8 km to the north, within the 3 km precision.
+- No command relation, evidence row or conflict group refers to `C7082` or `C15054`. No published `valid_from` changed.
+
+- **Test:** `scenario_97` in `scripts/semantic_tests.py` expected 26 claims of the 2 November batch `C7069`-`C7094`; old value (26, 26) and 21 rows at confidence 0.5, new value (25, 25) and 20 rows at 0.5, reason: `C7082` (0.5) is retired. Its replacement `C15054` is outside that id range.
+
+**Next free ids:** claim `C15055`, relation `CR4319`, place `PL5553`.
+
+## 9 December 2026 — C7082 moved to LXXXVI Corps (branch nara-t311-004-fullread)
+
+Scott approved the change on 9 December 2026, 3:40 PM ET ("Yes, switch it"). The claim `C7082` (9 September 1944, Boekhoute) is moved from `data/claims/germany/GER-COR-089C.csv` to `data/claims/germany/GER-COR-086C.csv` with the same id (not retired, not renumbered).
+
+- **`C7082`**: unit_id old value GER-COR-089C, new value GER-COR-086C; unit_name old value "LXXXIX Corps", new value "LXXXVI Corps"; location_qualifier old value "Boekhoute, 24 km north of Ghent (corps command post)", new value "Bouchauterhaven (harbour of Boekhoute), 24 km north of Ghent (corps command post)"; current_activity old value "LXXXIX Corps command post at Boekhoute", new value "LXXXVI Corps command post at Bouchauterhaven (harbour of Boekhoute)". Reason: the first pass on 2 November 2026 (commit `959072a9`, working mostly from OCR text) misread the corps number; the zoomed re-read of image 810 on 9 December 2026 (stamped page 1208, frame 7,004,145) reads "LXXXVI.A.K.: (Gef.Stand Bouchauterhaven (24 km nördl. Gent))", with Kampfgruppen of the 59. and 70. Division.
+- **Place `PL3288`** (Boekhoute, East Flanders, 51.2577, 3.7176): kept, coordinates unchanged. Bouchauterhaven is the harbour of Boekhoute about 1.8 km to the north (OpenStreetMap Nominatim hamlet "Bouchauterhaven", Terneuzen, 51.2741, 3.7241), within the 3 km precision of the row.
+- **Dependencies:** no command relation or evidence row (`command_relation_claims.csv`), conflict group, retired-id list or test refers to `C7082`. No published `valid_from` is changed. Roadmap 319 (d) compared B-249 readings of LXXXIX Corps at Schoondijke with `C7082`; a sentence is added there.
+- Date unchanged (9 September 1944, the dispatch day of the daily report of 8 September sent 9 September 01.30).
+- **Check:** `scripts/check_claim_ids.py` (and `semantic_tests`) fails with "C7082 was a claim of GER-COR-089C at origin/main and is now a claim of GER-COR-086C: an id is never reused for another claim" (CONTRIBUTING.md rule 6). The earlier practice for a unit change was to retire the id and re-enter the row under a new id. The move with the same id was kept as approved and flagged for Scott; the check script was not changed.
+
+## 9 December 2026 — NARA T-311 roll 4 full read (branch nara-t311-004-fullread)
+
+**Scope (Scott: full read of NARA T-311 roll 4 and Phase 2 from it).** New rows, frames and locator corrections from the cover-to-cover read of all 1651 images of NARA T-311 roll 4 (Oberkommando der Heeresgruppe B, Ia, 9 June-15 October 1944; `R784`; NAID 271848586 for images 1-1500 and 271850087 for images 1501-1651). Frame rule: frame = 7,003,335 + image number (no skips on this roll). Folders: F1 75805 Op.-Befehle (images 14-307, stamped pp. 931-1219), F2 75806 (309-771, pp. 1-455), F3 75807 Tagesmeldungen (773-956, pp. 1173-1354), F5 75808 (958-1256, pp. 387-679), F4 75810 (1258-1650, pp. 1-386). Headquarters locations and command relations at division level and above. No published `valid_from` was changed. Each new or changed row carries a Review sentence in `notes` with old value, new value and reason.
+
+### Locator corrections and frames on the existing R784 rows
+
+37 existing `R784` claims were re-checked against the full-read note of their page. Dates, places and units are unchanged.
+
+- **`C7090`** (GER-INF-064D): source_locator old value "R784: image 103 (NAID 271848586), stamped page 1016, HGr B Ia 6680/44 of 5 October 1944; R888: paras 111, 127", new value "R784: image 103 (NAID 271848586), stamped page 1016, frame 7,003,438, HGr B Ia 6680/44 of 5 October 1944; R888: paras 111, 127"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll).
+- **`C8703`** (GER-INF-348D): source_locator old value "R784: c-0711, c-0717, c-0733 (p. 396-417); R406: p. 607", new value "R784: images 711, 717, 733 (NAID 271848586, stamped pages 396-417, frames 7,004,046, 7,004,052, 7,004,068); R406: p. 607"; reason: internal references replaced by image and frame numbers.
+- **`C8705`** (GER-INF-348D): source_locator old value "R784: report of 1.9.44 (Lagebericht)", new value "R784: report of 1.9.44 (Lagebericht) and image 1171 (NAID 271848586), stamped page 594, frame 7,004,506, HGr B Abendmeldung of 1 September 1944"; reason: the full read located a page of 1 September for the 348. I.D. (image 1171: one battalion detrained at Seclin); the blocking position on the St-Quentin-Cambrai road given in the claim was not found on this roll (image 1167 of 2 September has the division on the line Caudry-Landrecies), so the place is kept and left for review.
+- **`C8712`** (GER-LFD-018D): source_locator old value "R784: c-0671 (p. 356-357), 19.8 and 21.8.44; R801: report of 20.8.44", new value "R784: images 671-672 (NAID 271848586, stamped pages 356-357, frames 7,004,006-7,004,007), 19.8 and 21.8.44 and image 1231 (stamped page 654, frame 7,004,566), HGr B Ia 6388/44 (Abendmeldung) of 21 August 1944; R801: report of 20.8.44"; reason: internal reference replaced by image and frame numbers, and the evening report of 21 August (image 1231) added for the positions of 21 August at Drocourt, Fontenay and Issou.
+- **`C7082`** (GER-COR-089C): source_locator old value "R784: image 810 (NAID 271848586), stamped page 1208, HGr B Ia Tagesmeldung of 9 September 1944", new value "R784: image 810 (NAID 271848586), stamped page 1208, frame 7,004,145, HGr B Ia Tagesmeldung of 8 September 1944 (Ia 7139/44 g.Kdos, sent 9 September 01.30)"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll); the page belongs to the daily report of 8 September, sent at 01.30 on 9 September; the claim date (9 September) is kept.
+- **`C7080`** (GER-COR-081C): source_locator old value "R784: image 807 (NAID 271848586), stamped page 1205, HGr B Ia Tagesmeldung of 8 September 1944", new value "R784: image 807 (NAID 271848586), stamped page 1205, frame 7,004,142, HGr B Ia Tagesmeldung of 7 September 1944 (Ia 7107/44 g.Kdos, sent 8 September about 02.00)"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll); the page belongs to the daily report of 7 September, sent in the night to 8 September; the claim date (8 September, the day the report was sent) is kept.
+- **`C7085`** (GER-COR-081C): source_locator old value "R784: image 1052 (NAID 271848586), stamped page 476, HGr B Ia 7670/44 g.Kdos (Mittagsmeldung) of 22 September 1944", new value "R784: image 1052 (NAID 271848586), stamped page 476, frame 7,004,387, HGr B Ia 7670/44 g.Kdos (Mittagsmeldung) of 22 September 1944"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll).
+- **`C7087`** (GER-COR-081C): source_locator old value "R784: image 89 (NAID 271848586), stamped page 1002, HGr B Ia 8176/44 g.Kdos (Krebs) of 4 October 1944", new value "R784: image 89 (NAID 271848586), stamped page 1002, frame 7,003,424, HGr B Ia 8176/44 g.Kdos (Krebs) of 4 October 1944"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll).
+- **`C7094`** (GER-COR-081C): source_locator old value "R784: image 930 (NAID 271848586), stamped page 1328, HGr B Ia 8406/44 g.Kdos (Tagesmeldung) of 10 October 1944", new value "R784: image 930 (NAID 271848586), stamped page 1328, frame 7,004,265, HGr B Ia 8404/44 g.Kdos (Tagesmeldung of 9 October, sent 10 October about 00.05)"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll); the journal number on the page reads 8404/44, not 8406/44, and the report is the daily report of 9 October sent shortly after midnight; the claim date (10 October) is kept.
+- **`C7081`** (GER-COR-067C): source_locator old value "R784: image 810 (NAID 271848586), stamped page 1208, HGr B Ia Tagesmeldung of 9 September 1944; R836: German p.31 (Fold3 page 38); R838: German pp.61-64 (Fold3 pages 135-138)", new value "R784: image 810 (NAID 271848586), stamped page 1208, frame 7,004,145, HGr B Ia Tagesmeldung of 8 September 1944 (Ia 7139/44 g.Kdos, sent 9 September 01.30); R836: German p.31 (Fold3 page 38); R838: German pp.61-64 (Fold3 pages 135-138)"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll); the page belongs to the daily report of 8 September, sent at 01.30 on 9 September; the claim date (9 September) is kept.
+- **`C7079`** (GER-INF-176D): source_locator old value "R784: image 807 (NAID 271848586), stamped page 1205, HGr B Ia Tagesmeldung of 8 September 1944", new value "R784: image 807 (NAID 271848586), stamped page 1205, frame 7,004,142, HGr B Ia Tagesmeldung of 7 September 1944 (Ia 7107/44 g.Kdos, sent 8 September about 02.00)"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll); the page belongs to the daily report of 7 September, sent in the night to 8 September; the claim date (8 September, the day the report was sent) is kept.
+- **`C7076`** (GER-INF-084D): source_locator old value "R784: image 1250 (NAID 271848586), stamped page 673, HGr B Ia 6242/44 g.Kdos (Letzte Meldung) of 17 August 1944", new value "R784: image 1250 (NAID 271848586), stamped page 673, frame 7,004,585, HGr B Ia 6242/44 g.Kdos (Letzte Meldung) of 17 August 1944"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll).
+- **`C7093`** (GER-INF-084D): source_locator old value "R784: image 926 (NAID 271848586), stamped page 1324, HGr B Ia 8367/44 g.Kdos (Tagesmeldung) of 9 October 1944", new value "R784: image 926 (NAID 271848586), stamped page 1324, frame 7,004,261, HGr B Ia 8367/44 g.Kdos (Tagesmeldung of 8 October, sent 9 October 01.15)"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll); the report is the daily report of 8 October, sent at 01.15 on 9 October; the claim date (9 October) is kept.
+- **`C7077`** (GER-INF-048D): source_locator old value "R784: image 1250 (NAID 271848586), stamped page 673, HGr B Ia 6242/44 g.Kdos (Letzte Meldung) of 17 August 1944", new value "R784: image 1250 (NAID 271848586), stamped page 673, frame 7,004,585, HGr B Ia 6242/44 g.Kdos (Letzte Meldung) of 17 August 1944"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll).
+- **`C8373`** (GER-KG-BACHERER): source_locator old value "R784: Army Group B reports of 1 August 1944 (T311-004 notes, image 473 block)", new value "R784: image 1331 (NAID 271848586), stamped page 71, frame 7,004,666, HGr B Ia 5407/44 g.Kdos (Mittagsmeldung) of 1 August 1944"; reason: the "image 473 block" reference was a working note; the report that places Kampfgruppe Bacherer on the south bank of the Sélune on both sides of Pontaubault is the noon report of 1 August on image 1331.
+- **`C7088`** (GER-INF-180D): source_locator old value "R784: image 76 (NAID 271848586), stamped page 989, HGr B Ia 8200/44 g.Kdos of 5 October 1944", new value "R784: image 64 (NAID 271848586), stamped page 977, frame 7,003,399, HGr B Ia 8166/44 g.Kdos of 4 October 1944 and image 65 (NAID 271848586), stamped page 978, frame 7,003,400, HGr B Ia 8197/44 g.Kdos of 5 October 1944, 01.30"; reason: the cited image 76 is a Gendarmerie order (Ia 6617/44) and carries no journal number 8200/44; the full read found the support on images 64 (Ia 8166/44 of 4 October: the 180. and 190. I.D. committed closed in the corridor at and south of Nijmegen) and 65 (Ia 8197/44 of 5 October, 01.30: the 180. I.D. with Kampfgruppe Walther in heavy defensive fighting on a 28 km front). The date and place are kept. The roll does not mention a Kampfgruppe Knaust in this context; that detail, if the claim relies on it, needs another source.
+- **`C7075`** (GER-SSPZ-002D): source_locator old value "R784: image 439 (NAID 271848586), stamped page 126, HGr B Ia "Versammlung der 2. SS Pz.Div. Das Reich", situation 4 July 1944, 18.00 hrs", new value "R784: image 439 (NAID 271848586), stamped page 126, frame 7,003,774, HGr B Ia "Versammlung der 2. SS Pz.Div. Das Reich", situation 4 July 1944, 18.00 hrs"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll).
+- **`C7091`** (GER-INF-070D): source_locator old value "R784: image 126 (NAID 271848586), stamped page 1039, HGr B Ia 7895/44 g.Kdos of 6 October 1944", new value "R784: image 126 (NAID 271848586), stamped page 1039, frame 7,003,461, HGr B Ia 7895/44 g.Kdos of 6 October 1944"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll).
+- **`C7070`** (GER-FJ-003D): source_locator old value "R784: image 1619 (NAID 271850087), stamped page 355, HGr B Ia 3467/44 g.Kdos (Tagesmeldung) of 14 June 1944; R853: German p.15 (Fold3 image 21)", new value "R784: image 1619 (NAID 271850087), stamped page 355, frame 7,004,954, HGr B Ia 3467/44 g.Kdos (Vormittagsmeldung) of 14 June 1944; R853: German p.15 (Fold3 image 21)"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll); the page is the second page of the forenoon report (Vormittagsmeldung) of 14 June, not a daily report.
+- **`C8350`** (GER-KG-WALTH): source_locator old value "R784: Army Group B daily reports 22-23 September 1944 (frames c-0865, c-0871)", new value "R784: Army Group B daily reports 22-23 September 1944, images 865 and 871 (NAID 271848586, frames 7,004,200 and 7,004,206)"; reason: the internal frame references c-0865 and c-0871 replaced by image and frame numbers.
+- **`C8351`** (GER-KG-WALTH): source_locator old value "R784: Army Group B daily report 27 September 1944 (frame c-0882, image-checked)", new value "R784: Army Group B daily report 27 September 1944, image 882 (NAID 271848586, stamped page 1280, frame 7,004,217, image-checked)"; reason: the internal frame reference c-0882 replaced by the image, page and frame number.
+- **`C7083`** (GER-COR-074C): source_locator old value "R784: image 1115 (NAID 271848586), stamped page 538, HGr B Ia 7247/44 g.Kdos of 11 September 1944", new value "R784: image 1115 (NAID 271848586), stamped page 538, frame 7,004,450, HGr B Ia 7247/44 g.Kdos (Morgenmeldung) of 11 September 1944"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll); the report is the morning report of 11 September.
+- **`C7089`** (GER-INF-190D): source_locator old value "R784: image 76 (NAID 271848586), stamped page 989, HGr B Ia 8200/44 g.Kdos of 5 October 1944", new value "R784: image 64 (NAID 271848586), stamped page 977, frame 7,003,399, HGr B Ia 8166/44 g.Kdos of 4 October 1944 and image 65 (NAID 271848586), stamped page 978, frame 7,003,400, HGr B Ia 8197/44 g.Kdos of 5 October 1944, 01.30"; reason: the cited image 76 is a Gendarmerie order (Ia 6617/44) and carries no journal number 8200/44; the full read found the support on images 64 (Ia 8166/44 of 4 October: the 180. and 190. I.D. committed closed in the corridor at and south of Nijmegen) and 65 (Ia 8197/44 of 5 October, 01.30: the 180. I.D. with Kampfgruppe Walther in heavy defensive fighting on a 28 km front). The date and place are kept. The roll does not mention a Kampfgruppe Knaust in this context; that detail, if the claim relies on it, needs another source.
+- **`C7073`** (GER-INF-709D): source_locator old value "R784: image 347 (NAID 271848586), stamped page 35, HGr B Ia 3749/44 g.K.Chefs. (Rommel) of 22 June 1944, quoting a radio message of Generalleutnant von Schlieben", new value "R784: image 347 (NAID 271848586), stamped page 35, frame 7,003,682, HGr B Ia 3749/44 g.K.Chefs. (Rommel) of 22 June 1944, quoting a radio message of Generalleutnant von Schlieben"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll).
+- **`C7074`** (GER-INF-089D): source_locator old value "R784: image 356 (NAID 271848586), stamped page 44, HGr B Ia (Rommel to OB West) of 25 June 1944, 21.00 hrs", new value "R784: image 356 (NAID 271848586), stamped page 44, frame 7,003,691, HGr B Ia (Rommel to OB West) of 25 June 1944, 21.00 hrs"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll).
+- **`C7078`** (GER-INF-085D): source_locator old value "R784: image 807 (NAID 271848586), stamped page 1205, HGr B Ia Tagesmeldung of 8 September 1944; R811: German pp.8-9", new value "R784: image 807 (NAID 271848586), stamped page 1205, frame 7,004,142, HGr B Ia Tagesmeldung of 7 September 1944 (Ia 7107/44 g.Kdos, sent 8 September about 02.00); R811: German pp.8-9"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll); the page belongs to the daily report of 7 September, sent in the night to 8 September; the claim date (8 September, the day the report was sent) is kept.
+- **`C8690`** (GER-INF-343D): source_locator old value "R784: c-0605 (p. 290), order of 12.8.44; R861: p. 385", new value "R784: image 605 (NAID 271848586, stamped page 290, frame 7,003,940), order of 12.8.44; R861: p. 385"; reason: internal reference replaced by image and frame number.
+- **`C7071`** (GER-INF-352D): source_locator old value "R784: image 1619 (NAID 271850087), stamped page 355, HGr B Ia 3467/44 g.Kdos (Tagesmeldung) of 14 June 1944", new value "R784: image 1619 (NAID 271850087), stamped page 355, frame 7,004,954, HGr B Ia 3467/44 g.Kdos (Vormittagsmeldung) of 14 June 1944"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll); the page is the second page of the forenoon report (Vormittagsmeldung) of 14 June, not a daily report.
+- **`C7072`** (GER-PZ-002D): source_locator old value "R784: image 1619 (NAID 271850087), stamped page 355, HGr B Ia 3467/44 g.Kdos (Tagesmeldung) of 14 June 1944", new value "R784: image 1619 (NAID 271850087), stamped page 355, frame 7,004,954, HGr B Ia 3467/44 g.Kdos (Vormittagsmeldung) of 14 June 1944"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll); the page is the second page of the forenoon report (Vormittagsmeldung) of 14 June, not a daily report.
+- **`C7069`** (GER-FJ-002C): source_locator old value "R784: image 1619 (NAID 271850087), stamped page 355, HGr B Ia 3467/44 g.Kdos (Tagesmeldung) of 14 June 1944", new value "R784: image 1619 (NAID 271850087), stamped page 355, frame 7,004,954, HGr B Ia 3467/44 g.Kdos (Vormittagsmeldung) of 14 June 1944"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll); the page is the second page of the forenoon report (Vormittagsmeldung) of 14 June, not a daily report.
+- **`C7084`** (GER-VG-183D): source_locator old value "R784: image 1065 (NAID 271848586), stamped page 489, HGr B Ia 759x/44 g.Kdos (Mittagsmeldung) of 20 September 1944; R856: English typed p.-100- (Fold3 page 251); R860: German printed pp.87–88 (viewer pp.99–100)", new value "R784: image 1065 (NAID 271848586), stamped page 489, frame 7,004,400, HGr B Ia 759x/44 g.Kdos (Mittagsmeldung) of 20 September 1944; R856: English typed p.-100- (Fold3 page 251); R860: German printed pp.87–88 (viewer pp.99–100)"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll).
+- **`C7086`** (GER-FJ-ERDMD): source_locator old value "R784: image 882 (NAID 271848586), stamped page 1280, HGr B Ia Tagesmeldung of 27 September 1944", new value "R784: image 882 (NAID 271848586), stamped page 1280, frame 7,004,217, HGr B Ia Tagesmeldung of 27 September 1944"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll).
+- **`C7092`** (GER-COR-086C): source_locator old value "R784: image 926 (NAID 271848586), stamped page 1324, HGr B Ia 8367/44 g.Kdos (Tagesmeldung) of 9 October 1944", new value "R784: image 926 (NAID 271848586), stamped page 1324, frame 7,004,261, HGr B Ia 8367/44 g.Kdos (Tagesmeldung of 8 October, sent 9 October 01.15)"; reason: frame number added (frame = 7,003,335 + image number, checked on the roll); the report is the daily report of 8 October, sent at 01.15 on 9 October; the claim date (9 October) is kept.
+- **`C8680`** (GER-INF-266D): source_locator old value "R784: c-0365/0377 (p. 53, 64), Ia 4026/44 of 26.6.44; R774: printed pp. 43, 50", new value "R784: images 365 and 377 (NAID 271848586, stamped pages 53, 64, frames 7,003,700, 7,003,712), Ia 4026/44 of 26.6.44; R774: printed pp. 43, 50"; reason: internal references replaced by image and frame numbers.
+- **`C8694`** (GER-INF-047D): source_locator old value "R784: c-0675-0676 (p. 360-361), Ia 6372/44 of 21.8.44", new value "R784: images 675-676 (NAID 271848586, stamped pages 360-361, frames 7,004,010-7,004,011), Ia 6372/44 of 21.8.44"; reason: internal references replaced by image and frame numbers.
+- **`C8695`** (GER-INF-047D): source_locator old value "R784: c-0686-0687 (p. 371-372), Ia 6528/44 of 24.8.44, c-0710 (p. 395); R220: table of 1944, August row", new value "R784: images 686-687 (NAID 271848586, stamped pages 371-372, frames 7,004,021-7,004,022), Ia 6528/44 of 24.8.44, image 710 (stamped page 395, frame 7,004,045); R220: table of 1944, August row"; reason: internal references replaced by image and frame numbers.
+- **`C8667`** (GER-COR-025C): source_locator old value "R398: p. 342; R784: c-0546-0572 (p. 232-258), XXV AK HQ Lorient 6.8.44; R257: Einsatz und Unterstellung", new value "R398: p. 342; R784: image 557 (NAID 271848586), stamped page 243, frame 7,003,892, HGr B Ia 5651/44 of 6.8.44 (XXV AK HQ Lorient); R257: Einsatz und Unterstellung"; reason: the range c-0546-0572 narrowed to the page that names the Gen.Kdo. XXV A.K. at Lorient (image 557, Ia 5651/44 of 6 August, the corps objects to moving to Brest).
+
+### Conflict left for review
+
+- **`C7082`** (GER-COR-089C, 9 September 1944, Boekhoute): image 810 (zoomed) gives the Gefechtsstand "Bouchauterhaven (24 km north of Ghent)" under the **LXXXVI** A.K., with Kampfgruppen of the 59. and 70. Division; the LXXXIX A.K. is at Schoondijke on 7 September (image 1136). The unit_id is not changed; a Review note is added and the row is listed for Scott.
+
+### New rows not added because they clash with an existing claim (unit + date + event_type)
+
+- GER-COR-084C 1944-08-01: the roll (image 1331) gives Champ-du-Boult; existing claim `C2637` (PL1243 Le Petit-Celland; R781 sheet cs000057 1200 hrs 1 Aug 1944) is kept. Left for review; no conflict group opened in this pass.
+- GER-COR-067C 1944-09-02: the roll (image 1166) gives Maison-Ponthieu; existing claim `C8251` (PL3727 Crécy-en-Ponthieu; R838 German p.49) is kept. Left for review; no conflict group opened in this pass.
+- GER-COR-088C 1944-09-04: the roll (image 789) gives Tilburg; existing claim `C7851` (PL2291; R811 German p.1-2; R894 p.261) is kept. Left for review; no conflict group opened in this pass.
+- GER-COR-086C 1944-09-06: the roll (image 1144) gives Ingelmunster; existing claim `C8268` (PL3741 Waregem; R839 German p.33) is kept. Left for review; no conflict group opened in this pass.
+
+### New claims (78: `C14976`-`C15053`)
+
+Each row: theater western_europe, confidence 0.5, location_basis documented_on_date, commander unknown, parent blank unless the same page states the command relation. Old value none, new value the row.
+
+- `C14976` GER-PZ-LEHRD 1944-06-09 hq_observation at `PL3803` ("Hottot(-les-Bagues), 3.5 km south-west of Tilly-sur-Seulles (division command post)"), R784: image 1642 (NAID 271850087), stamped page 378, frame 7,004,977.
+- `C14977` GER-PZ-002D 1944-06-11 hq_observation at `PL0250` ("Nonant-le-Pin, 15 km south-east of Argentan (division command post)"), R784: image 1633 (NAID 271850087), stamped page 369, frame 7,004,968.
+- `C14978` GER-COR-084C 1944-06-17 hq_observation at `PL5524` ("Saint-Aubin-du-Perron, south-east of Périers (corps command post)"), R784: image 1606 (NAID 271850087), stamped page 342, frame 7,004,941.
+- `C14979` GER-INF-352D 1944-06-19 hq_observation at `PL5525` ("Montcocq, east of the church, north of Saint-Lô (division command post)"), R784: image 1597 (NAID 271850087), stamped page 334, frame 7,004,932.
+- `C14980` GER-LL-091D 1944-06-19 hq_observation at `PL0170` ("Château Crocboeufs, 1 km north-east of La Haye-du-Puits (division command post)"), R784: image 1597 (NAID 271850087), stamped page 334, frame 7,004,932.
+- `C14981` GER-INF-243D 1944-06-19 hq_observation at `PL0170` ("Biémont, 3.5 km south-west of La Haye-du-Puits (division command post)"), R784: image 1597 (NAID 271850087), stamped page 334, frame 7,004,932.
+- `C14982` GER-LL-091D 1944-06-25 hq_observation at `PL0191` ("La Caponnerie, 3 km north-east of Lessay (division command post)"), R784: image 1561 (NAID 271850087), stamped page 299, frame 7,004,896.
+- `C14983` GER-INF-077D 1944-06-25 hq_observation at `PL0191` ("Haute Gué, 4.5 km south-west of Lessay (division command post)"), R784: image 1561 (NAID 271850087), stamped page 299, frame 7,004,896.
+- `C14984` GER-INF-353D 1944-06-25 hq_observation at `PL0524` ("La Bélacherie, 4 km north-west of Périers (division command post)"), R784: image 1561 (NAID 271850087), stamped page 299, frame 7,004,896.
+- `C14985` GER-SSPZ-002C 1944-06-30 hq_observation at `PL5526` ("Hamars, 5 km west-north-west of Thury-Harcourt (corps command post)"), R784: image 1535 (NAID 271850087), stamped page 273, frame 7,004,870.
+- `C14986` GER-FJ-005D 1944-07-14 hq_observation at `PL5527` ("Roncey, 10 km south-east of Coutances (division staff)"), R784: image 1440 (NAID 271848586), stamped page 178, frame 7,004,775.
+- `C14987` GER-PZG-WESTA 1944-07-19 hq_observation at `PL1341` ("Forêt des Moutiers(-Hubert), 20 km south of Lisieux (group command post)"), R784: image 1405 (NAID 271848586), stamped page 143, frame 7,004,740.
+- `C14988` GER-FJ-002C 1944-07-28 hq_observation at `PL5528` ("Pont-Bellenger (Pont-Bellanger) (corps command post)"), R784: image 1352 (NAID 271848586), stamped page 90, frame 7,004,687.
+- `C14989` GER-PZ-047C 1944-07-28 hq_observation at `PL5529` ("Saint-Vigor(-des-Monts) (corps command post)"), R784: image 1352 (NAID 271848586), stamped page 90, frame 7,004,687.
+- `C14990` GER-COR-084C 1944-07-28 hq_observation at `PL5530` ("Urville, just south-west of Le Mesnil-Aubert (corps command post)"), R784: image 1353 (NAID 271848586), stamped page 91, frame 7,004,688.
+- `C14991` GER-PZ-LEHRD 1944-07-28 hq_observation at `PL0272` ("la Huberdière, south-east of Percy (division command post)"), R784: image 1353 (NAID 271848586), stamped page 91, frame 7,004,688.
+- `C14992` GER-FJ-005D 1944-07-30 hq_observation at `PL5531` ("le Mesnil-Garnier (division command post)"), R784: image 1345 (NAID 271848586), stamped page 83, frame 7,004,680.
+- `C14993` GER-PZ-LEHRD 1944-07-30 hq_observation at `PL1237` ("Les Longchamps, 2 km south of Montbray (division command post)"), R784: image 1345 (NAID 271848586), stamped page 83, frame 7,004,680.
+- `C14994` GER-PZ-047C 1944-08-01 hq_observation at `PL0341` ("Le Mesnil, 3 km south-east of Saint-Sever-Calvados (corps command post)"), R784: image 1331 (NAID 271848586), stamped page 71, frame 7,004,666.
+- `C14995` GER-SSPZ-002D 1944-08-01 hq_observation at `PL1237` ("Mont Bray (Montbray) (division command post)"), R784: image 1331 (NAID 271848586), stamped page 71, frame 7,004,666.
+- `C14996` GER-PZ-002D 1944-08-01 hq_observation at `PL5532` ("2 km south of Pontfarcy (division command post)"), R784: image 1331 (NAID 271848586), stamped page 71, frame 7,004,666.
+- `C14997` GER-PZ-116D 1944-08-01 hq_observation at `PL5532` ("Le Monts, 2 km south-west of Pontfarcy (division command post)"), R784: image 1331 (NAID 271848586), stamped page 71, frame 7,004,666.
+- `C14998` GER-INF-352D 1944-08-01 hq_observation at `PL4348` ("Château la Tullière, 2 km north-east of Saint-Pois (division command post)"), R784: image 1331 (NAID 271848586), stamped page 71, frame 7,004,666.
+- `C14999` GER-PZ-047C 1944-08-12 hq_observation at `PL5533` ("road fork 1 km south-west of Saint-Cornier(-des-Landes) (corps command post)"), R784: image 974 (NAID 271848586), stamped page 400, frame 7,004,309.
+- `C15000` GER-PZ-058C 1944-08-12 hq_observation at `PL5534` ("De Larchamp, 1.5 km south-south-east of Larchamp (corps command post)"), R784: image 974 (NAID 271848586), stamped page 400, frame 7,004,309.
+- `C15001` GER-INF-085D 1944-08-12 hq_observation at `PL0788` ("Jort (division command post)"), R784: image 973 (NAID 271848586), stamped page 399, frame 7,004,308.
+- `C15002` GER-PZA-005A 1944-08-14 hq_observation at `PL3318` ("Fontaine-l'Abbé, 6 km east of Bernay (army command post)"), R784: image 990 (NAID 271848586), stamped page 413, frame 7,004,325.
+- `C15003` GER-ARMY-007A 1944-08-14 hq_observation at `PL1074` ("1.5 km south of Flers on the road to Le Châtellier (army command post)"), R784: image 990 (NAID 271848586), stamped page 413, frame 7,004,325.
+- `C15004` GER-PZG-EBERB 1944-08-14 hq_observation at `PL1303` ("Le Jardin, north of Briouze (group command post)"), R784: image 991 (NAID 271848586), stamped page 414, frame 7,004,326.
+- `C15005` GER-PZG-EBERB 1944-08-18 hq_move at `PL5535` ("Tournai-sur-Dive (group command post since the early morning of 18 August)"), R784: image 1246 (NAID 271848586), stamped page 669, frame 7,004,581.
+- `C15006` GER-PZA-005A 1944-08-20 hq_observation at `PL0676` ("Rouen (army command post)"), R784: image 673 (NAID 271848586), stamped page 358, frame 7,004,008.
+- `C15007` GER-PZ-058C 1944-08-21 hq_observation at `PL4160` ("Chantilly (corps headquarters)"), R784: image 677 (NAID 271848586), stamped page 362, frame 7,004,012.
+- `C15008` GER-COR-086C 1944-08-24 hq_observation at `PL5536` ("Bourneville (corps command post)"), R784: image 1215 (NAID 271848586), stamped page 638, frame 7,004,550.
+- `C15009` GER-PZA-005A 1944-08-24 hq_observation at `PL3726` ("Canteleu, west of Rouen (army command post)"), R784: image 1215 (NAID 271848586), stamped page 638, frame 7,004,550.
+- `C15010` GER-SSPZ-001C 1944-08-24 hq_observation at `PL4563` ("Chaumont(-en-Vexin) (corps command post)"), R784: image 1215 (NAID 271848586), stamped page 638, frame 7,004,550.
+- `C15011` GER-ARMY-007A 1944-08-24 hq_observation at `PL5537` ("Lyons-la-Forêt (army command post)"), R784: image 1215 (NAID 271848586), stamped page 638, frame 7,004,550.
+- `C15012` GER-AG-00BG 1944-08-22 hq_observation at `PL0212` ("Lager Margival, north-east of Soissons (army group command post)"), R784: image 694 (NAID 271848586), stamped page 379, frame 7,004,029.
+- `C15013` GER-ARMY-001A 1944-08-25 hq_observation at `PL5538` ("Mortcerf (army command post)"), R784: image 717 (NAID 271848586), stamped page 401, frame 7,004,052.
+- `C15014` GER-AG-00BG 1944-08-29 hq_move at `PL4623` ("Château Havrincourt, 15 km south-west of Cambrai (army group command post from the early morning of 29 August)"), R784: image 1188 (NAID 271848586), stamped page 611, frame 7,004,523.
+- `C15015` GER-PZ-058C 1944-08-29 hq_observation at `PL3747` ("Compiègne (corps command post)"), R784: image 1187 (NAID 271848586), stamped page 610, frame 7,004,522.
+- `C15016` GER-PZ-047C 1944-08-30 hq_observation at `PL5539` ("Bar-le-Duc (corps headquarters)"), R784: image 1183 (NAID 271848586), stamped page 606, frame 7,004,518.
+- `C15017` GER-COR-086C 1944-09-01 hq_observation at `PL5540` ("Fransu (corps command post)"), R784: image 1171 (NAID 271848586), stamped page 594, frame 7,004,506.
+- `C15018` GER-COR-082C 1944-09-02 hq_observation at `PL0224` ("Metz (corps command post)"), R784: image 1168 (NAID 271848586), stamped page 591, frame 7,004,503.
+- `C15019` GER-ARMY-001A 1944-09-02 hq_move at `PL5541` ("Luxembourg (army command post)"), R784: image 1168 (NAID 271848586), stamped page 591, frame 7,004,503.
+- `C15020` GER-SSPZ-002C 1944-09-02 hq_move at `PL1442` ("Manage, south of Nivelles (corps command post, moving)"), R784: image 1164 (NAID 271848586), stamped page 587, frame 7,004,499.
+- `C15021` GER-COR-074C 1944-09-03 hq_observation at `PL5542` ("Hévillers (corps command post)"), R784: image 1160 (NAID 271848586), stamped page 583, frame 7,004,495.
+- `C15022` GER-PZA-005A 1944-09-04 hq_observation at `PL0203` ("Maastricht (army command post)"), R784: image 1157 (NAID 271848586), stamped page 580, frame 7,004,492.
+- `C15023` GER-COR-081C 1944-09-04 hq_observation at `PL5543` ("Kortenaken, south of Diest (corps command post)"), R784: image 1157 (NAID 271848586), stamped page 580, frame 7,004,492.
+- `C15024` GER-SSPZ-001C 1944-09-06 hq_observation at `PL5544` ("Wéris, 15 km north-east of Marche (corps command post)"), R784: image 1142 (NAID 271848586), stamped page 565, frame 7,004,477.
+- `C15025` GER-AG-00BG 1944-09-06 hq_observation at `PL5545` ("Arcen, 10 km north of Venlo (army group command post)"), R784: image 799 (NAID 271848586), stamped page 1197, frame 7,004,134.
+- `C15026` GER-INF-719D 1944-09-06 hq_observation at `PL1616` ("Merksplas (division command post)"), R784: image 1147 (NAID 271848586), stamped page 570, frame 7,004,482.
+- `C15027` GER-COR-086C 1944-09-07 hq_observation at `PL5546` ("Tielt (corps command post)"), R784: image 1136 (NAID 271848586), stamped page 559, frame 7,004,471.
+- `C15028` GER-COR-067C 1944-09-07 hq_observation at `PL5547` ("Zwevezele (corps command post)"), R784: image 1136 (NAID 271848586), stamped page 559, frame 7,004,471.
+- `C15029` GER-ARMY-007A 1944-09-07 hq_observation at `PL2567` ("Goé, 7 km east-north-east of Verviers (army command post)"), R784: image 1133 (NAID 271848586), stamped page 556, frame 7,004,468.
+- `C15030` GER-COR-081C 1944-09-09 hq_observation at `PL0915` ("Würselen (corps command post)"), R784: image 814 (NAID 271848586), stamped page 1212, frame 7,004,149.
+- `C15031` GER-COR-074C 1944-09-09 hq_observation at `PL5548` ("Sourbrodt (corps command post)"), R784: image 814 (NAID 271848586), stamped page 1212, frame 7,004,149.
+- `C15032` GER-FJA-001A 1944-09-13 hq_observation at `PL0749` ("'s-Hertogenbosch (army command post)"), R784: image 1100 (NAID 271848586), stamped page 524, frame 7,004,435.
+- `C15033` GER-INF-176D 1944-09-13 hq_observation at `PL0542` ("Vught (division command post)"), R784: image 1100 (NAID 271848586), stamped page 524, frame 7,004,435.
+- `C15034` GER-COR-086C 1944-09-19 hq_observation at `PL0949` ("Roermond (corps command post)"), R784: image 851 (NAID 271848586), stamped page 1249, frame 7,004,186.
+- `C15035` GER-INF-176D 1944-09-19 hq_observation at `PL1042` ("Effeld (division command post)"), R784: image 851 (NAID 271848586), stamped page 1249, frame 7,004,186.
+- `C15036` GER-AG-00BG 1944-09-23 hq_move at `PL0420` ("Fichtenhain, 6 km south of Krefeld (army group command post, moving from 14.00)"), R784: image 1045 (NAID 271848586), stamped page 469, frame 7,004,380.
+- `C15037` GER-FJA-001A 1944-09-23 hq_observation at `PL3545` ("Terborg (army command post)"), R784: image 1044 (NAID 271848586), stamped page 468, frame 7,004,379.
+- `C15038` GER-COR-086C 1944-09-24 hq_observation at `PL5549` ("Swalmen, 6 km north-east of Roermond (corps command post)"), R784: image 1038 (NAID 271848586), stamped page 462, frame 7,004,373.
+- `C15039` GER-INF-346D 1944-09-24 hq_observation at `PL3295` ("Gooreind (division command post)"), R784: image 1037 (NAID 271848586), stamped page 461, frame 7,004,372.
+- `C15040` GER-INF-719D 1944-09-24 hq_observation at `PL0800` ("Alphen (division command post)"), R784: image 1037 (NAID 271848586), stamped page 461, frame 7,004,372.
+- `C15041` GER-INF-344D 1944-09-24 hq_observation at `PL3448` ("Gorinchem (division command post)"), R784: image 1037 (NAID 271848586), stamped page 461, frame 7,004,372.
+- `C15042` GER-INF-245D 1944-09-24 hq_observation at `PL3297` ("Hilvarenbeek (division command post)"), R784: image 1037 (NAID 271848586), stamped page 461, frame 7,004,372.
+- `C15043` GER-INF-059D 1944-09-24 hq_observation at `PL0693` ("Boxtel (division command post)"), R784: image 1037 (NAID 271848586), stamped page 461, frame 7,004,372.
+- `C15044` GER-INF-085D 1944-09-24 hq_observation at `PL1635` ("Sint-Michielsgestel (division command post)"), R784: image 1037 (NAID 271848586), stamped page 461, frame 7,004,372.
+- `C15045` GER-INF-719D 1944-09-25 hq_observation at `PL0799` ("Baarle-Nassau (division command post)"), R784: image 1033 (NAID 271848586), stamped page 457, frame 7,004,368.
+- `C15046` GER-COR-089C 1944-09-28 hq_observation at `PL5550` ("Buurmalsen (corps command post)"), R784: image 1016 (NAID 271848586), stamped page 440, frame 7,004,351.
+- `C15047` GER-INF-712D 1944-09-28 attack at `PL5551` ("west exit of Heesch (counter-thrust, 03.50)"), R784: image 1016 (NAID 271848586), stamped page 440, frame 7,004,351.
+- `C15048` GER-AG-00BG 1944-09-28 hq_move at `PL3545` ("Terborg (advanced army group command post)"), R784: image 887 (NAID 271848586), stamped page 1285, frame 7,004,222.
+- `C15049` GER-FJA-001A 1944-10-05 hq_observation at `PL3545` ("Terborg (army headquarters)"), R784: image 67 (NAID 271848586), stamped page 980, frame 7,003,402.
+- `C15050` GER-FJ-002C 1944-10-08 hq_observation at `PL0696` ("Uedemerbruch, 7 km south-east of Keppeln (corps command post)"), R784: image 926 (NAID 271848586), stamped page 1324, frame 7,004,261.
+- `C15051` GER-KG-WALTH 1944-10-08 hq_observation at `PL5552` ("Geisteren (Geijsteren), 6 km north-east of Venray (division command post)"), R784: image 926 (NAID 271848586), stamped page 1324, frame 7,004,261.
+- `C15052` GER-SSPZ-001C 1944-10-10 hq_observation at `PL2303` ("Güsten (corps command post)"), R784: image 935 (NAID 271848586), stamped page 1333, frame 7,004,270.
+- `C15053` GER-ARMY-007A 1944-10-14 hq_observation at `PL0941` ("Inden, south of Jülich (advanced army command post)"), R784: image 951 (NAID 271848586), stamped page 1349, frame 7,004,286.
+
+### New places (29: `PL5524`-`PL5552`)
+
+Coordinates from OpenStreetMap Nominatim, searched 9 December 2026 (`R002`). Old value none, new value the row.
+
+- `PL5524` Saint-Aubin-du-Perron, Manche (49.1445, -1.3693).
+- `PL5525` Saint-Georges-Montcocq, Manche (49.1285, -1.0936).
+- `PL5526` Hamars, Calvados (48.9990, -0.5468).
+- `PL5527` Roncey, Manche (48.9897, -1.3331).
+- `PL5528` Pont-Bellanger, Calvados (48.9322, -0.9797).
+- `PL5529` Saint-Vigor-des-Monts, Manche (48.9110, -1.0859).
+- `PL5530` Le Mesnil-Aubert, Manche (48.9465, -1.4140).
+- `PL5531` Le Mesnil-Garnier, Manche (48.8653, -1.3096).
+- `PL5532` Pont-Farcy, Manche (48.9412, -1.0296).
+- `PL5533` Saint-Cornier-des-Landes, Orne (48.7175, -0.7199).
+- `PL5534` Larchamp, Orne (48.6949, -0.6829).
+- `PL5535` Tournai-sur-Dive, Orne (48.8125, 0.0459).
+- `PL5536` Bourneville, Eure (49.3915, 0.6207).
+- `PL5537` Lyons-la-Forêt, Eure (49.3990, 1.4768).
+- `PL5538` Mortcerf, Seine-et-Marne (48.7895, 2.9163).
+- `PL5539` Bar-le-Duc, Meuse (48.7713, 5.1624).
+- `PL5540` Fransu, Somme (50.1093, 2.0923).
+- `PL5541` Luxembourg (city), Luxembourg (49.6113, 6.1298).
+- `PL5542` Hévillers, Walloon Brabant (50.6263, 4.6141).
+- `PL5543` Kortenaken, Flemish Brabant (50.9066, 5.0623).
+- `PL5544` Wéris, Luxembourg province (50.3266, 5.5308).
+- `PL5545` Arcen, Limburg (51.4763, 6.1785).
+- `PL5546` Tielt, West Flanders (51.0003, 3.3273).
+- `PL5547` Zwevezele, West Flanders (51.0361, 3.2107).
+- `PL5548` Sourbrodt, Liège (50.4773, 6.1144).
+- `PL5549` Swalmen, Limburg (51.2314, 6.0357).
+- `PL5550` Buurmalsen, Gelderland (51.8917, 5.2953).
+- `PL5551` Heesch, Noord-Brabant (51.7352, 5.5266).
+- `PL5552` Geijsteren, Limburg (51.5507, 6.0501).
+
+### New command relations (2)
+
+- **`CR4317`** GER-INF-712D under GER-COR-089C, unspecified_subordination, valid_from 1944-09-28 00:00 (narrative: morning report of 28 September, image 1016, frame 7,004,351), valid_to 1944-11-14 inferred from the next relation `CR0742`; evidence `C15047` asserts_start. Old value none, new value this relation.
+- **`CR4318`** GER-INF-176D under GER-COR-086C, unspecified_subordination, valid_from 1944-09-18 00:00 (narrative: forenoon report of 18 September, image 1080, frame 7,004,415), valid_to 1944-11-14 inferred from the next relation `CR0737`; evidence `C15035` asserts_start. Old value none, new value this relation.
+
+### Open items for review (not changed)
+
+- `CR1209` (Fallschirm-Division Erdmann under LXXXVI A.K. from 27 September): image 1080 states the corps took command at 00.00 on 18 September. valid_from not changed.
+- `CR0607` (LXXXVIII A.K. under Fallschirm-AOK 1 to 9 November): image 1044 states that AOK 15 took command of the LXXXVIII A.K. at 12.00 on 23 September.
+- Image 1018: the LXVII A.K. took over the 64. and 70. I.D. at 14.00 on 27 September; compare `CR0626`, `CR0627` (under AOK 15) and `CR0655` (64. I.D. under LXVII from 15 October).
+- Claims dated from the four F3 daily-report pages (images 807, 810, 926, 930) carry the day the report was sent, one day after the report day; dates kept, locators now name the report day.
+
+**Next free ids:** claim `C15055`, relation `CR4319`, place `PL5553`.
+
 ## 7 December 2026 — NARA T-314 roll 500 claims pass (branch nara-t314-500-claims)
 
 **Scope (Scott, 7 December 2026: Phase 2 after the full read of roll 500).** Corrections, frames and new rows from the full read of all 1173 PDF pages of NARA T-314 roll 500 (Generalkommando XII. A.K.: Kriegstagebücher Nr. 1-4 and the war diary of the French campaign with Anlagen, August 1939 to October 1940, `R2344`; Korpsbefehle W 5872/a-b, August 1939 to May 1940, `R2356`). Frame rule for this roll: the stamped counter skips numbers, so the offset changes along the film (PDF page − 6 for pages 7-363, − 5 for 364-458, − 4 for 459-542, − 3 for 543-546, − 2 for 547-694, − 1 for 695, = for 696-733, + 1 for 734-793, + 2 for 794-911, + 3 for 912-964, + 4 for 965-1031, + 5 for 1032-1104, + 6 for 1105-1173; pages 1-6 carry no counter). Headquarters locations and command relations at division level and above only.

@@ -972,7 +972,7 @@ BATCH48 = lambda c: 'C2214' <= c['claim_id'] <= 'C2225'   # FMS B-831 batch (sce
 BATCH49 = lambda c: 'C2226' <= c['claim_id'] <= 'C2235'   # FMS B-084 batch (scenario 49) counts only in its own scenario
 BATCH50 = lambda c: 'C2236' <= c['claim_id'] <= 'C2247'   # FMS B-849 batch (scenario 50) counts only in its own scenario
 BATCH96 = lambda c: 'C7062' <= c['claim_id'] <= 'C7068'   # NARA T-315 roll 940 (47th VGD Ia files) batch (scenario 96)
-BATCH97 = lambda c: 'C7069' <= c['claim_id'] <= 'C7094'   # NARA T-311 roll 4 (Army Group B Ia files) batch (scenario 97)
+BATCH97 = lambda c: 'C7069' <= c['claim_id'] <= 'C7094' or c['claim_id'] in ('C15063', 'C15064', 'C15065', 'C15066', 'C15067', 'C15068', 'C15069')   # NARA T-311 roll 4 (Army Group B Ia files) batch (scenario 97); C7078-C7081 and C7092-C7094 retired 9 December 2026 and re-entered as C15063-C15069 (date one day earlier)
 BATCH101 = lambda c: 'C7125' <= c['claim_id'] <= 'C7126'   # NARA T-354 roll 147 (scenario 101)
 BATCH100 = lambda c: 'C7121' <= c['claim_id'] <= 'C7124'   # NARA T-315 roll 1298 (scenario 100)
 BATCH99 = lambda c: 'C7119' <= c['claim_id'] <= 'C7120'   # NARA T-354 roll 120 (scenario 99)
@@ -2195,12 +2195,12 @@ def scenario_97_nara_t311_r4():
     s = 'scenario 97'
     claims = common.load_all_claims()[1]
     new = [c for c in claims if BATCH97(c)]
-    expect(s + ': the batch adds 26 claims, all citing R784', (len(new), sum('R784' in c['reference_ids'].split(';') for c in new)), (26, 26))
+    expect(s + ': the batch adds 25 claims, all citing R784 (26 added 2 November 2026; C7082 retired 9 December 2026 and re-entered as C15054 under LXXXVI Corps, Scott approved)', (len(new), sum('R784' in c['reference_ids'].split(';') for c in new)), (25, 25))
     expect(s + ': no parent is set from a single source', set(c['parent_unit_id'] for c in new), {''})
-    expect(s + ': dates run from 14 June to 10 October 1944', (min(c['date'] for c in new), max(c['date'] for c in new)), ('1944-06-14', '1944-10-10'))
+    expect(s + ': dates run from 14 June to 9 October 1944', (min(c['date'] for c in new), max(c['date'] for c in new)), ('1944-06-14', '1944-10-09'))  # was 10 October before C7094 was retired and re-entered as C15069 dated 9 October (9 December 2026)
     expect(s + ': four LXXXI Corps rows (Moresnet, Niederzier twice, Güsten)', sorted(c['place_id'] for c in new if c['unit_id'] == 'GER-COR-081C'), ['PL2303', 'PL3286', 'PL3290', 'PL3290'])
     expect(s + ': 14 June 1944 command posts of II Parachute Corps, 3rd Parachute, 352nd and 2nd Panzer Divisions', sorted(c['unit_id'] for c in new if c['date'] == '1944-06-14'), ['GER-FJ-002C', 'GER-FJ-003D', 'GER-INF-352D', 'GER-PZ-002D'])
-    expect(s + ': confidence 0.5 except three area rows at 0.3 (C7070 raised to 0.7 by FMS B-541 and C7084 by FMS B-730, 4 November 2026)', sorted(c['confidence'] for c in new), ['0.3'] * 3 + ['0.5'] * 21 + ['0.7'] * 2)
+    expect(s + ': confidence 0.5 except three area rows at 0.3 (C7070 raised to 0.7 by FMS B-541 and C7084 by FMS B-730, 4 November 2026)', sorted(c['confidence'] for c in new), ['0.3'] * 3 + ['0.5'] * 20 + ['0.7'] * 2)  # was 21 x 0.5 before C7082 (0.5) was retired 9 December 2026
     expect(s + ': every row has a place, an image locator and an old value none note', all(c['place_id'] and c['source_locator'].startswith('R784: image') and 'old value none' in c['notes'] for c in new), True)
     expect(s + ': no conflict group is opened', set(c['conflict_group_id'] for c in new), {''})
 
@@ -2718,7 +2718,7 @@ def scenario_164_fms_b236_german():
     new = ['C%04d' % i for i in range(8234, 8243)]
     expect(s + ': new rows', [(claims[c]['reference_ids'].split(';')[0], claims[c]['place_id'], claims[c]['confidence']) for c in new], [('R836', 'PL0743', '0.3'), ('R836', 'PL3725', '0.5'), ('R836', 'PL3726', '0.5'), ('R836', 'PL3727', '0.3'), ('R836', 'PL1610', '0.5'), ('R836', 'PL0691', '0.3'), ('R836', 'PL0623', '0.5'), ('R836', 'PL3438', '0.5'), ('R836', 'PL1065', '0.5')])
     expect(s + ': pre-invasion row re-dated (scenario 168)', claims['C8234']['date'], '1944-06-05')
-    expect(s + ': corroborations not raised', [('R836' in claims[c]['reference_ids'], claims[c]['confidence']) for c in ('C7274', 'C7081', 'C2164', 'C7321', 'C7364')], [(True, '0.3'), (True, '0.5'), (True, '0.5'), (True, '0.3'), (True, '0.3')])
+    expect(s + ': corroborations not raised', [('R836' in claims[c]['reference_ids'], claims[c]['confidence']) for c in ('C7274', 'C15066', 'C2164', 'C7321', 'C7364')], [(True, '0.3'), (True, '0.5'), (True, '0.5'), (True, '0.3'), (True, '0.3')])  # C7081 retired and re-entered as C15066 (9 December 2026)
 
 def scenario_165_fms_b798_german():
     """FMS B-798 German original (Warning, LXVII Corps 15 Sep-25 Nov 1944): C8243-C8245; Esschen, Breda-Ginneken and Zevenbergen rows cited, not raised."""
@@ -2737,7 +2737,7 @@ def scenario_166_fms_b596_german():
     new = ['C%04d' % i for i in range(8246, 8260)]
     expect(s + ': new rows', [(claims[c]['reference_ids'].split(';')[0], claims[c]['unit_id'], claims[c]['place_id'], claims[c]['confidence']) for c in new], [('R838', 'GER-COR-067C', 'PL0676', '0.3'), ('R838', 'GER-COR-067C', 'PL3729', '0.5'), ('R838', 'GER-COR-067C', 'PL3730', '0.5'), ('R838', 'GER-COR-067C', 'PL3731', '0.5'), ('R838', 'GER-COR-067C', 'PL0937', '0.5'), ('R838', 'GER-COR-067C', 'PL3727', '0.5'), ('R838', 'GER-COR-067C', 'PL3732', '0.5'), ('R838', 'GER-COR-067C', 'PL3733', '0.5'), ('R838', 'GER-COR-067C', 'PL3734', '0.5'), ('R838', 'GER-COR-067C', 'PL3735', '0.3'), ('R838', 'GER-COR-067C', 'PL3287', '0.5'), ('R838', 'GER-COR-067C', 'PL2062', '0.5'), ('R838', 'GER-INF-711D', 'PL3736', '0.5'), ('R838', 'GER-INF-245D', 'PL3734', '0.5')])
     expect(s + ': conflict group G064', [(claims[c]['conflict_group_id'], claims[c]['claim_status']) for c in ('C8249', 'C8237')], [('G064', 'preferred'), ('G064', 'alternate')])
-    expect(s + ': corroborations not raised', [('R838' in claims[c]['reference_ids'], claims[c]['confidence']) for c in ('C8234', 'C8235', 'C8236', 'C7274', 'C7081', 'C7299', 'C7300')], [(True, '0.3'), (True, '0.5'), (True, '0.5'), (True, '0.3'), (True, '0.5'), (True, '0.5'), (True, '0.5')])
+    expect(s + ': corroborations not raised', [('R838' in claims[c]['reference_ids'], claims[c]['confidence']) for c in ('C8234', 'C8235', 'C8236', 'C7274', 'C15066', 'C7299', 'C7300')], [(True, '0.3'), (True, '0.5'), (True, '0.5'), (True, '0.3'), (True, '0.5'), (True, '0.5'), (True, '0.5')])  # C7081 retired and re-entered as C15066 (9 December 2026)
 
 def scenario_167_fms_b475_reread():
     """FMS B-475 German re-read: same reference R771 (citation corrected); C8260-C8261; corroborations not raised."""
@@ -3714,7 +3714,7 @@ def scenario_233_dejong_sept_german_oob():
     expect(s + ': every new row cites R894 and is a preferred row with no conflict group', [('R894' in refs(x), claims[x]['claim_status'], claims[x]['conflict_group_id']) for x in new_ids], [(True, 'preferred', '')] * len(new_ids))
     cited = ['C7286', 'C7285', 'C7851', 'C7855', 'C1559', 'C0890', 'C2135']
     expect(s + ': rows that gained R894 as a supporting citation', [('R894' in refs(x)) for x in cited], [True] * len(cited))
-    raised = {'C7851': '0.7', 'C1559': '0.9'}
+    raised = {'C7851': '0.5', 'C1559': '0.9'}  # C7851: 0.7 (de Jong pass) lowered back to 0.5 on 9 December 2026 when it became an alternate in conflict group G336 (alternates stay at 0.5 or less); its note keeps both values
     expect(s + ': confidence raises (old value to new value, noted)', [(x, claims[x]['confidence'], ('old value: ' in claims[x]['notes'])) for x in sorted(raised)], [(x, raised[x], True) for x in sorted(raised)])
 
 

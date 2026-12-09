@@ -1,6 +1,26 @@
+## 9 December 2026 — T-311 roll 4: fix 5 applied, seven rows retired and re-entered (branch nara-t311-004-fullread)
+
+Scott approved at about 5:09 PM ET ("Yes", pt845u) the retire-and-re-enter of the seven rows whose date was the dispatch day instead of the day the report describes (the route that `scripts/test_renumber_new_ids_stress.py` and `check_claim_ids.py` require, because the date is part of a published claim's identity key; precedent `C7082` -> `C15054`). Each old id is in `data/retired_claims.csv` with `replaced_by_claim_id`; each new row keeps unit, place, confidence, sources and text, and its note carries old value, new value and reason. Zoomed crops of images 807, 808, 810, 811, 926 and 930 were re-checked for the report day and the dispatch line.
+
+| Retired | New | Unit | Date old value | Date new value | Report |
+|---|---|---|---|---|---|
+| `C7078` | `C15063` | `GER-INF-085D` | 1944-09-08 | 1944-09-07 | Tagesmeldung of 7 September (image 807), sent 8 September |
+| `C7079` | `C15064` | `GER-INF-176D` | 1944-09-08 | 1944-09-07 | same |
+| `C7080` | `C15065` | `GER-COR-081C` | 1944-09-08 | 1944-09-07 | same |
+| `C7081` | `C15066` | `GER-COR-067C` | 1944-09-09 | 1944-09-08 | Tagesmeldung of 8 September (image 810), sent 9 September 1.30 |
+| `C7092` | `C15067` | `GER-COR-086C` | 1944-10-09 | 1944-10-08 | Tagesmeldung of 8 October (image 926), sent 9 October 1.15 |
+| `C7093` | `C15068` | `GER-INF-084D` | 1944-10-09 | 1944-10-08 | same |
+| `C7094` | `C15069` | `GER-COR-081C` | 1944-10-10 | 1944-10-09 | Tagesmeldung of 9 October (image 930), sent 10 October 00.05 |
+
+- `location_date` follows the date. For `C15063`-`C15065` the source_locator old value "sent 8 September about 02.00", new value "sent 8 September, handwritten hour about 02.00 or 03.00" (the hour is partly illegible on a zoomed crop).
+- `C15066` carries the FMS B-236 (`R836`) and B-596 (`R838`) corroborations unchanged; `R836` is for 9 September, one day after the new date.
+- No conflict group, claim_key_exceptions row, command relation or reference table refers to the seven old ids (checked); no published `valid_from` changed.
+- **Tests:** `scenario_97` in `scripts/semantic_tests.py`: the batch rule now also includes `C15063`-`C15069` so it still counts 25 claims (18 left in `C7069`-`C7094` plus 7), old latest date 1944-10-10, new value 1944-10-09 (`C15069`). `scenario_164` and `scenario_166` (FMS corroborations): the expectations that named `C7081` now name `C15066`, old value `C7081`, reason: retired.
+- Next free claim id after this section: `C15070`.
+
 ## 9 December 2026 — T-311 roll 4: five approved fixes (branch nara-t311-004-fullread)
 
-Scott approved the five fixes at 4:16 PM ET ("Yes"). Fixes 1 to 3 are done, fix 4 is done except the closing of `CR0626` (contradicted by `C1036`), and fix 5 is blocked by the published-claim identity rule (see its section). Every source reading was re-checked on a zoomed crop of the page image on 9 December 2026 (images 1331, 1166, 789, 1144, 1080, 1044, 1018, 808, 811, 926, 930). No published `valid_from` changed. Next free ids after this section: claim `C15063`, relation `CR4323`, place `PL5555`, conflict group `G338` (unchanged by the blocked fix 5).
+Scott approved the five fixes at 4:16 PM ET ("Yes"). Fixes 1 to 3 are done, fix 4 is done except the closing of `CR0626` (contradicted by `C1036`), and fix 5 was first blocked by the published-claim identity rule and then applied by retire-and-re-enter (section above). Every source reading was re-checked on a zoomed crop of the page image on 9 December 2026 (images 1331, 1166, 789, 1144, 1080, 1044, 1018, 808, 811, 926, 930). No published `valid_from` changed. Next free ids after this section: claim `C15063`, relation `CR4323`, place `PL5555`, conflict group `G338` (unchanged by the blocked fix 5).
 
 ### Fix 1: key clashes (commit `c8a40217`)
 
@@ -32,11 +52,9 @@ Scott approved the five fixes at 4:16 PM ET ("Yes"). Fixes 1 to 3 are done, fix 
 - **Contradictions left for review (not forced):** (a) `C1036` against the proposed closing of `CR0626` (above; `CR0626` stays open, `C1036` and `CR4322` carry notes); (b) the `CR0626`/`CR0627` notes quote CMH Siegfried ch. 9 ("fortress divisions operate through no corps headquarters"), which image 1018 contradicts for the end of September (`CR0627` is closed because `CR0655` continues under LXVII Corps).
 - Also seen in image 1044 (not entered): the Fallschirm-Armee 1 took over command of LXXXVI A.K., II SS Panzer Corps, II Parachute Corps, Korps Feldt and XII SS Corps at 12.00 on 23 September; the dataset has no matching relation for LXXXVI Corps (open question).
 
-### Fix 5: date convention (NOT applied; blocked, report to Scott)
+### Fix 5
 
-- **What was tried:** re-dating `C7078`, `C7079`, `C7080` (8 to 7 September), `C7081` (9 to 8 September), `C7092`, `C7093` (9 to 8 October) and `C7094` (10 to 9 October) to the day the report describes (zoomed crops of images 807, 808, 810, 811, 926, 930 confirm the report days and the dispatch days; the other rows `C7069`-`C7077` and `C7083`-`C7091` already match, because they are letters or orders dated on the day, or reports of that day).
-- **Why it was reverted before commit:** the date is part of a claim's identity key (unit, date, event type). `scripts/test_renumber_new_ids_stress.py` (and the real `scripts/renumber_new_ids.py`) stops with "claim C7081 is on edc103df as GER-COR-067C/1944-09-09/hq_observation, but this branch has it as ... 1944-09-08 and the published row is missing. Restore the published row", once for each of the seven rows. Changing the date of a published claim in place is therefore not allowed; the repo's route is the retire-and-re-enter used for `C7082` -> `C15054` (new ids, `replaced_by` in `data/retired_claims.csv`). That would retire seven published ids (`C7078`-`C7081`, `C7092`-`C7094`) and enter seven new rows (next ids from `C15063`), and `scenario_97` would then expect 18 rows in the id range plus the seven new rows outside it. It is not done without Scott's explicit approval.
-- No data, locator or test expectation of fix 5 is on the branch; the dispatch-day dates on those seven rows stand, and the date convention question stays open.
+- Applied afterwards by retire-and-re-enter: see the section above this one (written 5:09 PM ET, same day).
 - **Test:** `scenario_233` in `scripts/semantic_tests.py`: expected confidence of `C7851` old value 0.7, new value 0.5, reason: `C7851` became an alternate of conflict group `G336` (fix 1; alternates stay at 0.5 or less).
 
 ## 9 December 2026 — C7082 retired and re-entered as C15054 under LXXXVI Corps (branch nara-t311-004-fullread)

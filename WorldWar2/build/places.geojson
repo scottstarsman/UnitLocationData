@@ -12438,8 +12438,8 @@
     "precision_km": 10,
     "country": "NL",
     "region": "Zeeland",
-    "claims_count": 10,
-    "claims_ground": 10,
+    "claims_count": 11,
+    "claims_ground": 11,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -12852,8 +12852,8 @@
     "precision_km": 5,
     "country": "NL",
     "region": "Noord-Brabant",
-    "claims_count": 30,
-    "claims_ground": 28,
+    "claims_count": 31,
+    "claims_ground": 29,
     "claims_air": 2,
     "claims_naval": 0
    }
@@ -12875,8 +12875,8 @@
     "precision_km": 5,
     "country": "NL",
     "region": "Zeeland",
-    "claims_count": 9,
-    "claims_ground": 9,
+    "claims_count": 10,
+    "claims_ground": 10,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -21523,8 +21523,8 @@
     "precision_km": 3,
     "country": "NL",
     "region": "Limburg",
-    "claims_count": 13,
-    "claims_ground": 13,
+    "claims_count": 14,
+    "claims_ground": 14,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -24007,8 +24007,8 @@
     "precision_km": 3,
     "country": "NL",
     "region": "Noord-Brabant",
-    "claims_count": 4,
-    "claims_ground": 4,
+    "claims_count": 5,
+    "claims_ground": 5,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -31068,8 +31068,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Normandy",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -127139,6 +127139,52 @@
     "precision_km": 3,
     "country": "NL",
     "region": "Limburg",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.043,
+     50.2068
+    ]
+   },
+   "properties": {
+    "place_id": "PL5553",
+    "name": "Maison-Ponthieu, Somme",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 3,
+    "country": "FR",
+    "region": "Hauts-de-France",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.2631,
+     50.9217
+    ]
+   },
+   "properties": {
+    "place_id": "PL5554",
+    "name": "Ingelmunster, West Flanders",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 3,
+    "country": "BE",
+    "region": "West Flanders",
     "claims_count": 1,
     "claims_ground": 1,
     "claims_air": 0,

@@ -301006,6 +301006,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -1.0069,
+     48.7933
+    ]
+   },
+   "properties": {
+    "claim_id": "C15055",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-084C",
+    "unit_name": "LXXXIV Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1944-08-01",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Otto Elfeldt",
+    "commander_on_date_person_id": "PE0140",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "narrative",
+    "place_id": "PL1364",
+    "location_name": "Champ-du-Boult, Calvados (Champ-du-Boult (corps command post))",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "LXXXIV Corps command post at Champ-du-Boult",
+    "operation_id": "OP-CAMP-NORTHERN-FRANCE",
+    "operation": "Northern France campaign",
+    "operation_type": "campaign",
+    "campaign": "Northern France",
+    "operation_name": "Overlord",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-08-01",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R784",
+    "source_locator": "R784: image 1331 (NAID 271848586), stamped page 71, frame 7,004,666, HGr B Ia 5407/44 g.Kdos (Mittagsmeldung of 1 August 1944)",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -0.8447,
      49.0119
     ]
@@ -367056,6 +367106,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.043,
+     50.2068
+    ]
+   },
+   "properties": {
+    "claim_id": "C15056",
+    "conflict_group_id": "G335",
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-067C",
+    "unit_name": "LXVII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1944-09-02",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Otto Sponheimer",
+    "commander_on_date_person_id": "PE0507",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "inferred_start_end",
+    "place_id": "PL5553",
+    "location_name": "Maison-Ponthieu, Somme (Maison-Ponthieu (corps command post))",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "LXVII Corps command post at Maison-Ponthieu",
+    "operation_id": "OP-CAMP-NORTHERN-FRANCE",
+    "operation": "Northern France campaign",
+    "operation_type": "campaign",
+    "campaign": "Northern France",
+    "operation_name": null,
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-09-02",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R784;R002",
+    "source_locator": "R784: image 1166 (NAID 271848586), stamped page 589, frame 7,004,501, HGr B Ia (Mittagsmeldung of 2 September 1944)",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      1.8332,
      50.1054
     ]
@@ -367312,8 +367412,8 @@
    },
    "properties": {
     "claim_id": "C8251",
-    "conflict_group_id": null,
-    "claim_status": "preferred",
+    "conflict_group_id": "G335",
+    "claim_status": "alternate",
     "unit_id": "GER-COR-067C",
     "unit_name": "LXVII Corps",
     "nationality": "Germany",
@@ -369206,6 +369306,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     5.0906,
+     51.5575
+    ]
+   },
+   "properties": {
+    "claim_id": "C15057",
+    "conflict_group_id": "G336",
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-088C",
+    "unit_name": "LXXXVIII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1944-09-04",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Hans-Wolfgang Reinhard",
+    "commander_on_date_person_id": "PE0436",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "inferred_start_end",
+    "place_id": "PL0568",
+    "location_name": "Tilburg, Noord-Brabant (Tilburg (corps command post, Gefechtsstand))",
+    "location_represents": "headquarters",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "LXXXVIII Corps command post at Tilburg",
+    "operation_id": "OP-CAMP-NORTHERN-FRANCE",
+    "operation": "Northern France campaign",
+    "operation_type": "campaign",
+    "campaign": "Northern France",
+    "operation_name": null,
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-09-04",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R784",
+    "source_locator": "R784: image 789 (NAID 271848586), stamped page 1187, frame 7,004,124, HGr B Ia (Tagesmeldung of 4 September 1944)",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      2.039,
      50.3738
     ]
@@ -369612,8 +369762,8 @@
    },
    "properties": {
     "claim_id": "C7851",
-    "conflict_group_id": null,
-    "claim_status": "preferred",
+    "conflict_group_id": "G336",
+    "claim_status": "alternate",
     "unit_id": "GER-COR-088C",
     "unit_name": "LXXXVIII Corps",
     "nationality": "Germany",
@@ -369633,7 +369783,7 @@
     "location_name": "Bilthoven, Utrecht",
     "location_represents": "headquarters",
     "precision_km": 3,
-    "confidence": 0.7,
+    "confidence": 0.5,
     "event_type": "hq_observation",
     "current_activity": "LXXXVIII Corps at Bilthoven ordered by the WBN to take over the Albert Canal from Antwerp to Hasselt from early 5 September",
     "operation_id": "OP-CAMP-NORTHERN-FRANCE",
@@ -374906,6 +375056,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     3.2631,
+     50.9217
+    ]
+   },
+   "properties": {
+    "claim_id": "C15058",
+    "conflict_group_id": "G337",
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-086C",
+    "unit_name": "LXXXVI Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1944-09-06",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Hans von Obstfelder;Hans-Kurt Höcker",
+    "commander_on_date_person_id": "PE0387;PE0245",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "inferred_start_end",
+    "place_id": "PL5554",
+    "location_name": "Ingelmunster, West Flanders (Ingelmunster (corps command post))",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "LXXXVI Corps command post at Ingelmunster",
+    "operation_id": "OP-CAMP-NORTHERN-FRANCE",
+    "operation": "Northern France campaign",
+    "operation_type": "campaign",
+    "campaign": "Northern France",
+    "operation_name": null,
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-09-06",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R784;R002",
+    "source_locator": "R784: image 1144 (NAID 271848586), stamped page 567, frame 7,004,479, HGr B Ia (Mittagsmeldung of 6 September 1944)",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      2.8846,
      50.8522
     ]
@@ -375562,8 +375762,8 @@
    },
    "properties": {
     "claim_id": "C8268",
-    "conflict_group_id": null,
-    "claim_status": "preferred",
+    "conflict_group_id": "G337",
+    "claim_status": "alternate",
     "unit_id": "GER-COR-086C",
     "unit_name": "LXXXVI Corps",
     "nationality": "Germany",
@@ -391806,6 +392006,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     5.9883,
+     51.1934
+    ]
+   },
+   "properties": {
+    "claim_id": "C15059",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-086C",
+    "unit_name": "LXXXVI Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1944-09-18",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Hans von Obstfelder;Hans-Kurt Höcker",
+    "commander_on_date_person_id": "PE0387;PE0245",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "inferred_start_end",
+    "place_id": "PL0949",
+    "location_name": "Roermond, Limburg (Roermond (corps command post, carried from the report of 19 September))",
+    "location_represents": "headquarters",
+    "precision_km": 5,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "LXXXVI Corps takes command of the Fallschirm-Division Erdmann and the Div.z.b.V. 176 at 00.00",
+    "operation_id": "OP-CAMP-RHINELAND",
+    "operation": "Rhineland campaign",
+    "operation_type": "campaign",
+    "campaign": "Rhineland",
+    "operation_name": null,
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-09-19",
+    "location_basis": "nearest_later_command_post",
+    "location_temporal_offset_days": 1,
+    "reference_ids": "R784",
+    "source_locator": "R784: image 1080 (NAID 271848586), stamped page 504, frame 7,004,415, HGr B Ia 7517/44 g.Kdos (Vormittagsmeldung of 18 September 1944)",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      5.4786,
      51.4393
     ]
@@ -401256,6 +401506,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     5.1806,
+     51.5448
+    ]
+   },
+   "properties": {
+    "claim_id": "C15060",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-088C",
+    "unit_name": "LXXXVIII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1944-09-23",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Hans-Wolfgang Reinhard",
+    "commander_on_date_person_id": "PE0436",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "inferred_start_end",
+    "place_id": "PL1057",
+    "location_name": "Moergestel, Oisterwijk, Noord-Brabant (Moergestel (corps command post, carried from C2166))",
+    "location_represents": "headquarters",
+    "precision_km": 5,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "LXXXVIII Corps passes to the Fifteenth Army at 12.00",
+    "operation_id": "OP-CAMP-RHINELAND",
+    "operation": "Rhineland campaign",
+    "operation_type": "campaign",
+    "campaign": "Rhineland",
+    "operation_name": null,
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-09-23",
+    "location_basis": "inferred",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R784",
+    "source_locator": "R784: image 1044 (NAID 271848586), stamped page 468, frame 7,004,379, HGr B Ia (Mittagsmeldung of 23 September 1944)",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      5.8162,
      51.9592
     ]
@@ -409799,6 +410099,106 @@
     "reference_ids": "R668;R002",
     "source_locator": "R668: p. 373",
     "sidc": "10031000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.5552,
+     51.3958
+    ]
+   },
+   "properties": {
+    "claim_id": "C15061",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-064D",
+    "unit_name": "64th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1944-09-27",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Knut Eberding",
+    "commander_on_date_person_id": "PE0137",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "inferred_start",
+    "place_id": "PL0569",
+    "location_name": "Breskens, Zeeland (Breskens area (inferred))",
+    "location_represents": "sector_center",
+    "precision_km": 10,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "The 64th Infantry Division comes under LXVII Corps at 14.00",
+    "operation_id": "OP-CAMP-RHINELAND",
+    "operation": "Rhineland campaign",
+    "operation_type": "campaign",
+    "campaign": "Rhineland",
+    "operation_name": null,
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-09-27",
+    "location_basis": "inferred",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R784",
+    "source_locator": "R784: image 1018 (NAID 271848586), stamped page 442, frame 7,004,353, HGr B Ia (Abendmeldung of 27 September 1944)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.5822,
+     51.5214
+    ]
+   },
+   "properties": {
+    "claim_id": "C15062",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-070D",
+    "unit_name": "70th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1944-09-27",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Wilhelm Daser",
+    "commander_on_date_person_id": "PE0110",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "inferred_start",
+    "place_id": "PL0549",
+    "location_name": "Walcheren island, Zeeland (Walcheren (inferred))",
+    "location_represents": "main_body",
+    "precision_km": 10,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "The 70th Infantry Division comes under LXVII Corps at 14.00",
+    "operation_id": "OP-CAMP-RHINELAND",
+    "operation": "Rhineland campaign",
+    "operation_type": "campaign",
+    "campaign": "Rhineland",
+    "operation_name": null,
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-09-27",
+    "location_basis": "inferred",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R784",
+    "source_locator": "R784: image 1018 (NAID 271848586), stamped page 442, frame 7,004,353, HGr B Ia (Abendmeldung of 27 September 1944)",
+    "sidc": "10061000211211000000"
    }
   },
   {

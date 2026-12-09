@@ -3714,7 +3714,7 @@ def scenario_233_dejong_sept_german_oob():
     expect(s + ': every new row cites R894 and is a preferred row with no conflict group', [('R894' in refs(x), claims[x]['claim_status'], claims[x]['conflict_group_id']) for x in new_ids], [(True, 'preferred', '')] * len(new_ids))
     cited = ['C7286', 'C7285', 'C7851', 'C7855', 'C1559', 'C0890', 'C2135']
     expect(s + ': rows that gained R894 as a supporting citation', [('R894' in refs(x)) for x in cited], [True] * len(cited))
-    raised = {'C7851': '0.7', 'C1559': '0.9'}
+    raised = {'C7851': '0.5', 'C1559': '0.9'}  # C7851: 0.7 (de Jong pass) lowered back to 0.5 on 9 December 2026 when it became an alternate in conflict group G336 (alternates stay at 0.5 or less); its note keeps both values
     expect(s + ': confidence raises (old value to new value, noted)', [(x, claims[x]['confidence'], ('old value: ' in claims[x]['notes'])) for x in sorted(raised)], [(x, raised[x], True) for x in sorted(raised)])
 
 

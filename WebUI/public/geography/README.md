@@ -6,4 +6,4 @@ Source: https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_5
 
 Natural Earth data is public domain: https://www.naturalearthdata.com/about/terms-of-use/
 
-The app uses it for an offline outline basemap; the normal online basemap comes from OpenFreeMap.
+The app uses it as the initial basemap and as a fallback if the OpenFreeMap style cannot load. Outside the bundled outlines, including the Pacific theater, the fallback can show claim overlays on a plain background.

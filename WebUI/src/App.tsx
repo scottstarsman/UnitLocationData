@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { CSSProperties, KeyboardEvent as ReactKeyboardEvent } from 'react';
 import type { Atlas, Claim, Filters, Mode } from './types';
-import { adjacentEvent, buildIndex, dayNumber, daysBetween, echelonMark, formatDate, histories, historyColors, humanize, initialMapBounds, isCalendarDate, isoDay, matches, operationSet, situation } from './engine';
+import { adjacentEvent, buildIndex, claimBounds, dayNumber, daysBetween, echelonMark, formatDate, histories, historyColors, humanize, initialMapBounds, isCalendarDate, isoDay, matches, operationSet, operationView, situation } from './engine';
+import type { MapBounds } from './engine';
 import { MapView } from './MapView';
 
 function Icon({ name, size = 18 }: { name: string; size?: number }) {
@@ -103,7 +104,7 @@ function AtlasApp({ atlas }: { atlas: Atlas }) {
   const [showPrecision, setShowPrecision] = useState(true);
   const [showLabels, setShowLabels] = useState(true);
   const [showHelp, setShowHelp] = useState(false);
-  const [fitRequest, setFitRequest] = useState(0);
+  const [fitRequest, setFitRequest] = useState<{ bounds: MapBounds } | null>(null);
   const [includePlaceholders, setIncludePlaceholders] = useState(false);
   const [mobilePanel, setMobilePanel] = useState(false);
   const [timelineTab, setTimelineTab] = useState<'observation' | 'chronology'>('observation');
@@ -180,6 +181,47 @@ function AtlasApp({ atlas }: { atlas: Atlas }) {
   function toggleUnit(id: string) { setSelected(old => old.includes(id) ? old.filter(u => u !== id) : [...old, id]); }
   function switchMode(value: Mode) { setMode(value); setPlaying(false); setFocusedId(''); }
   function stepEvent(direction: -1 | 1) { changeDate(adjacentEvent(events, date, direction)); }
+  function fitMap(bounds: MapBounds | null) {
+    if (bounds) setFitRequest({ bounds });
+  }
+  function changeTheater(theater: string) {
+    setFilters(f => ({ ...f, theater }));
+    fitMap(theater ? initialMapBounds(atlas.claims, theater) : dataBounds);
+  }
+  function changeOperation(operation: string) {
+    const ids = operationSet(atlas.operations, operation);
+    const operationClaims = ids ? atlas.claims.filter(c => ids.has(c.operation_id)) : [];
+    const theater = filters.theater && operationClaims.length
+      && !operationClaims.some(c => c.theater === filters.theater) ? '' : filters.theater;
+    const nextFilters = { ...filters, operation, theater };
+    setFilters(nextFilters);
+    if (!ids) {
+      fitMap(initialMapBounds(atlas.claims, theater));
+      return;
+    }
+
+    const hasVisibleObservations = mode === 'history'
+      ? histories(index, selected, rangeStart, rangeEnd, date, wholeRange, nextFilters, ids).some(t => t.points.length > 0)
+      : situation(index, date, nextFilters, ids).length > 0;
+    const view = operationView(operationClaims, atlas.operations, operation, date, c =>
+      matches(c, nextFilters, ids)
+      && (nextFilters.includeAlternates || c.claim_status !== 'alternate')
+      && (mode !== 'history' || selected.includes(c.unit_id)),
+    hasVisibleObservations);
+    setFitRequest(view ? { bounds: view.bounds } : null);
+    if (!view || view.date === date) return;
+
+    if (mode === 'history') {
+      if (view.date < rangeStart) setRangeStart(view.date);
+      if (view.date > rangeEnd) setRangeEnd(view.date);
+    }
+    setPlaying(false);
+    setFocusedId('');
+    setDate(view.date);
+  }
+  function fitVisibleObservations() {
+    fitMap(claimBounds(mode === 'history' ? tracks.flatMap(t => t.points) : mapPositions));
+  }
   const sameDayCount = new Set(mapPositions.filter(c => c.date === date).map(c => c.unit_id)).size;
   const progress = (dayNumber(date) - dayNumber(sliderStart)) / Math.max(1, dayNumber(sliderEnd) - dayNumber(sliderStart)) * 100;
 
@@ -195,8 +237,8 @@ function AtlasApp({ atlas }: { atlas: Atlas }) {
         <div className="panel-heading"><div><span className="eyebrow">ORDER OF BATTLE</span><h2>Formations <span>{atlas.manifest.observedUnitCount}</span></h2></div><button className="icon-button mobile-close" aria-label="Close formation list" onClick={() => setMobilePanel(false)}><Icon name="close"/></button></div>
         <label className="search-box"><Icon name="search" size={16}/><input aria-label="Search formations" placeholder="Find a formation…" value={search} onChange={e => setSearch(e.target.value)}/><kbd>/</kbd></label>
         <div className="filter-pair"><label>Nation<select aria-label="Filter nationality" value={filters.nationality} onChange={e => setFilters(f => ({ ...f, nationality: e.target.value }))}><option value="">All nations</option>{atlas.nationalities.map(n => <option key={n.name}>{n.name}</option>)}</select></label><label>Echelon<select aria-label="Filter echelon" value={filters.echelon} onChange={e => setFilters(f => ({ ...f, echelon: e.target.value }))}><option value="">All levels</option>{[...new Set(atlas.units.map(u => u.echelon))].sort().map(e => <option key={e} value={e}>{humanize(e)}</option>)}</select></label></div>
-        <div className="filter-pair"><label>Theater<select aria-label="Filter theater" value={filters.theater} onChange={e => { const theater = e.target.value; setFilters(f => ({ ...f, theater })); setFitRequest(n => n + 1); }}><option value="">All theaters</option>{theaters.map(th => <option key={th} value={th}>{humanize(th)}</option>)}</select></label></div>
-        <label className="operation-filter">Campaign / operation<select aria-label="Filter operation" value={filters.operation} onChange={e => setFilters(f => ({ ...f, operation: e.target.value }))}><option value="">All operations</option>{atlas.operations.map(o => <option key={o.operation_id} value={o.operation_id}>{'· '.repeat(Number(o.depth))}{o.name}</option>)}</select></label>
+        <div className="filter-pair"><label>Theater<select aria-label="Filter theater" value={filters.theater} onChange={e => changeTheater(e.target.value)}><option value="">All theaters</option>{theaters.map(th => <option key={th} value={th}>{humanize(th)}</option>)}</select></label></div>
+        <label className="operation-filter">Campaign / operation<select aria-label="Filter operation" value={filters.operation} onChange={e => changeOperation(e.target.value)}><option value="">All operations</option>{atlas.operations.map(o => <option key={o.operation_id} value={o.operation_id}>{'· '.repeat(Number(o.depth))}{o.name}</option>)}</select></label>
         <div className="formation-list-heading"><span>{filteredUnits.length} FORMATIONS</span><span title="Check formations to compare their movement histories">HISTORY</span></div>
         <div className="formation-list">
           {filteredUnits.map(u => {
@@ -213,7 +255,7 @@ function AtlasApp({ atlas }: { atlas: Atlas }) {
       </aside>
 
       <main className="map-workspace">
-        <div className="map-toolbar"><div className="mode-switch" role="group" aria-label="Map mode"><button aria-pressed={mode === 'situation'} className={mode === 'situation' ? 'active' : ''} onClick={() => switchMode('situation')}><span className="tiny-cross">⊞</span> Situation</button><button aria-pressed={mode === 'history'} className={mode === 'history' ? 'active' : ''} onClick={() => switchMode('history')}><Icon name="route" size={16}/> Movement history</button></div><div className="toolbar-options"><button className="mobile-formations text-button" onClick={() => setMobilePanel(true)}>Formations</button><label className="check-label"><input type="checkbox" checked={showLabels} onChange={e => setShowLabels(e.target.checked)}/> Labels</label><button className="icon-button" title="Fit visible observations" aria-label="Fit visible observations" onClick={() => setFitRequest(n => n + 1)}><Icon name="locate"/></button></div></div>
+        <div className="map-toolbar"><div className="mode-switch" role="group" aria-label="Map mode"><button aria-pressed={mode === 'situation'} className={mode === 'situation' ? 'active' : ''} onClick={() => switchMode('situation')}><span className="tiny-cross">⊞</span> Situation</button><button aria-pressed={mode === 'history'} className={mode === 'history' ? 'active' : ''} onClick={() => switchMode('history')}><Icon name="route" size={16}/> Movement history</button></div><div className="toolbar-options"><button className="mobile-formations text-button" onClick={() => setMobilePanel(true)}>Formations</button><label className="check-label"><input type="checkbox" checked={showLabels} onChange={e => setShowLabels(e.target.checked)}/> Labels</label><button className="icon-button" title="Fit visible observations" aria-label="Fit visible observations" onClick={fitVisibleObservations}><Icon name="locate"/></button></div></div>
         <div className="situation-strip"><div><span className="eyebrow">{mode === 'situation' ? 'SITUATION AS OF' : 'MOVEMENT RECORD'}</span><h2>{formatDate(date)}</h2></div><div className="situation-stats"><strong>{mode === 'situation' ? visibleUnits.size : tracks.reduce((n, t) => n + t.points.length, 0)}</strong><span>{mode === 'situation' ? 'formations shown' : 'observations in range'}</span><i/><strong>{mode === 'situation' ? sameDayCount : selected.length}</strong><span>{mode === 'situation' ? 'observed this day' : 'units selected'}</span></div></div>
         {mode === 'history' && <div className="history-controls"><label>From<DateField label="History start date" min={firstDate} max={rangeEnd} value={rangeStart} onCommit={v => { setRangeStart(v); setFocusedId(''); setPlaying(false); }}/></label><span>—</span><label>To<DateField label="History end date" min={rangeStart} max={lastDate} value={rangeEnd} onCommit={v => { setRangeEnd(v); setFocusedId(''); setPlaying(false); }}/></label><label className="check-label whole-range"><input type="checkbox" checked={wholeRange} onChange={e => setWholeRange(e.target.checked)}/> Show entire range</label></div>}
         <div className="map-area"><MapView initialBounds={dataBounds} headingTheater={headingTheater} headingYears={atlasYears} positions={mapPositions} tracks={tracks} selected={selected} focused={focused} date={date} mode={mode} showPrecision={showPrecision} showLabels={showLabels} fitRequest={fitRequest} onClaim={focusClaim}/>
@@ -234,7 +276,7 @@ function AtlasApp({ atlas }: { atlas: Atlas }) {
       </aside>}
     </div>
     <footer className="app-footer"><span><b>WWII UNIT LOCATIONS</b> · CC BY-SA 4.0 · <button onClick={() => setShowHelp(true)}>Sources & interpretation</button></span><span>OBSERVATIONS, WITH THEIR UNCERTAINTIES.</span><span title={`Data package ${atlas.manifest.dataVersion}`}>DATA {atlas.manifest.dataVersion.slice(0, 6)}</span></footer>
-    {showHelp && <div className="modal-backdrop" onClick={e => { if (e.target === e.currentTarget) setShowHelp(false); }}><section className="help-modal" role="dialog" aria-modal="true" aria-labelledby="help-title" onKeyDown={trapDialogFocus}><button autoFocus className="icon-button modal-close" aria-label="Close map guide" onClick={() => setShowHelp(false)}><Icon name="close"/></button><span className="eyebrow">A NOTE ON THE RECORD</span><h2 id="help-title">Read the evidence.<br/>Leave room for the unknown.</h2><p>This atlas maps sourced observations, rather than a continuous reconstruction of every formation’s location.</p><dl><dt>The time slider</dt><dd>Symbols show the latest recorded observation on or before the selected date, within your observation-age limit. Dashed symbols mark earlier observations; their labels show days elapsed. A unit may have several observations on its latest day.</dd><dt>Movement history</dt><dd>Check formations, choose a range, and play through their dated points. Dashed connectors indicate sequence, not verified roads or routes. Contested records and ambiguous same-day observations break connectors. The age filter applies to current symbols; historical points remain visible within the range.</dd><dt>Precision and confidence</dt><dd>A radius is an estimated spatial precision, not a unit’s boundary. Confidence scores support for the date and location; it is not a probability or a score for whether the event happened. A point may stand for an HQ, objective, sector or main body.</dd><dt>Competing accounts</dt><dd>Preferred and disputed claims are visible by default. Enable alternate claims to inspect other accounts. No preference is invented when a group is disputed.</dd><dt>Geography</dt><dd>The detailed basemap is modern geography styled to evoke the historical reference. It does not establish 1944 roads, borders or front lines. Bundled Natural Earth outlines provide a fallback when detailed map tiles are unavailable.</dd><dt>Credit</dt><dd>Unit-location data: WWII Unit Locations dataset, CC BY-SA 4.0, drawing on official histories, Wikipedia, Lexikon der Wehrmacht and the sources attached to each claim. App changes: typed packaging and visualization. Coordinates include © OpenStreetMap contributors and Wikipedia/Wikidata sources. Basemap: OpenFreeMap / OpenMapTiles / OpenStreetMap; fallback: Natural Earth (public domain).</dd></dl><button className="primary-button" onClick={() => setShowHelp(false)}>Return to the atlas <Icon name="arrow" size={16}/></button></section></div>}
+    {showHelp && <div className="modal-backdrop" onClick={e => { if (e.target === e.currentTarget) setShowHelp(false); }}><section className="help-modal" role="dialog" aria-modal="true" aria-labelledby="help-title" onKeyDown={trapDialogFocus}><button autoFocus className="icon-button modal-close" aria-label="Close map guide" onClick={() => setShowHelp(false)}><Icon name="close"/></button><span className="eyebrow">A NOTE ON THE RECORD</span><h2 id="help-title">Read the evidence.<br/>Leave room for the unknown.</h2><p>This atlas maps sourced observations, rather than a continuous reconstruction of every formation’s location.</p><dl><dt>The time slider</dt><dd>Symbols show the latest recorded observation on or before the selected date, within your observation-age limit. Older ground symbols have dashed outlines. Older naval and aviation symbols have lighter fills. Their labels show days elapsed. A unit may have several observations on its latest day.</dd><dt>Movement history</dt><dd>Check formations, choose a range, and play through their dated points. Dashed connectors indicate sequence, not verified roads or routes. Contested records and ambiguous same-day observations break connectors. The age filter applies to current symbols; historical points remain visible within the range.</dd><dt>Precision and confidence</dt><dd>A radius is an estimated spatial precision, not a unit’s boundary. Confidence scores support for the date and location; it is not a probability or a score for whether the event happened. A point may stand for an HQ, objective, sector or main body.</dd><dt>Competing accounts</dt><dd>Preferred and disputed claims are visible by default. Enable alternate claims to inspect other accounts. No preference is invented when a group is disputed.</dd><dt>Geography</dt><dd>The detailed basemap is modern geography styled to evoke the historical reference. It does not establish 1944 roads, borders or front lines. Bundled Natural Earth outlines provide a fallback when detailed map tiles are unavailable.</dd><dt>Credit</dt><dd>Unit-location data: WWII Unit Locations dataset, CC BY-SA 4.0, drawing on official histories, Wikipedia, Lexikon der Wehrmacht and the sources attached to each claim. App changes: typed packaging and visualization. Coordinates include © OpenStreetMap contributors and Wikipedia/Wikidata sources. Basemap: OpenFreeMap / OpenMapTiles / OpenStreetMap; fallback: Natural Earth (public domain).</dd></dl><button className="primary-button" onClick={() => setShowHelp(false)}>Return to the atlas <Icon name="arrow" size={16}/></button></section></div>}
   </div>;
 }
 

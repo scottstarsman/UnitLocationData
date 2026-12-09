@@ -96,7 +96,7 @@ Computed from the data by `python scripts/review_sample.py --counts`; the block 
 | deferred relations (`docs/deferred_relations.md`, ids D01 onward) | 10 |
 | references (`data/references.csv`, generated) | 2347, of which 1819 cited by at least one claim (the others are cited by units or operations) |
 | claim-reference roles (`data/claim_reference_roles.csv`) | 82 |
-| nationalities / retired claim ids / claim-key exceptions | 43 / 22 / 15 |
+| nationalities / retired claim ids / claim-key exceptions | 43 / 23 / 15 |
 | controlled vocabularies in `schema/vocabularies.json` | 64 |
 
 Claims by nationality: Germany 5958, US 4480, UK 2577, Canada 716, Poland 434, France 430, Japan 242, Netherlands 52, Belgium 38, Czechoslovakia 27, Norway 19, Australia 17, Switzerland 11, New Zealand 9, Soviet Union 8, Slovakia 5, Greece 2, Allied 1.

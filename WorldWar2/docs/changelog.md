@@ -1,3 +1,17 @@
+## 9 December 2026 — C7082 retired and re-entered as C15054 under LXXXVI Corps (branch nara-t311-004-fullread)
+
+Scott approved at 3:51 PM ET ("Yes"), following the precedent of `C7968` -> `C9453`. This replaces the same-id move of commit `cd4f725e` (section below), which made `check_claim_ids` fail.
+
+- **`C7082`** (LXXXIX Corps, `GER-COR-089C`, 9 September 1944, Boekhoute `PL3288`): old value claim in `GER-COR-089C.csv` (as on main, plus the locator frame added on this branch), new value retired in `data/retired_claims.csv` with `replaced_by_claim_id` `C15054`. It is no longer in any claims file, as for `C7968`.
+- **`C15054`** (new, `data/claims/germany/GER-COR-086C.csv`): old value none, new value LXXXVI Corps (`GER-COR-086C`), 9 September 1944, hq_observation, "Bouchauterhaven (harbour of Boekhoute), 24 km north of Ghent (corps command post)", place `PL3288`, confidence 0.5, `R784;R002`, locator "R784: image 810 (NAID 271848586), stamped page 1208, frame 7,004,145, HGr B Ia Tagesmeldung of 8 September 1944 (Ia 7139/44 g.Kdos, sent 9 September 01.30)".
+- **Reason:** the first pass on 2 November 2026 (commit `959072a9`, working mostly from OCR text) misread the corps number; the zoomed re-read of image 810 on 9 December 2026 reads "LXXXVI.A.K.: (Gef.Stand Bouchauterhaven (24 km nördl. Gent))", with Kampfgruppen of the 59. and 70. Division. A claim id is never reused for another unit (CONTRIBUTING.md rule 6), so `C7082` is retired and the corrected row re-entered under a new id.
+- **Place `PL3288`** and coordinates kept: Bouchauterhaven is the harbour of Boekhoute about 1.8 km to the north, within the 3 km precision.
+- No command relation, evidence row or conflict group refers to `C7082` or `C15054`. No published `valid_from` changed.
+
+- **Test:** `scenario_97` in `scripts/semantic_tests.py` expected 26 claims of the 2 November batch `C7069`-`C7094`; old value (26, 26) and 21 rows at confidence 0.5, new value (25, 25) and 20 rows at 0.5, reason: `C7082` (0.5) is retired. Its replacement `C15054` is outside that id range.
+
+**Next free ids:** claim `C15055`, relation `CR4319`, place `PL5553`.
+
 ## 9 December 2026 — C7082 moved to LXXXVI Corps (branch nara-t311-004-fullread)
 
 Scott approved the change on 9 December 2026, 3:40 PM ET ("Yes, switch it"). The claim `C7082` (9 September 1944, Boekhoute) is moved from `data/claims/germany/GER-COR-089C.csv` to `data/claims/germany/GER-COR-086C.csv` with the same id (not retired, not renumbered).
@@ -194,7 +208,7 @@ Coordinates from OpenStreetMap Nominatim, searched 9 December 2026 (`R002`). Old
 - Image 1018: the LXVII A.K. took over the 64. and 70. I.D. at 14.00 on 27 September; compare `CR0626`, `CR0627` (under AOK 15) and `CR0655` (64. I.D. under LXVII from 15 October).
 - Claims dated from the four F3 daily-report pages (images 807, 810, 926, 930) carry the day the report was sent, one day after the report day; dates kept, locators now name the report day.
 
-**Next free ids:** claim `C15054`, relation `CR4319`, place `PL5553`.
+**Next free ids:** claim `C15055`, relation `CR4319`, place `PL5553`.
 
 ## 7 December 2026 — NARA T-314 roll 500 claims pass (branch nara-t314-500-claims)
 

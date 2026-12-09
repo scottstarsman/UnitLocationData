@@ -2195,12 +2195,12 @@ def scenario_97_nara_t311_r4():
     s = 'scenario 97'
     claims = common.load_all_claims()[1]
     new = [c for c in claims if BATCH97(c)]
-    expect(s + ': the batch adds 26 claims, all citing R784', (len(new), sum('R784' in c['reference_ids'].split(';') for c in new)), (26, 26))
+    expect(s + ': the batch adds 25 claims, all citing R784 (26 added 2 November 2026; C7082 retired 9 December 2026 and re-entered as C15054 under LXXXVI Corps, Scott approved)', (len(new), sum('R784' in c['reference_ids'].split(';') for c in new)), (25, 25))
     expect(s + ': no parent is set from a single source', set(c['parent_unit_id'] for c in new), {''})
     expect(s + ': dates run from 14 June to 10 October 1944', (min(c['date'] for c in new), max(c['date'] for c in new)), ('1944-06-14', '1944-10-10'))
     expect(s + ': four LXXXI Corps rows (Moresnet, Niederzier twice, Güsten)', sorted(c['place_id'] for c in new if c['unit_id'] == 'GER-COR-081C'), ['PL2303', 'PL3286', 'PL3290', 'PL3290'])
     expect(s + ': 14 June 1944 command posts of II Parachute Corps, 3rd Parachute, 352nd and 2nd Panzer Divisions', sorted(c['unit_id'] for c in new if c['date'] == '1944-06-14'), ['GER-FJ-002C', 'GER-FJ-003D', 'GER-INF-352D', 'GER-PZ-002D'])
-    expect(s + ': confidence 0.5 except three area rows at 0.3 (C7070 raised to 0.7 by FMS B-541 and C7084 by FMS B-730, 4 November 2026)', sorted(c['confidence'] for c in new), ['0.3'] * 3 + ['0.5'] * 21 + ['0.7'] * 2)
+    expect(s + ': confidence 0.5 except three area rows at 0.3 (C7070 raised to 0.7 by FMS B-541 and C7084 by FMS B-730, 4 November 2026)', sorted(c['confidence'] for c in new), ['0.3'] * 3 + ['0.5'] * 20 + ['0.7'] * 2)  # was 21 x 0.5 before C7082 (0.5) was retired 9 December 2026
     expect(s + ': every row has a place, an image locator and an old value none note', all(c['place_id'] and c['source_locator'].startswith('R784: image') and 'old value none' in c['notes'] for c in new), True)
     expect(s + ': no conflict group is opened', set(c['conflict_group_id'] for c in new), {''})
 

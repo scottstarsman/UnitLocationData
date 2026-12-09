@@ -378006,6 +378006,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     3.7176,
+     51.2577
+    ]
+   },
+   "properties": {
+    "claim_id": "C15054",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-086C",
+    "unit_name": "LXXXVI Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1944-09-09",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Hans von Obstfelder;Hans-Kurt Höcker",
+    "commander_on_date_person_id": "PE0387;PE0245",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "inferred_start_end",
+    "place_id": "PL3288",
+    "location_name": "Boekhoute, East Flanders (Bouchauterhaven (harbour of Boekhoute), 24 km north of Ghent (corps command post))",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "LXXXVI Corps command post at Bouchauterhaven (harbour of Boekhoute)",
+    "operation_id": "OP-CAMP-NORTHERN-FRANCE",
+    "operation": "Northern France campaign",
+    "operation_type": "campaign",
+    "campaign": "Northern France",
+    "operation_name": null,
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-09-09",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R784;R002",
+    "source_locator": "R784: image 810 (NAID 271848586), stamped page 1208, frame 7,004,145, HGr B Ia Tagesmeldung of 8 September 1944 (Ia 7139/44 g.Kdos, sent 9 September 01.30)",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      2.3773,
      51.0348
     ]
@@ -378098,56 +378148,6 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R784;R836;R838;R002",
     "source_locator": "R784: image 810 (NAID 271848586), stamped page 1208, frame 7,004,145, HGr B Ia Tagesmeldung of 8 September 1944 (Ia 7139/44 g.Kdos, sent 9 September 01.30); R836: German p.31 (Fold3 page 38); R838: German pp.61-64 (Fold3 pages 135-138)",
-    "sidc": "10061000221210000000"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     3.7176,
-     51.2577
-    ]
-   },
-   "properties": {
-    "claim_id": "C7082",
-    "conflict_group_id": null,
-    "claim_status": "preferred",
-    "unit_id": "GER-COR-086C",
-    "unit_name": "LXXXVI Corps",
-    "nationality": "Germany",
-    "domain": "ground",
-    "theater": "western_europe",
-    "sub_theater": null,
-    "echelon": "corps",
-    "branch": "Army",
-    "date": "1944-09-09",
-    "commander": "unknown",
-    "commander_person_id": null,
-    "commander_on_date": "Hans von Obstfelder;Hans-Kurt Höcker",
-    "commander_on_date_person_id": "PE0387;PE0245",
-    "commander_on_date_source": "tenure",
-    "commander_on_date_basis": "inferred_start_end",
-    "place_id": "PL3288",
-    "location_name": "Boekhoute, East Flanders (Bouchauterhaven (harbour of Boekhoute), 24 km north of Ghent (corps command post))",
-    "location_represents": "headquarters",
-    "precision_km": 3,
-    "confidence": 0.5,
-    "event_type": "hq_observation",
-    "current_activity": "LXXXVI Corps command post at Bouchauterhaven (harbour of Boekhoute)",
-    "operation_id": "OP-CAMP-NORTHERN-FRANCE",
-    "operation": "Northern France campaign",
-    "operation_type": "campaign",
-    "campaign": "Northern France",
-    "operation_name": null,
-    "sub_operation_name": null,
-    "strength_status": "unknown",
-    "location_date": "1944-09-09",
-    "location_basis": "documented_on_date",
-    "location_temporal_offset_days": 0,
-    "reference_ids": "R784;R002",
-    "source_locator": "R784: image 810 (NAID 271848586), stamped page 1208, frame 7,004,145, HGr B Ia Tagesmeldung of 8 September 1944 (Ia 7139/44 g.Kdos, sent 9 September 01.30)",
     "sidc": "10061000221210000000"
    }
   },

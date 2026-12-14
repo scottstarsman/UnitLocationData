@@ -11748,8 +11748,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Normandy",
-    "claims_count": 2,
-    "claims_ground": 2,
+    "claims_count": 3,
+    "claims_ground": 3,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -12530,8 +12530,8 @@
     "precision_km": 5,
     "country": "NL",
     "region": "Gelderland",
-    "claims_count": 33,
-    "claims_ground": 33,
+    "claims_count": 34,
+    "claims_ground": 34,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -16624,8 +16624,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Calvados",
-    "claims_count": 5,
-    "claims_ground": 5,
+    "claims_count": 6,
+    "claims_ground": 6,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -26813,8 +26813,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Normandy",
-    "claims_count": 4,
-    "claims_ground": 4,
+    "claims_count": 5,
+    "claims_ground": 5,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -30700,8 +30700,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Normandy",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -31850,8 +31850,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Île-de-France",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -76884,8 +76884,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Normandy",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -84980,8 +84980,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Normandy",
-    "claims_count": 2,
-    "claims_ground": 2,
+    "claims_count": 3,
+    "claims_ground": 3,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -85831,8 +85831,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Hauts-de-France",
-    "claims_count": 4,
-    "claims_ground": 3,
+    "claims_count": 5,
+    "claims_ground": 4,
     "claims_air": 1,
     "claims_naval": 0
    }
@@ -126541,8 +126541,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Normandy",
-    "claims_count": 2,
-    "claims_ground": 2,
+    "claims_count": 3,
+    "claims_ground": 3,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -126748,8 +126748,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Normandy",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -127162,8 +127162,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Hauts-de-France",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -127484,8 +127484,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Normandy",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -128427,8 +128427,8 @@
     "precision_km": 3,
     "country": "FR",
     "region": "Normandy",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -128703,6 +128703,75 @@
     "precision_km": 3,
     "country": "DE",
     "region": "North Rhine-Westphalia",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.3997,
+     49.0808
+    ]
+   },
+   "properties": {
+    "place_id": "PL5621",
+    "name": "Clinchamps-sur-Orne, Calvados",
+    "alt_names": "Clinchamps",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "FR",
+    "region": "Normandy",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.9205,
+     48.6196
+    ]
+   },
+   "properties": {
+    "place_id": "PL5622",
+    "name": "Bion, Manche",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 3,
+    "country": "FR",
+    "region": "Normandy",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8787,
+     50.7301
+    ]
+   },
+   "properties": {
+    "place_id": "PL5623",
+    "name": "Remersdael (Voeren), Limburg",
+    "alt_names": "Remersdaal; Rémersdael",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "BE",
+    "region": "Limburg",
     "claims_count": 1,
     "claims_ground": 1,
     "claims_air": 0,

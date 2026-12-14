@@ -230806,6 +230806,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -1.244,
+     49.0138
+    ]
+   },
+   "properties": {
+    "claim_id": "C15220",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-FJ-002C",
+    "unit_name": "II Fallschirmjäger Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Luftwaffe",
+    "date": "1944-06-11",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Eugen Meindl",
+    "commander_on_date_person_id": "PE0344",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "inferred_start",
+    "place_id": "PL3710",
+    "location_name": "Pont-Brocard (Dangy), Manche (Pont-Brocard (Dangy) (carried from C8211))",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "II Fallsch.Korps put under LXXXIV AK",
+    "operation_id": "OP-CAMP-NORMANDY",
+    "operation": "Normandy campaign",
+    "operation_type": "campaign",
+    "campaign": "Normandy",
+    "operation_name": "Overlord",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-06-10",
+    "location_basis": "nearest_earlier_command_post",
+    "location_temporal_offset_days": -1,
+    "reference_ids": "R786",
+    "source_locator": "R786: image 407 (NAID 271847205), stamped page 698, frame 7,002,374, HGr B Ia 3342/44 g.Kdos, Tagesmeldung (daily report)",
+    "sidc": "10061000221211000001"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -0.6253,
      49.1761
     ]
@@ -246906,6 +246956,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -0.0052,
+     49.1926
+    ]
+   },
+   "properties": {
+    "claim_id": "C15221",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-086C",
+    "unit_name": "LXXXVI Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1944-06-20",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5567",
+    "location_name": "Gerrots, Calvados (Gerrots (carried from C15094))",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "LXXXVI AK placed under AOK 7",
+    "operation_id": "OP-CAMP-NORMANDY",
+    "operation": "Normandy campaign",
+    "operation_type": "campaign",
+    "campaign": "Normandy",
+    "operation_name": "Overlord",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-06-20",
+    "location_basis": "nearest_earlier_command_post",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R786",
+    "source_locator": "R786: image 443 (NAID 271847205), stamped page 734, frame 7,002,410, HGr B Ia Tagesmeldung (daily report)",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -0.2261,
      49.2408
     ]
@@ -257406,6 +257506,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -0.3997,
+     49.0808
+    ]
+   },
+   "properties": {
+    "claim_id": "C15215",
+    "conflict_group_id": "G338",
+    "claim_status": "preferred",
+    "unit_id": "GER-SSPZ-001C",
+    "unit_name": "I SS Panzer Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Waffen-SS",
+    "date": "1944-06-27",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Josef Dietrich",
+    "commander_on_date_person_id": "PE0127",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "inferred_start_end",
+    "place_id": "PL5621",
+    "location_name": "Clinchamps-sur-Orne, Calvados (Clinchamps (12 km S of Caen))",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "I SS Panzer Corps command post at Clinchamps",
+    "operation_id": "OP-CAMP-NORMANDY",
+    "operation": "Normandy campaign",
+    "operation_type": "campaign",
+    "campaign": "Normandy",
+    "operation_name": "Overlord",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-06-27",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R786;R002",
+    "source_locator": "R786: image 483 (NAID 271847205), stamped page 774, frame 7,002,450, HGr B Ia 4138/44 g.Kdos, Tagesmeldung (daily report)",
+    "sidc": "10061000221205000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -0.5247,
      49.1669
     ]
@@ -258262,8 +258412,8 @@
    },
    "properties": {
     "claim_id": "C2339",
-    "conflict_group_id": null,
-    "claim_status": "preferred",
+    "conflict_group_id": "G338",
+    "claim_status": "alternate",
     "unit_id": "GER-SSPZ-001C",
     "unit_name": "I SS Panzer Corps",
     "nationality": "Germany",
@@ -265006,6 +265156,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -0.5468,
+     48.999
+    ]
+   },
+   "properties": {
+    "claim_id": "C15222",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-SSPZ-002C",
+    "unit_name": "II SS Panzer Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Waffen-SS",
+    "date": "1944-06-30",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Willi Bittrich",
+    "commander_on_date_person_id": "PE0033",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "narrative",
+    "place_id": "PL5526",
+    "location_name": "Hamars, Calvados (Hamars (carried from C14985))",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "II SS under I SS",
+    "operation_id": "OP-CAMP-NORMANDY",
+    "operation": "Normandy campaign",
+    "operation_type": "campaign",
+    "campaign": "Normandy",
+    "operation_name": "Overlord",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-06-30",
+    "location_basis": "nearest_earlier_command_post",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R786",
+    "source_locator": "R786: image 498 (NAID 271847205), stamped page 789, frame 7,002,465, HGr B Ia Tagesmeldung (daily report)",
+    "sidc": "10061000221205000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -0.3636,
      49.1814
     ]
@@ -269206,6 +269406,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -0.3997,
+     49.0808
+    ]
+   },
+   "properties": {
+    "claim_id": "C15216",
+    "conflict_group_id": "G339",
+    "claim_status": "preferred",
+    "unit_id": "GER-SSPZ-001C",
+    "unit_name": "I SS Panzer Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Waffen-SS",
+    "date": "1944-07-04",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Josef Dietrich",
+    "commander_on_date_person_id": "PE0127",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "inferred_start_end",
+    "place_id": "PL5621",
+    "location_name": "Clinchamps-sur-Orne, Calvados (Clinchamps)",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "I SS Panzer Corps command post at Clinchamps",
+    "operation_id": "OP-CAMP-NORMANDY",
+    "operation": "Normandy campaign",
+    "operation_type": "campaign",
+    "campaign": "Normandy",
+    "operation_name": "Overlord",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-07-04",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R786;R002",
+    "source_locator": "R786: image 523 (NAID 271847205), stamped page 813, frame 7,002,490, HGr B Ia 4400/44 g.Kdos, Tagesmeldung (daily report)",
+    "sidc": "10061000221205000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -1.4564,
      49.2394
     ]
@@ -269862,8 +270112,8 @@
    },
    "properties": {
     "claim_id": "C2365",
-    "conflict_group_id": null,
-    "claim_status": "preferred",
+    "conflict_group_id": "G339",
+    "claim_status": "alternate",
     "unit_id": "GER-SSPZ-001C",
     "unit_name": "I SS Panzer Corps",
     "nationality": "Germany",
@@ -272256,6 +272506,106 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -0.6607,
+     49.1269
+    ]
+   },
+   "properties": {
+    "claim_id": "C15223",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-SSPZ-002D",
+    "unit_name": "2nd SS Panzer Division Das Reich",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Waffen-SS",
+    "date": "1944-07-05",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL1348",
+    "location_name": "Sermentot, Calvados (Sermentot (carried from C2811))",
+    "location_represents": "main_body",
+    "precision_km": 10,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "2 SS under LXXXIV",
+    "operation_id": "OP-CAMP-NORMANDY",
+    "operation": "Normandy campaign",
+    "operation_type": "campaign",
+    "campaign": "Normandy",
+    "operation_name": "Overlord",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-07-04",
+    "location_basis": "inferred",
+    "location_temporal_offset_days": -1,
+    "reference_ids": "R786",
+    "source_locator": "R786: image 526 (NAID 271847205), stamped page 816, frame 7,002,493, HGr B Ia Tagesmeldung (daily report)",
+    "sidc": "10061000211205000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.5258,
+     49.0748
+    ]
+   },
+   "properties": {
+    "claim_id": "C15224",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-277D",
+    "unit_name": "277th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1944-07-05",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL1179",
+    "location_name": "Vacognes-Neuilly, Calvados (Vacognes-Neuilly (carried from C2388))",
+    "location_represents": "main_body",
+    "precision_km": 10,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "277 ID under II SS",
+    "operation_id": "OP-CAMP-NORMANDY",
+    "operation": "Normandy campaign",
+    "operation_type": "campaign",
+    "campaign": "Normandy",
+    "operation_name": "Overlord",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-07-11",
+    "location_basis": "inferred",
+    "location_temporal_offset_days": 6,
+    "reference_ids": "R786",
+    "source_locator": "R786: image 530 (NAID 271847205), stamped page 820, frame 7,002,497, HGr B Ia 4442/44 g.Kdos, Tagesmeldung (daily report)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -0.5717,
      49.3453
     ]
@@ -274056,6 +274406,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -0.6312,
+     49.0204
+    ]
+   },
+   "properties": {
+    "claim_id": "C15225",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-PZ-LEHRD",
+    "unit_name": "Panzer Lehr Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Armoured",
+    "date": "1944-07-07",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Fritz Bayerlein",
+    "commander_on_date_person_id": "PE0023",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "inferred_start_end",
+    "place_id": "PL0733",
+    "location_name": "Aunay-sur-Odon, Calvados (Aunay-sur-Odon (carried from C15120))",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "Pz.Lehr under AOK 7",
+    "operation_id": "OP-CAMP-NORMANDY",
+    "operation": "Normandy campaign",
+    "operation_type": "campaign",
+    "campaign": "Normandy",
+    "operation_name": "Overlord",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-07-06",
+    "location_basis": "nearest_earlier_command_post",
+    "location_temporal_offset_days": -1,
+    "reference_ids": "R786",
+    "source_locator": "R786: image 541 (NAID 271847205), stamped page 831, frame 7,002,508, HGr B Ia Tagesmeldung (daily report)",
+    "sidc": "10061000211205000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -0.4634,
      49.2341
     ]
@@ -274748,6 +275148,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R786;R002",
     "source_locator": "R786: image 548 (NAID 271847205), stamped page 838, frame 7,002,515, HGr B Ia, Tagesmeldung (daily report)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.3434,
+     49.2144
+    ]
+   },
+   "properties": {
+    "claim_id": "C15226",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-LFD-016D",
+    "unit_name": "16th Luftwaffe Field Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Luftwaffe",
+    "date": "1944-07-08",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Sievers",
+    "commander_on_date_person_id": "PE0495",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "inferred_start",
+    "place_id": "PL3358",
+    "location_name": "Lebisey (Hérouville-Saint-Clair), Calvados (Lebisey (Hérouville-Saint-Clair) (carried from C7232))",
+    "location_represents": "front_line_point",
+    "precision_km": 5,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "16 LwFD under 21 Pz",
+    "operation_id": "OP-CAMP-NORMANDY",
+    "operation": "Normandy campaign",
+    "operation_type": "campaign",
+    "campaign": "Normandy",
+    "operation_name": "Overlord",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-07-08",
+    "location_basis": "inferred",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R786",
+    "source_locator": "R786: image 544 (NAID 271847205), stamped page 834, frame 7,002,511, HGr B Ia Tagesmeldung (daily report)",
     "sidc": "10061000211211000000"
    }
   },
@@ -304256,6 +304706,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -0.9205,
+     48.6196
+    ]
+   },
+   "properties": {
+    "claim_id": "C15217",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-ARMY-007A",
+    "unit_name": "Seventh Army",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1944-07-31",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Paul Hausser",
+    "commander_on_date_person_id": "PE0214",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "narrative",
+    "place_id": "PL5622",
+    "location_name": "Bion, Manche (advanced command post at Bion (ink: south of Mortain))",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "Seventh Army advanced command post at Bion, south of Mortain",
+    "operation_id": "OP-CAMP-NORTHERN-FRANCE",
+    "operation": "Northern France campaign",
+    "operation_type": "campaign",
+    "campaign": "Northern France",
+    "operation_name": "Overlord",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-07-31",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R786;R002",
+    "source_locator": "R786: image 694 (NAID 271847205), stamped page 984, frame 7,002,661, HGr B Ia 5390/44 g.Kdos, Tagesmeldung (daily report)",
+    "sidc": "10061000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -0.9397,
      48.6486
     ]
@@ -310606,6 +311106,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     0.9284,
+     49.502
+    ]
+   },
+   "properties": {
+    "claim_id": "C15227",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-344D",
+    "unit_name": "344th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1944-08-03",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5608",
+    "location_name": "Saint-Pierre-de-Varengeville, Seine-Maritime (Saint-Pierre-de-Varengeville (carried from C15181))",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "344 ID under LXXXII",
+    "operation_id": "OP-CAMP-NORTHERN-FRANCE",
+    "operation": "Northern France campaign",
+    "operation_type": "campaign",
+    "campaign": "Northern France",
+    "operation_name": "Overlord",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-08-07",
+    "location_basis": "nearest_later_command_post",
+    "location_temporal_offset_days": 4,
+    "reference_ids": "R786",
+    "source_locator": "R786: image 719 (NAID 271847205), stamped page 1008, frame 7,002,686, HGr B Ia Tagesmeldung (daily report)",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -1.8996,
      48.515
     ]
@@ -312999,6 +313549,56 @@
     "reference_ids": "R670;R002",
     "source_locator": "R670: p. 408",
     "sidc": "10031000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.7331,
+     48.7636
+    ]
+   },
+   "properties": {
+    "claim_id": "C15228",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-SSPZ-001D",
+    "unit_name": "1st SS Panzer Division Leibstandarte SS Adolf Hitler",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Waffen-SS",
+    "date": "1944-08-05",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL0517",
+    "location_name": "Tinchebray, Orne (Tinchebray (carried from C0737))",
+    "location_represents": "main_body",
+    "precision_km": 5,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "1 SS under AOK 7",
+    "operation_id": "OP-CAMP-NORTHERN-FRANCE",
+    "operation": "Northern France campaign",
+    "operation_type": "campaign",
+    "campaign": "Northern France",
+    "operation_name": "Overlord",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-08-06",
+    "location_basis": "inferred",
+    "location_temporal_offset_days": 1,
+    "reference_ids": "R786",
+    "source_locator": "R786: image 732 (NAID 271847205), stamped page 1021, frame 7,002,699, HGr B Ia Tagesmeldung (daily report)",
+    "sidc": "10061000211205000000"
    }
   },
   {
@@ -341006,6 +341606,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     0.0459,
+     48.8125
+    ]
+   },
+   "properties": {
+    "claim_id": "C15229",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-PZG-EBERB",
+    "unit_name": "Panzer Group Eberbach",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "army",
+    "branch": "Armoured",
+    "date": "1944-08-19",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Heinrich Eberbach",
+    "commander_on_date_person_id": "PE0136",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "inferred_start",
+    "place_id": "PL5535",
+    "location_name": "Tournai-sur-Dive, Orne (Tournai-sur-Dive (carried from C15005))",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "Pz.Gr Eberbach subordinated to AOK 7",
+    "operation_id": "OP-CAMP-NORTHERN-FRANCE",
+    "operation": "Northern France campaign",
+    "operation_type": "campaign",
+    "campaign": "Northern France",
+    "operation_name": "Overlord",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-08-18",
+    "location_basis": "nearest_earlier_command_post",
+    "location_temporal_offset_days": -1,
+    "reference_ids": "R786",
+    "source_locator": "R786: image 821 (NAID 271847205), stamped page 1109, frame 7,002,788, HGr B Ia Tagesmeldung (daily report)",
+    "sidc": "10061000231205000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      0.1061,
      48.8058
     ]
@@ -349349,6 +349999,56 @@
     "reference_ids": "R1987;R001",
     "source_locator": "R1987: Locations (August 1944-July 1945: Oulton) and narrative (re-formed at Oulton on 23 August 1944)",
     "sidc": "10031000161208000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.7181,
+     49.1403
+    ]
+   },
+   "properties": {
+    "claim_id": "C15230",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-049D",
+    "unit_name": "49th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1944-08-23",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL1398",
+    "location_name": "Omerville, Val-d'Oise (Omerville (carried from C2863))",
+    "location_represents": "main_body",
+    "precision_km": 10,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "I SS took command 49 ID",
+    "operation_id": "OP-CAMP-NORTHERN-FRANCE",
+    "operation": "Northern France campaign",
+    "operation_type": "campaign",
+    "campaign": "Northern France",
+    "operation_name": "Overlord",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-08-29",
+    "location_basis": "inferred",
+    "location_temporal_offset_days": 6,
+    "reference_ids": "R786",
+    "source_locator": "R786: image 845 (NAID 271847205), stamped page 1133, frame 7,002,812, HGr B Ia Tagesmeldung (daily report)",
+    "sidc": "10061000211211000000"
    }
   },
   {
@@ -360756,6 +361456,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.8263,
+     49.4179
+    ]
+   },
+   "properties": {
+    "claim_id": "C15231",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-PZ-058C",
+    "unit_name": "LVIII Panzer Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Armoured",
+    "date": "1944-08-29",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL3747",
+    "location_name": "Compiègne (Compiègne (carried from C15015))",
+    "location_represents": "headquarters",
+    "precision_km": 5,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "LVIII Pz.Korps under 5 Pz.Armee",
+    "operation_id": "OP-CAMP-NORTHERN-FRANCE",
+    "operation": "Northern France campaign",
+    "operation_type": "campaign",
+    "campaign": "Northern France",
+    "operation_name": "Overlord",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-08-29",
+    "location_basis": "nearest_earlier_command_post",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R786",
+    "source_locator": "R786: image 871 (NAID 271847205), stamped page 1159, frame 7,002,838, HGr B Ia Tagesmeldung (daily report)",
+    "sidc": "10061000221205000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      7.2684,
      43.7009
     ]
@@ -371056,6 +371806,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.043,
+     50.2068
+    ]
+   },
+   "properties": {
+    "claim_id": "C15218",
+    "conflict_group_id": "G064",
+    "claim_status": "alternate",
+    "unit_id": "GER-COR-067C",
+    "unit_name": "LXVII Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1944-08-31",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Otto Sponheimer",
+    "commander_on_date_person_id": "PE0507",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "inferred_start_end",
+    "place_id": "PL5553",
+    "location_name": "Maison-Ponthieu, Somme (Maison en Ponthieu (as typed))",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "LXVII Corps command post at Maison-Ponthieu",
+    "operation_id": "OP-CAMP-NORTHERN-FRANCE",
+    "operation": "Northern France campaign",
+    "operation_type": "campaign",
+    "campaign": "Northern France",
+    "operation_name": null,
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-08-31",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R786",
+    "source_locator": "R786: image 882 (NAID 271847205), stamped page 1170, frame 7,002,849, HGr B Ia 6816/44 g.Kdos, Tagesmeldung (daily report)",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      1.9819,
      49.775
     ]
@@ -377499,6 +378299,56 @@
     "reference_ids": "R411;R250;R002",
     "source_locator": "R411: p. 48; R250: text on the end of August 1944",
     "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.9167,
+     51.9833
+    ]
+   },
+   "properties": {
+    "claim_id": "C15232",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-SSPZ-002C",
+    "unit_name": "II SS Panzer Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Waffen-SS",
+    "date": "1944-09-05",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Willi Bittrich",
+    "commander_on_date_person_id": "PE0033",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "narrative",
+    "place_id": "PL0553",
+    "location_name": "Arnhem, Gelderland (Arnhem (carried from C0853))",
+    "location_represents": "objective",
+    "precision_km": 25,
+    "confidence": 0.3,
+    "event_type": "command_change",
+    "current_activity": "II SS under H.Gr.B",
+    "operation_id": "OP-CAMP-NORTHERN-FRANCE",
+    "operation": "Northern France campaign",
+    "operation_type": "campaign",
+    "campaign": "Northern France",
+    "operation_name": null,
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-09-05",
+    "location_basis": "inferred",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R786",
+    "source_locator": "R786: image 930 (NAID 271847205), stamped page 497, frame 7,002,897, HGr B Ia 6973/44 g.Kdos, Fernschreiben (teleprinter message)",
+    "sidc": "10061000221205000000"
    }
   },
   {
@@ -384998,6 +385848,56 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R784;R002",
     "source_locator": "R784: image 810 (NAID 271848586), stamped page 1208, frame 7,004,145, HGr B Ia Tagesmeldung of 8 September 1944 (Ia 7139/44 g.Kdos, sent 9 September 01.30)",
+    "sidc": "10061000221210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8787,
+     50.7301
+    ]
+   },
+   "properties": {
+    "claim_id": "C15219",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-COR-081C",
+    "unit_name": "LXXXI Corps",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1944-09-09",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Adolf Kuntzen",
+    "commander_on_date_person_id": "PE0290",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "inferred_start_end",
+    "place_id": "PL5623",
+    "location_name": "Remersdael (Voeren), Limburg (Remersdael (26 km NE of Liège; ink: 1 km east))",
+    "location_represents": "headquarters",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "hq_observation",
+    "current_activity": "LXXXI Corps command post at Remersdael",
+    "operation_id": "OP-CAMP-NORTHERN-FRANCE",
+    "operation": "Northern France campaign",
+    "operation_type": "campaign",
+    "campaign": "Northern France",
+    "operation_name": null,
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1944-09-09",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R786;R002",
+    "source_locator": "R786: image 985 (NAID 271847205), stamped page 550, frame 7,002,952, HGr B Ia 7193/44 g.Kdos, teleprinter message (Fernschreiben)",
     "sidc": "10061000221210000000"
    }
   },

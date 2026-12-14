@@ -49,6 +49,12 @@ Scott accepted the recommendation to give the two same-day clashes found in the 
 - **New place `PL5621`** Clinchamps-sur-Orne, Calvados (OpenStreetMap Nominatim, `R002`, searched 14 December 2026). Old value none, new value the place.
 - **Existing rows made alternates.** `C2339` (Tournebu, 27 June) and `C2365` (Placy, 4 July), both 0.3-confidence points georeferenced from 12th Army Group situation maps: `conflict_group_id` old value blank, new value `G338` / `G339`; `claim_status` old value preferred, new value alternate; reason: the German army group's own daily report gives the corps command post at Clinchamps on the same day and is preferred over an Allied map estimate. Date, place, coordinates, confidence and id unchanged; each row's `notes` carries the old value, new value and reason.
 
+### Follow-up 2: Seventh Army forward command post at Bion, 31 July 1944 (Scott, 14 December 2026)
+
+- **New row `C15217`** (`GER-ARMY-007A`, 31 July 1944; image 694, stamped page 984, frame 7,002,661, Army Group B Ia 5390/44, daily report: forward command post of the AOK 7 at Bion, ink "(südl. Mortain)"). `hq_observation`, `headquarters`, precision 3 km, confidence 0.5. Old value none, new value the row.
+- **New place `PL5622`** Bion, Manche (OpenStreetMap Nominatim, `R002`, searched 14 December 2026). Old value none, new value the place.
+- **Claim-key exception `C0723` / `C15217`** (`data/claim_key_exceptions.csv`, new row): `C0723` is the Seventh Army main headquarters at Le Mans on the same day (Breakout and Pursuit ch. 17 p. 323). A main and a forward command post are different facts, so no conflict group. `C0723` gains a note sentence only; no value of it changed.
+
 ## 9 December 2026 — T-311 roll 4 image 1044: First Parachute Army takes five corps at 12:00 on 23 September (branch nara-t311-004-fullread)
 
 Scott approved at about 5:09 PM ET ("Yes", pt845u). Re-read on a zoomed crop of image 1044 (stamped page 468, frame 7,004,379), Mittagsmeldung of 23 September 1944, under "Fallsch.AOK 1 (Gef.Stand Terborg)": the army at 12.00 took over command of the **II SS Panzer Corps** (`GER-SSPZ-002C`), the **II Parachute Corps** (`GER-FJ-002C`), the **LXXXVI Corps** (`GER-COR-086C`), **Korps Feldt** (`GER-COR-FELDT`) and the **XII SS Corps** (`GER-SSCOR-012C`). The same report gives the LXXXVIII Corps to the Fifteenth Army at 12.00 (`C15060`, `CR4320`); it is not one of the five, so there is no conflict with `CR4320`.

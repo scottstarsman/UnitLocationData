@@ -304,7 +304,8 @@ def scenario_7_german_batch_1b_july_1944():
     a = intervals('GER-SSPZ-001D', '1944-07-12')
     expect(s + ': 1st SS Panzer Division, 12 Jul: I SS Panzer Corps is certain', a[('GER-SSPZ-001C', 'assigned')][0], 'certain')
     a = intervals('GER-SSPZ-001D', '1944-08-10')
-    expect(s + ': 1st SS Panzer Division, 10 Aug: XLVII Panzer Corps only (the I SS Panzer Corps relation ended 5 Aug)', sorted(a), [('GER-PZ-047C', 'unspecified_subordination')])
+    # old value of this check: XLVII Panzer Corps only on 10 Aug; new value: XLVII Panzer Corps and Seventh Army; reason: roll 3 follow-up 7, 14 December 2026, added CR4334 (1st SS Panzer Division placed under Seventh Army, NARA T-311 roll 3 image 732, 5 Aug 1944; open at the last claim, no later relation of the division at army level), which the answer lists beside the corps
+    expect(s + ': 1st SS Panzer Division, 10 Aug: XLVII Panzer Corps (the I SS Panzer Corps relation ended 5 Aug) and Seventh Army (CR4334, roll 3 image 732)', sorted(a), [('GER-ARMY-007A', 'unspecified_subordination'), ('GER-PZ-047C', 'unspecified_subordination')])
     a = intervals('GER-INF-353D', '1944-07-10')
     expect(s + ': 353rd Division, 10 Jul: LXXXIV Corps is possible (end between 3 and 23 Jul)', a[('GER-COR-084C', 'assigned')][0], 'possible')
     a = intervals('GER-SSPZ-002D', '1944-07-04')

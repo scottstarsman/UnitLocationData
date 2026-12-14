@@ -55,6 +55,11 @@ Scott accepted the recommendation to give the two same-day clashes found in the 
 - **New place `PL5622`** Bion, Manche (OpenStreetMap Nominatim, `R002`, searched 14 December 2026). Old value none, new value the place.
 - **Claim-key exception `C0723` / `C15217`** (`data/claim_key_exceptions.csv`, new row): `C0723` is the Seventh Army main headquarters at Le Mans on the same day (Breakout and Pursuit ch. 17 p. 323). A main and a forward command post are different facts, so no conflict group. `C0723` gains a note sentence only; no value of it changed.
 
+### Follow-up 3: LXVII Corps at Maison-Ponthieu, 31 August 1944, alternate in G064 (Scott, 14 December 2026)
+
+- **New row `C15218`** (`GER-COR-067C`, 31 August 1944; image 882, stamped page 1170, frame 7,002,849, Army Group B Ia 6816/44, daily report: LXVII. A.K. at "Maison en Ponthieu"), existing place `PL5553`. `hq_observation`, `headquarters`, precision 3 km, confidence 0.5. Old value none, new value the row. `conflict_group_id` blank -> `G064`, `claim_status` alternate (new row, so no old value: the row is created in the group).
+- **`G064` now holds three rows:** `C8249` Gamaches (preferred, unchanged: the postwar account gives a specific time for the move to Abbeville), `C8237` Crécy (alternate, unchanged) and `C15218` Maison-Ponthieu (alternate). No existing row changed.
+
 ## 9 December 2026 — T-311 roll 4 image 1044: First Parachute Army takes five corps at 12:00 on 23 September (branch nara-t311-004-fullread)
 
 Scott approved at about 5:09 PM ET ("Yes", pt845u). Re-read on a zoomed crop of image 1044 (stamped page 468, frame 7,004,379), Mittagsmeldung of 23 September 1944, under "Fallsch.AOK 1 (Gef.Stand Terborg)": the army at 12.00 took over command of the **II SS Panzer Corps** (`GER-SSPZ-002C`), the **II Parachute Corps** (`GER-FJ-002C`), the **LXXXVI Corps** (`GER-COR-086C`), **Korps Feldt** (`GER-COR-FELDT`) and the **XII SS Corps** (`GER-SSCOR-012C`). The same report gives the LXXXVIII Corps to the Fifteenth Army at 12.00 (`C15060`, `CR4320`); it is not one of the five, so there is no conflict with `CR4320`.

@@ -6,7 +6,7 @@
 
 - **140 claims C15075-C15214** (`hq_observation`, `headquarters`, precision 3 km, confidence 0.5, `documented_on_date`): command posts (Gefechtsstände) named in the daily reports (item d), two movement-state reports, the order of 1 September 1944 on command and organisation, the commander-in-chief's trip notes of 11 September and the order of battle of 28 September 1944. For each row: old value none, new value the row; the date is the report day. parent_unit_id old value none, new value blank (the reports give the command post only); commander old value none, new value unknown.
 - **66 places PL5555-PL5620** (OpenStreetMap Nominatim, `R002`, searched 14 December 2026): old value none, new value the place. Le Grand Millebrugghe (PL5580) has a precision of 5 km because two hamlets have the name.
-- Candidates not entered: 12 duplicates of existing rows of the same unit within one day at the same place; 6 consecutive-day repeats inside the roll; 3 rows that would sit within one day of rows that scenarios 224 and 225 keep two days clear (C9222, C9240, C9235); 6 key clashes or doubtful readings left for review (see the branch analysis).
+- Candidates not entered: 12 duplicates of existing rows of the same unit within one day at the same place; 5 consecutive-day repeats inside the roll; 3 rows that would sit within one day of rows that scenarios 224 and 225 keep two days clear (C9222, C9240, C9235); 6 key clashes or doubtful readings left for review (see the branch analysis).
 
 ### Locator corrections on the existing R786 rows
 

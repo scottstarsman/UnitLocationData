@@ -6,10 +6,10 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 
 | Domain | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---:|---:|---:|---:|---:|---:|
-| ground | 34 | 2 | 918 | 954 | 288 | 11340 |
+| ground | 34 | 2 | 918 | 954 | 288 | 11480 |
 | air | 20 | 0 | 1361 | 1381 | 608 | 2505 |
 | naval | 62 | 0 | 928 | 990 | 343 | 1194 |
-| **All** | **116** | **2** | **3207** | **3325** | **1239** | **15039** |
+| **All** | **116** | **2** | **3207** | **3325** | **1239** | **15179** |
 
 | Domain | Nationality | Echelon | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---|---|---:|---:|---:|---:|---:|---:|
@@ -30,10 +30,10 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | France | corps | 0 | 0 | 8 | 8 | 2 | 46 |
 | ground | France | division | 0 | 0 | 57 | 57 | 10 | 316 |
 | ground | France | brigade | 0 | 0 | 2 | 2 | 0 | 2 |
-| ground | Germany | army_group | 3 | 0 | 10 | 13 | 9 | 89 |
-| ground | Germany | army | 3 | 0 | 27 | 30 | 15 | 421 |
-| ground | Germany | corps | 1 | 0 | 78 | 79 | 45 | 1143 |
-| ground | Germany | division | 1 | 0 | 243 | 244 | 116 | 3360 |
+| ground | Germany | army_group | 3 | 0 | 10 | 13 | 9 | 92 |
+| ground | Germany | army | 3 | 0 | 27 | 30 | 15 | 437 |
+| ground | Germany | corps | 1 | 0 | 78 | 79 | 45 | 1170 |
+| ground | Germany | division | 1 | 0 | 243 | 244 | 116 | 3454 |
 | ground | Germany | brigade | 0 | 0 | 19 | 19 | 11 | 109 |
 | ground | Germany | regiment/battle_group | 6 | 0 | 57 | 63 | 3 | 117 |
 | ground | Germany | battalion | 3 | 0 | 33 | 36 | 0 | 44 |
@@ -137,7 +137,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | naval | US | naval_division | 0 | 0 | 21 | 21 | 0 | 21 |
 | naval | US | task_force | 0 | 0 | 6 | 6 | 0 | 10 |
 | naval | US | task_group | 14 | 0 | 14 | 28 | 0 | 15 |
-| **All** | | | **116** | **2** | **3207** | **3325** | **1239** | **15039** |
+| **All** | | | **116** | **2** | **3207** | **3325** | **1239** | **15179** |
 
 ## Operations
 
@@ -146,32 +146,32 @@ Generated from `data/operations.csv` and every claim's `operation_id` (all domai
 | op_type | Operation rows | Rows used by a claim | Claims whose operation_id is of this type |
 |---|---:|---:|---:|
 | umbrella | 15 | 8 | 1087 |
-| campaign | 13 | 13 | 9834 |
+| campaign | 13 | 13 | 9974 |
 | operation | 34 | 34 | 2935 |
 | battle | 27 | 27 | 776 |
 | phase | 8 | 7 | 407 |
-| **All** | **97** | **89** | **15039** |
+| **All** | **97** | **89** | **15179** |
 
 Derived extent quality (preferred coordinates, headquarters rows and points 200 km from the median excluded): focal 60, compact 5, broad 20, none 12. A map pin (`primary_place_id`) is a sourced place, not this centroid.
 
 ## Places
 
-Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (aliases, claim and unit counts, first and last claim date) is in `build/places.csv`; `build/places.geojson` has one point per place. 5530 places and 1992 alias names for 15039 claims (all domains; claims_ground / claims_air / claims_naval are on each place row).
+Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (aliases, claim and unit counts, first and last claim date) is in `build/places.csv`; `build/places.geojson` has one point per place. 5596 places and 1999 alias names for 15179 claims (all domains; claims_ground / claims_air / claims_naval are on each place row).
 
 | kind | Places | Claims |
 |---|---:|---:|
-| point | 5329 | 13797 |
+| point | 5395 | 13937 |
 | area | 121 | 1064 |
 | line | 28 | 65 |
 | sea_position | 52 | 113 |
 
 | country | Places | Claims |
 |---|---:|---:|
-| France (FR) | 1929 | 5222 |
-| Germany (DE) | 1608 | 3892 |
+| France (FR) | 1991 | 5348 |
+| Germany (DE) | 1609 | 3895 |
 | United Kingdom (GB) | 436 | 1651 |
-| Netherlands (NL) | 542 | 1598 |
-| Belgium (BE) | 404 | 921 |
+| Netherlands (NL) | 542 | 1602 |
+| Belgium (BE) | 407 | 928 |
 | Poland (PL) | 335 | 672 |
 | Solomon Islands (SB) | 53 | 577 |
 | Luxembourg (LU) | 92 | 237 |

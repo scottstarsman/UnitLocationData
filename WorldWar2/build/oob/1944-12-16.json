@@ -13,15 +13,15 @@
   "root_unit": "",
   "operation": "",
   "include_placeholders": true,
-  "n_units": 288,
+  "n_units": 289,
   "n_roots": 47,
   "n_by_domain": {
-   "ground": 243,
+   "ground": 244,
    "air": 45
   },
   "n_by_side": {
    "Allied": 158,
-   "Axis": 130
+   "Axis": 131
   }
  },
  "trees": [
@@ -4141,6 +4141,47 @@
          "children": []
         }
        ]
+      },
+      {
+       "unit_id": "GER-WBN-000H",
+       "unit_name": "Wehrmachtbefehlshaber der Niederlande",
+       "domain": "ground",
+       "nationality": "Germany",
+       "side": "Axis",
+       "echelon": "other",
+       "branch": "Army",
+       "record_status": "active",
+       "primary_parent_unit_id": "GER-AG-00BG",
+       "primary_parent_name": "German Army Group B",
+       "primary_relationship": "unspecified_subordination",
+       "primary_relation_status": "possible",
+       "primary_relation_id": "CR4341",
+       "primary_relation_why": "after the last claim that lists it (1944-10-20, 57 days earlier); a standing relationship, carried forward until a replacement is recorded",
+       "additional_parents": [],
+       "handover": false,
+       "parent_reason": "",
+       "location_claim_id": "C7419",
+       "location_date": "1944-09-15",
+       "location_offset_days": -92,
+       "location_in_window": false,
+       "place_id": "PL3443",
+       "place_name": "Hilversum, Noord-Holland",
+       "lat": "52.2241",
+       "lon": "5.1719",
+       "location_represents": "headquarters",
+       "activity_status": "",
+       "activity_basis": "",
+       "event_type": "hq_observation",
+       "strength_json": "",
+       "authorized_template_id": "",
+       "authorized_template_name": "",
+       "authorized_personnel": "",
+       "authorized_strength_json": "",
+       "commanders": [],
+       "sidc": "10061002251100000000",
+       "standard_identity": "6",
+       "symbol_side": "Axis",
+       "children": []
       }
      ]
     },

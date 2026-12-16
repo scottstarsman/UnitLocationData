@@ -2440,6 +2440,10 @@ def scenario_132_fms_b717_student():
     s = 'scenario 132'
     claims = {c['claim_id']: c for c in common.load_all_claims()[1]}
     new = ['C%d' % i for i in range(7722, 7748)]
+    # 15 December 2026 (NARA T-311 roll 1 fix-up, branch nara-t311-001-claims): the exception added earlier the same day for C7725 (raised to 0.7 by R801)
+    # is reverted: the fix-up re-read of image 1062 shows the page gives only a delivery point at Tilburg, not an HQ statement, and C7725 was lowered
+    # from 0.7 to 0.5. Old expectation (commit 4 of this branch): all but C7725 at most 0.5, and C7725 at 0.7 citing R807 first and R801. New expectation:
+    # the original one below, all 26 rows at most 0.5, which holds again.
     expect(s + ': new rows cite R807 first, blank parents, at most 0.5', all(claims[c]['reference_ids'].split(';')[0] == 'R807' and claims[c]['parent_unit_id'] == '' and float(claims[c]['confidence']) <= 0.5 for c in new), True)
     expect(s + ': Army Group B moves Verviers, Terborg, Krefeld', [(claims[c]['date'], claims[c]['place_id']) for c in ('C7722', 'C7734', 'C7735')], [('1944-09-05', 'PL0365'), ('1944-09-17', 'PL3545'), ('1944-09-25', 'PL0420')])
     expect(s + ': C0854 raised; Chill rows of point 240 unchanged', (claims['C0854']['confidence'], claims['C2174']['confidence'], claims['C7348']['confidence'], claims['C2174']['conflict_group_id']), ('0.7', '0.3', '0.5', ''))

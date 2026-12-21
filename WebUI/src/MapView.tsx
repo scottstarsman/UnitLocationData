@@ -4,8 +4,9 @@ import type { GeoJSONSource, StyleSpecification } from 'maplibre-gl';
 import type { FeatureCollection } from 'geojson';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import type { Claim, Mode } from './types';
-import type { Track } from './engine';
+import type { MapBounds, Track } from './engine';
 import { compactName, daysBetween, echelonMark, formatDate, precisionRing } from './engine';
+import { domainSymbolUrl } from './domainSymbols';
 
 maplibregl.setWorkerUrl(workerUrl);
 
@@ -22,8 +23,9 @@ const fallbackStyle: StyleSpecification = {
 
 interface Props {
   positions: Claim[]; tracks: Track[]; selected: string[]; focused: Claim | null;
-  date: string; mode: Mode; showPrecision: boolean; showLabels: boolean; fitRequest: number;
-  initialBounds?: [number, number, number, number] | null;
+  date: string; mode: Mode; showPrecision: boolean; showLabels: boolean;
+  fitRequest: { bounds: MapBounds } | null;
+  initialBounds?: MapBounds | null;
   headingTheater?: string;
   headingYears?: string;
   onClaim: (claim: Claim) => void;
@@ -37,10 +39,24 @@ function symbol(claim: Claim, color: string, old: boolean, selected: boolean, sh
   const age = daysBetween(claim.date, date);
   el.title = `${claim.nationality} ${claim.unit_name} · ${formatDate(claim.date)} · ${age ? `last observed ${age} day${age === 1 ? '' : 's'} earlier` : 'observed on selected date'} · ${claim.claim_id}`;
   el.setAttribute('aria-label', el.title);
-  const mark = document.createElement('span'); mark.className = 'echelon-mark'; mark.textContent = echelonMark(claim.echelon);
-  const frame = document.createElement('span'); frame.className = `symbol-frame ${['army_group', 'army', 'corps', 'other'].includes(claim.echelon) ? 'headquarters' : /armou?red|panzer(?!grenadier)/i.test(claim.unit_name) ? 'armor' : 'infantry'}`;
+  const frame = document.createElement('span');
+  const imageUrl = domainSymbolUrl(claim.domain, claim.sidc, old);
+  if (imageUrl) {
+    frame.className = 'symbol-frame domain-symbol';
+    const image = document.createElement('img');
+    image.src = imageUrl;
+    image.alt = '';
+    image.draggable = false;
+    frame.append(image);
+  } else {
+    const mark = document.createElement('span');
+    mark.className = 'echelon-mark';
+    mark.textContent = echelonMark(claim.echelon);
+    el.append(mark);
+    frame.className = `symbol-frame ${['army_group', 'army', 'corps', 'other'].includes(claim.echelon) ? 'headquarters' : /armou?red|panzer(?!grenadier)/i.test(claim.unit_name) ? 'armor' : 'infantry'}`;
+  }
   const label = document.createElement('span'); label.className = 'symbol-number'; label.textContent = compactName(claim);
-  frame.append(label); el.append(mark, frame);
+  frame.append(label); el.append(frame);
   if (showLabel || selected) {
     const name = document.createElement('span'); name.className = 'symbol-label';
     name.textContent = `${claim.nationality} ${compactName(claim)}${age ? ` · −${age}d` : ''}`;
@@ -55,6 +71,7 @@ function symbol(claim: Claim, color: string, old: boolean, selected: boolean, sh
 export function MapView(props: Props) {
   const container = useRef<HTMLDivElement>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
+  const fittedRequest = useRef<Props['fitRequest']>(null);
   const markers = useRef<maplibregl.Marker[]>([]);
   const latest = useRef(props); latest.current = props;
   const [ready, setReady] = useState(false);
@@ -199,17 +216,13 @@ export function MapView(props: Props) {
     return () => { markers.current.forEach(m => m.remove()); markers.current = []; };
   }, [ready, styleVersion, props.positions, props.tracks, props.mode, props.date, props.focused, props.showPrecision, props.showLabels, props.selected]);
 
+  const { fitRequest } = props;
   useEffect(() => {
     const map = mapRef.current;
-    if (!map || !ready || props.fitRequest === 0) return;
-    const points = props.mode === 'history' ? props.tracks.flatMap(t => t.points) : props.positions;
-    if (!points.length) return;
-    const bounds = new maplibregl.LngLatBounds();
-    points.forEach(c => bounds.extend([c.longitude, c.latitude]));
-    map.fitBounds(bounds, { padding: 80, maxZoom: 9, duration: 700 });
-    // Fit is a deliberate action; data updates should not move the user's viewport.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [props.fitRequest, ready]);
+    if (!map || !ready || !fitRequest || fitRequest === fittedRequest.current) return;
+    fittedRequest.current = fitRequest;
+    map.fitBounds(fitRequest.bounds, { padding: 80, maxZoom: 9, duration: 700 });
+  }, [fitRequest, ready]);
 
   return <div className="map-stage">
     <div ref={container} className="map-canvas" aria-label="Interactive situation map" />

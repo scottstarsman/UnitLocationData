@@ -1,6 +1,6 @@
 # Recommendations for data structures and analysis
 
-Prepared November 1, 2026, from the current repository, build files, schemas, validation code, semantic tests and audit scripts. These are proposals for discussion; no dataset or application changes have been implemented.
+Originally prepared November 1, 2026. Updated December 5, 2026 to reflect the current atlas and WWII exports. The priorities below describe the original proposals. Each section identifies the foundation available for further work.
 
 The existing claim-based model is a good foundation. Stable IDs, separate unit/place/operation entities, preserved conflicts, dated command relations, role-based citations, controlled vocabularies and existing validators should be retained. Most near-term improvements can be generated exports or reports rather than changes to master records.
 
@@ -21,9 +21,9 @@ The existing claim-based model is a good foundation. Stable IDs, separate unit/p
 
 ## 1. Publish a complete, versioned web data package
 
-**Observed:** `build/` contains eight CSVs and two GeoJSON files, but no full unit table, source metadata table, nationalities lookup or vocabulary export. Source links in the build files refer to records in `data/references.csv`. `coverage.csv` gives a basic unit directory but omits full unit notes and formation/source metadata. The GeoJSON is deliberately a subset of the claims CSV.
+**Current status:** `scripts/prepare-data.mjs` already builds one deterministic atlas package from seven inputs, with record counts, observed date bounds, citation, license and input hashes. The upstream build provides full unit CSV and JSON exports. The atlas still reads the master table for unit metadata and joins the generated coverage summary.
 
-**Recommendation:** Add a deterministic publication step that packages the existing outputs with the additional lookup tables required by the UI. It could live in the app's data preparation code or the dataset build pipeline; choose ownership before implementation. Include a manifest describing:
+**Remaining work for publication:** Extend the existing manifest as needed to document:
 
 - Data schema/export version and source revision identifier.
 - Files, row counts and content hashes.
@@ -33,13 +33,13 @@ The existing claim-based model is a good foundation. Stable IDs, separate unit/p
 
 Keep reproducible data files deterministic. If a deployment timestamp is useful, store it as release metadata rather than making every build differ. If embedding a Git revision, define it as the input/source revision so generating and committing the exports does not create a self-referencing revision problem.
 
-**Success criterion:** The app can load a single published package without reading arbitrary files from `data/` or guessing which revision its components represent. Historical scope and observed bounds are distinguishable: the current claims extend to May 10, 1945, while the overview describes a May 8 endpoint.
+**Success criterion:** A published package identifies its inputs, distinguishes the surveyed scope from the observed claim date bounds, and documents the semantics and omissions that downstream consumers need.
 
 ## 2. Define typed exports and field semantics
 
-**Observed:** The full claims CSV has 57 columns. Some cells contain JSON, some contain semicolon-delimited IDs, and booleans/numbers arrive as strings. Blank and `unknown` have field-specific meanings; blank composition can mean unchanged from the previous record. The claims GeoJSON omits structured activity, notes, commander, command relationships, detailed strength and other fields.
+**Current status:** The preparation script converts the selected booleans, numbers, ID lists and JSON fields, and the frontend defines its consumption types in `src/types.ts`. The atlas derives map features from the packaged claims. Blank and `unknown` still have field-specific meanings. Blank composition can mean unchanged from the previous record.
 
-**Recommendation:** Keep CSV as an accessible exchange format and provide a generated typed JSON export or one well-defined app ingestion layer. Use arrays for ID lists and relationships, objects for strength, and actual booleans/numbers. Document missing-value semantics per field, particularly composition, activity, opponents, strength and location provenance. Preserve original raw values and provenance when deriving an interpreted value.
+**Recommendation:** Document the typed package and its missing-value semantics per field, particularly composition, activity, opponents, strength and location provenance. Preserve original values and provenance when deriving an interpreted value.
 
 Specify a field contract for both full and map exports. Either join map features to full claims by `claim_id`, or generate map features from the typed full records. Include structured activity in any map export that supports activity filtering. Keep date-only values as calendar dates and define stable ordering for events on the same day.
 
@@ -57,9 +57,9 @@ Cover inclusive boundaries, same-day handovers with and without times, uncertain
 
 ## 4. Generate coverage and evidence-quality reports
 
-**Observed baseline:** 2,280 claims cover 319 of 388 listed units; 69 units are placeholders. There are 881 activity annotations across 186 units, 250 claims with blank `location_basis`, 530 claims at confidence 0.3, 31 nonblank strength records, and 1,844 claims with nonblank `source_locator`. These measure different things and should not be combined into one quality score.
+**Current status:** The build publishes `coverage.csv`, `coverage_by_unit.csv` and `coverage_by_month.csv`. The atlas uses claim counts and date bounds from `coverage.csv` in the formation catalogue and detail panel. See [Data notes](DATA_NOTES.md) for the current inventory.
 
-**Recommendation:** Generate a small analysis report and machine-readable summary with:
+**Recommendation:** Reuse those exports for an evidence-quality summary and generate any missing measures needed for:
 
 - Claims and distinct observed dates by unit, nationality, echelon, month and operation.
 - First/last observations and gaps between dated observations, explicitly labeled as observation gaps rather than absence or stationary periods.
@@ -74,9 +74,9 @@ Use denominators appropriate to the question: distinct units or dates for covera
 
 ## 5. Create a focused source-review queue
 
-**Observed:** The repository already has coordinate and temporal audits. Many citation links use the `general` role, while only a small number have explicit event/date/command roles; coordinate-derived location links are a different category. Some location support and uncertainty remain in narrative notes.
+**Current status:** The repository has coordinate and temporal audits and publishes `build/review_queue.csv`. Some location support and uncertainty remain in narrative notes.
 
-**Recommendation:** Combine existing audit findings into a review queue keyed by claim/relation ID, with reason, evidence links, priority, review outcome and resolution revision. Start with the 250 blank location bases, large location-date offsets, uncertain command transitions that affect hierarchy answers, and conflicts likely to change a user's interpretation. Add missing source locators where the underlying source supports them. Split citation roles only after reviewing what each source supports.
+**Recommendation:** Use the existing queue as the starting point for reviewing blank location bases, large location-date offsets, uncertain command transitions and consequential conflicts. Where the review needs additional fields, record the claim or relation ID, reason, evidence links, priority, outcome and resolution revision. Add source locators and refine citation roles where the evidence supports doing so.
 
 Prioritize consequence and uncertainty together. Confidence 0.3 is not by itself a defect: a representative point may correctly receive that score. Preserve unresolved records and their caveats instead of assigning precision or support merely to complete a field.
 
@@ -86,7 +86,7 @@ Prioritize consequence and uncertainty together. Confidence 0.3 is not by itself
 
 **Observed:** CI already validates the master data, builds exports, checks committed output freshness and runs extensive semantic scenarios. Coordinate and temporal audits are intentionally non-failing review prompts. Extend this system rather than duplicating it.
 
-**Recommendation:** When the publication package is implemented, check that every claim appears once in full and map exports, IDs and coordinates agree, lookup joins resolve, required UI fields survive export, and operation direct/descendant counts match their definitions. Check subset policies explicitly: the current command export excludes organic and nonpreferred relations. Verify typed JSON values and preservation of uncertainty/provenance through an export/import round trip.
+**Recommendation:** Build on the atlas preparation script's ID, coordinate and join checks. Add automated checks for the generated package's field types, counts, required UI fields, and preservation of provenance and uncertainty. Where consumers use both full and map exports, check claim IDs and coordinates across them. The current frontend tests exercise map bounds using fixtures.
 
 Give audit findings stable codes and a machine-readable output, alongside the human report. Separate accepted/documented findings from newly introduced ones. Promote only unambiguous invariants to blocking failures; leave historically plausible anomalies as source-review prompts.
 
@@ -112,11 +112,11 @@ Define filtering semantics before migration: an exact-date observation differs f
 
 ## 9. Add sourced unit names and lineage links when needed
 
-**Observed:** Place aliases already exist. Unit naming/reorganization ambiguities are documented in unit notes, and some predecessor/successor formations intentionally have separate IDs.
+**Current status:** Place aliases already exist. The dataset records unit lineage in `data/unit_lineage.csv`, publishes predecessor and successor IDs in the generated units export, and provides dated commander tables. The atlas search currently uses unit name, ID and nationality.
 
-**Recommendation:** As search and lineage requirements emerge, add sourced unit aliases with optional date validity and language. Model predecessor/successor, redesignation, split and merger links separately from command relations. Preserve existing unit IDs; a name resemblance is not evidence of identity or continuity.
+**Recommendation:** Use the existing lineage IDs if the atlas adds navigation between formations. If search requires historical or translated names, add sourced aliases with optional date validity and language.
 
-**Success criterion:** Searching a historical or translated name finds the intended unit, and related formations can be navigated without merging their distinct claims or inventing command links. A commanders table is a separate potential project and is not recommended as a prerequisite for the first UI.
+**Success criterion:** Searching a historical or translated name finds the intended unit. Lineage links lead to the related formations' distinct records.
 
 ## 10. Add selected gazetteer identifiers or geometry when justified
 
@@ -128,16 +128,13 @@ Define filtering semantics before migration: an exact-date observation differs f
 
 ## Suggested implementation order and limits
 
-Begin with the publication contract, typed ingestion and generated coverage report. Then implement the specific temporal queries and evidence review needed for the agreed UI. Consider schema additions only after those needs reveal a concrete limitation.
+Build on the existing package and coverage exports. Document and test the package contract before extending it for new layers or queries. Use the Python temporal rules and reviewed examples if the atlas adds date-specific command or activity views.
 
-At this dataset size, a generated static package is a reasonable initial option. A database, vector tiles, search service or additional formats should follow measured requirements for editing, query volume or scale. Avoid adding parallel authoritative stores or speculative normalization that increases maintenance without answering a user question.
-
-This review inspected files and calculated descriptive counts with PowerShell. It did not verify historical sources or run the Python validators: `python` resolves to an inaccessible WindowsApps alias and `py -3` reports no installed Python. Existing CI configuration was reviewed, but its latest run status was not checked. No claim is made that the current build is fresh or that all checks pass. Only this recommendations document was added for this request.
+Measure browser download size, parse time and responsiveness with the expanded atlas before choosing whether to split the package or change how the app renders observations.
 
 ## Repository references
 
-Implementation update: the later UI task found an existing Python executable by absolute path and verified the dataset's validator, build freshness and semantic expectations. See [development notes](DEVELOPMENT_NOTES.md); the earlier execution limit above describes this recommendations review, not the current verification state.
-
+- [Development notes and historical verification](DEVELOPMENT_NOTES.md)
 - [Data review notes](DATA_NOTES.md)
 - [Schema reference](../WorldWar2/schema/README.md) and [vocabularies](../WorldWar2/schema/vocabularies.json)
 - [Build implementation](../WorldWar2/scripts/build.py)

@@ -708,6 +708,13 @@
       "point": "The activity is observed on the row date only; it opens no span."
     }
   },
+  "source_perspective": {
+    "description": "Optional claim column source_perspective: whose side produced the information behind the claim's location. Blank means the perspective is not recorded.",
+    "values": {
+      "own_side_record": "The location comes from the unit's own records or from records of its own side.",
+      "opposing_side_intelligence": "The location comes from intelligence reporting about units on the other side, for example a German intelligence report on an Allied unit or an Allied intelligence report on a German unit."
+    }
+  },
   "lineage_kind": {
     "description": "Meaning of the kind column of data/unit_lineage.csv: how a successor unit record continues a predecessor record. Each unit record stays separate; a lineage row only links them.",
     "values": {

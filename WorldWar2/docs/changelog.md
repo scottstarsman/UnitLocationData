@@ -8,6 +8,7 @@
 - **Places (`data/places.csv`):** added 83 new places (`PL5637`–`PL5719`) with Wikidata coordinates (`R001`, queried 22 December 2026); reused 27 existing places in Poland, Belarus, Ukraine, and Lithuania (including `PL5083` Kobryń).
 - **Build:** regenerated `build/` files via `scripts/build.py` and `scripts/build_references.py`.
 - **Not changed:** no existing claim id, unit, date, or `valid_from`; no command relations modified; no dataset zip rebuilt.
+- **`build/manifest.json`** `source_tree_sha256`: old value `070ee5848dc9ea26b9df39643890b3a8e2da4746ca6753528c6dbf52bfb054a5`, new value: the hash written by rebuilding `build/manifest.json` after this changelog entry was added, as stored in the committed manifest. Reason: GitHub validation on pull request #209 failed because `build/` differed from the committed files, and the only difference was this hash. A clean checkout of commit `9036ab8e`, rebuilt with `python scripts/build.py`, produced `a13feea922814a9c19351c8f0a2630406509b126d427a8984cd3f4cb4a7edf5b`, and the local `run_checks.sh` failed `test_source_tree_sha256` and `build_check`. No data content changed.
 
 ## 22 December 2026 — Non-geographic tables and claim columns (branch schema-nongeographic-additions)
 

@@ -84,11 +84,11 @@ Computed from the data by `python scripts/review_sample.py --counts`; the block 
 
 | what | count |
 |---|---|
-| claims (rows of `data/claims/`, `build/all_claims.csv`) | 15236, dated 1939-08-01 to 1945-05-31 |
-| units in `data/units.csv` | 3326: 3208 active (have claims), 116 placeholders |
-| claim files (one per active unit) | 3200 |
+| claims (rows of `data/claims/`, `build/all_claims.csv`) | 15389, dated 1939-08-01 to 1945-05-31 |
+| units in `data/units.csv` | 3374: 3258 active (have claims), 114 placeholders |
+| claim files (one per active unit) | 3250 |
 | conflict groups / claims in a group | 320 / 680 |
-| places (`data/places.csv`) / retired in `data/place_merges.csv` | 5612 / 9 |
+| places (`data/places.csv`) / retired in `data/place_merges.csv` | 5695 / 9 |
 | operations / operation relations | 97 / 16 |
 | command relations (`data/command_relations.csv`) | 4340 |
 | relation-to-claim evidence links (`data/command_relation_claims.csv`) | 7817 |
@@ -99,17 +99,17 @@ Computed from the data by `python scripts/review_sample.py --counts`; the block 
 | nationalities / retired claim ids / claim-key exceptions | 43 / 30 / 18 |
 | controlled vocabularies in `schema/vocabularies.json` | 69 |
 
-Claims by nationality: Germany 6168, US 4480, UK 2577, Canada 716, Poland 434, France 430, Japan 242, Netherlands 52, Belgium 38, Czechoslovakia 27, Norway 19, Australia 17, Switzerland 11, New Zealand 9, Soviet Union 8, Slovakia 5, Greece 2, Allied 1.
+Claims by nationality: Germany 6168, US 4480, UK 2577, Canada 716, Poland 434, France 430, Japan 242, Soviet Union 161, Netherlands 52, Belgium 38, Czechoslovakia 27, Norway 19, Australia 17, Switzerland 11, New Zealand 9, Slovakia 5, Greece 2, Allied 1.
 
-Claims by echelon: division 7515, corps 2082, air_squadron 1351, army 874, naval_unit 752, air_group 628, brigade 390, naval_division 340, air_flight 301, regiment/battle_group 273, air_wing 165, army_group 162, battalion 155, naval_squadron 52, company 45, other 45, task_group 36, air_division 31, air_force 14, air_corps 13, task_force 10, fleet 2.
+Claims by echelon: division 7561, corps 2132, air_squadron 1351, army 882, naval_unit 752, air_group 628, brigade 437, naval_division 340, air_flight 301, regiment/battle_group 273, air_wing 165, army_group 164, battalion 155, naval_squadron 52, company 45, other 45, task_group 36, air_division 31, air_force 14, air_corps 13, task_force 10, fleet 2.
 
-Claims by branch: Army 8260, Air Force 1947, Armoured 1405, Navy 1313, Luftwaffe 974, Armored 525, Waffen-SS 422, Airborne 238, Marines 152.
+Claims by branch: Army 8367, Air Force 1947, Armoured 1451, Navy 1313, Luftwaffe 974, Armored 525, Waffen-SS 422, Airborne 238, Marines 152.
 
-Claims by event type: other 6768, hq_observation 2364, attack 1257, relocation 985, defense 893, hq_move 585, arrival 444, capture 429, subordinate_assignment 298, command_change 271, withdrawal 238, regroup 212, landing 138, counterattack 92, surrender 89, activation 79, destruction 50, redesignation 34, sortie 9, commissioning 1.
+Claims by event type: other 6774, hq_observation 2364, attack 1269, relocation 997, defense 904, hq_move 585, arrival 523, capture 456, subordinate_assignment 298, command_change 271, withdrawal 238, regroup 218, landing 138, counterattack 92, surrender 89, activation 79, destruction 50, redesignation 34, sortie 9, commissioning 1.
 
-Claims by status: preferred 14869, alternate 351, disputed 16. Claims by confidence: 0.1 2, 0.3 4568, 0.5 8613, 0.7 1975, 0.9 78.
+Claims by status: preferred 15022, alternate 351, disputed 16. Claims by confidence: 0.1 2, 0.3 4568, 0.5 8766, 0.7 1975, 0.9 78.
 
-Placeholder units by nationality: UK 37, Germany 30, US 28, Japan 11, Allied 3, Soviet Union 2, Australia 1, Canada 1, Netherlands 1, Poland 1, Slovakia 1.
+Placeholder units by nationality: UK 37, Germany 30, US 28, Japan 11, Allied 3, Australia 1, Canada 1, Netherlands 1, Poland 1, Slovakia 1.
 
 Command relations by relationship: assigned 2686, organic 726, unspecified_subordination 530, attached 259, operational_control 79, unknown 28, reserve 15, administrative_control 14, supporting 2, coordinating 1.
 
@@ -119,7 +119,7 @@ Evidence roles of relation links: observed_during 4552, asserts_start 2201, asse
 
 References by source family: wikipedia 1059, historyofwar_org 281, us_army_cmh 245, lexikon_wehrmacht_de 221, ww2_dk 92, fms_german_manuscript 77, rafweb_org 64, ww2byday_com 33, nara_captured_german_records 30, pism_org_uk 23, us_navy_nhhc 21, us_dept_state_frus 20, germandocsinrussia_org 14, avalon_law_yale_edu 13, canada_dhh_reports 13, jacar 11, geonames 6, niehorster_org 6, uk_official_history 6, nafziger_naf 5, secondary_history 5, bundesarchiv_rh2kart 4, thesecondwar_pl 4, netherlands_defence 3, usaf_historical_division 3, bg387_association 2, dday_overlord_com 2, erenow_org 2, nara_guides 2, niod_dejong_koninkrijk 2, ownv_nl 2, pegasusarchive_org 2, trailblazersww2_org 2, uk_hansard 2, us_army_unit_history 2, usmc_history 2, uswarmemorials_org 2, wwiiaircraftperformance_org 2, 1939_pl 1, 69th_infantry_division_org 1, 6juin1944_com 1, actu_fr 1, afhra_unit_records 1, airborneinnormandy_com 1, anciens_aerodromes_com 1, army_mil 1, army_mod_uk 1, atf40_fr 1, atlasfrance_hypotheses 1, battle_of_arnhem_com 1, bevrijdingsmuseumzeeland_nl 1, bigpigeon_us 1, britishmilitaryhistory_co_uk 1, bundesarchiv_de 1, bundesarchiv_ehri 1, canada_ca 1, cgsc_contentdm_oclc_org 1, dehavillandmuseum_co_uk 1, delattre_french_first_army 1, delefosse_v1 1, en_kilroytrip_fr 1, encyclopedia_ushmm_org 1, eucmh_com 1, europeremembers_com 1, fleetairarmarchive_net 1, francearchives_gouv_fr 1, globalsecurity_org 1, historynet 1, ibiblio_pha 1, jacar_go_jp 1, junobeach_org 1, konfliktlandschaften 1, les_tirailleurs_fr 1, loc_12ag_situation_maps 1, mexico_diputados 1, militaire_spectator 1, militera_lib_ru 1, morison_us_naval_operations 1, muzeummw_pl 1, normandie1944_jimdoweb_com 1, normandie44lamemoire_com 1, okw_kriegstagebuch_schramm 1, oocities_sturmvogel 1, openstreetmap 1, ouest_france_fr 1, pattonthirdarmy_com 1, persee_revue_historique_des_armees 1, projectoverlord_co_uk 1, przystanekhistoria_pl 1, tracesofwar_com 1, un_treaty_collection 1, unithistories_com 1, us_war_department 1, usaf_historical_research_center 1, usaf_station_list_anderson 1, ussbs 1, valka_cz 1, veterans_gc_ca 1, warfarehistorynetwork_com 1, wartimes_ca 1, wikimanche_fr 1; by type: encyclopedia 1059, reference_compilation 673, official_history 226, archive_document 222, assignment_table 81, unit_history 37, news_or_web_article 31, gazetteer_geocoder 8, monument_or_memorial 6, other 5.
 
-Places by kind: point 5411, area 121, sea_position 52, line 28.
+Places by kind: point 5494, area 121, sea_position 52, line 28.
 
 <!-- counts:end -->
 

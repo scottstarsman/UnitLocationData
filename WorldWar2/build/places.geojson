@@ -129025,8 +129025,8 @@
     "precision_km": 3,
     "country": "DE",
     "region": "Nordrhein-Westfalen",
-    "claims_count": 2,
-    "claims_ground": 2,
+    "claims_count": 3,
+    "claims_ground": 3,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -129048,6 +129048,29 @@
     "precision_km": 3,
     "country": "NL",
     "region": "Gelderland",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.5784,
+     46.5053
+    ]
+   },
+   "properties": {
+    "place_id": "PL5636",
+    "name": "Tarvisio, Friuli-Venezia Giulia",
+    "alt_names": "Tarvis",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "IT",
+    "region": "Friuli-Venezia Giulia",
     "claims_count": 1,
     "claims_ground": 1,
     "claims_air": 0,

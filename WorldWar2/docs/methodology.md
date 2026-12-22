@@ -218,6 +218,25 @@ An optional JSON object with sourced strength numbers. Never estimate numbers yo
 
 In the proof of concept 20 of 212 rows carry figures (15 estimate, 5 reported_actual, 0 authorized_organization), mostly operational tank counts for panzer divisions and landing tallies for Allied formations. This is a sparse, sourced field, not a full order-of-battle strength table.
 
+## Losses and captures, unit strength, and events
+
+These three tables were added on 22 December 2026. Each was created with its header only. Rows in them are not location claims, and they do not feed the claims, the command relations or the who_controls grid. Full column definitions are in [../schema/README.md](../schema/README.md).
+
+- `data/losses_and_captures.csv` (`build/losses_and_captures.csv`): one row is one reported figure for prisoners, killed, wounded, missing, or captured or destroyed equipment. Columns: `loss_id` (`LC0001` onward), `date`, `place_id`, `reporting_unit_id`, `subject_unit_id`, `category`, `count`, `source_perspective`, `reference_ids`, `source_locator`, `note`. `category` uses the vocabulary `loss_category`: `prisoners`, `killed`, `wounded`, `missing`, `captured_equipment`, `destroyed_equipment`.
+- `data/unit_strength.csv` (`build/unit_strength.csv`): one row is one sourced strength statement for a unit on a date, without needing a location claim on that date. Strength tied to a location claim stays in that claim's `strength_json`. Columns: `strength_id` (`STR0001` onward), `unit_id`, `as_of`, `personnel`, `equipment_json`, `basis`, `scope`, `source_perspective`, `reference_ids`, `source_locator`. `equipment_json` is a JSON object mapping an equipment kind to a count. `scope` is required whenever `personnel` is given.
+- `data/events.csv` (`build/events.csv`): one row is one dated event that is not a unit location, such as sabotage, a bridge demolition, an air raid or a resistance action. Columns: `event_id` (`EV0001` onward), `date`, `time`, `event_kind`, `place_id`, `actor`, `target`, `result`, `reference_ids`, `source_locator`. `event_kind` uses the vocabulary `event_kind`: `sabotage`, `bridge_demolition`, `air_raid`, `resistance_action`, `other`.
+
+Record only figures and events that a source states. Cite at least one reference on every row.
+
+## Optional claim columns added 22 December 2026
+
+These columns are the last columns of every claim file, after `source_perspective`. They are blank on every row that existed when they were added, and blank means the value is not recorded.
+
+- `source_perspective`: whose side produced the information behind the claim's location. `own_side_record` means the unit's own records or records from its own side. `opposing_side_intelligence` means intelligence reporting about units on the other side.
+- `time_of_day`: the time of day of the claim's event, as 24-hour `HH:MM`, when the source gives it.
+- `identification_basis`: how the unit was identified in the source behind the claim: `prisoners`, `captured_documents`, `observation`, `signals_intercept`, `own_records` or `other`.
+- `reported_strength_status`: the qualitative strength the source itself states for the unit: `full`, `reduced`, `heavily_depleted` or `destroyed`. It was requested as `strength_status`, and it is stored under this name because `strength_status` is already the derived column of `build/all_claims.csv`. The derived column is unchanged: it is `destroyed` when the claim's `destroyed` flag is true, otherwise `strength_json.status`, otherwise `unknown`.
+
 ## Writing a row: one action, documented wording
 
 - **One row, one action.** A row says what a unit is documented as doing on one date at one place. If the sources describe several actions on that date at different places or against different opponents, write one row per action (new `claim_id`s are allowed; ids are never reused) or, when the pieces cannot be separated, describe the connected action and say in `notes` what is and is not documented. Do not put a day's whole story in `current_activity` (review finding, C0184: a company of Panzer IVs was documented in a three-part fight).
@@ -228,7 +247,7 @@ In the proof of concept 20 of 212 rows carry figures (15 estimate, 5 reported_ac
 
 ## Dates, time and places
 
-- Dates are calendar dates in local historical time; no time of day is recorded (put it in `notes`).
+- Dates are calendar dates in local historical time. A time of day that the source gives goes in the optional claim column `time_of_day`, as 24-hour `HH:MM` (added 22 December 2026). Old wording: "no time of day is recorded (put it in `notes`)". New wording: the time goes in `time_of_day`. Reason: the column was added for times stated by the source. Leave `time_of_day` blank when the source gives no time.
 - Place names follow the source; historical names and later renamings are noted in `notes` where known.
 - Coordinates are WGS84. A coordinate may be a representative point (see `location_represents` and the "point = X" wording in `location_qualifier` or an area's name) rather than the exact position of the unit.
 

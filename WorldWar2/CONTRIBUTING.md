@@ -73,6 +73,7 @@ Public ids are unique, never reused, and not renumbered once they have been on `
 | Reference | `R###` | `python scripts/build_references.py --add URL` assigns it |
 | Command relation, place, reference, conflict group, TO&E, aircraft type, ship class, lineage | `CR####`, `PL####`, `R###`, `G###`, `TT####`, `UT####`, `AT###`, `SC###`, `UL###` | `python scripts/check_other_ids.py` (also prints the next free id of each, except lineage; `renumber_new_ids.py` covers `UL###`) |
 | Operation | `OP-` plus upper-case words | Choose a unique name; never rename or reuse one |
+| Loss or capture, unit strength, event | `LC####`, `STR####`, `EV####` | Next number after the highest id in `data/losses_and_captures.csv`, `data/unit_strength.csv` or `data/events.csv` |
 
 `python scripts/check_claim_ids.py`, `check_mission_ids.py`, `check_commander_ids.py` and `check_other_ids.py` compare your branch with `origin/main`. `check_claim_ids.py` reads `build/all_claims.csv`, not the claim files, so its next-free claim id is only current after `python scripts/build.py`. `run_checks.sh` runs them when `origin/main` is available, and CI runs them on every pull request (including from forks) after fetching the base `main`. If two branches took the same new numbers, rebase onto the updated `main`: the id checks will fail until the unpublished ids on the second branch are remapped. Run `python scripts/renumber_new_ids.py` to see the mapping, then commit your work (the tree must be clean) and run `python scripts/renumber_new_ids.py --apply`. `--apply` remaps on a temporary copy, runs the id and foreign-key checks, and writes the files only if those checks pass; otherwise the work tree is left unchanged. It rewrites references in the new or changed rows, and in lines this branch adds to the changelog, docs and semantic tests. Ids already on `main` are never changed. Then run `python scripts/build.py` and commit `build/`. If this branch meant to add members to a conflict group that already exists on `main`, pass `--keep-group G###` so that group is not split.
 
@@ -173,6 +174,25 @@ Western Front sources often name regiments only in `composing_text`. On a new fr
 2. Add a row with the next free `claim_id`, all columns filled as described in [schema/README.md](schema/README.md), and insert it in order (sorted by `date`, then `claim_id`).
 3. Place: find the place in `data/places.csv` (search the name and the `alt_names`) and put its `place_id` in the row; put the claim-specific words ("vicinity", "division HQ") in `location_qualifier`, not in a new name. Use the place's `latitude` and `longitude` exactly. If the place is not in the table, add it (see below). Never write a free-text place name in a claim.
 4. Run `bash scripts/run_checks.sh`, then `python scripts/build.py`. Commit both the data change and the regenerated `build/` files.
+
+## Losses and captures, unit strength, and events
+
+Three tables added on 22 December 2026 hold information that is not a unit location. They were created with headers only. A row in any of them is not a location claim and does not change the claims, the command relations or the who_controls grid.
+
+- `data/losses_and_captures.csv`: reported figures for prisoners, killed, wounded, missing, and captured or destroyed equipment. Ids are `LC0001` onward. Columns: `loss_id`, `date`, `place_id`, `reporting_unit_id`, `subject_unit_id`, `category`, `count`, `source_perspective`, `reference_ids`, `source_locator`, `note`.
+- `data/unit_strength.csv`: sourced strength for a unit on a date, even when there is no location claim for that date. Ids are `STR0001` onward. Columns: `strength_id`, `unit_id`, `as_of`, `personnel`, `equipment_json`, `basis`, `scope`, `source_perspective`, `reference_ids`, `source_locator`. Give `scope` whenever `personnel` is given.
+- `data/events.csv`: dated events that are not unit locations, such as sabotage, bridge demolitions, air raids and resistance actions. Ids are `EV0001` onward. Columns: `event_id`, `date`, `time`, `event_kind`, `place_id`, `actor`, `target`, `result`, `reference_ids`, `source_locator`.
+
+Use the next free id of that table, cite at least one reference on each row, and sort rows by date and then id. Column meanings and allowed values are in [schema/README.md](schema/README.md). Run `bash scripts/run_checks.sh` and `python scripts/build.py`, and commit the regenerated `build/` files.
+
+## Optional claim columns for time, identification, strength and source perspective
+
+Claim files end with `source_perspective`, `time_of_day`, `identification_basis` and `reported_strength_status`. Leave any of them blank when the source does not give the value.
+
+- `source_perspective`: `own_side_record` or `opposing_side_intelligence`.
+- `time_of_day`: 24-hour `HH:MM`.
+- `identification_basis`: `prisoners`, `captured_documents`, `observation`, `signals_intercept`, `own_records` or `other`.
+- `reported_strength_status`: `full`, `reduced`, `heavily_depleted` or `destroyed`. This is the stored column. `strength_status` remains the derived column in `build/all_claims.csv`.
 
 ## Add a place
 

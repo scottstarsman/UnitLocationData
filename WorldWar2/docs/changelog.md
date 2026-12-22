@@ -25,6 +25,16 @@
 
 - `build/manifest.json` `source_tree_sha256`: old value `fb7541438300575850b962280e5602fd489b05aa1ab07d4aa732cb89ceffaf1c`, new value: the hash written by rebuilding `build/manifest.json` after this changelog entry was added, as stored in the committed manifest. Reason: GitHub validation on pull request #208 failed because `build/` differed from the committed files, and the only difference was this hash. Rebuilding locally with `python scripts/build.py` produced the new hash consistently, and it matches the current tracked source files on this branch. No data content changed.
 
+### Commit 4: documentation for the new tables and columns
+
+Scott, 22 December 2026, 9:20 AM ET, answered "Yes" to adding the new tables and columns to the other documentation.
+
+- **`README.md` (repository root).** Old value: the file lists for `WorldWar2/build/` and `WorldWar2/data/` did not name the new tables. New value: both lists name `losses_and_captures.csv`, `unit_strength.csv` and `events.csv`. Reason: Scott asked for the top-level README to include them.
+- **`docs/methodology.md`.** Old value: no section on the three new tables or the optional claim columns, and the sentence "Dates are calendar dates in local historical time; no time of day is recorded (put it in `notes`)." New value: sections "Losses and captures, unit strength, and events" and "Optional claim columns added 22 December 2026", covering `source_perspective`, `time_of_day`, `identification_basis` and `reported_strength_status`. The dates sentence now says a time of day that the source gives goes in `time_of_day` as `HH:MM`. Reason: Scott asked for the methodology to include them, and the old sentence said no time of day is recorded.
+- **`CONTRIBUTING.md`.** Old value: no guidance for the three new tables or the optional claim columns, and the identifier table had no row for their ids. New value: sections "Losses and captures, unit strength, and events" and "Optional claim columns for time, identification, strength and source perspective", and an identifier row for `LC####`, `STR####` and `EV####`. Reason: Scott asked for the contributor guide to include them.
+- **Private handoff `docs/HANDOFF.md`** (gitignored, not committed). Old value: the table list in section 4 did not include the new tables or columns. New value: entries for the three tables, the optional claim columns and the geographic backlog items 441-443. Reason: Scott asked for the private handoff to include them.
+- **`build/manifest.json`** `source_tree_sha256`: old value `e5b37f70a7a3a550f0bb282f4183eefa64be093ca507422ea1983069205fbb20`, new value: the hash written by rebuilding the manifest after the documentation and this changelog entry were updated, as stored in the committed manifest. Reason: the documentation changes are part of the tracked source tree, so the hash had to be regenerated to match it. No data content changed.
+
 ## 22 December 2026 — Optional claim column `source_perspective` (branch source-perspective-column)
 
 **Reason.** Scott, 22 December 2026: mark claims that come from intelligence reporting about the opposing side, so that such claims (for example Allied locations taken from German intelligence reports, or German locations taken from Allied intelligence reports) can be entered at low confidence and still be recognised as coming from the other side's reporting.

@@ -715,6 +715,47 @@
       "opposing_side_intelligence": "The location comes from intelligence reporting about units on the other side, for example a German intelligence report on an Allied unit or an Allied intelligence report on a German unit."
     }
   },
+  "identification_basis": {
+    "description": "Optional claim column identification_basis: how the unit was identified in the source behind the claim. Blank means the basis is not recorded.",
+    "values": {
+      "prisoners": "Identified from prisoners (statements or documents of prisoners taken from the unit).",
+      "captured_documents": "Identified from captured documents, such as orders, returns or marked maps.",
+      "observation": "Identified by observation, such as ground observation, air reconnaissance or patrol reports.",
+      "signals_intercept": "Identified from intercepted radio or telephone traffic.",
+      "own_records": "Identified from the unit's own records or the records of its own side (war diaries, orders, returns).",
+      "other": "Identified in another way; the claim's notes say how."
+    }
+  },
+  "reported_strength_status": {
+    "description": "Optional stored claim column reported_strength_status: the qualitative strength the source itself states for the unit, as recorded by the reader. It is separate from the derived build column strength_status (destroyed flag, else strength_json.status, else unknown), which is unchanged. Blank means not recorded.",
+    "values": {
+      "full": "A source describes the unit as at full strength.",
+      "reduced": "Source states significant losses or reduced combat power.",
+      "heavily_depleted": "Source states the unit was a small fraction of its strength.",
+      "destroyed": "Source states the unit was destroyed or ceased to exist as a fighting formation."
+    }
+  },
+  "loss_category": {
+    "description": "The category column of data/losses_and_captures.csv: what was lost or captured in the reported figure.",
+    "values": {
+      "prisoners": "Personnel taken prisoner.",
+      "killed": "Personnel killed.",
+      "wounded": "Personnel wounded.",
+      "missing": "Personnel missing.",
+      "captured_equipment": "Equipment or materiel captured by the other side.",
+      "destroyed_equipment": "Equipment or materiel destroyed."
+    }
+  },
+  "event_kind": {
+    "description": "The event_kind column of data/events.csv: the kind of event that is not a unit location.",
+    "values": {
+      "sabotage": "Sabotage of a railway, installation, cable or other target.",
+      "bridge_demolition": "A bridge blown or otherwise demolished, by either side.",
+      "air_raid": "An air attack on a place, installation or force.",
+      "resistance_action": "An action by a resistance or partisan group other than sabotage.",
+      "other": "Another dated event that is not a unit location; the row says what."
+    }
+  },
   "lineage_kind": {
     "description": "Meaning of the kind column of data/unit_lineage.csv: how a successor unit record continues a predecessor record. Each unit record stays separate; a lineage row only links them.",
     "values": {

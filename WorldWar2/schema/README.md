@@ -12,6 +12,9 @@ The machine-readable definitions live next to this file and are what `scripts/va
 - [`unit_commander_claims.schema.json`](unit_commander_claims.schema.json): links from a tenure to the claims that evidence it.
 - [`toe_templates.schema.json`](toe_templates.schema.json): columns and primary key of `data/toe_templates.csv` (`TT0001`+; authorized TO&E tables, Task 3, 24 November 2026).
 - [`unit_toe.schema.json`](unit_toe.schema.json): dated, sourced assignments of a unit to a template (`UT0001`+), modeled on `unit_commanders.csv`.
+- [`losses_and_captures.schema.json`](losses_and_captures.schema.json): columns, primary key and foreign keys of `data/losses_and_captures.csv` (`LC0001`+; 22 December 2026).
+- [`unit_strength.schema.json`](unit_strength.schema.json): columns, primary key and foreign keys of `data/unit_strength.csv` (`STR0001`+; 22 December 2026).
+- [`events.schema.json`](events.schema.json): columns, primary key and foreign keys of `data/events.csv` (`EV0001`+; 22 December 2026).
 - [`vocabularies.json`](vocabularies.json): controlled vocabularies and the confidence rubric.
 
 All CSV files are UTF-8, LF line endings, comma separated, with a header row, minimal quoting (fields with commas, quotes or newlines are quoted). Missing values are empty strings. Dates are `YYYY-MM-DD`. Booleans are lowercase `true`/`false`. Coordinates are decimal degrees (WGS84). The column order is the same in every claim file; `theater` follows `date`.
@@ -74,6 +77,9 @@ Public releases carry two version strings, written to `build/manifest.json` from
 | `activity_basis` | string | with activity_status | stated or inferred; an inferred activity is read at a confidence of at most 0.3. | vocabulary `activity_basis` |
 | `activity_span` | string | with activity_status | start, end or point (vocabulary `activity_span`); see `docs/activity_status_design.md`. | vocabulary `activity_span` |
 | `source_perspective` | string | no | Optional (December 2026). Whose side produced the information behind the claim's location: `own_side_record` (a unit's own records or records from its own side) or `opposing_side_intelligence` (intelligence reporting about units on the other side, for example a German intelligence report on an Allied unit or an Allied intelligence report on a German unit). Blank = perspective not recorded; every existing row is blank. | vocabulary `source_perspective` |
+| `time_of_day` | string | no | Optional (December 2026). Time of day of the claim's event, 24-hour clock `HH:MM`, when the source gives it. Blank = no time recorded (every row when the column was added). | `HH:MM` |
+| `identification_basis` | string | no | Optional (December 2026). How the unit was identified in the source behind the claim: `prisoners`, `captured_documents`, `observation`, `signals_intercept`, `own_records` or `other`. Blank = not recorded (every row when the column was added). | vocabulary `identification_basis` |
+| `reported_strength_status` | string | no | Optional (December 2026). The qualitative strength the source itself states for the unit: `full`, `reduced`, `heavily_depleted` or `destroyed`. Requested as `strength_status`; stored under this name because `strength_status` is already the derived column of `build/all_claims.csv` (see Derived values), which is unchanged. Blank = not recorded (every row when the column was added). | vocabulary `reported_strength_status` |
 
 Primary key: `claim_id` (unique across the whole repository). Rows in each file are sorted by `date`, then `claim_id`.
 
@@ -130,6 +136,58 @@ Decision J1 of Normandy chunk 5 (Scott, 17 November 2026). One row is **one miss
 | `notes` | no | Free text with the claim note labels (`Review:`, `Context:` ...). A changed value carries old value, new value and reason. |
 
 Validator checks (`scripts/validate.py`, `check_missions`): header and field values (types, patterns, the three vocabularies, confidence); file path, unit of domain air, nationality folder; unique ids, not retired; rows sorted by date then `mission_id`; a real date not before the theater date floor in `schema/theaters.json`; counts; status and conflict group; supported and attacked units (exist, not the flying unit, not both); the foreign keys of the schema (unit, target place, aircraft type, operation, references); source URLs against `reference_ids`; locators; note labels; the sea-position cap. Warnings: hedge words in notes; an operation that does not cover the date; and, **once per unit**, the missions whose unit (or, for a unit with no claims of its own, its organic parent on the day) has **no base claim in force** that day (the latest non-alternate claim on or before the date is not a base claim, or there is none). `scripts/check_mission_ids.py` (run by `scripts/run_checks.sh`) compares with `origin/main` and fails when a mission id was dropped without a retired row, moved to another unit, or a retired id was forgotten or reused. `data/references.csv` counts the missions that cite each reference (`missions_count`). Semantic test scenario 308 runs these rules on synthetic rows and proves that a mission changes no build output except `build/missions.csv`, `missions_count`, the operation participation/count outputs, and `build/manifest.json`.
+
+## losses and captures (`data/losses_and_captures.csv`, `build/losses_and_captures.csv`)
+
+Added 22 December 2026 (Scott approved the non-geographic additions from the list of possible new tables and columns). One row is one reported figure: prisoners, killed, wounded, missing, or captured or destroyed equipment, with the date, the reporting unit, the subject unit and the place when the source gives them. A loss row is **not a location claim**: it never feeds the claims, the command relations or the who_controls grid. Rows are sorted by `date`, then `loss_id`. `scripts/validate.py` checks the table through `scripts/side_tables.py`. The table was created with its header only.
+
+| column | type | required | meaning |
+|---|---|---|---|
+| `loss_id` | string | yes | Stable id of the row: LC followed by four or more digits (LC0001), assigned in order and never reused or renumbered. |
+| `date` | date | yes | Date the figure is reported for (YYYY-MM-DD). |
+| `place_id` | string | no | Place of the loss or capture (data/places.csv), when the source gives one. Blank otherwise. |
+| `reporting_unit_id` | string | no | Unit whose report gives the figure (data/units.csv), when it is an identified unit. Blank otherwise; the note can name a reporter that has no unit id. |
+| `subject_unit_id` | string | no | Unit that suffered the loss, or whose personnel or equipment was captured, when it is an identified unit (data/units.csv). Blank when the source does not tie the figure to an identified unit. |
+| `category` | string | yes | What was lost or captured (vocabulary loss_category). Vocabulary `loss_category`. |
+| `count` | integer | no | The number reported, a non-negative integer. Leave blank only when the row records a category without a number; then the note says what the source says. |
+| `source_perspective` | string | no | Optional. Whose side produced the information: own_side_record or opposing_side_intelligence (vocabulary source_perspective, as the claim column). Blank = not recorded. Vocabulary `source_perspective`. |
+| `reference_ids` | string | yes | The references that support the row: `;`-separated `reference_id`s from `data/references_meta.csv`, in citation order. At least one. |
+| `source_locator` | string | no | Page, chapter or section per reference: `R398: p. 285, 289; R407: p. 36`. Only ids that are in `reference_ids`; blank when the citation gives no page. |
+| `note` | string | no | Free text: what the source says, the period covered, caveats, and change history (old value, new value, reason). |
+
+## unit strength (`data/unit_strength.csv`, `build/unit_strength.csv`)
+
+Added 22 December 2026 (Scott approved the non-geographic additions). One row is one sourced strength statement for a unit on a date, without needing a location claim on that date. Strength tied to a location claim stays in the claim's `strength_json`. A strength row never feeds the claims, the command relations or the who_controls grid. `scope` is required whenever `personnel` is given; a row needs `personnel` or `equipment_json`. Rows are sorted by `as_of`, then `strength_id`. The table was created with its header only.
+
+| column | type | required | meaning |
+|---|---|---|---|
+| `strength_id` | string | yes | Stable id of the row: STR followed by four or more digits (STR0001), assigned in order and never reused or renumbered. |
+| `unit_id` | string | yes | Unit the figures describe (data/units.csv). |
+| `as_of` | date | yes | Date the strength is stated for (YYYY-MM-DD). |
+| `personnel` | integer | no | Personnel strength as stated, a non-negative integer. Blank when the source gives no personnel figure. |
+| `equipment_json` | string | no | Equipment counts as stated, a JSON object mapping an equipment kind to a non-negative integer, for example {"tanks": 12, "assault guns": 3}; the same shape as strength_json.vehicles. Blank when the source gives no equipment count. |
+| `basis` | string | no | What kind of figure it is (vocabulary strength_json_basis: reported_actual, authorized_organization, estimate). Blank when not recorded. Vocabulary `strength_json_basis`. |
+| `scope` | string | no | What part of the unit the figures describe (vocabulary strength_json_scope: whole_unit, sub_force, sector). Required whenever personnel is given. Vocabulary `strength_json_scope`. |
+| `source_perspective` | string | no | Optional. Whose side produced the information: own_side_record or opposing_side_intelligence (vocabulary source_perspective, as the claim column). Blank = not recorded. Vocabulary `source_perspective`. |
+| `reference_ids` | string | yes | The references that support the row: `;`-separated `reference_id`s from `data/references_meta.csv`, in citation order. At least one. |
+| `source_locator` | string | no | Page, chapter or section per reference: `R398: p. 285, 289; R407: p. 36`. Only ids that are in `reference_ids`; blank when the citation gives no page. |
+
+## events (`data/events.csv`, `build/events.csv`)
+
+Added 22 December 2026 (Scott approved the non-geographic additions). One row is one dated event that is not a unit location: sabotage, a bridge demolition, an air raid, a resistance action or another such event. An event row never feeds the claims, the command relations or the who_controls grid. Rows are sorted by `date`, then `event_id`. The table was created with its header only.
+
+| column | type | required | meaning |
+|---|---|---|---|
+| `event_id` | string | yes | Stable id of the row: EV followed by four or more digits (EV0001), assigned in order and never reused or renumbered. |
+| `date` | date | yes | Date of the event (YYYY-MM-DD). |
+| `time` | string | no | Time of day of the event, 24-hour clock HH:MM, when the source gives it. Blank otherwise. |
+| `event_kind` | string | yes | Kind of event (vocabulary event_kind). Vocabulary `event_kind`. |
+| `place_id` | string | no | Place of the event (data/places.csv), when the source gives one. Blank otherwise. |
+| `actor` | string | no | Who carried out the event, as the source names it (free text; a unit_id is not required). |
+| `target` | string | no | What or whom the event was directed at, as the source names it (free text). |
+| `result` | string | no | Outcome as the source states it (free text). |
+| `reference_ids` | string | yes | The references that support the row: `;`-separated `reference_id`s from `data/references_meta.csv`, in citation order. At least one. |
+| `source_locator` | string | no | Page, chapter or section per reference: `R398: p. 285, 289; R407: p. 36`. Only ids that are in `reference_ids`; blank when the citation gives no page. |
 
 ## places columns (`data/places.csv`)
 
@@ -949,6 +1007,47 @@ Meaning of the `relationship` column of `data/command_relations.csv` (and of the
 ### allegiance_side
 
 Meaning of the `side` column of data/nation_allegiance.csv (vocabulary `allegiance_side`): `Allied`, `Axis`, `neutral` (not at war; a declared non-belligerence such as Italy's from September 1939 to June 1940 is `neutral` with the note saying so), `co-belligerent` (fought alongside the Allies without being one of the Allied powers: the Kingdom of Italy from 13 October 1943), `non-aligned-belligerent` (at war, declared or not, but on neither the Allied nor the Axis side: the USSR 1 September 1939 to 6 October 1939 and 30 November 1939 to 13 March 1940, Finland in the Winter War; added 15 November 2026, Scott t427u; `Resolver.camp` gives it no camp, as for `neutral`, so the same-side check of `engaged_with` never fires for it). `allegiance_conflict` has two values: `WW2` and `SJW2` (old text: "one value, `WW2`", stale since the Sino-Japanese War commit of 15 November 2026).
+
+### identification_basis
+
+Optional claim column identification_basis: how the unit was identified in the source behind the claim. Blank means the basis is not recorded.
+
+- `prisoners`: Identified from prisoners (statements or documents of prisoners taken from the unit).
+- `captured_documents`: Identified from captured documents, such as orders, returns or marked maps.
+- `observation`: Identified by observation, such as ground observation, air reconnaissance or patrol reports.
+- `signals_intercept`: Identified from intercepted radio or telephone traffic.
+- `own_records`: Identified from the unit's own records or the records of its own side (war diaries, orders, returns).
+- `other`: Identified in another way; the claim's notes say how.
+
+### reported_strength_status
+
+Optional stored claim column reported_strength_status: the qualitative strength the source itself states for the unit, as recorded by the reader. It is separate from the derived build column strength_status (destroyed flag, else strength_json.status, else unknown), which is unchanged. Blank means not recorded.
+
+- `full`: A source describes the unit as at full strength.
+- `reduced`: Source states significant losses or reduced combat power.
+- `heavily_depleted`: Source states the unit was a small fraction of its strength.
+- `destroyed`: Source states the unit was destroyed or ceased to exist as a fighting formation.
+
+### loss_category
+
+The category column of data/losses_and_captures.csv: what was lost or captured in the reported figure.
+
+- `prisoners`: Personnel taken prisoner.
+- `killed`: Personnel killed.
+- `wounded`: Personnel wounded.
+- `missing`: Personnel missing.
+- `captured_equipment`: Equipment or materiel captured by the other side.
+- `destroyed_equipment`: Equipment or materiel destroyed.
+
+### event_kind
+
+The event_kind column of data/events.csv: the kind of event that is not a unit location.
+
+- `sabotage`: Sabotage of a railway, installation, cable or other target.
+- `bridge_demolition`: A bridge blown or otherwise demolished, by either side.
+- `air_raid`: An air attack on a place, installation or force.
+- `resistance_action`: An action by a resistance or partisan group other than sabotage.
+- `other`: Another dated event that is not a unit location; the row says what.
 
 ### lineage_kind
 

@@ -15,8 +15,8 @@ Each conflict lives in its own top-level folder, with its own schema, data, docu
 Start here:
 
 - [`WorldWar2/README.md`](WorldWar2/README.md): what the dataset is, how to read a claim, files and keys, quick start, licence and citation
-- [`WorldWar2/build/`](WorldWar2/build/): ready-to-use combined files (`all_claims.csv`, `claims.geojson`, `units.csv`, `command_relations.csv`, `places.csv`, `operations.csv`, `manifest.json`, and the rest)
-- [`WorldWar2/data/`](WorldWar2/data/): the master data (one claim file per unit, the unit table, places, command relations, and the other source tables)
+- [`WorldWar2/build/`](WorldWar2/build/): ready-to-use combined files (`all_claims.csv`, `claims.geojson`, `units.csv`, `command_relations.csv`, `places.csv`, `operations.csv`, `losses_and_captures.csv`, `unit_strength.csv`, `events.csv`, `manifest.json`, and the rest)
+- [`WorldWar2/data/`](WorldWar2/data/): the master data (one claim file per unit, the unit table, places, command relations, and the other source tables, including `losses_and_captures.csv`, `unit_strength.csv` and `events.csv`, added 22 December 2026 and still header only)
 - [`WorldWar2/docs/`](WorldWar2/docs/): methodology, sources, roadmap, coverage, reuse and attribution
 - [`WorldWar2/docs/theaters.md`](WorldWar2/docs/theaters.md): the two-level list of theaters and sub-theaters
 - [`WorldWar2/docs/review/`](WorldWar2/docs/review/): review notes

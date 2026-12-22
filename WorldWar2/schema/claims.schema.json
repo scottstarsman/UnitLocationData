@@ -440,6 +440,26 @@
       "type": "string",
       "description": "Optional (December 2026). Whose side produced the information behind the claim's location: own_side_record (a unit's own records or records from its own side) or opposing_side_intelligence (intelligence reporting about units on the other side, for example a German intelligence report on an Allied unit or an Allied intelligence report on a German unit); see vocabulary source_perspective. Blank = perspective not recorded (every row when the column was added).",
       "vocabulary": "source_perspective"
+    },
+    {
+      "name": "time_of_day",
+      "type": "string",
+      "description": "Optional (December 2026). Time of day of the claim's event, 24-hour clock HH:MM, when the source gives it. Blank = no time recorded (every row when the column was added).",
+      "constraints": {
+        "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$"
+      }
+    },
+    {
+      "name": "identification_basis",
+      "type": "string",
+      "description": "Optional (December 2026). How the unit was identified in the source behind the claim: prisoners, captured_documents, observation, signals_intercept, own_records or other (see vocabulary identification_basis). Blank = not recorded (every row when the column was added).",
+      "vocabulary": "identification_basis"
+    },
+    {
+      "name": "reported_strength_status",
+      "type": "string",
+      "description": "Optional (December 2026). The qualitative strength the source itself states for the unit: full, reduced, heavily_depleted or destroyed (see vocabulary reported_strength_status). Requested as strength_status; stored under this name because strength_status is already the derived column of build/all_claims.csv (destroyed flag, else strength_json.status, else unknown), which is unchanged. Blank = not recorded (every row when the column was added).",
+      "vocabulary": "reported_strength_status"
     }
   ]
 }

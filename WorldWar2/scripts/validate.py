@@ -577,6 +577,8 @@ def check_references(claims):
     if os.path.isfile(allegiance_path):
         for r in common.read_dicts(allegiance_path)[1]:
             class_cited |= set(br.parse_ids(r.get('reference_ids', '')))
+    import side_tables as sidetables   # added 22 December 2026: losses_and_captures, unit_strength and events cite references too
+    class_cited |= sidetables.cited_references()
     for m in meta:
         st = stats[m['reference_id']]
         if not st['claims'] and not st['units'] and not st['ops'] and not st['missions'] and not st.get('commanders') and not st.get('toe') and m['reference_id'] not in class_cited:
@@ -2358,6 +2360,8 @@ def main():
     check_sidc(units, all_rows)
     check_lifespan(units, all_rows)
     mission_rows = check_missions(units, all_rows, place_rows, aircraft, vocabs, relset)
+    import side_tables as sidetables  # losses_and_captures, unit_strength, events (22 December 2026)
+    sidetables.check_all(units, {p['place_id']: p for p in place_rows}, vocabs, sys.modules[__name__])
 
     # ---- foreign keys declared in the schemas ----
     import build_references as br

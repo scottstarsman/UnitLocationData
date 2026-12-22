@@ -2,7 +2,7 @@
   "schema_version": "1.1.0",
   "data_version": "1.1.0-rc1",
   "generated_at": "2026-11-24T00:00:00Z",
-  "source_tree_sha256": "bdce3045330c9f052e7718016b7a500e7ca29a8da7f4a868d338686ae325ccca",
+  "source_tree_sha256": "e36f2cd80e046387bc804eb570d994b6994430e1f1038a3814dd7546342eba12",
   "license": "CC-BY-SA-4.0",
   "citation": {
     "file": "CITATION.cff",
@@ -30,14 +30,14 @@
     },
     {
       "path": "build/all_claims.csv",
-      "bytes": 33048463,
-      "sha256": "9e48b4087fc4c18a9626011204171add9e6823e51171f28c83bb46cb30d71488",
+      "bytes": 33094229,
+      "sha256": "e6e4418f77dd07a58472531733eed9257bd20efcab4c67243372509cf24a6c73",
       "rows": 15236
     },
     {
       "path": "build/all_claims.json",
-      "bytes": 51034839,
-      "sha256": "4e8b4a437fdef6ff5f2d8e6fdc80463698f219548f34f52ab474aca078f78b23",
+      "bytes": 52147067,
+      "sha256": "6b0d6e173583b9ef22bfcebd427ac0eff4a4c79be4b8a810b601457799ec40c0",
       "rows": 15236
     },
     {
@@ -75,6 +75,18 @@
       "bytes": 529632,
       "sha256": "b7037bacba6e7750dabc3cffe97c879f9c275f442b7f51040f3a8c0570e92da5",
       "rows": 3200
+    },
+    {
+      "path": "build/events.csv",
+      "bytes": 88,
+      "sha256": "76207b06ecf7aae2c8b3ebfcc62d35209e35bfdae471735eea7200f45c7abe89",
+      "rows": 0
+    },
+    {
+      "path": "build/losses_and_captures.csv",
+      "bytes": 124,
+      "sha256": "48911c982dcc3fdb1f45ea0b3437ee095a47aeb381fb96c49095d935ce40adee",
+      "rows": 0
     },
     {
       "path": "build/missions.csv",
@@ -302,6 +314,12 @@
       "bytes": 74027,
       "sha256": "caff98ed5cf1221537f1febd14f641f747c645648cecd2fac13f1ae784819a3e",
       "rows": 2071
+    },
+    {
+      "path": "build/unit_strength.csv",
+      "bytes": 111,
+      "sha256": "e54bdfed9e69cf34ccae4cb89822ac7ee510ed507a7a3fc9c0a854a0c6d7d561",
+      "rows": 0
     },
     {
       "path": "build/unit_symbols.csv",

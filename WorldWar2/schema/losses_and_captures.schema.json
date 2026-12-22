@@ -1,0 +1,120 @@
+{
+  "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+  "name": "losses_and_captures",
+  "title": "Losses and captures reported for units (one row per reported figure)",
+  "description": "data/losses_and_captures.csv: prisoners, killed, wounded, missing, and captured or destroyed equipment, as a source reports them. Added 22 December 2026 (Scott approved the non-geographic additions). One row is one reported figure: the reporting unit, the subject unit whose losses or whose captures they are, the date, the place if given, the category and the count. A loss row is not a location claim and never feeds the claims, the command relations or the who_controls grid. Created with the header only; no rows yet.",
+  "missingValues": [
+    ""
+  ],
+  "primaryKey": "loss_id",
+  "foreignKeys": [
+    {
+      "fields": "place_id",
+      "reference": {
+        "resource": "places",
+        "fields": "place_id"
+      }
+    },
+    {
+      "fields": "reporting_unit_id",
+      "reference": {
+        "resource": "units",
+        "fields": "unit_id"
+      }
+    },
+    {
+      "fields": "subject_unit_id",
+      "reference": {
+        "resource": "units",
+        "fields": "unit_id"
+      }
+    },
+    {
+      "fields": "reference_ids",
+      "separator": ";",
+      "reference": {
+        "resource": "references_meta",
+        "fields": "reference_id"
+      }
+    }
+  ],
+  "fields": [
+    {
+      "name": "loss_id",
+      "type": "string",
+      "description": "Stable id of the row: LC followed by four or more digits (LC0001), assigned in order and never reused or renumbered.",
+      "constraints": {
+        "required": true,
+        "unique": true,
+        "pattern": "^LC\\d{4,}$"
+      }
+    },
+    {
+      "name": "date",
+      "type": "date",
+      "description": "Date the figure is reported for (YYYY-MM-DD).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "place_id",
+      "type": "string",
+      "description": "Place of the loss or capture (data/places.csv), when the source gives one. Blank otherwise.",
+      "constraints": {
+        "pattern": "^PL\\d{4,}$"
+      }
+    },
+    {
+      "name": "reporting_unit_id",
+      "type": "string",
+      "description": "Unit whose report gives the figure (data/units.csv), when it is an identified unit. Blank otherwise; the note can name a reporter that has no unit id."
+    },
+    {
+      "name": "subject_unit_id",
+      "type": "string",
+      "description": "Unit that suffered the loss, or whose personnel or equipment was captured, when it is an identified unit (data/units.csv). Blank when the source does not tie the figure to an identified unit."
+    },
+    {
+      "name": "category",
+      "type": "string",
+      "description": "What was lost or captured (vocabulary loss_category).",
+      "constraints": {
+        "required": true
+      },
+      "vocabulary": "loss_category"
+    },
+    {
+      "name": "count",
+      "type": "integer",
+      "description": "The number reported, a non-negative integer. Leave blank only when the row records a category without a number; then the note says what the source says.",
+      "constraints": {
+        "pattern": "^(0|[1-9]\\d*)$"
+      }
+    },
+    {
+      "name": "source_perspective",
+      "type": "string",
+      "description": "Optional. Whose side produced the information: own_side_record or opposing_side_intelligence (vocabulary source_perspective, as the claim column). Blank = not recorded.",
+      "vocabulary": "source_perspective"
+    },
+    {
+      "name": "reference_ids",
+      "type": "string",
+      "description": "The references that support the row: `;`-separated `reference_id`s from `data/references_meta.csv`, in citation order. At least one.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "source_locator",
+      "type": "string",
+      "description": "Page, chapter or section per reference: `R398: p. 285, 289; R407: p. 36`. Only ids that are in `reference_ids`; blank when the citation gives no page."
+    },
+    {
+      "name": "note",
+      "type": "string",
+      "description": "Free text: what the source says, the period covered, caveats, and change history (old value, new value, reason)."
+    }
+  ]
+}

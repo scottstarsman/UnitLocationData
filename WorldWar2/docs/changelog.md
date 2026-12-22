@@ -20,6 +20,11 @@
 
 - `docs/roadmap.md`: old value: last item 440. New value: open backlog items 441 (`front_lines.csv`), 442 (`boundaries.csv`) and 443 (places `geometry`). None implemented.
 
+
+### Commit 3: refresh the build manifest hash
+
+- `build/manifest.json` `source_tree_sha256`: old value `fb7541438300575850b962280e5602fd489b05aa1ab07d4aa732cb89ceffaf1c`, new value: the hash written by rebuilding `build/manifest.json` after this changelog entry was added, as stored in the committed manifest. Reason: GitHub validation on pull request #208 failed because `build/` differed from the committed files, and the only difference was this hash. Rebuilding locally with `python scripts/build.py` produced the new hash consistently, and it matches the current tracked source files on this branch. No data content changed.
+
 ## 22 December 2026 — Optional claim column `source_perspective` (branch source-perspective-column)
 
 **Reason.** Scott, 22 December 2026: mark claims that come from intelligence reporting about the opposing side, so that such claims (for example Allied locations taken from German intelligence reports, or German locations taken from Allied intelligence reports) can be entered at low confidence and still be recognised as coming from the other side's reporting.

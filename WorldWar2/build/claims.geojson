@@ -111506,6 +111506,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     13.5784,
+     46.5053
+    ]
+   },
+   "properties": {
+    "claim_id": "C15270",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-071D",
+    "unit_name": "71st Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "mediterranean",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1943-08-26",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5636",
+    "location_name": "Tarvisio, Friuli-Venezia Giulia (western column entry at Tarvis (Tarvisio))",
+    "location_represents": "front_line_point",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "arrival",
+    "current_activity": "71st Infantry Division western column enters Italy at Tarvisio",
+    "operation_id": "OP-FRONT-MEDITERRANEAN",
+    "operation": "Mediterranean and Italy",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Mediterranean",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1943-08-26",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R787;R002",
+    "source_locator": "R787: image 41 (NAID 272192913), frame 000036, H.Gr.B Ic Notiz für Kriegstagebuch of 26 August 1943 (12.00 hrs), and image 44, frame 000039, H.Gr.B Ic/A.O. Nr. 611/43 g.Kdos. of 29 August 1943",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      3.725,
      51.0538
     ]
@@ -460146,8 +460196,8 @@
     "location_date": "1944-10-27",
     "location_basis": "documented_on_date",
     "location_temporal_offset_days": 0,
-    "reference_ids": "R807;R824;R848;R801;R002",
-    "source_locator": "R807: English pp.14-15, German pp.16-17; R824: p.1 (Fold3 page 6); R848: text p.1 (Fold3 image 6); R801: image 1196 (NAID 271845202), frame 7,001,186, H.Gr.B Ic contribution to the daily report of 27 October 1944 (TB Anlage 191, folio 308/10)",
+    "reference_ids": "R807;R824;R848;R801;R787;R002",
+    "source_locator": "R807: English pp.14-15, German pp.16-17; R824: p.1 (Fold3 page 6); R848: text p.1 (Fold3 image 6); R801: image 1196 (NAID 271845202), frame 7,001,186, H.Gr.B Ic contribution to the daily report of 27 October 1944 (TB Anlage 191, folio 308/10); R787: image 852 (NAID 272192913), frame 000847, H.Gr.B Ic - Abendmeldung vom 27. Oktober 1944 (Ic Nr. 4286/44 geh., folio 255, series 189/3)",
     "sidc": "10061000221205000000"
    }
   },
@@ -472399,6 +472449,56 @@
     "reference_ids": "R443;R228;R839;R668;R888;R894;R002",
     "source_locator": "R443: p. 219, 228-229; R228: table of 1944, November row; R668: p. 407; R839: German p.53 (Fold3 page 61); R888: para 303; R894: p. 518",
     "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.374,
+     50.6856
+    ]
+   },
+   "properties": {
+    "claim_id": "C15271",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-PZ-116D",
+    "unit_name": "116th Panzer Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "western_europe",
+    "sub_theater": null,
+    "echelon": "division",
+    "branch": "Armoured",
+    "date": "1944-11-06",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": "Siegfried von Waldenburg",
+    "commander_on_date_person_id": "PE0563",
+    "commander_on_date_source": "tenure",
+    "commander_on_date_basis": "inferred_start",
+    "place_id": "PL5634",
+    "location_name": "Vossenack (Hürtgenwald), Nordrhein-Westfalen (Vossenack penetration area)",
+    "location_represents": "front_line_point",
+    "precision_km": 3,
+    "confidence": 0.5,
+    "event_type": "attack",
+    "current_activity": "116th Panzer Division attacks in the Vossenack penetration area",
+    "operation_id": "OP-HUERTGEN",
+    "operation": "Battle of the Hürtgen Forest",
+    "operation_type": "battle",
+    "campaign": "Rhineland",
+    "operation_name": null,
+    "sub_operation_name": "Hürtgen Forest",
+    "strength_status": "unknown",
+    "location_date": "1944-11-06",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R787;R002",
+    "source_locator": "R787: images 805-806 (NAID 272192913), frames 000800-000801, H.Gr.B Ic - Abendmeldung vom 6. November 1944 (Ic Nr. 4498/44 geh., folios 208-209, series 154/3-155/3)",
+    "sidc": "10061000211205000000"
    }
   },
   {

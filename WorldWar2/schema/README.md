@@ -73,6 +73,7 @@ Public releases carry two version strings, written to `build/manifest.json` from
 | `activity_status` | string | no | Pilot (October 2026). in_line, reserve, refitting, garrison or transit (vocabulary `activity_status`); blank = not reviewed for activity. | vocabulary `activity_status` |
 | `activity_basis` | string | with activity_status | stated or inferred; an inferred activity is read at a confidence of at most 0.3. | vocabulary `activity_basis` |
 | `activity_span` | string | with activity_status | start, end or point (vocabulary `activity_span`); see `docs/activity_status_design.md`. | vocabulary `activity_span` |
+| `source_perspective` | string | no | Optional (December 2026). Whose side produced the information behind the claim's location: `own_side_record` (a unit's own records or records from its own side) or `opposing_side_intelligence` (intelligence reporting about units on the other side, for example a German intelligence report on an Allied unit or an Allied intelligence report on a German unit). Blank = perspective not recorded; every existing row is blank. | vocabulary `source_perspective` |
 
 Primary key: `claim_id` (unique across the whole repository). Rows in each file are sorted by `date`, then `claim_id`.
 

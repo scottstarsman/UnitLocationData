@@ -434,6 +434,12 @@
       "type": "string",
       "description": "Required when activity_status is set: start (the activity begins on this date and runs until an end row, or until a start row with another activity), end (the open activity of the same value ends on this date) or point (observed on this date only). See vocabulary activity_span.",
       "vocabulary": "activity_span"
+    },
+    {
+      "name": "source_perspective",
+      "type": "string",
+      "description": "Optional (December 2026). Whose side produced the information behind the claim's location: own_side_record (a unit's own records or records from its own side) or opposing_side_intelligence (intelligence reporting about units on the other side, for example a German intelligence report on an Allied unit or an Allied intelligence report on a German unit); see vocabulary source_perspective. Blank = perspective not recorded (every row when the column was added).",
+      "vocabulary": "source_perspective"
     }
   ]
 }

@@ -56,6 +56,7 @@ Start here (paths relative to this folder). Filter claims on `domain` (`ground` 
 - `build/people.csv`, `build/unit_commanders.csv` — commanders
 - `build/toe_templates.csv`, `build/unit_toe.csv` — authorized TO&E
 - `build/missions.csv`, `build/ship_classes.csv`, `build/aircraft_types.csv`
+- `build/losses_and_captures.csv`, `build/unit_strength.csv`, `build/events.csv` (verbatim copies of the data tables added 22 December 2026; header only so far)
 - `build/manifest.json` — schema and data versions, checksums and row counts
 - `data/` — the master files the build is generated from
 - [schema/README.md](schema/README.md) — the full column and vocabulary dictionary

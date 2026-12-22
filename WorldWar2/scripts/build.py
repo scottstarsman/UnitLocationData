@@ -49,6 +49,11 @@ Outputs (deterministic: rows sorted by date then claim_id, LF line endings, UTF-
                                         2026), sorted by date then mission_id, with unit_name, nationality, target place name, latitude, longitude and country, and the
                                         aircraft designation added (scripts/missions.py). Missions are not claims and never reach the command relations or the
                                         who_controls grid; build/operation_units.csv counts a mission that carries an operation_id as participation
+  build/losses_and_captures.csv       verbatim copy of data/losses_and_captures.csv (reported prisoners, killed, wounded, missing and
+                                        captured or destroyed equipment; 22 December 2026)
+  build/unit_strength.csv             verbatim copy of data/unit_strength.csv (dated strength statements without a location claim; 22 December 2026)
+  build/events.csv                    verbatim copy of data/events.csv (sabotage, bridge demolitions, air raids, resistance actions and similar
+                                        events that are not unit locations; 22 December 2026)
   build/who_controls_overrides.csv      verbatim copy of data/who_controls_overrides.csv (per-relation exceptions to the who_controls.py precedence)
   build/organic_relations.csv           the preferred `organic` relations only (same columns as command_relations.csv including domain, all domains); read by scripts/who_controls.py for
                                         the organic fallback and by nothing else (command_relations.csv keeps excluding `organic`)
@@ -427,7 +432,11 @@ def outputs():
     out['unit_symbols.csv'] = common.csv_bytes(sidcmod.UNIT_SYMBOLS_HEADER, symbol_rows)
     out['ship_classes.csv'] = ship_classes_output()
     out['aircraft_types.csv'] = aircraft_types_output()
-    out['missions.csv'] = common.csv_bytes(missionsmod.BUILD_HEADER, missionsmod.build_rows())   # data/missions (J1); never part of the claims or relations
+    out['missions.csv'] = common.csv_bytes(missionsmod.BUILD_HEADER, missionsmod.build_rows())
+    import side_tables as sidetables  # noqa: E402
+    for _t in sidetables.TABLES:   # data/losses_and_captures, unit_strength, events (22 December 2026): verbatim copies
+        if os.path.isfile(sidetables.path(_t)):
+            out[_t + '.csv'] = open(sidetables.path(_t), 'rb').read()   # data/missions (J1); never part of the claims or relations
     crel = command_relations.load()
     all_rel = command_relations.derived_rows(crel, all_units, rows, None)
     organic_rel = command_relations.derived_rows(crel, all_units, rows, None, organic=True)

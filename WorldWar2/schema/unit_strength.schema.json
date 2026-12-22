@@ -1,0 +1,99 @@
+{
+  "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+  "name": "unit_strength",
+  "title": "Dated unit strength without a location (one row per sourced strength statement)",
+  "description": "data/unit_strength.csv: strength figures a source gives for a unit on a date, without needing a location claim on that date. Added 22 December 2026 (Scott approved the non-geographic additions). Strength that is tied to a location claim stays in the claim's strength_json as before; this table holds strength statements that have no claim. A strength row never feeds the claims, the command relations or the who_controls grid. Created with the header only; no rows yet.",
+  "missingValues": [
+    ""
+  ],
+  "primaryKey": "strength_id",
+  "foreignKeys": [
+    {
+      "fields": "unit_id",
+      "reference": {
+        "resource": "units",
+        "fields": "unit_id"
+      }
+    },
+    {
+      "fields": "reference_ids",
+      "separator": ";",
+      "reference": {
+        "resource": "references_meta",
+        "fields": "reference_id"
+      }
+    }
+  ],
+  "fields": [
+    {
+      "name": "strength_id",
+      "type": "string",
+      "description": "Stable id of the row: STR followed by four or more digits (STR0001), assigned in order and never reused or renumbered.",
+      "constraints": {
+        "required": true,
+        "unique": true,
+        "pattern": "^STR\\d{4,}$"
+      }
+    },
+    {
+      "name": "unit_id",
+      "type": "string",
+      "description": "Unit the figures describe (data/units.csv).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "as_of",
+      "type": "date",
+      "description": "Date the strength is stated for (YYYY-MM-DD).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "personnel",
+      "type": "integer",
+      "description": "Personnel strength as stated, a non-negative integer. Blank when the source gives no personnel figure.",
+      "constraints": {
+        "pattern": "^(0|[1-9]\\d*)$"
+      }
+    },
+    {
+      "name": "equipment_json",
+      "type": "string",
+      "description": "Equipment counts as stated, a JSON object mapping an equipment kind to a non-negative integer, for example {\"tanks\": 12, \"assault guns\": 3}; the same shape as strength_json.vehicles. Blank when the source gives no equipment count."
+    },
+    {
+      "name": "basis",
+      "type": "string",
+      "description": "What kind of figure it is (vocabulary strength_json_basis: reported_actual, authorized_organization, estimate). Blank when not recorded.",
+      "vocabulary": "strength_json_basis"
+    },
+    {
+      "name": "scope",
+      "type": "string",
+      "description": "What part of the unit the figures describe (vocabulary strength_json_scope: whole_unit, sub_force, sector). Required whenever personnel is given.",
+      "vocabulary": "strength_json_scope"
+    },
+    {
+      "name": "source_perspective",
+      "type": "string",
+      "description": "Optional. Whose side produced the information: own_side_record or opposing_side_intelligence (vocabulary source_perspective, as the claim column). Blank = not recorded.",
+      "vocabulary": "source_perspective"
+    },
+    {
+      "name": "reference_ids",
+      "type": "string",
+      "description": "The references that support the row: `;`-separated `reference_id`s from `data/references_meta.csv`, in citation order. At least one.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "source_locator",
+      "type": "string",
+      "description": "Page, chapter or section per reference: `R398: p. 285, 289; R407: p. 36`. Only ids that are in `reference_ids`; blank when the citation gives no page."
+    }
+  ]
+}

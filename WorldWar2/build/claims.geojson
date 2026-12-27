@@ -44906,6 +44906,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     25.4256,
+     48.8679
+    ]
+   },
+   "properties": {
+    "claim_id": "C15586",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "SOV-ARMY-012A",
+    "unit_name": "Twelfth Army (Soviet Union)",
+    "nationality": "Soviet Union",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "army",
+    "branch": "Army",
+    "date": "1939-09-17",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5682",
+    "location_name": "Strypa River (Strypa river)",
+    "location_represents": "sector_center",
+    "precision_km": 25,
+    "confidence": 0.5,
+    "event_type": "other",
+    "current_activity": "Advance of Tyulenev's units to the line of the Strypa river detected at 18:30",
+    "operation_id": "OP-CAMP-SOVIET-POLAND-1939",
+    "operation": "Soviet invasion of Poland",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Soviet invasion of Poland",
+    "strength_status": "unknown",
+    "location_date": "1939-09-17",
+    "location_basis": "representative_point",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2364;R001",
+    "source_locator": "R2364: archival sheet 27, Timoshenko on Tyulenev and the Strypa",
+    "sidc": "10041000231210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      25.2829,
      54.687
     ]

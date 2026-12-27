@@ -1,3 +1,18 @@
+## 27 December 2026 — Direct-wire conversation of Khmelnitsky with Timoshenko, 17 September 1939 (prlib 1309178): 1 claim and 4 event rows entered (branch poland1939-soviet-command-reports)
+
+**Reason.** Scott, 27 December 2026: "Go ahead and run each of these three until you reach 99 percent. Put them all on the same branch". The two scanned sheets (archival sheets 27-28) were read from the full-resolution images and noted before entry. Second commit on this branch.
+
+- **Claim `C15586` (new):** `SOV-ARMY-012A`, Twelfth Army (Soviet Union), 17 September 1939 18:30, Strypa River (`PL5682`), `event_type` `other`, confidence `0.5`, `preferred`, `source_perspective` `own_side_record`, `identification_basis` `own_records`, `time_of_day` `18:30`. Timoshenko says that at 18:30 the advance of Tyulenev's units to the line of the Strypa river was detected.
+  - unit_id: old value none, new value `SOV-ARMY-012A`; reason: the text names Tyulenev, whose Cavalry Army Group (Kamenets-Podolsk group from 16 September, later the 12th Army) the dataset records on 17 September 1939 as the Twelfth Army (`C15350`).
+  - event_type: old value none, new value `other`; reason: `C15350` already uses `arrival` for the same unit and date.
+  - confidence: old value none, new value `0.5`; reason: primary Soviet command report, one source family, river line.
+- **Event rows (new):** `EV0012` cavalry and tanks passed Tarnopol at 17:00; `EV0013` Dubno taken; `EV0014` Rovno apparently occupied; `EV0015` units approaching in the direction of Tarnopol. All 17 September 1939, no unit named.
+- **Reference (new):** `R2364`, prlib 1309178, RGVA F. 33987, Op. 3a, D. 1226, L. 27-28.
+- **Not entered:** prisoners' statements and the population's attitude (page 2); no unit locations.
+- **Discrepancy:** `EV0013` has Dubno taken by the evening of 17 September, while Meltyukhov (`C15333`) has the 36th Tank Brigade occupying Dubno at 07:00 on 18 September. Both kept. `C15586` agrees with `C15350`.
+- **Build:** `build/` files and `docs/review` regenerated. The who_controls grid is unchanged.
+- **Not changed:** no existing claim id, unit, date or `valid_from`; no dataset zip rebuilt. Private reading notes and scans are not committed.
+
 ## 27 December 2026 — Timoshenko report to Voroshilov on quartering in western Ukraine and German troop movements, 11 October 1939 (prlib 1320389): 1 claim and 1 event row entered (branch poland1939-soviet-command-reports)
 
 **Reason.** Scott, 27 December 2026: "Go ahead and run each of these three until you reach 99 percent. Put them all on the same branch". The three scanned sheets (archival sheets 90-92) were read from the full-resolution images and noted before entry. First commit on this branch.

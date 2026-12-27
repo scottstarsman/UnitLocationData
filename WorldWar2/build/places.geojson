@@ -113684,8 +113684,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Lesser Poland",
-    "claims_count": 4,
-    "claims_ground": 4,
+    "claims_count": 5,
+    "claims_ground": 5,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -114167,8 +114167,8 @@
     "precision_km": 3,
     "country": "UA",
     "region": "Lviv Oblast",
-    "claims_count": 9,
-    "claims_ground": 9,
+    "claims_count": 11,
+    "claims_ground": 11,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -115731,8 +115731,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Lublin",
-    "claims_count": 2,
-    "claims_ground": 2,
+    "claims_count": 3,
+    "claims_ground": 3,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -116329,8 +116329,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Lublin",
-    "claims_count": 9,
-    "claims_ground": 9,
+    "claims_count": 10,
+    "claims_ground": 10,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -117410,8 +117410,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Lublin",
-    "claims_count": 2,
-    "claims_ground": 2,
+    "claims_count": 3,
+    "claims_ground": 3,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -118698,8 +118698,8 @@
     "precision_km": 3,
     "country": "SK",
     "region": "Prešov",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -118882,8 +118882,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Subcarpathian",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -118951,8 +118951,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Lublin",
-    "claims_count": 4,
-    "claims_ground": 4,
+    "claims_count": 5,
+    "claims_ground": 5,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -118997,8 +118997,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Subcarpathian",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -130957,8 +130957,8 @@
     "precision_km": 5,
     "country": "UA",
     "region": "Lviv Oblast",
-    "claims_count": 2,
-    "claims_ground": 2,
+    "claims_count": 4,
+    "claims_ground": 4,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -130982,6 +130982,121 @@
     "region": "Lviv Oblast",
     "claims_count": 2,
     "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.60944,
+     50.17778
+    ]
+   },
+   "properties": {
+    "place_id": "PL5720",
+    "name": "Sieniawa",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "PL",
+    "region": "Subcarpathian Voivodeship",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.21167,
+     50.54583
+    ]
+   },
+   "properties": {
+    "place_id": "PL5721",
+    "name": "Krasnobród",
+    "alt_names": "Krasnobrod",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "PL",
+    "region": "Lublin Voivodeship",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.055,
+     50.48083
+    ]
+   },
+   "properties": {
+    "place_id": "PL5722",
+    "name": "Józefów (Biłgoraj County)",
+    "alt_names": "Jozefow; Józefów",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "PL",
+    "region": "Lublin Voivodeship",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.88194,
+     50.58583
+    ]
+   },
+   "properties": {
+    "place_id": "PL5723",
+    "name": "Tereszpol-Zaorenda",
+    "alt_names": "Tereszpol; Terespol",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "PL",
+    "region": "Lublin Voivodeship",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.71889,
+     50.53
+    ]
+   },
+   "properties": {
+    "place_id": "PL5724",
+    "name": "Łaszczów",
+    "alt_names": "Laszczow; Lascow",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "PL",
+    "region": "Lublin Voivodeship",
+    "claims_count": 1,
+    "claims_ground": 1,
     "claims_air": 0,
     "claims_naval": 0
    }

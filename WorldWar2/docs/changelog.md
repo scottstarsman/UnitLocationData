@@ -1,3 +1,28 @@
+## 27 December 2026 — 14th Army war diary (R2311): Soviet contacts and handovers entered as events (branch poland1939-aok14-ktb-soviet-reports)
+
+**Reason.** Follow-up to the 14th Army reading pass, on the same branch and in a separate commit. The diary names no numbered Soviet unit, so its dated, located Soviet contacts and handovers are recorded in `data/events.csv` with the Soviet side described generically, and the related Meltyukhov (`R2257`) claims get a note. No Soviet unit identity is inferred.
+
+- **`data/events.csv`: 10 rows added (`EV0001`–`EV0010`).** Old value: header only, no rows. New value: 10 events, all `event_kind` `other`, all citing `R2311` with the image and time. Reason: the diary dates and places these contacts, handovers and agreements with Soviet forces.
+  - `EV0001` 1939-09-19 08:00, `PL4986` Lwów: completed; 2nd Mountain Division closed the ring around Lemberg from the east just ahead of Russian armored cars (image 56).
+  - `EV0002` 1939-09-19 11:00, `PL4986` Lwów: completed clash; an antitank barrier of the 2nd Mountain Division destroyed 2 Russian armored vehicles on the eastern edge of Lemberg (images 56-58; OKH ruling of 20 Sep 04:00, image 58).
+  - `EV0003` 1939-09-20 11:00, `PL4986` Lwów: **plan, not a completed handover**; the city of Lemberg is to be left to the Russian Wehrmacht (image 58).
+  - `EV0004` 1939-09-23 09:30, `PL4986` Lwów: completed meeting; XVIII Corps briefed the commander of the Russian Tank Corps in Lemberg and invited him to cooperate (image 66). Not identified with any numbered Soviet corps.
+  - `EV0005` 1939-09-24 17:00, `PL5715` Drohobych: completed handover to the Russians (image 72).
+  - `EV0006` 1939-09-27 10:00, `PL5718` Khyriv (Chyrów): completed handover by XXII Corps to the Russians (image 80).
+  - `EV0007` 1939-09-28 08:00, `PL5081` Przemyśl: completed ceremonial handover of Przemyśl-Süd to the Russians by General Streccius (image 82).
+  - `EV0008` 1939-09-30 17:00, `PL5720` Sieniawa: completed agreement; XVII Corps obtained provisional joint use of the Sieniawa-Tarnogród and Jarosław-Oleszyce roads from local Russian commanders (image 86).
+  - `EV0009` 1939-10-10 18:00, place blank: **reported plan, not a confirmed event**; "the Russian" had allegedly been ordered to hold the line Dołhobyczów-Waręż-Ostrów until 13 Oct (image 94). None of the three places is in `data/places.csv`.
+  - `EV0010` 1939-10-13 07:00, `PL5193` Jarosław: completed agreement; XVII Corps obtained continuing joint use of the Jarosław-Oleszyce road from the Russian division commander (image 96).
+  - Not entered: Soviet mentions with no place (17 Sep news of the Russian entry; 24 Sep withdrawal in agreement with local Russian commanders; 27 Sep Heygendorff's first meeting with the Russians; 4, 5, 9 and 11 Oct reports on negotiations). `data/events.csv` has no notes column, so each row carries its old value, new value and reason at the end of `result`.
+- **Meltyukhov claims annotated (5 rows, `notes` only):**
+  - `C13540` and `C15344` (`SOV-TNK-024B`, 1939-09-19, Lwów): `notes`: old value the existing text, new value the existing text plus the German report of the 19 Sep clash on the eastern edge of Lemberg (`R2311` images 56-58). The diary does not name the Soviet unit; date and place agree. `confidence` unchanged at `0.5`.
+  - `C15412` (`SOV-COR-013C`, 1939-09-24, Drohobych): `notes`: old value the existing text, new value the existing text plus the German report that Drohobycz was handed over to the Russians on 24 Sep 17:00 (`R2311` image 72). The diary does not name the Soviet unit; date and place agree. `confidence` unchanged at `0.5`.
+  - `C15415` (`SOV-CAV-032D`, 1939-09-28, Khyrov): `notes`: old value the existing text, new value the existing text plus the German report that Chyrów was handed over to the Russians on 27 Sep 10:00 (`R2311` image 80). The diary does not name the Soviet unit. On the dates, the German diary is one day earlier than this claim. `confidence` unchanged at `0.5`.
+  - `C15409` (`SOV-RIF-099D`, 1939-09-29, Przemyśl): `notes`: old value the existing text, new value the existing text plus the German report that Przemyśl-Süd was handed over to the Russians on 28 Sep 08:00 (`R2311` image 82). The diary does not name the Soviet unit. On the dates, the German diary is one day earlier than this claim. `confidence` unchanged at `0.5`.
+  - `C15360` (`SOV-TNK-025C`, 23 Sep, Podgortsy/Komarno) was not annotated: the 23 Sep entry names only "the commander of the Russian Tank Corps in Lemberg", and nothing ties that commander to the 25th Tank Corps.
+- **Build:** regenerated `build/` files, including `build/events.csv`.
+- **Not changed:** no claim id, unit, date or `valid_from`; no confidence; no schema change; no dataset zip rebuilt.
+
 ## 27 December 2026 — 14th Army war diary (R2311) 17 Sep–13 Oct 1939 reading pass (branch poland1939-aok14-ktb-soviet-reports)
 
 **Reason.** Scott, 27 December 2026, 7:22 AM ET: "Let's work the 14th army. You can use up to 98 percent." Full image-by-image reading of the contiguous 17 September–13 October 1939 section of the German 14th Army war diary (`5668_aok14-ktb`, CAMO 500/12468/10, `R2311`, even pages `p052`–`p098`, CAMO frames `0029`–`0052`) to cross-check Meltyukhov (`R2257`) Soviet claims and enter newly read German and Polish dated locations.

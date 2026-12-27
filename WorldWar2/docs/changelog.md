@@ -1,3 +1,50 @@
+## 27 December 2026 — Kulik report on the advance in western Ukraine and local authority, 21 September 1939 (prlib 1320514): 3 event rows entered, no claims (branch poland1939-soviet-command-reports)
+
+**Reason.** Scott, 27 December 2026: "Go ahead and run each of these three until you reach 99 percent. Put them all on the same branch". The four scanned sheets (archival sheets 50-53) were read from the full-resolution images and noted before entry. Third commit on this branch.
+
+- **Claims:** none. The report names no numbered unit at a place.
+- **Event rows (new):** `EV0016` the left-flank motorized corps of Tyulenev's group (not numbered) overcame the Zbruch river on 17 September 1939; `EV0017` the same corps forced the Dniester river on 18 September 1939; `EV0018` a weak, unnamed Soviet garrison left in Zaleszczyki, dated 21 September 1939 by the report.
+  - unit: old value none, new value none; reason: the corps is not numbered and the garrison is not named, so no unit claim is made. The 25th Tank Corps is the only tank corps shown with the Southern group (Tyulenev's group) on the Soviet map of 17:30 on 17 September 1939 (`C15476`), so it may be this corps, but Kulik does not say so; this possible identification is recorded in `EV0016` only.
+  - place_id: old value none, new value blank; reason: the Zbruch river, the Dniester river and Zaleszczyki are not in `data/places.csv`, and no crossing point is named. The place names are kept in the `target` column.
+  - `EV0018` date: old value none, new value `1939-09-21`; reason: the report does not say when the garrison was left, so the row is dated by the report, which was written at Stanislavov on 21 September 1939.
+- **Reference (new):** `R2365`, prlib 1320514, RGVA F. 33987, Op. 3a, D. 1226, L. 50-53.
+- **Not entered:** prisoners sent by rail from Stanislavov to Gusyatin (no unit location); Tyulenev's group area of operations near the Romanian and Hungarian borders (no position); Stanislavov as the place of writing. All are in the private notes.
+- **Locator note (no change):** `C15585` and `EV0011` cite "archival sheets 90-91, paragraph 2" of `R2363`. A re-check of the images found that the German passage and the 14th Infantry Division statement are on sheet 90; paragraph 2 continues onto sheet 91 only with the sentences about the population and the Jarosław-Tomaszów direction. The cited range is therefore correct for the paragraph, and the rows are left unchanged.
+- **Build:** `build/` files and `docs/review` regenerated.
+- **Not changed:** no existing claim id, unit, date or `valid_from`; no dataset zip rebuilt. Private reading notes and scans are not committed.
+
+## 27 December 2026 — Direct-wire conversation of Khmelnitsky with Timoshenko, 17 September 1939 (prlib 1309178): 1 claim and 4 event rows entered (branch poland1939-soviet-command-reports)
+
+**Reason.** Scott, 27 December 2026: "Go ahead and run each of these three until you reach 99 percent. Put them all on the same branch". The two scanned sheets (archival sheets 27-28) were read from the full-resolution images and noted before entry. Second commit on this branch.
+
+- **Claim `C15586` (new):** `SOV-ARMY-012A`, Twelfth Army (Soviet Union), 17 September 1939 18:30, Strypa River (`PL5682`), `event_type` `other`, confidence `0.5`, `preferred`, `source_perspective` `own_side_record`, `identification_basis` `own_records`, `time_of_day` `18:30`. Timoshenko says that at 18:30 the advance of Tyulenev's units to the line of the Strypa river was detected.
+  - unit_id: old value none, new value `SOV-ARMY-012A`; reason: the text names Tyulenev, whose Cavalry Army Group (Kamenets-Podolsk group from 16 September, later the 12th Army) the dataset records on 17 September 1939 as the Twelfth Army (`C15350`).
+  - event_type: old value none, new value `other`; reason: `C15350` already uses `arrival` for the same unit and date.
+  - confidence: old value none, new value `0.5`; reason: primary Soviet command report, one source family, river line.
+- **Event rows (new):** `EV0012` cavalry and tanks passed Tarnopol at 17:00; `EV0013` Dubno taken; `EV0014` Rovno apparently occupied; `EV0015` units approaching in the direction of Tarnopol. All 17 September 1939, no unit named.
+- **Reference (new):** `R2364`, prlib 1309178, RGVA F. 33987, Op. 3a, D. 1226, L. 27-28.
+- **Not entered:** prisoners' statements and the population's attitude (page 2); no unit locations.
+- **Discrepancy:** `EV0013` has Dubno taken by the evening of 17 September, while Meltyukhov (`C15333`) has the 36th Tank Brigade occupying Dubno at 07:00 on 18 September. Both kept. `C15586` agrees with `C15350`.
+- **Build:** `build/` files and `docs/review` regenerated. The who_controls grid is unchanged.
+- **Not changed:** no existing claim id, unit, date or `valid_from`; no dataset zip rebuilt. Private reading notes and scans are not committed.
+
+## 27 December 2026 — Timoshenko report to Voroshilov on quartering in western Ukraine and German troop movements, 11 October 1939 (prlib 1320389): 1 claim and 1 event row entered (branch poland1939-soviet-command-reports)
+
+**Reason.** Scott, 27 December 2026: "Go ahead and run each of these three until you reach 99 percent. Put them all on the same branch". The three scanned sheets (archival sheets 90-92) were read from the full-resolution images and noted before entry. First commit on this branch.
+
+- **Claim `C15585` (new):** `GER-INF-014D`, 14th Infantry Division, 10 October 1939, Sieniawa (`PL5720`), qualifier "border junction 5 km south of Sieniawa", `event_type` `relocation`, confidence `0.3`, `preferred`, `source_perspective` `opposing_side_intelligence`, `identification_basis` `other`, `location_basis` `documented_on_date`, operation `OP-FRONT-EASTERN`. A straggler officer let slip that he belonged to the 14th Infantry Division; the writer says it is hard to judge whether this is true.
+  - date: old value none, new value `1939-10-10`; reason: inferred from "today" (до сегодняшнего дня) in a message received by direct wire at 01:00 on 11 October 1939.
+  - confidence: old value none, new value `0.3`; reason: the division number rests only on a straggler officer's remark, which the writer doubts, the soldiers wore reversed shoulder boards, and the date is inferred.
+  - identification_basis: old value none, new value `other`; reason: the identification comes from a straggler officer's remark.
+  - parent_unit_id: old value none, new value blank; reason: the report does not name the division's corps.
+- **Event row `EV0011` (new):** 10 October 1939, Sieniawa (`PL5720`). Observation posted during the days of the German passage recorded an infantry division with three artillery battalions passing through Soviet territory at the border junction 5 km south of Sieniawa. The division is not numbered by the observers.
+  - date: old value none, new value `1939-10-10`; reason: as for `C15585`.
+- **Reference (new):** `R2363`, prlib 1320389, RGVA F. 33987, Op. 3a, D. 1226, L. 90-92.
+- **Not entered:** quartering difficulties and provisional administrations; no contact with the Germans on the northern direction for two days (no unit or place); the population's reports about the Germans; foreign consulates in Lwów; the Ukrainian SSR demand for motor transport. All are in the private notes.
+- **Conflicts:** none grouped.
+- **Build:** `build/` files and `docs/review` regenerated. The who_controls grid is unchanged against the snapshot taken before this branch.
+- **Not changed:** no existing claim id, unit, date or `valid_from`; no dataset zip rebuilt. Private reading notes and scans are not committed.
+
 ## 27 December 2026 — 11th Army political directorate report on Lida and Grodno, 22 September 1939 (prlib 1323405): 1 claim and 1 loss row entered (branch poland1939-belorussian-front-deployment)
 
 **Reason.** Scott, 27 December 2026: "Go ahead with the 11th army and use this same branch". The single scanned sheet (archival sheet 385) was read from the full-resolution image and noted before entry. Added as a separate commit on the branch of pull request #212.

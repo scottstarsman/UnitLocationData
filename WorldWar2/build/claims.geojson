@@ -64656,6 +64656,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     23.10167,
+     53.57667
+    ]
+   },
+   "properties": {
+    "claim_id": "C15583",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "SOV-AT-070",
+    "unit_name": "70th Anti-Tank Battalion (2nd Rifle Division)",
+    "nationality": "Soviet Union",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "battalion",
+    "branch": "Army",
+    "date": "1939-10-07",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5814",
+    "location_name": "Suchowola (Sokółka County)",
+    "location_represents": "main_body",
+    "precision_km": 3,
+    "confidence": 0.3,
+    "event_type": "other",
+    "current_activity": "its commissar, with the Provisional Administration, dissolves a merchants' meeting and organises a town meeting",
+    "operation_id": "OP-FRONT-EASTERN",
+    "operation": "Eastern Front",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-10-07",
+    "location_basis": "inferred",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2361;R001",
+    "source_locator": "R2361: archival sheet 152 (typed page 30), Suchowola paragraph",
+    "sidc": "10041000161204000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      23.0311,
      50.73
     ]

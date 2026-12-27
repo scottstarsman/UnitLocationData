@@ -6,10 +6,10 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 
 | Domain | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---:|---:|---:|---:|---:|---:|
-| ground | 32 | 2 | 973 | 1007 | 288 | 11750 |
+| ground | 32 | 2 | 1030 | 1064 | 288 | 11848 |
 | air | 20 | 0 | 1361 | 1381 | 608 | 2505 |
 | naval | 62 | 0 | 928 | 990 | 343 | 1194 |
-| **All** | **114** | **2** | **3262** | **3378** | **1239** | **15449** |
+| **All** | **114** | **2** | **3319** | **3435** | **1239** | **15547** |
 
 | Domain | Nationality | Echelon | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---|---|---:|---:|---:|---:|---:|---:|
@@ -57,9 +57,10 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | Slovakia | brigade | 1 | 0 | 0 | 1 | 0 | 0 |
 | ground | Soviet Union | army_group | 0 | 0 | 2 | 2 | 0 | 2 |
 | ground | Soviet Union | army | 0 | 0 | 7 | 7 | 0 | 12 |
-| ground | Soviet Union | corps | 0 | 0 | 14 | 14 | 0 | 63 |
-| ground | Soviet Union | division | 0 | 0 | 24 | 24 | 0 | 60 |
-| ground | Soviet Union | brigade | 0 | 0 | 15 | 15 | 0 | 59 |
+| ground | Soviet Union | corps | 0 | 0 | 14 | 14 | 0 | 66 |
+| ground | Soviet Union | division | 0 | 0 | 60 | 60 | 0 | 118 |
+| ground | Soviet Union | brigade | 0 | 0 | 16 | 16 | 0 | 74 |
+| ground | Soviet Union | regiment/battle_group | 0 | 0 | 20 | 20 | 0 | 22 |
 | ground | Switzerland | brigade | 0 | 0 | 11 | 11 | 0 | 11 |
 | ground | UK | army_group | 0 | 0 | 1 | 1 | 1 | 28 |
 | ground | UK | army | 0 | 0 | 1 | 1 | 0 | 47 |
@@ -138,7 +139,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | naval | US | naval_division | 0 | 0 | 21 | 21 | 0 | 21 |
 | naval | US | task_force | 0 | 0 | 6 | 6 | 0 | 10 |
 | naval | US | task_group | 14 | 0 | 14 | 28 | 0 | 15 |
-| **All** | | | **114** | **2** | **3262** | **3378** | **1239** | **15449** |
+| **All** | | | **114** | **2** | **3319** | **3435** | **1239** | **15547** |
 
 ## Operations
 
@@ -147,22 +148,22 @@ Generated from `data/operations.csv` and every claim's `operation_id` (all domai
 | op_type | Operation rows | Rows used by a claim | Claims whose operation_id is of this type |
 |---|---:|---:|---:|
 | umbrella | 15 | 8 | 1114 |
-| campaign | 13 | 13 | 10214 |
+| campaign | 13 | 13 | 10312 |
 | operation | 34 | 34 | 2935 |
 | battle | 27 | 27 | 779 |
 | phase | 8 | 7 | 407 |
-| **All** | **97** | **89** | **15449** |
+| **All** | **97** | **89** | **15547** |
 
 Derived extent quality (preferred coordinates, headquarters rows and points 200 km from the median excluded): focal 60, compact 5, broad 20, none 12. A map pin (`primary_place_id`) is a sourced place, not this centroid.
 
 ## Places
 
-Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (aliases, claim and unit counts, first and last claim date) is in `build/places.csv`; `build/places.geojson` has one point per place. 5715 places and 2216 alias names for 15449 claims (all domains; claims_ground / claims_air / claims_naval are on each place row).
+Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (aliases, claim and unit counts, first and last claim date) is in `build/places.csv`; `build/places.geojson` has one point per place. 5789 places and 2316 alias names for 15547 claims (all domains; claims_ground / claims_air / claims_naval are on each place row).
 
 | kind | Places | Claims |
 |---|---:|---:|
-| point | 5501 | 14173 |
-| area | 134 | 1098 |
+| point | 5574 | 14270 |
+| area | 135 | 1099 |
 | line | 28 | 65 |
 | sea_position | 52 | 113 |
 
@@ -173,17 +174,17 @@ Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (a
 | United Kingdom (GB) | 436 | 1652 |
 | Netherlands (NL) | 544 | 1608 |
 | Belgium (BE) | 408 | 930 |
-| Poland (PL) | 357 | 727 |
+| Poland (PL) | 374 | 757 |
 | Solomon Islands (SB) | 53 | 577 |
 | Luxembourg (LU) | 92 | 237 |
-| Belarus (BY) | 53 | 97 |
-| Ukraine (UA) | 51 | 96 |
+| Ukraine (UA) | 86 | 135 |
+| Belarus (BY) | 71 | 120 |
 | Papua New Guinea (PG) | 4 | 50 |
 | Austria (AT) | 31 | 49 |
 | Czechia (CZ) | 17 | 30 |
 | Micronesia (Federated States of) (FM) | 1 | 29 |
+| Lithuania (LT) | 9 | 19 |
 | Russia (RU) | 14 | 15 |
-| Lithuania (LT) | 5 | 13 |
 | Slovakia (SK) | 8 | 12 |
 | Switzerland (CH) | 11 | 11 |
 | Vanuatu (VU) | 3 | 7 |

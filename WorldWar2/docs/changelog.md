@@ -1,3 +1,19 @@
+## 27 December 2026 — Soviet General Staff map, 4 October 1939 22:00 (prlib 1320086): 98 positions entered (branch poland1939-soviet-maps-claims)
+
+**Reason.** Second commit of the Soviet maps entry approved by Scott on 27 December 2026 ("Yes"). It enters the 98 positions of the 4 October 1939 22:00 map (prlib 1320086, new reference `R2360`).
+
+- **Claims `C15485`–`C15582` (98 rows):** all Soviet (`source_perspective` `own_side_record`, `identification_basis` `own_records`), `time_of_day` `22:00`, operation `OP-CAMP-SOVIET-POLAND-1939`. No Soviet claims existed on 4 October 1939 before this commit.
+  - Confidence: 88 rows at `0.5`; 8 uncertain readings at `0.3` (`C15501` "130 к", `C15515` "120", `C15516` "350", `C15524`/`C15525` "120. 330 гап БМ", `C15566` "429 РГК", `C15572` "30 сд", `C15577` "320 пап"), each noting the original map label and the alternative reading; the two "4 кд" markers (`C15494` at Łomża, `C15495` west of Białystok) at `0.3`, both `disputed` in conflict group `G341`, as approved.
+  - `23 сд` (`C15564`) is a movement arrow, not a static position: `event_type` `relocation`, `location_represents` `approach_route`, noted as such. The other rows use `event_type` `other`.
+  - **8th Rifle Division (`C15527`):** location old value Międzyrzec Podlaski (E of Łuków), as listed in the extraction table; new value Łuków (`PL5308`). Reason: rechecked on the full-resolution image, the "8 сд" oval is drawn over Łuków, and Międzyrzec Podlaski lies east of it, outside the oval.
+- **Claim-key exceptions (2):** `C15515`/`C15524` (the number 120 plotted north of Baranovichi and east of Brest-Litovsk) and `C15525`/`C15544` (the number 330 plotted east of Brest-Litovsk and at Dubno). Both markers of each pair are kept as separate facts.
+- **Units (57 new):** rifle divisions `SOV-RIF-002D`, `004D`, `007D`, `013D`, `023D`, `025D`, `029D`, `030D`, `033D`, `041D`, `055D`, `058D`, `062D`, `064D`, `072D`, `080D`, `096D`, `097D`, `113D`, `115D`, `121D`, `122D`, `124D`, `130D`, `131D`, `135D`, `139D`, `141D`, `145D`, `146D`, `150D`, `169D`, `176D`, `187D`; cavalry divisions `SOV-CAV-009D`, `SOV-CAV-034D`; tank brigades `SOV-TNK-014B` (14th Heavy Tank Brigade); artillery regiments `SOV-ART-108`, `116`, `120`, `124`, `130`, `135`, `136`, `137`, `144`, `156`, `168`, `305`, `320`, `324`, `330`, `331`, `350`, `360`, `429`, `430`. Artillery regiments use echelon `regiment/battle_group` and branch `Army`, as no artillery branch exists in the vocabulary.
+- **Places (74 new):** `PL5725`–`PL5735`, `PL5737`, `PL5738`, `PL5740`–`PL5799`, `PL5813` (Zhmerinka–Vinnitsa area). Coordinates are from Wikidata/Wikipedia (`R001`) or OpenStreetMap Nominatim (`R002`), queried 27 December 2026; each place records its source. Existing places were reused where the same town was already in the gazetteer (for example Kobryń `PL5083`, Švenčionys `PL5641`, Łuków `PL5308`).
+- **Reference:** `R2360` (prlib 1320086).
+- **Annotation:** every new row records old value none, new value this claim, and the reason in its notes.
+- **Build:** `build/` files and `docs/review` regenerated.
+- **Not changed:** no existing claim id, unit, date or `valid_from`; no dataset zip rebuilt. Private reading notes are not committed.
+
 ## 27 December 2026 — Soviet General Staff map, 17 September 1939 17:30 (prlib 1320088): 42 positions entered (branch poland1939-soviet-maps-claims)
 
 **Reason.** Scott, 27 December 2026: "Can we enter the uncertain ones as claims with lower probability?" and then "Yes" to entering all 140 positions from the two Soviet maps. This commit enters the 42 positions of the 17 September 1939 17:30 map (prlib 1320088, new reference `R2359`); the 4 October map follows in the next commit.

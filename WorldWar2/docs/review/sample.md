@@ -668,7 +668,7 @@ Value coverage: confidence 5 of 5 values; echelon 19 of 19 values; event_type 19
   | R345 | general | CMH ETO order of battle: 28th Infantry Division (Wayback copy) | assignment_table | https://web.archive.org/web/2018/http://www.history.army.mil/documents/ETO-OB/28ID-ETO.htm | Assignment and Attachment to Higher Units, row 16 Mar 45, and Command Posts, row 8 Mar |
   | R782 | location | GeoNames gazetteer (country dumps) | gazetteer_geocoder | https://download.geonames.org/export/dump/ | R345: Assignment and Attachment to Higher Units, row 16 Mar 45, and Command Posts, row 8 Mar |
 
-## Part 2: command relations (20 of 4341)
+## Part 2: command relations (20 of 4355)
 
 A relation is one dated interval of one relationship between a subject unit and a higher unit. It is listed with the claims that state it (`data/command_relation_claims.csv`), what each stated, and the sources of those claims. Dates are inclusive; a blank end with `end_unknown` true means no source ends it.
 
@@ -854,18 +854,7 @@ A relation is one dated interval of one relationship between a subject unit and 
   |---|---|---|---|---|---|---|
   | C12861 (JPN-ENG-038, 1943-02-08) | asserts_start | 1943-02-08 | - | Inferred start: the regiment’s only claim in this increment is the 8 February withdrawal. | R2230 https://www.jacar.archives.go.jp/das/meta/C25080236300 [C25080237000 (annex 2, 38th Engineer Regiment) and C25080237200 (withdrawal complete by 8 February)] |
 
-### R17. CR3980: Sixth Army (Soviet Union) -> Ukrainian Front (assigned)
-
-- **Subject / higher unit:** `SOV-ARMY-006A` / `SOV-FR-UKRG`
-- **Interval:** from 1939-09-19 (claim_date) to open (open_at_last_claim); end_unknown false; change_undated false; date_basis narrative; status preferred
-- **Note:** Sixth Army's Lwow advance is part of the Ukrainian Front operation (Meltyukhov later names the Ukrainian Front Military Council in connection with Sixth Army). Interval starts on the first location claim (R2257).
-- **Evidence:**
-
-  | claim | role | stated start | stated end | what the claim stated | sources of that claim (link, locator) |
-  |---|---|---|---|---|---|---|
-  | C13541 (SOV-ARMY-006A, 1939-09-19) | asserts_start | 1939-09-19 | - | Sixth Army's Lwow advance is part of the Ukrainian Front operation (Meltyukhov later names the Ukrainian Front Military Council in connection with Sixth Army). | R2257 https://militera.lib.ru/research/meltyukhov2/index.html [part 3, September 1939, Lwow, 19 September (militera)] |
-
-### R18. CR4075: 1st Infantry Division (Jánošík) -> Field Army Bernolák (Poľná armáda Bernolák) (assigned)
+### R17. CR4075: 1st Infantry Division (Jánošík) -> Field Army Bernolák (Poľná armáda Bernolák) (assigned)
 
 - **Subject / higher unit:** `SVK-INF-001D` / `SVK-ARMY-BERNOLAK`
 - **Interval:** from 1939-09-01 (claim_date) to 1939-10-01 (narrative); end_unknown false; change_undated false; date_basis narrative; status preferred
@@ -876,7 +865,7 @@ A relation is one dated interval of one relationship between a subject unit and 
   |---|---|---|---|---|---|---|
   | C13697 (SVK-INF-001D, 1939-09-01) | asserts_start_and_end | 1939-09-01 | 1939-10-01 | Sources for Field Army Bernolák in September 1939 (R2281, R2282, R2283). | R2281 https://przystanekhistoria.pl/pa2/tematy/english-content/74777,Slovak-participation-in-the-war-Occupation-of-Polish-mountain-regions.html [first day of war, the Slovaks and Germans took the major part of Podhale, including Zakopane and Nowy Targ]; R2283 https://en.wikipedia.org/wiki/Slovak_invasion_of_Poland [R2281: first day of war, the Slovaks and Germans took the major part of Podhale, including Zakopane and Nowy Targ] |
 
-### R19. CR4091: 20th Infantry Division -> Warsaw Army (unspecified_subordination)
+### R18. CR4091: 20th Infantry Division -> Warsaw Army (unspecified_subordination)
 
 - **Subject / higher unit:** `POL-INF-020D` / `POL-ARMY-WARSZAWA`
 - **Interval:** from 1939-09-14 (narrative) to 1939-09-27 (narrative); end_unknown false; change_undated false; date_basis narrative; status preferred
@@ -888,7 +877,7 @@ A relation is one dated interval of one relationship between a subject unit and 
   | C14029 (POL-INF-020D, 1939-09-14) | asserts_start_and_end | 1939-09-14 | 1939-09-27 | Lelo and Domaszewicz (R2319): the division reaches Praga on 14 September 1939 and is placed under the Defence of Warsaw. End dated 27 September 1939 from Lelo's capitulation; this arrival claim does not itself date that end. | R2319 https://pism.org.uk/img/archiwum/dokumenty/B/B_I_021a.pdf [B.I.21/a, Lelo, 14 September, arrival in Praga, staff at Dworzec Wileński] |
   | C14030 (POL-INF-020D, 1939-09-27) | asserts_start_and_end | 1939-09-14 | 1939-09-27 | Lelo (R2319): the division capitulates in its Praga sector at 14:00 on 27 September 1939. Start dated 14 September 1939 from the arrival in Praga; this surrender claim does not itself date that start. | R2319 https://pism.org.uk/img/archiwum/dokumenty/B/B_I_021a.pdf [B.I.21/a, Lelo, 27 September, capitulation in Warsaw at 14:00] |
 
-### R20. CR4272: 231st Infantry Division -> Armee-Abteilung A (1939) (unspecified_subordination)
+### R19. CR4272: 231st Infantry Division -> Armee-Abteilung A (1939) (unspecified_subordination)
 
 - **Subject / higher unit:** `GER-INF-231D` / `GER-AA-00AAA`
 - **Interval:** from 1939-09-24 (order) to 1939-10-05 (order); end_unknown false; change_undated false; date_basis order; status preferred
@@ -898,4 +887,15 @@ A relation is one dated interval of one relationship between a subject unit and 
   | claim | role | stated start | stated end | what the claim stated | sources of that claim (link, locator) |
   |---|---|---|---|---|---|---|
   | C14821 (GER-INF-231D, 1939-09-26) | asserts_start_and_end | 1939-09-24 | 1939-10-05 | Armee-Abteilung A orders of 23-24 September 1939: the 231. Division at its disposal from the evening of 24 September; struck from its organisation on 5 October 1939. | R2346 https://catalog.archives.gov/medialz/dc-metro/rg-242/12004195/T314/T314-0238/T314-0238.pdf [PDF pages 211-214 and 220 (frames 000206-000209 and 000215), item E 93/18, Geheime Kommandosachen of the Generalkommando V. A.K., Abt. Ia, 23 August-21 December 1939, teleprinter messages Nr. 98 and Nr. 102 of 23 September 1939 to the Gen.Kdo. V. A.K., order of the Armee-Abteilung A Ia Nr. 529/39 geh. of 24 September 1939 to the 231. Division, and correction Ia Nr. 86/39 g.Kdos. II. Ang. of 26 September 1939 to the Kriegsgliederung of the Armee-Abteilung A] |
+
+### R20. CR4362: Reconnaissance Battalion, 45th Rifle Division -> 45th Rifle Division (organic)
+
+- **Subject / higher unit:** `SOV-RB-045` / `SOV-RIF-045D`
+- **Interval:** from 1939-09-18 (claim_date) to open (open_at_last_claim); end_unknown false; change_undated false; date_basis inferred; status preferred
+- **Note:** Organic reconnaissance battalion of the 45th Rifle Division, as named in the text (R2257, pp. 317, 318, 340). Start = first claim, 18 September 1939 (inferred); open at the last claim. Added for the Meltyukhov smaller Soviet units entry (branch poland1939-meltyukhov-small-units, 27 December 2026): old value none, new value this relation.
+- **Evidence:**
+
+  | claim | role | stated start | stated end | what the claim stated | sources of that claim (link, locator) |
+  |---|---|---|---|---|---|---|
+  | C15588 (, ) | observed_during | - | - | Meltyukhov (R2257) names the unit with its parent; see CR4362. |  |
 

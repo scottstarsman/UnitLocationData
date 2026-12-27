@@ -1,3 +1,20 @@
+## 27 December 2026 — Timoshenko report to Voroshilov on quartering in western Ukraine and German troop movements, 11 October 1939 (prlib 1320389): 1 claim and 1 event row entered (branch poland1939-soviet-command-reports)
+
+**Reason.** Scott, 27 December 2026: "Go ahead and run each of these three until you reach 99 percent. Put them all on the same branch". The three scanned sheets (archival sheets 90-92) were read from the full-resolution images and noted before entry. First commit on this branch.
+
+- **Claim `C15585` (new):** `GER-INF-014D`, 14th Infantry Division, 10 October 1939, Sieniawa (`PL5720`), qualifier "border junction 5 km south of Sieniawa", `event_type` `relocation`, confidence `0.3`, `preferred`, `source_perspective` `opposing_side_intelligence`, `identification_basis` `other`, `location_basis` `documented_on_date`, operation `OP-FRONT-EASTERN`. A straggler officer let slip that he belonged to the 14th Infantry Division; the writer says it is hard to judge whether this is true.
+  - date: old value none, new value `1939-10-10`; reason: inferred from "today" (до сегодняшнего дня) in a message received by direct wire at 01:00 on 11 October 1939.
+  - confidence: old value none, new value `0.3`; reason: the division number rests only on a straggler officer's remark, which the writer doubts, the soldiers wore reversed shoulder boards, and the date is inferred.
+  - identification_basis: old value none, new value `other`; reason: the identification comes from a straggler officer's remark.
+  - parent_unit_id: old value none, new value blank; reason: the report does not name the division's corps.
+- **Event row `EV0011` (new):** 10 October 1939, Sieniawa (`PL5720`). Observation posted during the days of the German passage recorded an infantry division with three artillery battalions passing through Soviet territory at the border junction 5 km south of Sieniawa. The division is not numbered by the observers.
+  - date: old value none, new value `1939-10-10`; reason: as for `C15585`.
+- **Reference (new):** `R2363`, prlib 1320389, RGVA F. 33987, Op. 3a, D. 1226, L. 90-92.
+- **Not entered:** quartering difficulties and provisional administrations; no contact with the Germans on the northern direction for two days (no unit or place); the population's reports about the Germans; foreign consulates in Lwów; the Ukrainian SSR demand for motor transport. All are in the private notes.
+- **Conflicts:** none grouped.
+- **Build:** `build/` files and `docs/review` regenerated. The who_controls grid is unchanged against the snapshot taken before this branch.
+- **Not changed:** no existing claim id, unit, date or `valid_from`; no dataset zip rebuilt. Private reading notes and scans are not committed.
+
 ## 27 December 2026 — 11th Army political directorate report on Lida and Grodno, 22 September 1939 (prlib 1323405): 1 claim and 1 loss row entered (branch poland1939-belorussian-front-deployment)
 
 **Reason.** Scott, 27 December 2026: "Go ahead with the 11th army and use this same branch". The single scanned sheet (archival sheet 385) was read from the full-resolution image and noted before entry. Added as a separate commit on the branch of pull request #212.

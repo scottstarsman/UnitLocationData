@@ -65706,6 +65706,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     22.60944,
+     50.17778
+    ]
+   },
+   "properties": {
+    "claim_id": "C15585",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "GER-INF-014D",
+    "unit_name": "14th Infantry Division",
+    "nationality": "Germany",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "division",
+    "branch": "Army",
+    "date": "1939-10-10",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5720",
+    "location_name": "Sieniawa (border junction 5 km south of Sieniawa)",
+    "location_represents": "main_body",
+    "precision_km": 10,
+    "confidence": 0.3,
+    "event_type": "relocation",
+    "current_activity": "German infantry division, identified by a straggler officer as the 14th Infantry Division, passing through Soviet territory",
+    "operation_id": "OP-FRONT-EASTERN",
+    "operation": "Eastern Front",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-10-10",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2363;R001",
+    "source_locator": "R2363: archival sheets 90-91, paragraph 2, German troop passage",
+    "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      6.8126,
      50.0929
     ]

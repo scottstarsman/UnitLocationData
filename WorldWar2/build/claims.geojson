@@ -50806,6 +50806,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     25.3,
+     53.88333
+    ]
+   },
+   "properties": {
+    "claim_id": "C15584",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "SOV-COR-016C",
+    "unit_name": "16th Rifle Corps",
+    "nationality": "Soviet Union",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "corps",
+    "branch": "Army",
+    "date": "1939-09-21",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5652",
+    "location_name": "Lida",
+    "location_represents": "main_body",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "arrival",
+    "current_activity": "units of the 16th Rifle Corps enter Lida in the evening",
+    "operation_id": "OP-CAMP-SOVIET-POLAND-1939",
+    "operation": "Soviet invasion of Poland",
+    "operation_type": "campaign",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": "Soviet invasion of Poland",
+    "strength_status": "unknown",
+    "location_date": "1939-09-21",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2362;R001",
+    "source_locator": "R2362: archival sheet 385, paragraph on the evening of 21 September",
+    "sidc": "10041000221211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      23.6852,
      52.0938
     ]
@@ -64649,6 +64699,56 @@
     "reference_ids": "R2348;R002",
     "source_locator": "R2348: PDF page 185 (frame 180), item W 6194/2, Anlagen 1 zum Kriegstagebuch Nr. 1, Korps- und Armeebefehle, Kriegsgliederungen (August-November 1939), order of the Gen.Kdo. XXVII. A.K. (Ia 215/39 geh.), K.H.Qu. 7 October 1939",
     "sidc": "10061000211211000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.10167,
+     53.57667
+    ]
+   },
+   "properties": {
+    "claim_id": "C15583",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "SOV-AT-070",
+    "unit_name": "70th Anti-Tank Battalion (2nd Rifle Division)",
+    "nationality": "Soviet Union",
+    "domain": "ground",
+    "theater": "eastern_front",
+    "sub_theater": "poland",
+    "echelon": "battalion",
+    "branch": "Army",
+    "date": "1939-10-07",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL5814",
+    "location_name": "Suchowola (Sokółka County)",
+    "location_represents": "main_body",
+    "precision_km": 3,
+    "confidence": 0.3,
+    "event_type": "other",
+    "current_activity": "its commissar, with the Provisional Administration, dissolves a merchants' meeting and organises a town meeting",
+    "operation_id": "OP-FRONT-EASTERN",
+    "operation": "Eastern Front",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Eastern Front",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-10-07",
+    "location_basis": "inferred",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2361;R001",
+    "source_locator": "R2361: archival sheet 152 (typed page 30), Suchowola paragraph",
+    "sidc": "10041000161204000000"
    }
   },
   {

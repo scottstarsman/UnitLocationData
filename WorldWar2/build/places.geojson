@@ -129439,8 +129439,8 @@
     "precision_km": 5,
     "country": "BY",
     "region": "Grodno",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -133142,6 +133142,29 @@
     "precision_km": 25,
     "country": "UA",
     "region": "Vinnytsia Oblast",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.10167,
+     53.57667
+    ]
+   },
+   "properties": {
+    "place_id": "PL5814",
+    "name": "Suchowola (Sokółka County)",
+    "alt_names": "Суховоля",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "PL",
+    "region": "Podlaskie",
     "claims_count": 1,
     "claims_ground": 1,
     "claims_air": 0,

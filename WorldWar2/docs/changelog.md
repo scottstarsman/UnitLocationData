@@ -1,3 +1,39 @@
+## 27 December 2026 — 11th Army political directorate report on Lida and Grodno, 22 September 1939 (prlib 1323405): 1 claim and 1 loss row entered (branch poland1939-belorussian-front-deployment)
+
+**Reason.** Scott, 27 December 2026: "Go ahead with the 11th army and use this same branch". The single scanned sheet (archival sheet 385) was read from the full-resolution image and noted before entry. Added as a separate commit on the branch of pull request #212.
+
+- **Claim `C15584` (new):** `SOV-COR-016C`, 16th Rifle Corps, 21 September 1939, Lida (`PL5652`), `event_type` `arrival`, confidence `0.5`, `preferred`, `source_perspective` `own_side_record`, `identification_basis` `own_records`, `location_basis` `documented_on_date`, operation `OP-CAMP-SOVIET-POLAND-1939`. The report says units of the 16th Rifle Corps entered Lida in the evening of 21 September.
+  - confidence: old value none, new value `0.5`; reason: primary Soviet report with an exact place and date, one source family, as for the other primary Soviet 1939 sources.
+  - `time_of_day` left blank; reason: the report says "evening", not a clock time.
+  - `event_type` `arrival`, not `capture`; reason: the same report says Lida was taken on 19 September 1939, without naming the units.
+- **Loss row `LC0001` (new):** 2 killed, 21 September 1939 (night), subject `SOV-RIF-002D`, reporting unit `SOV-ARMY-011A`, place blank. In the headquarters battery of the 2nd Rifle Division, disorderly firing after a shot by someone unknown killed 2 Red Army men.
+  - place_id: old value none, new value blank; reason: the report gives no place for the battery.
+  - subject_unit_id: old value none, new value `SOV-RIF-002D`; reason: the headquarters battery belongs to the 2nd Rifle Division and has no unit record of its own.
+- **Reference (new):** `R2362`, prlib 1323405, RGVA F. 9, Op. 36, D. 3587, L. 385.
+- **Not entered:** Lida taken on 19 September 1939 (no unit named); units of the 2nd Rifle Division going by rail toward Grodno on the night of 21 September (no place stated); the commander of the tank battalion of the 16th Rifle Corps wounded near Grodno (no date, battalion unnumbered); shots at Kombrig Korobkov, commander of the 16th Rifle Corps, in the Lida area (no date); the barracks of the former Polish 77th Infantry Regiment (no dated presence); trophies, 150 officers in prison and local formations (no identified unit or date). All are in the private notes.
+- **Conflicts:** none grouped. `C15584` (21 September, units of the corps entered Lida) differs in date and wording from `C15296` (Meltyukhov: by the end of 22 September the main forces reached the line Radun - Lida); both kept as separate claims, and the difference is noted in `C15584`. `C15362` places the corps at Eyshishki on 21 September; kept separately.
+- **Build:** `build/` files and `docs/review` regenerated.
+- **Not changed:** no existing claim id, unit, date or `valid_from`; no dataset zip rebuilt. Private reading notes and scans are not committed.
+
+## 27 December 2026 — Belorussian Front political directorate report, 19 October 1939 (prlib 1323407): 1 claim entered (branch poland1939-belorussian-front-deployment)
+
+**Reason.** Scott, 27 December 2026: "Let's proceed" with the Belorussian Front deployment report as the next short source. Both scanned sheets (archival sheets 152-153, typed pages 30-31) were read from the full-resolution images and noted page by page before entry.
+
+- **Finding:** the two sheets are an excerpt on election preparations, the mood in Vilno over its transfer to Lithuania, and cultural work. The deployment (дислокация) section named in the report title is not on them. The only named unit with a dated place is the 70th anti-tank battalion of the 2nd Rifle Division.
+- **Claim `C15583` (new):** `SOV-AT-070`, 7 October 1939, Suchowola, Sokółka County (`PL5814`), confidence `0.3`, `preferred`, `source_perspective` `own_side_record`, `identification_basis` `own_records`, `location_basis` `inferred`. The report says the battalion's commissar, Comrade Anokrienko, with the Provisional Administration, dissolved a merchants' meeting in Suchowola on 7 October and organised a town meeting.
+  - location_basis: old value none, new value `inferred`; reason: the report places the commissar in Suchowola by his action and does not say the battalion was stationed there.
+  - confidence: old value none, new value `0.3`; reason: primary Soviet report, but the presence is inferred from the commissar and there is one source family only.
+  - operation_id: `OP-FRONT-EASTERN`; reason: `OP-CAMP-SOVIET-POLAND-1939` ends on 6 October 1939, as for the October 1939 German rows after that date.
+  - parent_unit_id on the claim: blank (parents are left blank on claim rows). Commander: unknown (the commissar is not recorded as commander).
+- **Unit (new):** `SOV-AT-070`, 70th Anti-Tank Battalion (2nd Rifle Division), echelon `battalion`, parent `SOV-RIF-002D`. "70 ПТД" is read as противотанковый дивизион.
+- **Relation (new):** `CR4353`, `SOV-AT-070` organic to `SOV-RIF-002D`, valid_from 1939-10-07 (first claim, inferred), open at last claim.
+- **Place (new):** `PL5814` Suchowola (Sokółka County), 53.57667 N, 23.10167 E, Wikidata Q547381 (`R001`). Not the Zamość County village `PL5066`.
+- **Reference (new):** `R2361`, prlib 1323407, RGVA F. 9, Op. 36, D. 3575, L. 152-153.
+- **Not entered:** the 2nd Rifle Division is named only as the battalion's parent; political organs, Red Army soldiers in Vilno, and concert brigades are unnamed or not military units. No strength or loss figures. No events row: the Suchowola meeting is recorded through the location claim.
+- **Conflicts:** none. Consistent with `C15492` (2nd Rifle Division at Augustów, about 30 km north, 4 October 1939).
+- **Build:** `build/` files and `docs/review` regenerated.
+- **Not changed:** no existing claim id, unit, date or `valid_from`; no dataset zip rebuilt. Private reading notes and scans are not committed.
+
 ## 27 December 2026 — Refresh build manifest hash (branch poland1939-soviet-maps-claims)
 
 - **`build/manifest.json`** `source_tree_sha256`: old value `48c2d52cfa0d1f513986c1df95b5c6a7386bb08b0aecbd07cceade0b8b4db607`, new value: the hash written by rebuilding `build/manifest.json` after this changelog entry was added, as stored in the committed manifest. Reason: GitHub validation on pull request #211 failed because the previous build ran before the 58 new files in commit `d7650c08` were tracked by Git, so the hash omitted them. No data content changed.

@@ -1,3 +1,7 @@
+## 27 December 2026 — Refresh build manifest hash (branch poland1939-soviet-maps-claims)
+
+- **`build/manifest.json`** `source_tree_sha256`: old value `48c2d52cfa0d1f513986c1df95b5c6a7386bb08b0aecbd07cceade0b8b4db607`, new value: the hash written by rebuilding `build/manifest.json` after this changelog entry was added, as stored in the committed manifest. Reason: GitHub validation on pull request #211 failed because the previous build ran before the 58 new files in commit `d7650c08` were tracked by Git, so the hash omitted them. No data content changed.
+
 ## 27 December 2026 — Soviet General Staff map, 4 October 1939 22:00 (prlib 1320086): 98 positions entered (branch poland1939-soviet-maps-claims)
 
 **Reason.** Second commit of the Soviet maps entry approved by Scott on 27 December 2026 ("Yes"). It enters the 98 positions of the 4 October 1939 22:00 map (prlib 1320086, new reference `R2360`).

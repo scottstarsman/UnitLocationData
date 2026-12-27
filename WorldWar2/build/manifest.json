@@ -2,7 +2,7 @@
   "schema_version": "1.1.0",
   "data_version": "1.1.0-rc1",
   "generated_at": "2026-11-24T00:00:00Z",
-  "source_tree_sha256": "f25446885e1f3c18f2caca3c5def27d0ddffc9f116aecb469b417602b8d463ca",
+  "source_tree_sha256": "2282e198f97656667b6ac9c770949c263982cacea82ff2a754636b7c5fa26b7d",
   "license": "CC-BY-SA-4.0",
   "citation": {
     "file": "CITATION.cff",
@@ -13,9 +13,9 @@
   "files": [
     {
       "path": "data/references.csv",
-      "bytes": 1535754,
-      "sha256": "3caf8adedd620c3b92359fa605f64df451a4ea34bc9258aa1e768f3fd5236560",
-      "rows": 2354
+      "bytes": 1536773,
+      "sha256": "901028ed0e3ec6c44904487de5716d112666ae4561670eded1e71c377fb5682a",
+      "rows": 2355
     },
     {
       "path": "docs/coverage.md",
@@ -78,9 +78,9 @@
     },
     {
       "path": "build/events.csv",
-      "bytes": 12751,
-      "sha256": "f3fc8e08d8181fb4a1245005133d8a6ab016e21634171158a3d8e42e09d64d9a",
-      "rows": 15
+      "bytes": 15595,
+      "sha256": "058cb9010a8342751c2e3980a3d5da8886f88a797e20e9dab0c0a52eba4856f9",
+      "rows": 18
     },
     {
       "path": "build/losses_and_captures.csv",

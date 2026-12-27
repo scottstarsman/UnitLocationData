@@ -1,3 +1,18 @@
+## 27 December 2026 — Kulik report on the advance in western Ukraine and local authority, 21 September 1939 (prlib 1320514): 3 event rows entered, no claims (branch poland1939-soviet-command-reports)
+
+**Reason.** Scott, 27 December 2026: "Go ahead and run each of these three until you reach 99 percent. Put them all on the same branch". The four scanned sheets (archival sheets 50-53) were read from the full-resolution images and noted before entry. Third commit on this branch.
+
+- **Claims:** none. The report names no numbered unit at a place.
+- **Event rows (new):** `EV0016` the left-flank motorized corps of Tyulenev's group (not numbered) overcame the Zbruch river on 17 September 1939; `EV0017` the same corps forced the Dniester river on 18 September 1939; `EV0018` a weak, unnamed Soviet garrison left in Zaleszczyki, dated 21 September 1939 by the report.
+  - unit: old value none, new value none; reason: the corps is not numbered and the garrison is not named, so no unit claim is made. The 25th Tank Corps is the only tank corps shown with the Southern group (Tyulenev's group) on the Soviet map of 17:30 on 17 September 1939 (`C15476`), so it may be this corps, but Kulik does not say so; this possible identification is recorded in `EV0016` only.
+  - place_id: old value none, new value blank; reason: the Zbruch river, the Dniester river and Zaleszczyki are not in `data/places.csv`, and no crossing point is named. The place names are kept in the `target` column.
+  - `EV0018` date: old value none, new value `1939-09-21`; reason: the report does not say when the garrison was left, so the row is dated by the report, which was written at Stanislavov on 21 September 1939.
+- **Reference (new):** `R2365`, prlib 1320514, RGVA F. 33987, Op. 3a, D. 1226, L. 50-53.
+- **Not entered:** prisoners sent by rail from Stanislavov to Gusyatin (no unit location); Tyulenev's group area of operations near the Romanian and Hungarian borders (no position); Stanislavov as the place of writing. All are in the private notes.
+- **Locator note (no change):** `C15585` and `EV0011` cite "archival sheets 90-91, paragraph 2" of `R2363`. A re-check of the images found that the German passage and the 14th Infantry Division statement are on sheet 90; paragraph 2 continues onto sheet 91 only with the sentences about the population and the Jarosław-Tomaszów direction. The cited range is therefore correct for the paragraph, and the rows are left unchanged.
+- **Build:** `build/` files and `docs/review` regenerated.
+- **Not changed:** no existing claim id, unit, date or `valid_from`; no dataset zip rebuilt. Private reading notes and scans are not committed.
+
 ## 27 December 2026 — Direct-wire conversation of Khmelnitsky with Timoshenko, 17 September 1939 (prlib 1309178): 1 claim and 4 event rows entered (branch poland1939-soviet-command-reports)
 
 **Reason.** Scott, 27 December 2026: "Go ahead and run each of these three until you reach 99 percent. Put them all on the same branch". The two scanned sheets (archival sheets 27-28) were read from the full-resolution images and noted before entry. Second commit on this branch.

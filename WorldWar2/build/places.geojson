@@ -91351,8 +91351,8 @@
     "precision_km": 3,
     "country": "BY",
     "region": "Brest Region",
-    "claims_count": 10,
-    "claims_ground": 10,
+    "claims_count": 11,
+    "claims_ground": 11,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -114443,8 +114443,8 @@
     "precision_km": 3,
     "country": "UA",
     "region": "Rivne Oblast",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -115708,8 +115708,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Lublin",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -130152,8 +130152,8 @@
     "precision_km": 5,
     "country": "UA",
     "region": "Ivano-Frankivsk Oblast",
-    "claims_count": 2,
-    "claims_ground": 2,
+    "claims_count": 3,
+    "claims_ground": 3,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -131095,6 +131095,351 @@
     "precision_km": 5,
     "country": "PL",
     "region": "Lublin Voivodeship",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.75,
+     51.0
+    ]
+   },
+   "properties": {
+    "place_id": "PL5736",
+    "name": "Berezno (Berezne)",
+    "alt_names": "Березно",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "UA",
+    "region": "Rivne Oblast",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.06667,
+     50.18333
+    ]
+   },
+   "properties": {
+    "place_id": "PL5739",
+    "name": "Shepetovka (Shepetivka)",
+    "alt_names": "Szepetówka; Шепетовка",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "UA",
+    "region": "Khmelnytskyi Oblast",
+    "claims_count": 3,
+    "claims_ground": 3,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.74695,
+     55.185
+    ]
+   },
+   "properties": {
+    "place_id": "PL5800",
+    "name": "Polotsk–Lepel area",
+    "alt_names": "Polotsk group assembly area; Полоцкая группа",
+    "kind": "area",
+    "precision_km": 50,
+    "country": "BY",
+    "region": "Vitebsk Region",
+    "claims_count": 6,
+    "claims_ground": 6,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.39722,
+     54.03028
+    ]
+   },
+   "properties": {
+    "place_id": "PL5801",
+    "name": "Minsk–Radoshkovichi area",
+    "alt_names": "Minsk group assembly area; Минская группа",
+    "kind": "area",
+    "precision_km": 50,
+    "country": "BY",
+    "region": "Minsk Region",
+    "claims_count": 3,
+    "claims_ground": 3,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.10195,
+     53.64695
+    ]
+   },
+   "properties": {
+    "place_id": "PL5802",
+    "name": "Negoreloe–Dzerzhinsk area",
+    "alt_names": "Dzerzhinsk group assembly area; Дзержинская группа",
+    "kind": "area",
+    "precision_km": 25,
+    "country": "BY",
+    "region": "Minsk Region",
+    "claims_count": 4,
+    "claims_ground": 4,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.36243,
+     52.94064
+    ]
+   },
+   "properties": {
+    "place_id": "PL5803",
+    "name": "Slutsk–Vyzna area",
+    "alt_names": "Slutsk group assembly area; Слуцкая группа",
+    "kind": "area",
+    "precision_km": 50,
+    "country": "BY",
+    "region": "Minsk Region",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.4832,
+     51.01861
+    ]
+   },
+   "properties": {
+    "place_id": "PL5804",
+    "name": "Olevsk–Gorodnitsa area",
+    "alt_names": "Northern group border assembly area; Северная группа",
+    "kind": "area",
+    "precision_km": 50,
+    "country": "UA",
+    "region": "Zhytomyr Oblast",
+    "claims_count": 4,
+    "claims_ground": 4,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.99306,
+     50.27815
+    ]
+   },
+   "properties": {
+    "place_id": "PL5805",
+    "name": "Dubno–Ostrog–Kremenets area",
+    "alt_names": null,
+    "kind": "area",
+    "precision_km": 25,
+    "country": "UA",
+    "region": "Rivne / Ternopil Oblast",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.60636,
+     49.47804
+    ]
+   },
+   "properties": {
+    "place_id": "PL5806",
+    "name": "Volochisk–Proskurov area",
+    "alt_names": "Eastern group assembly area; Восточная группа",
+    "kind": "area",
+    "precision_km": 50,
+    "country": "UA",
+    "region": "Khmelnytskyi Oblast",
+    "claims_count": 4,
+    "claims_ground": 4,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.70694,
+     48.94028
+    ]
+   },
+   "properties": {
+    "place_id": "PL5807",
+    "name": "Yarmolintsy–Kamenets-Podolsk area",
+    "alt_names": "Southern group assembly area; Южная группа",
+    "kind": "area",
+    "precision_km": 50,
+    "country": "UA",
+    "region": "Khmelnytskyi Oblast",
+    "claims_count": 5,
+    "claims_ground": 5,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.01521,
+     53.05541
+    ]
+   },
+   "properties": {
+    "place_id": "PL5808",
+    "name": "Białystok–Łapy area",
+    "alt_names": null,
+    "kind": "area",
+    "precision_km": 25,
+    "country": "PL",
+    "region": "Podlaskie",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.53065,
+     50.65685
+    ]
+   },
+   "properties": {
+    "place_id": "PL5809",
+    "name": "Zamość–Hrubieszów–Tomaszów Lubelski area",
+    "alt_names": null,
+    "kind": "area",
+    "precision_km": 25,
+    "country": "PL",
+    "region": "Lublin Voivodeship",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.06444,
+     50.04022
+    ]
+   },
+   "properties": {
+    "place_id": "PL5810",
+    "name": "Jarosław–Lubaczów–Jaworów area",
+    "alt_names": null,
+    "kind": "area",
+    "precision_km": 25,
+    "country": "PL",
+    "region": "Subcarpathian / Lviv",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.51834,
+     49.86458
+    ]
+   },
+   "properties": {
+    "place_id": "PL5811",
+    "name": "Jaworów–Gródek area (west of Lwów)",
+    "alt_names": null,
+    "kind": "area",
+    "precision_km": 25,
+    "country": "UA",
+    "region": "Lviv Oblast",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.99212,
+     49.65006
+    ]
+   },
+   "properties": {
+    "place_id": "PL5812",
+    "name": "Przemyśl–Sambor area",
+    "alt_names": null,
+    "kind": "area",
+    "precision_km": 25,
+    "country": "PL",
+    "region": "Subcarpathian / Lviv",
     "claims_count": 1,
     "claims_ground": 1,
     "claims_air": 0,

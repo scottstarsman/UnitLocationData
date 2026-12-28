@@ -1,3 +1,16 @@
+## 27 December 2026 — Soviet Belorussian and Ukrainian Fronts deployment scheme, inferred mid-October 1939 (prlib 1320106): 112 claims entered (branch poland1939-soviet-maps-2)
+
+**Reason.** Scott, 27 December 2026: "Enter the undated Soviet map's positions at low confidence, with an annotated inferred mid-October date", approving entry of `prlib 1320106` (*Схема дислокации Белорусского и Украинского фронтов*, `R2367`) as a second commit on `poland1939-soviet-maps-2`.
+
+- **Inferred date (annotated on every claim):** `date` old value none (map is undated; upper-left handwritten `Вх № 2779 / 16.12.39` is an archival incoming-registry stamp, not a situation date), new value `1939-10-15`; reason: internal evidence places this post-campaign deployment scheme in **about 10–24 October 1939** — after completion of the Red Army's withdrawal east of the 28 September Narew–Bug–San border, before the 24–28 October transfer of Vilno to Lithuania (`3 А.`, `7 кд`, `5 сд` are still at Vilno inside the red Soviet border), and before the 14 November redesignation of the Fronts back to BOVO and KOVO.
+- **Claims (`C15688`–`C15799`, 112 claims, all `own_side_record` / `own_records`):** old value 0 claims from `R2367`, new value 112 claims (`OP-FRONT-EASTERN`).
+  - **Confidence `0.3` (110 claims):** All ungrouped formations (including 6 divisions with pencil swap annotations — `81`/`41 сд`, `58`/`72 сд`, `32`/`16 кд` — entered at their inked positions with pencil swaps documented in notes, plus `13 сд?` near Zambrów and `10 сд` at Vidzy, since schema vocabulary reserves `0.1` for conflict-group rows only); across Western Belorussia, Eastern Belorussia/BOVO, Western Ukraine, Eastern Ukraine/KOVO, Odessa MD, and right-margin callouts (Tula, Kursk, Kharkov, Poltava, Dnepropetrovsk, Nikopol): 7 Army HQs, 8 Corps HQs, 2 Tank Corps, 12 Tank Brigades, 13 Artillery Regiments, 11 Cavalry Divisions, and 49 Rifle Divisions.
+  - **Confidence `0.1` (2 claims):** Duplicate `130 сд` plotted at both Mogilev-Podolsky (`PL5875`) and Chernigov/Nezhin (`PL5876`) on the same map (placed in conflict group `G344`, `claim_status=disputed`).
+- **New reference (`data/references_meta.csv`):** `R2367` added (old value none, new value `R2367`).
+- **New places (`data/places.csv`):** `PL5852`–`PL5885` added (34 places with Wikidata `R001` coordinates).
+- **New units (`data/units.csv`):** 19 Soviet units added (`SOV-COR-003C`, `010C`, `011C`, `024C`, `027C`, `036C`, `037C`; `SOV-RIF-015D`, `051D`, `084D`, `095D`, `126D`, `164D`; `SOV-CAV-006D`, `011D`, `036D`; `SOV-TNK-020B`; `SOV-ART-375`, `376`).
+- **Skipped item (kept in private notes and noted on `SOV-RIF-064D`):** Unnumbered detached rifle regiment `СП 64 сд` at Orsha (no regiment number stated on map).
+
 ## 27 December 2026 — German Army Group North situation map, 20 September 1939 evening (prlib 1309308): 36 claims entered (branch poland1939-soviet-maps-2)
 
 **Reason.** Scott, 27 December 2026: "Ok, please start the two unread maps", approving reading and entering Presidential Library maps 1309308 and 1320106. Source: German Army Group North situation map "Lage am 20.9. abds." (`R2366`, prlib 1309308), plotted on *Übersichtskarte 1:1 000 000 Ostblatt* (*Berichtigungsstand vom 10.12.39*). Private reading notes for both maps (1309308 and 1320106) are saved outside the repo and synced to Drive.

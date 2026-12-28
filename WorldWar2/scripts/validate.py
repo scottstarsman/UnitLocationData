@@ -579,6 +579,8 @@ def check_references(claims):
             class_cited |= set(br.parse_ids(r.get('reference_ids', '')))
     import side_tables as sidetables   # added 22 December 2026: losses_and_captures, unit_strength and events cite references too
     class_cited |= sidetables.cited_references()
+    import people_tables as peopletables   # added 28 December 2026: staff_appointments, person_activities, person_identity_links
+    class_cited |= peopletables.cited_references()
     for m in meta:
         st = stats[m['reference_id']]
         if not st['claims'] and not st['units'] and not st['ops'] and not st['missions'] and not st.get('commanders') and not st.get('toe') and m['reference_id'] not in class_cited:
@@ -2102,7 +2104,10 @@ def check_commanders(units, vocabs, claims, nats):
     ph, people = commandersmod.load_people()
     th, tenures = commandersmod.load_tenures()
     lh, links = commandersmod.load_links()
-    for where, msg in commandersmod.check(ph, people, th, tenures, lh, links, units, claims, vocabs, ref_ids, nat_names):
+    import people_tables as peopletables
+    for where, msg in commandersmod.check(
+            ph, people, th, tenures, lh, links, units, claims, vocabs, ref_ids, nat_names,
+            extra_used_people=peopletables.used_people()):
         err(where, msg)
     return people, tenures, links
 
@@ -2361,7 +2366,17 @@ def main():
     check_lifespan(units, all_rows)
     mission_rows = check_missions(units, all_rows, place_rows, aircraft, vocabs, relset)
     import side_tables as sidetables  # losses_and_captures, unit_strength, events (22 December 2026)
-    sidetables.check_all(units, {p['place_id']: p for p in place_rows}, vocabs, sys.modules[__name__])
+    side_rows = sidetables.check_all(units, {p['place_id']: p for p in place_rows}, vocabs, sys.modules[__name__])
+    import people_tables as peopletables  # staff_appointments, person_activities, person_identity_links (28 December 2026)
+    peopletables.check_all(
+        units,
+        {p['person_id']: p for p in people_rows},
+        {p['place_id']: p for p in place_rows},
+        {e['event_id']: e for e in side_rows.get('events', [])},
+        {l['loss_id']: l for l in side_rows.get('losses_and_captures', [])},
+        vocabs,
+        sys.modules[__name__],
+    )
 
     # ---- foreign keys declared in the schemas ----
     import build_references as br

@@ -35,7 +35,7 @@ TENURE_BUILD_HEADER = [
     'valid_from', 'valid_from_latest', 'valid_from_time', 'valid_from_basis',
     'valid_to', 'valid_to_earliest', 'valid_to_time', 'valid_to_basis',
     'end_unknown', 'change_undated', 'date_basis', 'status', 'conflict_group_id',
-    'reference_ids', 'source_claim_ids', 'note',
+    'reference_ids', 'source_claim_ids', 'note', 'source_locator',
 ]
 PEOPLE_BUILD_HEADER = [
     'person_id', 'canonical_name', 'sort_name', 'given_names', 'surname',
@@ -316,7 +316,7 @@ def derived_tenures(tenures, people, links, units):
             t.get('valid_to', ''), t.get('valid_to_earliest', ''), t.get('valid_to_time', ''), t.get('valid_to_basis', ''),
             t.get('end_unknown', ''), t.get('change_undated', ''), t.get('date_basis', ''),
             t.get('status', ''), t.get('conflict_group_id', ''),
-            t.get('reference_ids', ''), ';'.join(cids), t.get('note', ''),
+            t.get('reference_ids', ''), ';'.join(cids), t.get('note', ''), t.get('source_locator', ''),
         ])
     return rows
 
@@ -325,8 +325,9 @@ def _id_num(s, prefix):
     return int(s[len(prefix):]) if s.startswith(prefix) and s[len(prefix):].isdigit() else None
 
 
-def check(people_h, people, tenure_h, tenures, link_h, links, units, claims, vocabs, ref_ids, nat_names):
+def check(people_h, people, tenure_h, tenures, link_h, links, units, claims, vocabs, ref_ids, nat_names, extra_used_people=None):
     """Return a list of (where, message) problems. claims is a list of claim dicts."""
+    import build_references as br
     out = []
     want_p, want_t, want_l = people_header(), tenure_header(), link_header()
     if people_h is None:
@@ -360,7 +361,7 @@ def check(people_h, people, tenure_h, tenures, link_h, links, units, claims, voc
     # ---- people ----
     people_ids = []
     seen_people = set()
-    used_people = {t['person_id'] for t in tenures}
+    used_people = {t['person_id'] for t in tenures} | set(extra_used_people or ())
     for i, p in enumerate(people, start=2):
         w = '%s line %d' % (PEOPLE_WHERE, i)
         pid = p.get('person_id', '')
@@ -387,7 +388,7 @@ def check(people_h, people, tenure_h, tenures, link_h, links, units, claims, voc
         if nat and nat not in nat_names:
             out.append((w, 'nationality %r is not a name in data/nationalities.csv' % nat))
         if pid and pid not in used_people:
-            out.append((w, 'person_id %s is not used in data/unit_commanders.csv' % pid))
+            out.append((w, 'person_id %s is not used in data/unit_commanders.csv, data/staff_appointments.csv, data/person_activities.csv or data/person_identity_links.csv' % pid))
     if people_ids != sorted(people_ids, key=lambda x: int(x[2:]) if PERSON_RE.fullmatch(x) else x):
         out.append((PEOPLE_WHERE, 'rows must be sorted by person_id'))
     nums = [_id_num(x, 'PE') for x in people_ids]
@@ -483,9 +484,21 @@ def check(people_h, people, tenure_h, tenures, link_h, links, units, claims, voc
         if uk in unique_keys:
             out.append((w, 'duplicate tenure key (unit_id, person_id, role, valid_from, valid_to, status) already used by %s' % unique_keys[uk]))
         unique_keys[uk] = tid
+        loc_text = (t.get('source_locator') or '').strip()
+        locs = {}
+        if loc_text:
+            locs, bad_locs = br.parse_locators(loc_text)
+            for b in bad_locs:
+                out.append((w, 'source_locator part %r is not "R###: page or section"' % b))
+            for x in locs:
+                if x not in refs:
+                    out.append((w, 'source_locator names %s, which is not in reference_ids' % x))
         ls = links_by_tenure.get(tid, [])
         if not ls:
-            out.append((w, 'no row in data/unit_commander_claims.csv: a tenure needs evidence'))
+            if not (loc_text and any(x in refs for x in locs)):
+                out.append((w, 'a tenure needs evidence: a linked claim, or a source_locator'))
+            elif t.get('valid_to_basis') == 'inferred_from_next_claim' and vte and vf and vte < vf:
+                out.append((w, 'valid_to_earliest %s is before valid_from %s' % (t.get('valid_to_earliest'), t.get('valid_from'))))
         else:
             lc = [claims_by_id[l['claim_id']] for l in ls if l['claim_id'] in claims_by_id]
             # A preferred tenure in a commander-identity conflict group needs preferred evidence.
@@ -532,7 +545,9 @@ def check(people_h, people, tenure_h, tenures, link_h, links, units, claims, voc
 
     def only_observed(t):
         ls = links_by_tenure.get(t.get('tenure_id'), [])
-        return bool(ls) and all(l.get('role') == 'observed_during' for l in ls)
+        if ls:
+            return all(l.get('role') == 'observed_during' for l in ls)
+        return bool((t.get('source_locator') or '').strip())
 
     for key, ts in by_unit_role.items():
         for i, a in enumerate(ts):

@@ -85,7 +85,7 @@ Computed from the data by `python scripts/review_sample.py --counts`; the block 
 | what | count |
 |---|---|
 | claims (rows of `data/claims/`, `build/all_claims.csv`) | 15616, dated 1939-08-01 to 1945-05-31 |
-| units in `data/units.csv` | 3466: 3348 active (have claims), 116 placeholders |
+| units in `data/units.csv` | 3467: 3348 active (have claims), 117 placeholders |
 | claim files (one per active unit) | 3340 |
 | conflict groups / claims in a group | 322 / 684 |
 | places (`data/places.csv`) / retired in `data/place_merges.csv` | 5815 / 9 |
@@ -109,7 +109,7 @@ Claims by event type: other 6919, hq_observation 2364, attack 1285, relocation 1
 
 Claims by status: preferred 15246, alternate 352, disputed 18. Claims by confidence: 0.1 3, 0.3 4580, 0.5 8961, 0.7 1994, 0.9 78.
 
-Placeholder units by nationality: UK 37, Germany 30, US 28, Japan 11, Allied 3, Soviet Union 2, Australia 1, Canada 1, Netherlands 1, Poland 1, Slovakia 1.
+Placeholder units by nationality: UK 37, Germany 30, US 28, Japan 11, Allied 3, Soviet Union 3, Australia 1, Canada 1, Netherlands 1, Poland 1, Slovakia 1.
 
 Command relations by relationship: assigned 2686, organic 741, unspecified_subordination 530, attached 260, operational_control 79, unknown 28, reserve 15, administrative_control 14, supporting 2, coordinating 1.
 

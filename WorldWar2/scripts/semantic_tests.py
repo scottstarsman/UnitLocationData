@@ -8348,9 +8348,10 @@ def scenario_366_us_branch_armored():
     us = [u for u in units.values() if u['nationality'] == 'US' and u['branch'] in ('Armored', 'Armoured')]
     # Changed 28 December 2026 (NARA T-311 roll 277 claims chunk 1): old expected count 19, new value 30, reason: chunk 1 added 11 US armoured units with branch Armored (US-AFA-014, US-AIB-051, US-AIR-041R, US-ARM-032R, US-ARM-066R, US-ENG-023, US-MED-048, US-REC-082, US-TKB-735, US-TKB-735-A, US-TKB-743); US-REC-084 was also added but has branch Army like US-REC-004 and US-REC-024.
     # Changed 28 December 2026 (NARA T-311 roll 277 claims chunk 2): old expected count 30, new value 33, reason: chunk 2 added 3 US armoured units with branch Armored (US-ARM-033R, US-AFA-094, US-AIB-053).
-    expect(s + ': 33 US units have branch Armored and none have Armoured',
+    # Changed 28 December 2026 (NARA T-311 roll 277 claims chunk 3): old expected count 33, new value 36, reason: chunk 3 added 3 US armoured units with branch Armored (US-REC-083, US-TKB-741, US-TKB-749).
+    expect(s + ': 36 US units have branch Armored and none have Armoured',
            (len(us), {u['branch'] for u in us}),
-           (33, {'Armored'}))
+           (36, {'Armored'}))
     expect(s + ': the 2nd Armored Division keeps its unit id and is Armored',
            (units['US-ARM-002D']['unit_id'], units['US-ARM-002D']['branch'], units['US-ARM-002D']['unit_name']),
            ('US-ARM-002D', 'Armored', '2nd Armored Division'))

@@ -437,7 +437,7 @@ Value coverage: confidence 5 of 5 values; echelon 19 of 19 values; event_type 19
 
 - **Unit:** 130th Rifle Division (`SOV-RIF-130D`), Soviet Union, division; parent in the claim: `none`; commander field: unknown
 - **Claim:** `other` / `OP-FRONT-EASTERN`; status disputed; confidence 0.1; conflict group G344
-- **Activity:** Deployment area plotted on Soviet post-campaign deployment scheme (inferred mid-October 1939)
+- **Activity:** Deployment area plotted on Soviet post-campaign deployment scheme
 - **Place:** Chernihiv (Chernigov) (`PL5876`, Chernihiv Oblast, UA); point 51.49389, 31.29472; precision 25 km; point represents: sector_center; qualifier: -; coordinate source: R001: Wikidata coordinates (R001) via English Wikipedia Chernihiv, entity Q157053, queried 27 December 2026. Added for R2367 (branch poland1939-soviet-maps-2).
 - **Command relationships stated by the claim:** none
 - **Notes:** Event date: undated Soviet General Staff deployment scheme "Схема дислокации Белорусского и Украинского фронтов" (prlib 1320106, R2367; incoming registry stamp 16.12.39 is archival only); date old value none, new value 1939-10-15, reason inferred mid-October 1939 (likely range about 10-24 October 1939, after withdrawal east of the 28 September Narew-Bug-San border and before the 24-28 October Vilno transfer), approved by Scott on 27 December 2026. Context: map label "130 сд". Location: open red circle at Chernigov/Nezhin (duplicate 130 сд also plotted at Mogilev-Podolsky on same map; conflict group G344, confidence 0.1); plotted at Chernihiv (Chernigov) (PL5876). Review: branch poland1939-so [...]

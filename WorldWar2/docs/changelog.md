@@ -1,3 +1,11 @@
+## 27 December 2026 — Soviet deployment scheme claims: inferred-date parenthetical removed from `current_activity` (branch poland1939-soviet-maps-2)
+
+**Reason.** `scripts/validate.py` warned on all 112 claims from the undated Soviet deployment scheme (`R2367`, `C15688`–`C15799`) that `current_activity` contains a hedge word ("inferred") and should state only what the source documents, with doubt put in notes. Compared with `main` (`9cd72ff8`), these 112 warnings were the only new validation warnings on this branch.
+
+- **`current_activity`, 97 claims** (deployment areas): old value `Deployment area plotted on Soviet post-campaign deployment scheme (inferred mid-October 1939)`, new value `Deployment area plotted on Soviet post-campaign deployment scheme`.
+- **`current_activity`, 15 claims** (headquarters): old value `Headquarters plotted on Soviet post-campaign deployment scheme (inferred mid-October 1939)`, new value `Headquarters plotted on Soviet post-campaign deployment scheme`.
+- **Reason:** the parenthetical "(inferred mid-October 1939)" hedges the activity text. The full inferred-date annotation stays in each claim's notes (`date` old value none, new value `1939-10-15`, reason inferred mid-October 1939, likely range about 10–24 October 1939, approved by Scott on 27 December 2026). Each changed claim's notes gained a `Review:` sentence recording the old value, the new value and this reason. Claim ids, units, dates, `location_date`, places and confidence are unchanged.
+
 ## 27 December 2026 — Soviet Belorussian and Ukrainian Fronts deployment scheme, inferred mid-October 1939 (prlib 1320106): 112 claims entered (branch poland1939-soviet-maps-2)
 
 **Reason.** Scott, 27 December 2026: "Enter the undated Soviet map's positions at low confidence, with an annotated inferred mid-October date", approving entry of `prlib 1320106` (*Схема дислокации Белорусского и Украинского фронтов*, `R2367`) as a second commit on `poland1939-soviet-maps-2`.

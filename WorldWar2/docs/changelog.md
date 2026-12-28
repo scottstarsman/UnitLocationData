@@ -1,3 +1,36 @@
+## 28 December 2026 — NARA T-311 roll 277 (R788) commanders left out for want of a place (branch nara-t311-277-claims)
+
+**Scope.** On 28 December 2026 Scott approved entering the commanders of NARA T-311 roll 277 (`R788`) whose mentions had been left out or not linked because the page gives no place, including the Canadian commander list on i0279 and the later mentions left out for the same reason. The private page notes stay outside the repo. No claim, place, person, `unit_commander_claims` link, published `valid_from`, claim id, unit or date was changed. No dataset zip was rebuilt.
+
+**Existing tenures updated.** Where the sighting falls inside an existing tenure of the same person and unit, `R788` was added to the tenure's `reference_ids` and the reason was added to its `note`. No date changed.
+- `UC0009` H. D. G. Crerar, `CAN-ARMY-001A` (1944-06-18 to 1944-09-27): i0279, 3.8.1944, "1.kanad.Armee: Gen. Crerar". `reference_ids` old value `R002;R668;R892`, new value `R002;R668;R788;R892`.
+- `UC0017` Charles Foulkes, `CAN-INF-002D` (1944-07-07 to 1944-11-09): i0279, 3.8.1944, "2.kanad.Inf.Div. Gen.Major Folkes". `reference_ids` old value `R001;R002;R668;R670;R782;R889;R890;R891;R892`, new value `R001;R002;R668;R670;R782;R788;R889;R890;R891;R892`.
+- `UC0020` Rodney F. L. Keller, `CAN-INF-003D` (1944-06-06 to 1944-08-17): i0279, 3.8.1944, "3.kanad.Inf.Div. Gen.Major Kellar". `reference_ids` old value `R001;R002;R013;R063;R137;R141;R449;R668;R670;R782;R892`, new value `R001;R002;R013;R063;R137;R141;R449;R668;R670;R782;R788;R892`.
+- `UC0005` G. Kitching, `CAN-ARM-004D` (1944-07-29 to 1944-08-23): i0279, 3.8.1944, "4.kanad.Div. Gen.Major Kitchin". `reference_ids` old value `R002;R404;R668;R670;R891;R892`, new value `R002;R404;R668;R670;R788;R891;R892`.
+- `UC0013` G. G. Simonds, `CAN-COR-002C` (from 1944-06-29, open): i0279, 3.8.1944, "II. kanad. Korps Gen.Ltn. Symonds". `reference_ids` old value `R001;R002;R668;R670;R782;R882;R884;R887;R889;R891;R892`, new value `R001;R002;R668;R670;R782;R788;R882;R884;R887;R889;R891;R892`.
+- `UC0469` R. K. Ross, `UK-INF-053D` (from 1944-06-27, open): i0383, 24.7.1944, captured daily order of the commander of the 53rd English Infantry Division, Major-General R.K. Ross. `reference_ids` old value `R001;R008;R073`, new value `R001;R008;R073;R788`.
+- `UC0635` Manton S. Eddy, `US-INF-009D` (1944-06-10 to 1944-08-24): i0485, 14.7.1944, "Kdr. 9. I.D.: Generalmajor M.S. Eddy". `reference_ids` old value `R001;R002;R008;R105;R112;R372;R382;R446`, new value `R001;R002;R008;R105;R112;R372;R382;R446;R788`.
+- `UC0660` Robert C. Macon, `US-INF-083D` (from 1944-06-18, open): i0485, 14.7.1944, "Kdr. 83. I.D.: Generalmajor Makon". `reference_ids` old value `R001;R002;R008;R098;R366;R408;R446;R567`, new value `R001;R002;R008;R098;R366;R408;R446;R567;R788`.
+- `UC0404` R. E. Urquhart, `UK-ABN-001D` (from 1944-09-18, open): i0681, 29.9.1944, British War Ministry announcement of 28.9.1944 that the commander of the 1st British Airborne Division is General Urquhart. `reference_ids` old value `R002;R668;R894`, new value `R002;R668;R788;R894`.
+- `UC0401` S. Sosabowski, `POL-ABN-001B` (from 1944-09-19, open): i0717, 26.9.1944, prisoner statements, Polish Parachute Brigade (commander Brigadier-General Soborski), committed 20.9., place not known. `reference_ids` old value `R001;R002;R039;R668;R671;R782;R894`, new value `R001;R002;R039;R668;R671;R782;R788;R894`.
+
+**New tenures not entered, because the checks require evidence.** These mentions would need a new tenure, but no existing claim can serve as its evidence:
+- Hoffmeister (`PE0238`), i0279, 3.8.1944, "1.kanad.Div. Gen.Major Hoffmeester" (`CAN-INF-001D`). His only tenure, `UC0008`, is of `CAN-ARM-005D` from 1945-02-28.
+- Burns, i0279, 3.8.1944, "I.kanad.Korps Gen.Ltn. Burns" (`CAN-COR-001C`). He has no person row.
+- Lt-Col. R. G. Byron, i0863, 16.9.1944, commander of 4./7. Royal Dragoon Guards (`UK-ARM-RDG-47`). He has no person row.
+- General Brereton, i1024–i1026, report of 1.9.1944, C-in-C of the 1st Allied Airborne Army (`ALL-FAAA-001A`, a placeholder with no claims). He has no person row.
+
+`scripts/commanders.py` rejects a tenure with no row in `data/unit_commander_claims.csv` ("a tenure needs evidence"). The only claims of these units near these dates have `commander` `unknown`, and an `unknown` claim may be linked only as `asserts_end`. For example, `C16087` (`CAN-INF-001D`, 1944-07-21) fails both as an `unknown` link and because its date is not the tenure's `valid_from`. `UK-ARM-RDG-47` has only `C17503`, `C17482` and `C17061`, all `unknown`; `CAN-COR-001C` has no claim before 1945; `ALL-FAAA-001A` has none. No claim was given a commander and no placeless claim was created. No person or tenure id was used; the next free ids stay `PE0748`, `UC0850` and `G421`.
+
+**Not entered, for other reasons.**
+- Keller (i0890, 14.9.1944) and Kitchenhead/Kitching (i0928, 10.9.1944): the sightings fall after the recorded tenures `UC0020` (to 1944-08-17) and `UC0005` (to 1944-08-23), and later commanders are recorded. No dates changed.
+- Lt-Col. M. Rottert (i0703, 27.9.1944): named as commandant of the headquarters (`Kommandant des H.Qu.`) of the 1st Polish Independent Parachute Brigade, not as its commander.
+- Captain Brock (i0741, 24.9.1944): the divisional Ic (intelligence officer) of the 52nd Division, not its commander.
+- Captain Gray (i0747, 24.9.1944): "leader of the encircled group"; no unit is named.
+- Colonel Frost (i0789, 21.9.1944): taken prisoner wounded, "who formed the backbone of the defence"; the page does not name the unit he commanded.
+- General Browning (i0689, 29.9.1944): American prisoners "stand under the supreme command of General Browning"; no unit of his is named. On i1024–i1026 he is the deputy of the 1st Allied Airborne Army, not its commander.
+- Stillwell (i0938), Leclerc (i1035), Maddox and Hardy (i0947) and the unnamed commander of the 3rd Cavalry Group were left out in chunk 5 for reasons other than a missing place, and are unchanged.
+
 ## 28 December 2026 — NARA T-311 roll 277 (R788) claims, build refresh (branch nara-t311-277-claims)
 
 `build/`, `data/references.csv`, `docs/coverage.md` and `docs/review/` regenerated once for the five roll 277 chunk commits (`cb3cca67`, `e02145a2`, `77543c9a`, `d3aa450d`, `abcd9428`). No data row changed in this commit. No dataset zip was rebuilt.

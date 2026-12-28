@@ -7691,13 +7691,16 @@ def scenario_340_commanders_table():
     # A retired tenure id (data/retired_tenures.csv, roadmap 431) is not reused, so the highest id is rows + retired.
     n_retired_uc = len(list(common.read_dicts(os.path.join(common.ROOT, 'data', 'retired_tenures.csv'))[1]))
     last_uc = 'UC%04d' % (n_tenures + n_retired_uc)
+    import people_tables as peopletables
+    used_people = {r['person_id'] for r in tenures} | peopletables.used_people()
     expect(s + ': unique people PE0001-%s and no unused person' % last_pe,
            (len(people), len({r['person_id'] for r in people.values()}), min(people), max(people),
-            set(people) - {r['person_id'] for r in tenures}),
+            set(people) - used_people),
            (n_people, n_people, 'PE0001', last_pe, set()))
-    expect(s + ': tenures UC0001-%s, each with at least one link' % last_uc,
+    linked_tids = {l['tenure_id'] for l in links}
+    expect(s + ': tenures UC0001-%s, each with a link or source_locator' % last_uc,
            (len(tenures), min(r['tenure_id'] for r in tenures), max(r['tenure_id'] for r in tenures),
-            {r['tenure_id'] for r in tenures} - {l['tenure_id'] for l in links}),
+            {r['tenure_id'] for r in tenures if r['tenure_id'] not in linked_tids and not (r.get('source_locator') or '').strip()}),
            (n_tenures, 'UC0001', last_uc, set()))
     # Multi-unit officers
     bradley = person_named('Omar', 'Bradley')

@@ -97,7 +97,7 @@ Computed from the data by `python scripts/review_sample.py --counts`; the block 
 | references (`data/references.csv`, generated) | 2360, of which 1832 cited by at least one claim (the others are cited by units or operations) |
 | claim-reference roles (`data/claim_reference_roles.csv`) | 82 |
 | nationalities / retired claim ids / claim-key exceptions | 43 / 30 / 197 |
-| controlled vocabularies in `schema/vocabularies.json` | 69 |
+| controlled vocabularies in `schema/vocabularies.json` | 74 |
 
 Claims by nationality: Germany 6272, US 5324, UK 3316, Canada 822, Soviet Union 583, France 464, Poland 454, Japan 242, Netherlands 52, Belgium 42, Czechoslovakia 27, Norway 19, Australia 17, Switzerland 11, New Zealand 9, Slovakia 5, Greece 2, Allied 1.
 

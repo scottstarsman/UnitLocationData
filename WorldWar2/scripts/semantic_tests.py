@@ -8350,9 +8350,10 @@ def scenario_366_us_branch_armored():
     # Changed 28 December 2026 (NARA T-311 roll 277 claims chunk 2): old expected count 30, new value 33, reason: chunk 2 added 3 US armoured units with branch Armored (US-ARM-033R, US-AFA-094, US-AIB-053).
     # Changed 28 December 2026 (NARA T-311 roll 277 claims chunk 3): old expected count 33, new value 36, reason: chunk 3 added 3 US armoured units with branch Armored (US-REC-083, US-TKB-741, US-TKB-749).
     # Changed 28 December 2026 (NARA T-311 roll 277 claims chunk 4): old expected count 36, new value 45, reason: chunk 4 added 9 US armoured units with branch Armored (US-AFA-071, US-AFA-108, US-AIR-036R, US-ARM-067R, US-REC-085, US-TKB-010, US-TKB-081, US-TKB-191, US-TKB-759).
-    expect(s + ': 45 US units have branch Armored and none have Armoured',
+    # Changed 28 December 2026 (NARA T-311 roll 277 claims chunk 5): old expected count 45, new value 61, reason: chunk 5 added 16 US armoured units with branch Armored (US-AFA-440, US-AFA-489, US-AIB-023, US-AIB-038, US-AIB-048, US-AIR-048R, US-ARM-006B, US-ARM-040R, US-CCA-007D, US-CCB-004D, US-CCB-007D, US-ENG-033, US-FA-391, US-TKB-702, US-TKB-745, US-TKB-746).
+    expect(s + ': 61 US units have branch Armored and none have Armoured',
            (len(us), {u['branch'] for u in us}),
-           (45, {'Armored'}))
+           (61, {'Armored'}))
     expect(s + ': the 2nd Armored Division keeps its unit id and is Armored',
            (units['US-ARM-002D']['unit_id'], units['US-ARM-002D']['branch'], units['US-ARM-002D']['unit_name']),
            ('US-ARM-002D', 'Armored', '2nd Armored Division'))

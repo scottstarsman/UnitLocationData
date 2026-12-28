@@ -1,3 +1,17 @@
+## 27 December 2026 — Meltyukhov unit strength, 17 and 21 September 1939: 12 strength rows entered (branch poland1939-meltyukhov-strength-losses)
+
+**Reason.** Scott, 27 December 2026: "Let's do the first task", approving entry of strength, losses, and captures from the existing Meltyukhov notes. First commit: unit strength. Meltyukhov (`R2257`) is the source of every row. `data/unit_strength.csv` has no notes column, and the schema was not changed, so the annotations for these rows are kept here.
+
+- **Unit (`data/units.csv`):** added placeholder `SOV-KMG`, Cavalry-Mechanized Group (KMG, Belorussian Front). Old value none, new value this row; reason: Table 28 gives the KMG strength, and `unit_strength.unit_id` must name a unit in `units.csv`. `echelon`: old value none, new value `army`; reason: Table 28 lists the KMG beside the armies, and it commanded corps. `record_status` `placeholder`: no location claim.
+- **Strength rows (`data/unit_strength.csv`):** old value header only, new value `STR0001`–`STR0012`.
+  - `STR0001`–`STR0011`, 17 September 1939, from Table 28 (p. 300): Third Army 121,968 personnel, 752 guns and mortars, 743 tanks; Eleventh Army 90,000, 520, 265; KMG 65,595, 1,234, 834; Tenth Army 42,135, 330, 28; Fourth Army 40,365, 184, 508; separate 23rd Rifle Corps 18,547, 147, 28; Belorussian Front 378,610, 3,167, 2,406; Fifth Army 80,844, 635, 522; Sixth Army 80,834, 630, 675; Twelfth Army 77,300, 527, 1,133; Ukrainian Front 238,978, 1,792, 2,330. `scope` `whole_unit`. `basis` `reported_actual`, except the Eleventh Army.
+  - `STR0002` Eleventh Army `basis`: old value none, new value `estimate`; reason: the table marks its personnel and guns and mortars with an asterisk, "figures are estimates". Its 265 tanks are not marked.
+  - `STR0012`, Chuvakin's detachment (`SOV-DET-CHUVAKIN`), 21 September 1939 (p. 333): 470 men, 252 rifles, 74 machine guns, 46 guns, 34 BT-7 tanks, 6 armoured cars, 34 motor vehicles. `basis` `reported_actual`, `scope` `whole_unit`.
+  - `source_perspective` left blank on every row, as on the Meltyukhov claims.
+- **Not entered:** the Table 28 "Total" row (617,588 personnel), which sums both fronts and names no unit; formation counts on p. 298; the air forces' 3,298 aircraft; border-guard and Vilno garrison strengths, which have no unit record; the Polesie Operational Group's about 18,000 men, which has no date; detachment sizes that describe composition only.
+- **Build:** `build/` files and `docs/review` regenerated.
+- **Not changed:** no existing claim id, unit, date or `valid_from`; no dataset zip rebuilt.
+
 ## 27 December 2026 — Meltyukhov smaller Soviet units, September–October 1939: 65 claims entered (branch poland1939-meltyukhov-small-units)
 
 **Reason.** Scott, 27 December 2026: "Go ahead with your recommendation", approving entry of the smaller Soviet units (regiments, battalions, detachments) from the existing Meltyukhov notes: section B of the remaining-pages candidate list (pp. 298–302, 317–325, 333–350, 358–372) and section B of the sample candidate list (pp. 303–316), checked against the per-page notes. Meltyukhov (`R2257`) stays at confidence `0.5` or below. Detachments that are not named, sustained formations are recorded on their parent unit, with the detachment named in `location_qualifier` and `notes` (schema rule for split-unit detachments, 27 November 2026).

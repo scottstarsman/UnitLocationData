@@ -6,10 +6,10 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 
 | Domain | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---:|---:|---:|---:|---:|---:|
-| ground | 34 | 2 | 1059 | 1095 | 288 | 11917 |
+| ground | 35 | 2 | 1059 | 1096 | 288 | 11917 |
 | air | 20 | 0 | 1361 | 1381 | 608 | 2505 |
 | naval | 62 | 0 | 928 | 990 | 343 | 1194 |
-| **All** | **116** | **2** | **3348** | **3466** | **1239** | **15616** |
+| **All** | **117** | **2** | **3348** | **3467** | **1239** | **15616** |
 
 | Domain | Nationality | Echelon | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---|---|---:|---:|---:|---:|---:|---:|
@@ -56,7 +56,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | Slovakia | division | 0 | 0 | 3 | 3 | 0 | 3 |
 | ground | Slovakia | brigade | 1 | 0 | 0 | 1 | 0 | 0 |
 | ground | Soviet Union | army_group | 0 | 0 | 2 | 2 | 0 | 2 |
-| ground | Soviet Union | army | 0 | 0 | 7 | 7 | 0 | 13 |
+| ground | Soviet Union | army | 1 | 0 | 7 | 8 | 0 | 13 |
 | ground | Soviet Union | corps | 0 | 0 | 14 | 14 | 0 | 78 |
 | ground | Soviet Union | division | 0 | 0 | 60 | 60 | 0 | 126 |
 | ground | Soviet Union | brigade | 0 | 0 | 16 | 16 | 0 | 81 |
@@ -140,7 +140,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | naval | US | naval_division | 0 | 0 | 21 | 21 | 0 | 21 |
 | naval | US | task_force | 0 | 0 | 6 | 6 | 0 | 10 |
 | naval | US | task_group | 14 | 0 | 14 | 28 | 0 | 15 |
-| **All** | | | **116** | **2** | **3348** | **3466** | **1239** | **15616** |
+| **All** | | | **117** | **2** | **3348** | **3467** | **1239** | **15616** |
 
 ## Operations
 

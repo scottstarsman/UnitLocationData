@@ -130129,8 +130129,8 @@
     "precision_km": 10,
     "country": "UA",
     "region": "Ternopil Oblast",
-    "claims_count": 2,
-    "claims_ground": 2,
+    "claims_count": 4,
+    "claims_ground": 4,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -130152,8 +130152,8 @@
     "precision_km": 5,
     "country": "UA",
     "region": "Ivano-Frankivsk Oblast",
-    "claims_count": 5,
-    "claims_ground": 5,
+    "claims_count": 7,
+    "claims_ground": 7,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -130267,8 +130267,8 @@
     "precision_km": 5,
     "country": "UA",
     "region": "Ivano-Frankivsk Oblast",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 3,
+    "claims_ground": 3,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -134407,8 +134407,8 @@
     "precision_km": 5,
     "country": "UA",
     "region": "Lviv Oblast",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -134800,6 +134800,52 @@
     "region": "Dnipropetrovsk Oblast",
     "claims_count": 1,
     "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.79252,
+     49.01606
+    ]
+   },
+   "properties": {
+    "place_id": "PL5886",
+    "name": "Chortkiv (Chortkov)",
+    "alt_names": "Czortków; Chortkov; Chortkiv; Чортков",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "UA",
+    "region": "Ternopil Oblast",
+    "claims_count": 0,
+    "claims_ground": 0,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.38997,
+     49.06305
+    ]
+   },
+   "properties": {
+    "place_id": "PL5887",
+    "name": "Buchach (Buczacz)",
+    "alt_names": "Buczacz; Buchach; Бучач",
+    "kind": "point",
+    "precision_km": 3,
+    "country": "UA",
+    "region": "Ternopil Oblast",
+    "claims_count": 0,
+    "claims_ground": 0,
     "claims_air": 0,
     "claims_naval": 0
    }

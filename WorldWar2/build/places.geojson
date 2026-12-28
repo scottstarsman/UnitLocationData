@@ -89994,8 +89994,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Podlaskie",
-    "claims_count": 12,
-    "claims_ground": 12,
+    "claims_count": 15,
+    "claims_ground": 15,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -91351,8 +91351,8 @@
     "precision_km": 3,
     "country": "BY",
     "region": "Brest Region",
-    "claims_count": 12,
-    "claims_ground": 12,
+    "claims_count": 14,
+    "claims_ground": 14,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -113661,8 +113661,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Masovian",
-    "claims_count": 19,
-    "claims_ground": 17,
+    "claims_count": 23,
+    "claims_ground": 21,
     "claims_air": 2,
     "claims_naval": 0
    }
@@ -114075,8 +114075,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Warmian-Masurian",
-    "claims_count": 3,
-    "claims_ground": 3,
+    "claims_count": 4,
+    "claims_ground": 4,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -114121,8 +114121,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Masovian",
-    "claims_count": 3,
-    "claims_ground": 3,
+    "claims_count": 6,
+    "claims_ground": 6,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -114190,8 +114190,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Masovian",
-    "claims_count": 11,
-    "claims_ground": 11,
+    "claims_count": 14,
+    "claims_ground": 14,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -114328,8 +114328,8 @@
     "precision_km": 3,
     "country": "BY",
     "region": "Grodno Region",
-    "claims_count": 12,
-    "claims_ground": 12,
+    "claims_count": 13,
+    "claims_ground": 13,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -115524,8 +115524,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Masovian",
-    "claims_count": 3,
-    "claims_ground": 3,
+    "claims_count": 4,
+    "claims_ground": 4,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -115800,8 +115800,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Lublin",
-    "claims_count": 4,
-    "claims_ground": 4,
+    "claims_count": 5,
+    "claims_ground": 5,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -116030,8 +116030,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Podlaskie",
-    "claims_count": 2,
-    "claims_ground": 2,
+    "claims_count": 3,
+    "claims_ground": 3,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -116375,8 +116375,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Podlaskie",
-    "claims_count": 4,
-    "claims_ground": 4,
+    "claims_count": 5,
+    "claims_ground": 5,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -120101,8 +120101,8 @@
     "precision_km": 3,
     "country": "PL",
     "region": "Masovian",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -131187,8 +131187,8 @@
     "precision_km": 5,
     "country": "BY",
     "region": "Minsk Region",
-    "claims_count": 0,
-    "claims_ground": 0,
+    "claims_count": 2,
+    "claims_ground": 2,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -133736,6 +133736,282 @@
     "place_id": "PL5839",
     "name": "Wisznice",
     "alt_names": "Vishnitse; Вишнице",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "PL",
+    "region": "Lublin",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.9,
+     52.8
+    ]
+   },
+   "properties": {
+    "place_id": "PL5840",
+    "name": "Ostrów Mazowiecka",
+    "alt_names": "Ostrow Mazowiecka; Ostrow",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.37056,
+     52.62306
+    ]
+   },
+   "properties": {
+    "place_id": "PL5841",
+    "name": "Płońsk",
+    "alt_names": "Plonsk",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.03444,
+     52.46194
+    ]
+   },
+   "properties": {
+    "place_id": "PL5842",
+    "name": "Zegrze",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.03361,
+     52.42444
+    ]
+   },
+   "properties": {
+    "place_id": "PL5843",
+    "name": "Nieporęt",
+    "alt_names": "Nieporet",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.1,
+     52.33333
+    ]
+   },
+   "properties": {
+    "place_id": "PL5844",
+    "name": "Marki",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.56667,
+     52.18333
+    ]
+   },
+   "properties": {
+    "place_id": "PL5845",
+    "name": "Mińsk Mazowiecki",
+    "alt_names": "Minsk Mazowiecki",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.81167,
+     52.20833
+    ]
+   },
+   "properties": {
+    "place_id": "PL5846",
+    "name": "Kałuszyn",
+    "alt_names": "Kaluszyn",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.26667,
+     52.11667
+    ]
+   },
+   "properties": {
+    "place_id": "PL5847",
+    "name": "Otwock",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "PL",
+    "region": "Masovian",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.21667,
+     53.46667
+    ]
+   },
+   "properties": {
+    "place_id": "PL5848",
+    "name": "Janów, Podlaskie",
+    "alt_names": "Janów (Sokółka County)",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "PL",
+    "region": "Podlaskie",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.20444,
+     53.205
+    ]
+   },
+   "properties": {
+    "place_id": "PL5849",
+    "name": "Wasilków",
+    "alt_names": "Wasilkow",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "PL",
+    "region": "Podlaskie",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.38056,
+     52.36861
+    ]
+   },
+   "properties": {
+    "place_id": "PL5850",
+    "name": "Vysokaye (Wysokie Litewskie)",
+    "alt_names": "Wysokie Litewskie; Высокое",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "BY",
+    "region": "Brest Region",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.21056,
+     52.19583
+    ]
+   },
+   "properties": {
+    "place_id": "PL5851",
+    "name": "Janów Podlaski",
+    "alt_names": "Janow Podlaski",
     "kind": "point",
     "precision_km": 5,
     "country": "PL",

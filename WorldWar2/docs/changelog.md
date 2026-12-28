@@ -31,6 +31,25 @@
 - General Browning (i0689, 29.9.1944): American prisoners "stand under the supreme command of General Browning"; no unit of his is named. On i1024–i1026 he is the deputy of the 1st Allied Airborne Army, not its commander.
 - Stillwell (i0938), Leclerc (i1035), Maddox and Hardy (i0947) and the unnamed commander of the 3rd Cavalry Group were left out in chunk 5 for reasons other than a missing place, and are unchanged.
 
+## 2026-12-28 — People, staff appointments and person activities schema and initial R788 rows (branch `people-activities-schema`)
+
+Implemented the Scott-approved people, staff appointments and person activities schema proposal (28 December 2026):
+
+- **Schema, checks, build and docs (commit 1):**
+  - Added optional `source_locator` to `data/unit_commanders.csv`, `schema/unit_commanders.schema.json` and `build/unit_commanders.csv`; updated `scripts/commanders.py` so a tenure without a linked claim is valid when `source_locator` cites at least one reference in `reference_ids` (option a), and is treated as observation-only in overlap checks.
+  - Added `data/staff_appointments.csv` (`SA0001`+), `data/person_activities.csv` (`PA0001`+) and `data/person_identity_links.csv` with Frictionless Table Schemas and controlled vocabularies (`staff_role`, `person_activity_type`, `date_precision`, `identity_confidence`, `person_identity_relation`).
+  - Added `scripts/people_tables.py`, wired into `scripts/validate.py`, `scripts/commanders.py`, `scripts/check_other_ids.py` (`SA`, `PA` and conflict groups) and `scripts/build.py`. Documented rules, entry threshold (field officer+, 2+ sources, or notable act), postwar writings, and deferred pre-publication sensitivity policy in `schema/README.md`, `CONTRIBUTING.md` and `docs/methodology.md`.
+- **7 new people `PE0748`–`PE0754`** (old value none, new value these rows; all from `R788`): `PE0748` Burns (Canada, `surname_only`, i0279), `PE0749` R. G. Byron (UK, `full`, i0863), `PE0750` Brereton (US, `surname_only`, i1024–i1026), `PE0751` M. Rottert (Poland, `full`, i0703), `PE0752` Brock (UK, `surname_only`, i0741), `PE0753` Frost (UK, `surname_only`, i0789), `PE0754` R. Hollinshead (UK, `full`, i0863).
+- **5 new source-cited commander tenures `UC0850`–`UC0854`** (old value none, new value these rows; all `R788`):
+  - `UC0850` `CAN-INF-001D` `PE0238` Hoffmeister (`commander`, `1944-08-03`, i0279): inferred `valid_to` old value blank, new value `1945-03-22` (`valid_to_earliest` `1944-08-03`, `inferred_from_next_claim`, `change_undated` `true`), reason: closed the day before next recorded commander H. W. Foster (`UC0016`, from `1945-03-23`) under CM3.
+  - `UC0851` `CAN-COR-001C` `PE0748` Burns (`commander`, `1944-08-03`, i0279): inferred `valid_to` old value blank, new value `1945-02-23` (`valid_to_earliest` `1944-08-03`, `inferred_from_next_claim`, `change_undated` `true`), reason: closed the day before next recorded commander C. Foulkes (`UC0012`, from `1945-02-24`) under CM3.
+  - `UC0852` `UK-ARM-RDG-47` `PE0749` R. G. Byron (`commander`, `1944-09-16`, open, i0863).
+  - `UC0853` `ALL-FAAA-001A` `PE0750` Brereton (`commander`, `1944-09-01`, open, i1024–i1026).
+  - `UC0854` `ALL-FAAA-001A` `PE0058` F. A. M. Browning (`deputy_commander`, `1944-09-01`, open, i1024–i1026; distinct unit from `UC0403` `UK-ABN-001C`).
+- **3 new staff appointments `SA0001`–`SA0003`** (old value none, new value these rows; all `R788`): `SA0001` `POL-ABN-001B` `PE0751` M. Rottert (`headquarters_commandant`, `1944-09-27`, i0703), `SA0002` `UK-INF-052D` `PE0752` Brock (`intelligence_officer`, `1944-09-24`, i0741), `SA0003` `UK-ARM-RDG-47` `PE0754` R. Hollinshead (`adjutant`, `1944-09-16`, i0863).
+- **3 new person activities `PA0001`–`PA0003`** (old value none, new value these rows; all `R788`): `PA0001` `PE0753` Frost (`captured`, `1944-09-21`, `probable`, i0789), `PA0002` `PE0752` Brock (`captured`, `1944-09-24`, `UK-INF-052D`, `certain`, i0741), `PA0003` `PE0753` Frost (`wounded`, `1944-09-21`, `probable`, i0789).
+- **1 person identity link** (old value none, new value this row): `PE0526` / `PE0746` `not_same_person` (US Maxwell D. Taylor vs UK Lt.-Col. Taylor, 15th/19th Hussars, `R788` i0902).
+
 ## 28 December 2026 — NARA T-311 roll 277 (R788) claims, build refresh (branch nara-t311-277-claims)
 
 `build/`, `data/references.csv`, `docs/coverage.md` and `docs/review/` regenerated once for the five roll 277 chunk commits (`cb3cca67`, `e02145a2`, `77543c9a`, `d3aa450d`, `abcd9428`). No data row changed in this commit. No dataset zip was rebuilt.

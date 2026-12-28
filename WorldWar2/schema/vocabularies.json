@@ -992,5 +992,71 @@
       "inferred_end": "The covering tenure's valid_to_basis is inferred or inferred_from_next_claim, and the start is not inferred.",
       "inferred_start_end": "Both the start and the end of the covering tenure are inferred (claim_date or inferred start, and inferred or inferred_from_next_claim end)."
     }
+  },
+  "staff_role": {
+    "description": "Staff appointment role on a unit headquarters (data/staff_appointments.csv staff_role). Command roles, including deputy_commander, stay in data/unit_commanders.csv.",
+    "values": {
+      "chief_of_staff": "Chef des Generalstabes, Chef des Stabes, Ia as chief of staff at division level; US Chief of Staff; British/Canadian BGS or GSO 1 as chief of staff; French chef d'etat-major. Exclusive slot per unit.",
+      "deputy_chief_of_staff": "stellvertretender Chef; Deputy Chief of Staff; deputy BGS. Non-exclusive.",
+      "operations_officer": "Ia (Fuhrungsabteilung); US G-3 / S-3; British/Canadian GSO 1/2/3 (Ops); French 3e bureau. Exclusive slot per unit.",
+      "quartermaster": "Ib (Versorgung), Quartiermeister; US G-4 / S-4; British/Canadian AA&QMG, DAQMG; French 4e bureau. Exclusive slot per unit.",
+      "intelligence_officer": "Ic; US G-2 / S-2; British/Canadian GSO (Int), IO; French 2e bureau. Exclusive slot per unit.",
+      "training_officer": "Id (Ausbildung).",
+      "personnel_officer": "IIa (Adjutant, personnel); US G-1 / S-1; British/Canadian A/AG branch, DAAG. Exclusive slot per unit.",
+      "adjutant": "Adjutant. Exclusive slot per unit.",
+      "liaison_officer": "Verbindungsoffizier (VO); Liaison officer; officier de liaison. Non-exclusive.",
+      "signals_officer": "Nachrichtenfuhrer; Signal officer; CSO.",
+      "headquarters_commandant": "Kommandant des Hauptquartiers; HQ commandant; Camp commandant.",
+      "aide_de_camp": "Ordonnanzoffizier; Aide; ADC. Non-exclusive.",
+      "other_staff": "Any other staff post; role_as_stated records the post as named by the source. Non-exclusive."
+    }
+  },
+  "person_activity_type": {
+    "description": "Kind of dated person activity (data/person_activities.csv activity_type). Covers wartime acts and postwar writings (books, memoirs).",
+    "values": {
+      "captured": "Taken prisoner.",
+      "wounded": "Wounded in action or injured.",
+      "killed": "Killed in action or died of wounds in action.",
+      "missing": "Reported missing.",
+      "died": "Died (not in action).",
+      "escaped": "Escaped from captivity or encirclement.",
+      "released_or_exchanged": "Released from captivity or exchanged.",
+      "decorated": "Awarded a decoration or medal.",
+      "promoted": "Promoted in rank.",
+      "demoted_or_dismissed": "Demoted, relieved or dismissed.",
+      "appointed": "Appointed to a post outside the command and staff tables.",
+      "transferred": "Transferred between units or postings.",
+      "wrote_report": "Wrote a wartime report, manuscript, postwar book or memoir.",
+      "signed_document": "Signed an order, report or other document.",
+      "interrogated": "Questioned as a prisoner or gave a recorded statement.",
+      "observed_at_place": "Observed or recorded at a place.",
+      "other": "Any other dated activity; description says what."
+    }
+  },
+  "date_precision": {
+    "description": "Precision of a dated person activity (data/person_activities.csv date_precision).",
+    "values": {
+      "day": "Known to the calendar day (YYYY-MM-DD).",
+      "month": "Known to the month; date is the first day of the month and date_latest is the last day.",
+      "year": "Known to the year; date is YYYY-01-01 and date_latest is YYYY-12-31.",
+      "range": "Bounded date range from date to date_latest.",
+      "approximate": "Approximate date; note or description explains the uncertainty."
+    }
+  },
+  "identity_confidence": {
+    "description": "Confidence that a source mention refers to the linked person_id (data/person_activities.csv identity_confidence).",
+    "values": {
+      "certain": "Full name or initials with matching unit, role, or explicit source identification.",
+      "probable": "Strong match from name plus context, though one element (such as unit or given name) is unstated.",
+      "possible": "Plausible match only (for example a surname-only mention of a common name)."
+    }
+  },
+  "person_identity_relation": {
+    "description": "Relationship between two separate person rows in data/person_identity_links.csv.",
+    "values": {
+      "same_person_probable": "Two person rows are probably the same individual, kept separate until evidence confirms a merge.",
+      "same_person_possible": "Two person rows may be the same individual, kept separate for lack of confirming evidence.",
+      "not_same_person": "Two person rows with similar or identical names are explicitly distinct individuals."
+    }
   }
 }

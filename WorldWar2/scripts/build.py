@@ -437,6 +437,10 @@ def outputs():
     for _t in sidetables.TABLES:   # data/losses_and_captures, unit_strength, events (22 December 2026): verbatim copies
         if os.path.isfile(sidetables.path(_t)):
             out[_t + '.csv'] = open(sidetables.path(_t), 'rb').read()   # data/missions (J1); never part of the claims or relations
+    import people_tables as peopletables  # noqa: E402
+    for _t in peopletables.TABLES:   # data/staff_appointments, person_activities, person_identity_links (28 December 2026): verbatim copies
+        if os.path.isfile(peopletables.path(_t)):
+            out[_t + '.csv'] = open(peopletables.path(_t), 'rb').read()
     crel = command_relations.load()
     all_rel = command_relations.derived_rows(crel, all_units, rows, None)
     organic_rel = command_relations.derived_rows(crel, all_units, rows, None, organic=True)

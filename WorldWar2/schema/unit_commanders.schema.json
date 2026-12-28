@@ -3,10 +3,19 @@
   "name": "unit_commanders",
   "title": "Unit commander tenures (data/unit_commanders.csv)",
   "description": "Hand-maintained. One row per sourced tenure: one person, one unit, one role, one interval. Modelled on data/command_relations.csv. A claim that names a commander on date X is evidence that the person was in command on X; it is not, by itself, evidence that the person took command on X or left command on X (valid_from_basis claim_date). Tenure ids UC0001 onward are never reused or renumbered. Evidence claims are in data/unit_commander_claims.csv.",
-  "missingValues": [""],
+  "missingValues": [
+    ""
+  ],
   "primaryKey": "tenure_id",
   "uniqueTogether": [
-    ["unit_id", "person_id", "role", "valid_from", "valid_to", "status"]
+    [
+      "unit_id",
+      "person_id",
+      "role",
+      "valid_from",
+      "valid_to",
+      "status"
+    ]
   ],
   "foreignKeys": [
     {
@@ -200,6 +209,11 @@
       "name": "note",
       "type": "string",
       "description": "What the sources say, including same-day handovers and open disagreements."
+    },
+    {
+      "name": "source_locator",
+      "type": "string",
+      "description": "Optional page, chapter or section per reference: `R788: image 279 (NAID 272193915), frame 000274`. Required when the tenure has no linked claim in data/unit_commander_claims.csv; only ids listed in reference_ids may appear."
     }
   ]
 }

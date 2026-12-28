@@ -113,12 +113,16 @@ def claim_groups_from_files():
 
 
 def all_conflict_groups_from_files():
-    """Every G#### used on claims, missions or commander tenures in the working tree."""
+    """Every G#### used on claims, missions, commander tenures, staff appointments or person activities in the working tree."""
     return merge_groups(
         claim_groups_from_files(),
         groups_from_glob(os.path.join(common.ROOT, 'data', 'missions', '*', '*.csv'), 'mission_id'),
         groups_from_rows(common.read_dicts(os.path.join(common.ROOT, 'data', 'unit_commanders.csv'))[1], 'tenure_id')
         if os.path.isfile(os.path.join(common.ROOT, 'data', 'unit_commanders.csv')) else {},
+        groups_from_rows(common.read_dicts(os.path.join(common.ROOT, 'data', 'staff_appointments.csv'))[1], 'appointment_id')
+        if os.path.isfile(os.path.join(common.ROOT, 'data', 'staff_appointments.csv')) else {},
+        groups_from_rows(common.read_dicts(os.path.join(common.ROOT, 'data', 'person_activities.csv'))[1], 'activity_id')
+        if os.path.isfile(os.path.join(common.ROOT, 'data', 'person_activities.csv')) else {},
     )
 
 
@@ -136,6 +140,10 @@ def all_conflict_groups_from_base(rev, prefix):
     groups = groups_from_text(old_claims or '', 'claim_id')
     tens = show(rev, prefix, os.path.join('data', 'unit_commanders.csv'), optional=True)
     groups = merge_groups(groups, groups_from_text(tens or '', 'tenure_id'))
+    staff = show(rev, prefix, os.path.join('data', 'staff_appointments.csv'), optional=True)
+    groups = merge_groups(groups, groups_from_text(staff or '', 'appointment_id'))
+    acts = show(rev, prefix, os.path.join('data', 'person_activities.csv'), optional=True)
+    groups = merge_groups(groups, groups_from_text(acts or '', 'activity_id'))
     # cwd is WorldWar2/; ls-tree of a revision lists paths relative to this prefix, so
     # "data/missions/..." (not "WorldWar2/data/missions/..."). The pathspec -- form is
     # reliable; "rev:WorldWar2/data/missions" is empty from this cwd.
@@ -180,6 +188,8 @@ def main():
         ('TO&E assignments', 'data/unit_toe.csv', 'assignment_id', ['unit_id', 'template_id'], 'UT', 4),
         ('aircraft types', 'data/aircraft_types.csv', 'type_id', ['designation'], 'AT', 3),
         ('ship classes', 'data/ship_classes.csv', 'class_id', ['class_name'], 'SC', 3),
+        ('staff appointments', 'data/staff_appointments.csv', 'appointment_id', ['unit_id', 'person_id', 'staff_role'], 'SA', 4),
+        ('person activities', 'data/person_activities.csv', 'activity_id', ['person_id', 'activity_type', 'date'], 'PA', 4),
     ]
 
     merges_txt = show(a.base, prefix, os.path.join('data', 'place_merges.csv'), optional=True)

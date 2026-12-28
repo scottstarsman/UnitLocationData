@@ -2,7 +2,7 @@
   "schema_version": "1.1.0",
   "data_version": "1.1.0-rc1",
   "generated_at": "2026-11-24T00:00:00Z",
-  "source_tree_sha256": "dfeac2f24808e303382ced11138a75f93c7eb578c9e7732d2ebdc912f440ad76",
+  "source_tree_sha256": "377280186961aa067ec7917f2c22630f9d235a0a5dcc709cc887fc50ac70734d",
   "license": "CC-BY-SA-4.0",
   "citation": {
     "file": "CITATION.cff",
@@ -13,14 +13,14 @@
   "files": [
     {
       "path": "data/references.csv",
-      "bytes": 1540247,
-      "sha256": "50862e0b29059b73d15ffbb51fcd08a0c37f8a18ad3cfb028e34e8d845e40df4",
-      "rows": 2358
+      "bytes": 1541253,
+      "sha256": "180c7358df324d1b45c6c9b4c860a22600c1be4535633e507434a89777624e9c",
+      "rows": 2359
     },
     {
       "path": "docs/coverage.md",
-      "bytes": 10849,
-      "sha256": "55e869d44d24f9a6dee27bcea11d6ad1717724df37b11aab9f93ca4d24634212"
+      "bytes": 10850,
+      "sha256": "14882dcd49bed6a1fb7c9fd211a457ddb797c3a4f2b35577ea38c8cf13679aa2"
     },
     {
       "path": "build/aircraft_types.csv",
@@ -30,27 +30,27 @@
     },
     {
       "path": "build/all_claims.csv",
-      "bytes": 34039997,
-      "sha256": "995344fe9c4361d0c3004f6e92d1694af2e8e596935b92feb05f43a34f5e2410",
-      "rows": 15771
+      "bytes": 34103956,
+      "sha256": "8df4ee99709bd6e7e2a57ce466b4e3e072d4d47df52b90b3e5b84058fbe1b179",
+      "rows": 15800
     },
     {
       "path": "build/all_claims.json",
-      "bytes": 53763647,
-      "sha256": "ab9716ba5f1d464db0416432b324bb9f01771fc85bf016e1e4588136f1fe8c43",
-      "rows": 15771
+      "bytes": 53863830,
+      "sha256": "eefc8a6b072e6656a62d4fc9d13223049a463b14cebb865cf02bc8ebd41418d9",
+      "rows": 15800
     },
     {
       "path": "build/claim_references.csv",
-      "bytes": 1800273,
-      "sha256": "cc73fed132ad785be572ad584fddd5acb16cb4d9ef850b70eed4a58d3ab9df16",
-      "rows": 35591
+      "bytes": 1803996,
+      "sha256": "4cf900329ed69bd1ab4c68b1e6f3a2b49129e5e7f159bbf0df0f75b4809657c8",
+      "rows": 35668
     },
     {
       "path": "build/claims.geojson",
-      "bytes": 24753918,
-      "sha256": "bf96755ee88b54e7f904bd4ee3e6abf625bf72041f8f661567385a526ded36ee",
-      "features": 15771
+      "bytes": 24802188,
+      "sha256": "15f4aeb5f40b4682b343e1c47b6b02f172cbcb7ce4d70826a2336f15b6d33fed",
+      "features": 15800
     },
     {
       "path": "build/command_relations.csv",
@@ -60,33 +60,33 @@
     },
     {
       "path": "build/coverage.csv",
-      "bytes": 381692,
-      "sha256": "c619c11502f4528872f414e32d1019cccdd151a7a09fbe71a1529b7fc21cec54",
+      "bytes": 381695,
+      "sha256": "0fa72838cd6e4089c98afe0349dee514c58d87b14c91f589e2696bf7eff9f122",
       "rows": 3488
     },
     {
       "path": "build/coverage_by_month.csv",
       "bytes": 14541,
-      "sha256": "5bc01e5749935cb224157bff408ad8b81b64b91bbd24f95c3762ff4dec5706d3",
+      "sha256": "d3dfef7a9f838833f9a1a603ff56c067afe28a6e63c68bcca348340f2e95cfa9",
       "rows": 393
     },
     {
       "path": "build/coverage_by_unit.csv",
-      "bytes": 554720,
-      "sha256": "aa1899649f8d55d360248b99965020de2184627c060d739239e03d187162b81d",
+      "bytes": 554726,
+      "sha256": "affe9f846bf67777393d1cf379870523ba5782347746f2836b155806137ac22b",
       "rows": 3361
     },
     {
       "path": "build/events.csv",
-      "bytes": 18252,
-      "sha256": "7f219efc6c19656f4e3611f30930b581d5b2f1bcf88fd1a4ad86c69bdff6ba74",
-      "rows": 21
+      "bytes": 20891,
+      "sha256": "621cb50dceb33e615fb591957f9f9dbba90940b7211253df3ae761a3bb2d8497",
+      "rows": 24
     },
     {
       "path": "build/losses_and_captures.csv",
-      "bytes": 138830,
-      "sha256": "c3016bb04d4ee227d984fab546272ae1fe8e7cbcfc6807960985af658909a289",
-      "rows": 264
+      "bytes": 152978,
+      "sha256": "a47b60a015ef53e81b357ee626a350717d22f738b4bb518b8be007f9eccecf11",
+      "rows": 280
     },
     {
       "path": "build/missions.csv",
@@ -245,20 +245,20 @@
     },
     {
       "path": "build/operation_units.csv",
-      "bytes": 1600402,
-      "sha256": "e1645a80c4b70ae71f99092c74ab6f74e39f9aebd6e45c47a90dad5f7e507a90",
+      "bytes": 1600420,
+      "sha256": "0f3acce1f3b8c990fe08ca62db3706689729b38e153c4e670cee453d3484feb0",
       "rows": 9790
     },
     {
       "path": "build/operations.csv",
       "bytes": 33227,
-      "sha256": "440032b70bd8f518b311b994a3926083fda803d3fe8415a307e691c2d6e971c2",
+      "sha256": "39fd0524c8e69c2bb6299c29f9f5c0e2ebec8ea25a518208e2dba03c0dcca71b",
       "rows": 97
     },
     {
       "path": "build/operations.geojson",
       "bytes": 147629,
-      "sha256": "f5136e0c88d281f602311942c37d3db99c4140bb9f1b304dc8521f735ef4412d",
+      "sha256": "826dcceb04df396aded206491493566089193f6115449e6951c15d2c7a4f73e6",
       "features": 97
     },
     {
@@ -275,20 +275,20 @@
     },
     {
       "path": "build/places.csv",
-      "bytes": 1502813,
-      "sha256": "cfd375ee0db5dc03e96847caa7fcc4019dd8771ee2d1105991d869680f6fa050",
-      "rows": 5863
+      "bytes": 1508384,
+      "sha256": "ee85cce27ce3c63479aa0d3e54edfd9e31e91d6cbc69e27908c36317f48e55af",
+      "rows": 5880
     },
     {
       "path": "build/places.geojson",
-      "bytes": 2539485,
-      "sha256": "fc59dc999bc2ee4423d63bdadeed638f4591e6f7c2adf59f2c9469daa0dff958",
-      "features": 5863
+      "bytes": 2547406,
+      "sha256": "e58f80b8fa8aee78343b431a036531fc1d86542122f918ac1580ff5cd10e6180",
+      "features": 5880
     },
     {
       "path": "build/review_queue.csv",
-      "bytes": 958082,
-      "sha256": "3bba89d8c14503b66f122d0c8e655c3ec26d2940860714b3a315533fa1a1390c",
+      "bytes": 958004,
+      "sha256": "5e21b7592e815ad7a209f16d97ef452ca8028b619b4b59697e0045e05afb7b3b",
       "rows": 3361
     },
     {
@@ -317,9 +317,9 @@
     },
     {
       "path": "build/unit_strength.csv",
-      "bytes": 2081,
-      "sha256": "efe06957318f943c86b2ad264dfc57f7acf72c940646e136db3a3915d90962ef",
-      "rows": 13
+      "bytes": 2257,
+      "sha256": "73520da9ff931149a17f7d7c33d713324ec4980d298b500de1f012b07d656025",
+      "rows": 14
     },
     {
       "path": "build/unit_symbols.csv",

@@ -1,3 +1,28 @@
+## 28 December 2026 — NARA T-311 roll 277 (R788) claims, chunk 1 (images i0001–i0350) (branch nara-t311-277-claims)
+
+**Scope.** First chunk of claims from the cover-to-cover read of NARA T-311 roll 277 (Army Group B Ic reports, July–September 1944; `R788`; NAID 272193915), images i0001–i0350, following Scott's approval of 28 December 2026 to begin creating claims, for all units regardless of time span, theater or location, including notable people. The private page notes stay outside the repo. `build/` is not refreshed in this commit; it is refreshed once at the end of the roll. No published `valid_from`, claim id, unit or date was changed.
+
+- **466 new claims `C15906`–`C16373`** (old value none, new value these rows): 443 `opposing_side_intelligence`, 23 `own_side_record`; 427 at confidence 0.5, 39 at 0.3; by nationality UK 208, US 193, Canada 32, Germany 23, France 6, Poland 4; claim dates 21 July to 31 August 1944. Two ids in the range are unused: `C16038` (brigade-level row for the 27th Armoured Brigade on 8 August 1944, removed before commit because the brigade is recorded as disestablished on 29 July 1944 in `C1676`; the regiment it names, the 13th/18th Royal Hussars, is `C16262`, whose notes record the removal) and `C16367` (duplicate of `C16169`, South Saskatchewan Regiment east of Orbec, 23 August 1944). Neither id was ever committed.
+- **159 new units** (old value none, new value these rows): UK 86, US 49, Canada 14, Germany 9, France 1; 135 have an organic parent.
+- **97 new places `PL5931`–`PL6027`.**
+- **135 new command relations `CR4369`–`CR4503`**, all `organic`, with 135 `command_relation_claims` links.
+- **12 existing claims corroborated by R788** (reference, source and locator added, annotated in notes): `C2600`, `C2609`, `C2611`, `C2673`, `C2707`, `C2732`, `C2734`, `C2795`, `C2829`, `C2830`, `C2833`, `C2834`.
+- **Conflict groups:** new `G345` (`C2902` preferred, `C15923` alternate), `G346` (`C2793` preferred, `C15930` alternate), `G347` (`C2848` preferred, `C15945` alternate), `G348` (`C2843` preferred, `C15975` alternate); `C15978` added as alternate to existing `G105`. The four existing preferred rows gained the group id (old value blank), annotated in their notes; their status is unchanged.
+- **20 existing claims, composing units moved to ids:** `C0015`, `C0017`, `C0018`, `C0025`, `C0026`, `C0027`, `C0029`, `C0041`, `C0043`, `C0046`, `C0061`, `C0074`, `C0077`, `C0094`, `C0095`, `C0100`, `C0154`, `C0177`, `C0178`, `C0191`. Subordinate units named in `composing_text` that now have unit records were moved into `composing_units`; old and new values are in each row's notes. The composition itself is unchanged.
+- **40 claim-key exceptions** added (old value none, new value these rows).
+- **Losses and captures `LC0298`–`LC0385`** (88 rows). **Events `EV0030`–`EV0038`** (9 rows). **Unit strength:** no row.
+- **Commanders.** Already in the chunk: `UC0460` (MacMillan, 15th Infantry Division) linked to `C15996`, and `UC0623` (Huebner, 1st Infantry Division) linked to `C16034`. Added in the verification pass:
+  - `PE0743` F. R. Seitz (old value none, new value this row).
+  - `UC0844` Dietrich von Choltitz (`PE0077`) as commander of `GER-WB-PARIS` from 1944-08-25, linked to `C15913` (old value none, new value this tenure). `C15913` `commander`: old value `unknown`, new value `Gen. Dietrich von Choltitz`; reason: i0050–i0051 names Gen. v. Choltitz at the headquarters of the Wehrmachtbefehlshaber (Paris), taken prisoner there on 25 August 1944.
+  - `UC0845` F. R. Seitz (`PE0743`) as commander of `US-INF-026` from 1944-08-03, linked to `C16312` (old value none, new value this tenure). `C16312` `commander`: old value `unknown`, new value `Oberst F. R. Seitz`; reason: the captured order of Infantry Regiment 26 of 31 July 1944 (i0258, i0261) names its regimental commander Oberst F. R. Seitz.
+  - Not entered: the Canadian commander list on i0279 (3 August 1944: Crerar, Hoffmeister, Foulkes, Keller, Kitching, Burns, Simonds) gives no place, and none of those units has a claim from that page to carry the link. Burns has no person row. Left for a later decision.
+- **Other corrections in the verification pass:**
+  - `US-REC-084` (84th Cavalry Reconnaissance Squadron (Mechanized)) and its claim `C16326`, `branch`: old value `Armored`, new value `Army`; reason: the existing squadrons of the same kind, `US-REC-004` and `US-REC-024`, have branch `Army`.
+  - `sidc_function_map.csv` `GI01` note: a missing separator before the appended Highlanders / Fusiliers-Marins note was restored.
+  - `scripts/semantic_tests.py`: scenario 366 expected count of US units with branch `Armored` old value 19, new value 30, reason: 11 new US armoured units. Scenario 224 spacing check old value: compared with every other row of the unit; new value: ignores later rows citing R788; reason: the check tests the AHQ Report 65 hole rows against rows already there.
+- `docs/deferred_relations.md` D03: `text_in_claim` follows the changed `composing_text` of `C0025` (`116th Infantry Regiment` old value, `US-INF-116` new value).
+- Next free after this chunk: `C16374`, `PL6028`, `CR4504`, `LC0386`, `EV0039`, `PE0744`, `UC0846`, `G349`.
+
 ## 28 December 2026 — Ukrainian Front report on the results of the operation to liberate Western Ukraine (prlib 1320334): 70 claims, 17 loss and capture rows, 5 events (branch poland1939-soviet-ukrainian-front)
 
 **Reason.** Third report of the overnight task approved by Scott on 27 December 2026 at 10:26 PM ET. All 37 pages (archival sheets 85-121) were read from the page images and noted page by page before entry; the private notes stay outside the repo.

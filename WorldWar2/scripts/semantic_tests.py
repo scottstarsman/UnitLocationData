@@ -3552,7 +3552,8 @@ def scenario_224_ahq065_falaise():
     import datetime
     new = [claims[c] for c in claims if 'C9208' <= c <= 'C9224' and len(c) == 5]
     def gap_ok(r):
-        others = [o for o in claims.values() if o['unit_id'] == r['unit_id'] and o['claim_id'] != r['claim_id']]
+        # Changed 28 December 2026 (NARA T-311 roll 277 claims chunk 1): old value: every other row of the unit; new value: other rows except claims entered later from NARA T-311 roll 277 (R788), reason: the check tests that the AHQ Report 65 hole rows were not placed within two days of a row already there; later rows from another source (C16069, C16070, C16063, C15983, C16002) may fall within two days and are kept as separate sourced claims.
+        others = [o for o in claims.values() if o['unit_id'] == r['unit_id'] and o['claim_id'] != r['claim_id'] and 'R788' not in o['reference_ids'].split(';')]
         d = datetime.date.fromisoformat(r['date'])
         return all(abs((datetime.date.fromisoformat(o['date']) - d).days) >= 2 for o in others)
     expect(s + ': every new row is at least two days from any other row of its unit', [r['claim_id'] for r in new if not gap_ok(r)], [])
@@ -3584,7 +3585,8 @@ def scenario_225_ahq058_july():
     expect(s + ': part, sector and intelligence rows stay at 0.3', [claims[c]['confidence'] for c in ('C9225', 'C9226', 'C9227', 'C9230', 'C9231', 'C9234', 'C9236', 'C9237', 'C9238', 'C9239', 'C9240')], ['0.3'] * 11)
     new = [claims[c] for c in claims if 'C9225' <= c <= 'C9240' and len(c) == 5]
     def gap_ok(r):
-        others = [o for o in claims.values() if o['unit_id'] == r['unit_id'] and o['claim_id'] != r['claim_id']]
+        # Changed 28 December 2026 (NARA T-311 roll 277 claims chunk 2): old value: every other row of the unit; new value: other rows except claims entered later from NARA T-311 roll 277 (R788), reason: the check tests that the AHQ Report 58 hole rows were not placed within two days of a row already there; later rows from another source may fall within two days and are kept as separate sourced claims.
+        others = [o for o in claims.values() if o['unit_id'] == r['unit_id'] and o['claim_id'] != r['claim_id'] and 'R788' not in o['reference_ids'].split(';')]
         d = datetime.date.fromisoformat(r['date'])
         return all(abs((datetime.date.fromisoformat(o['date']) - d).days) >= 2 for o in others)
     expect(s + ': every new row is at least two days from any other row of its unit', [r['claim_id'] for r in new if not gap_ok(r)], [])
@@ -8344,9 +8346,14 @@ def scenario_366_us_branch_armored():
            ('Armored' in common.vocab_values('branch') and 'Armoured' in common.vocab_values('branch')), True)
     units = {r['unit_id']: r for r in common.read_dicts(common.UNITS_CSV)[1]}
     us = [u for u in units.values() if u['nationality'] == 'US' and u['branch'] in ('Armored', 'Armoured')]
-    expect(s + ': 19 US units have branch Armored and none have Armoured',
+    # Changed 28 December 2026 (NARA T-311 roll 277 claims chunk 1): old expected count 19, new value 30, reason: chunk 1 added 11 US armoured units with branch Armored (US-AFA-014, US-AIB-051, US-AIR-041R, US-ARM-032R, US-ARM-066R, US-ENG-023, US-MED-048, US-REC-082, US-TKB-735, US-TKB-735-A, US-TKB-743); US-REC-084 was also added but has branch Army like US-REC-004 and US-REC-024.
+    # Changed 28 December 2026 (NARA T-311 roll 277 claims chunk 2): old expected count 30, new value 33, reason: chunk 2 added 3 US armoured units with branch Armored (US-ARM-033R, US-AFA-094, US-AIB-053).
+    # Changed 28 December 2026 (NARA T-311 roll 277 claims chunk 3): old expected count 33, new value 36, reason: chunk 3 added 3 US armoured units with branch Armored (US-REC-083, US-TKB-741, US-TKB-749).
+    # Changed 28 December 2026 (NARA T-311 roll 277 claims chunk 4): old expected count 36, new value 45, reason: chunk 4 added 9 US armoured units with branch Armored (US-AFA-071, US-AFA-108, US-AIR-036R, US-ARM-067R, US-REC-085, US-TKB-010, US-TKB-081, US-TKB-191, US-TKB-759).
+    # Changed 28 December 2026 (NARA T-311 roll 277 claims chunk 5): old expected count 45, new value 61, reason: chunk 5 added 16 US armoured units with branch Armored (US-AFA-440, US-AFA-489, US-AIB-023, US-AIB-038, US-AIB-048, US-AIR-048R, US-ARM-006B, US-ARM-040R, US-CCA-007D, US-CCB-004D, US-CCB-007D, US-ENG-033, US-FA-391, US-TKB-702, US-TKB-745, US-TKB-746).
+    expect(s + ': 61 US units have branch Armored and none have Armoured',
            (len(us), {u['branch'] for u in us}),
-           (19, {'Armored'}))
+           (61, {'Armored'}))
     expect(s + ': the 2nd Armored Division keeps its unit id and is Armored',
            (units['US-ARM-002D']['unit_id'], units['US-ARM-002D']['branch'], units['US-ARM-002D']['unit_name']),
            ('US-ARM-002D', 'Armored', '2nd Armored Division'))

@@ -959,8 +959,8 @@ def scenario_25_brigades_batch_3_german():
 # The official-history pass (October 2026) adds rows to units of the earlier activity batches; each batch scenario counts only its own rows,
 # so rows whose notes name the official-history pass are left out of the batch counts (they are counted in scenario 34).
 BATCH35 = lambda c: len(c['claim_id']) == 5 and 'C2031' <= c['claim_id'] <= 'C2058'   # 4-digit ids only: from C20310 on, 5-digit ids sort inside this string range   # source fixes from de Lattre and Ellis (scenario 35) count only in their own scenario
-BATCH36 = lambda c: 'C2060' <= c['claim_id'] <= 'C2077'   # FMS B-466 batch (scenario 36) counts only in its own scenario
-BATCH37 = lambda c: 'C2078' <= c['claim_id'] <= 'C2115'   # FMS 19th Army batch (scenario 37) counts only in its own scenario
+BATCH36 = lambda c: len(c['claim_id']) == 5 and 'C2060' <= c['claim_id'] <= 'C2077'   # 4-digit ids only: from C20600 on, 5-digit ids sort inside this string range   # FMS B-466 batch (scenario 36) counts only in its own scenario
+BATCH37 = lambda c: len(c['claim_id']) == 5 and 'C2078' <= c['claim_id'] <= 'C2115'   # 4-digit ids only: from C20780 on, 5-digit ids sort inside this string range   # FMS 19th Army batch (scenario 37) counts only in its own scenario
 BATCH38 = lambda c: 'C2116' <= c['claim_id'] <= 'C2126'   # FMS B-703 Army Group G batch (scenario 38) counts only in its own scenario
 BATCH39 = lambda c: 'C2127' <= c['claim_id'] <= 'C2134'   # FMS B-811 Fifteenth Army batch (scenario 39) counts only in its own scenario
 BATCH40 = lambda c: 'C2135' <= c['claim_id'] <= 'C2136'   # FMS B-701 Army Group B batch (scenario 40) counts only in its own scenario

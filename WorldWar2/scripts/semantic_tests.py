@@ -958,7 +958,7 @@ def scenario_25_brigades_batch_3_german():
 
 # The official-history pass (October 2026) adds rows to units of the earlier activity batches; each batch scenario counts only its own rows,
 # so rows whose notes name the official-history pass are left out of the batch counts (they are counted in scenario 34).
-BATCH35 = lambda c: 'C2031' <= c['claim_id'] <= 'C2058'   # source fixes from de Lattre and Ellis (scenario 35) count only in their own scenario
+BATCH35 = lambda c: len(c['claim_id']) == 5 and 'C2031' <= c['claim_id'] <= 'C2058'   # 4-digit ids only: from C20310 on, 5-digit ids sort inside this string range   # source fixes from de Lattre and Ellis (scenario 35) count only in their own scenario
 BATCH36 = lambda c: 'C2060' <= c['claim_id'] <= 'C2077'   # FMS B-466 batch (scenario 36) counts only in its own scenario
 BATCH37 = lambda c: 'C2078' <= c['claim_id'] <= 'C2115'   # FMS 19th Army batch (scenario 37) counts only in its own scenario
 BATCH38 = lambda c: 'C2116' <= c['claim_id'] <= 'C2126'   # FMS B-703 Army Group G batch (scenario 38) counts only in its own scenario
@@ -1227,7 +1227,7 @@ def scenario_35_source_fixes_delattre_ellis():
     import activity
     A = lambda u, d: (lambda r: r and (r['activity'], r['status'], r['support'], r['confidence']))(activity.activity_at(u, d))
     claims = common.load_all_claims()[1]
-    new = [c for c in claims if 'C2031' <= c['claim_id'] <= 'C2058']
+    new = [c for c in claims if BATCH35(c)]
     expect(s + ': the batch adds 28 claims in 14 units', (len(new), len({c['unit_id'] for c in new})), (28, 14))
     expect(s + ': every new claim carries an activity value', sum(bool(c.get('activity_status')) for c in new), 28)
     by = {c['claim_id']: c for c in claims}

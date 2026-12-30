@@ -1,3 +1,10 @@
+## 30 December 2026 — Playfair, *The Mediterranean and Middle East*, vol. I (R2371) claims, documentation (branch playfair-vol1-claims)
+
+Docs only; no data row changed.
+
+- `schema/README.md`: new section "Nationality of Commonwealth and colonial units (Scott, 30 Dec 2026)": Commonwealth and colonial units take the nationality of the country or colony they were raised in, under wartime polity names; mixed formations, British headquarters and units of unstated origin stay UK; new nations get a three-letter code that starts the unit id; codes added on this branch `NGA`, `GCO`, `NYA`, `KEN`, `SDN`, `BSO`, `NRH`; the Allied side rows of the colonial nations copy the UK dates, are not separately sourced, and are open for sourcing later.
+- `docs/HANDOFF.md` (private, not committed): standing rules 30-34 appended after rule 29: theater and time (claims for every unit found, regardless of theater, date or location; cites Scott, 15 December 2026); people, commanders and staff (summary of the 28 December 2026 people schema); nationality of Commonwealth and colonial units; semantic test batch filters compare claim ids numerically or by length; Drive sync after renames or moves. A current-state row for this branch was added, and the Drive sync section notes rule 34.
+
 ## 30 December 2026 — Playfair, *The Mediterranean and Middle East*, vol. I (R2371) claims, nationality fix for the 1st Northern Rhodesia Regiment (branch playfair-vol1-claims)
 
 - `UK-INF-NRR-1` to `NRH-INF-NRR-1`, 1st Battalion, Northern Rhodesia Regiment; nationality old value `UK`, new value `Northern Rhodesia`; claims moved from `data/claims/uk` to `data/claims/northern rhodesia`. Reason: Scott, 30 Dec 2026: colonial units get their own nationality where clear; mixed formations stay UK; wartime polity names. The approved list was only examples, and the rule covers this unit because its origin is clear.

@@ -1,3 +1,11 @@
+## 30 December 2026 — Playfair vol. I naval and air claims, semantic test fixes (branch playfair-vol1-naval-air)
+
+No data changed in this commit. Four semantic tests failed after the naval and air claims were added, each for a reason in the test itself or in a count the new claims change.
+
+- `scripts/semantic_tests.py` scenarios 45-48: the batch filters `BATCH45`-`BATCH48` now require a 5-character claim id, the same check as scenarios 35-44 (standing rule 33). Old value: a plain string range, so the five-digit ids C21920-C22230 sorted inside those four-digit ranges and were counted as FMS batch rows. New value: only 5-character ids count. Reason: the Playfair naval and air claims C21913-C22230 are five-digit ids.
+- `scripts/semantic_tests.py` scenario 316: old expected only the 1944 relations of UK-SQN-033, UK-SQN-080 and UK-SQN-274. New value: the same 1944 relations plus each squadron's earlier Playfair vol. I (R2371) relation assigned to UK-RAF-ME, closed on 1944-06-05 (inferred). Reason: those squadrons served in the Middle East in 1940-41 and that earlier service is now recorded. The 1944 relations are still checked exactly.
+- `scripts/semantic_tests.py` scenario 341: `OP-FRONT-BALKANS` expected `claims_direct`. Old value: 493. New value: 520. Reason: the Playfair vol. I naval and air claims added 27 claims on that front.
+
 ## 30 December 2026 — Playfair vol. I (R2371) naval and air claims (branch playfair-vol1-naval-air)
 
 Entered from the existing private notes of Playfair, *The Mediterranean and Middle East*, vol. I (R2371). No new source reading. Naval and air units are modelled as on the Greek abridged history branch: new naval and air units have scope `out_of_scope` (standing rule 22), `parent_unit_id` is blank, and the parent is a command relation.

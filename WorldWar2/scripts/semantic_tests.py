@@ -958,9 +958,9 @@ def scenario_25_brigades_batch_3_german():
 
 # The official-history pass (October 2026) adds rows to units of the earlier activity batches; each batch scenario counts only its own rows,
 # so rows whose notes name the official-history pass are left out of the batch counts (they are counted in scenario 34).
-BATCH35 = lambda c: 'C2031' <= c['claim_id'] <= 'C2058'   # source fixes from de Lattre and Ellis (scenario 35) count only in their own scenario
-BATCH36 = lambda c: 'C2060' <= c['claim_id'] <= 'C2077'   # FMS B-466 batch (scenario 36) counts only in its own scenario
-BATCH37 = lambda c: 'C2078' <= c['claim_id'] <= 'C2115'   # FMS 19th Army batch (scenario 37) counts only in its own scenario
+BATCH35 = lambda c: len(c['claim_id']) == 5 and 'C2031' <= c['claim_id'] <= 'C2058'   # 4-digit ids only: from C20310 on, 5-digit ids sort inside this string range   # source fixes from de Lattre and Ellis (scenario 35) count only in their own scenario
+BATCH36 = lambda c: len(c['claim_id']) == 5 and 'C2060' <= c['claim_id'] <= 'C2077'   # 4-digit ids only: from C20600 on, 5-digit ids sort inside this string range   # FMS B-466 batch (scenario 36) counts only in its own scenario
+BATCH37 = lambda c: len(c['claim_id']) == 5 and 'C2078' <= c['claim_id'] <= 'C2115'   # 4-digit ids only: from C20780 on, 5-digit ids sort inside this string range   # FMS 19th Army batch (scenario 37) counts only in its own scenario
 BATCH38 = lambda c: 'C2116' <= c['claim_id'] <= 'C2126'   # FMS B-703 Army Group G batch (scenario 38) counts only in its own scenario
 BATCH39 = lambda c: 'C2127' <= c['claim_id'] <= 'C2134'   # FMS B-811 Fifteenth Army batch (scenario 39) counts only in its own scenario
 BATCH40 = lambda c: 'C2135' <= c['claim_id'] <= 'C2136'   # FMS B-701 Army Group B batch (scenario 40) counts only in its own scenario
@@ -1227,7 +1227,7 @@ def scenario_35_source_fixes_delattre_ellis():
     import activity
     A = lambda u, d: (lambda r: r and (r['activity'], r['status'], r['support'], r['confidence']))(activity.activity_at(u, d))
     claims = common.load_all_claims()[1]
-    new = [c for c in claims if 'C2031' <= c['claim_id'] <= 'C2058']
+    new = [c for c in claims if BATCH35(c)]
     expect(s + ': the batch adds 28 claims in 14 units', (len(new), len({c['unit_id'] for c in new})), (28, 14))
     expect(s + ': every new claim carries an activity value', sum(bool(c.get('activity_status')) for c in new), 28)
     by = {c['claim_id']: c for c in claims}
@@ -7926,11 +7926,12 @@ def scenario_347_neptune_beaches_and_all_domain_counts():
            sorted((r['place_id'], r['role']) for r in places),
            sorted([('PL0357', 'landing_area'), ('PL0258', 'landing_area'), ('PL0156', 'landing_area'),
                    ('PL0180', 'landing_area'), ('PL0344', 'landing_area')]))
-    expect(s + ': build/operations.csv Neptune claims_direct is the all-domain total 2049 (62 ground, 1133 air, 854 naval), not the old ground-only 62',
+    # Changed 29 December 2026 (NARA T-311 roll 278 claims, build refresh): old expected all-domain total 2049 and ground 62, new values 2054 and 67, reason: roll 278 added 5 ground claims of Operation Neptune (C21031 50th Division, C21036 Fallschirmjäger-Regiment 6, C21041 6th Airborne Division, C21042 Royal Marine Commandos, C21044 Ost-Bataillon 642, all 6 June 1944); air and naval counts unchanged.
+    expect(s + ': build/operations.csv Neptune claims_direct is the all-domain total 2054 (67 ground, 1133 air, 854 naval), not the old ground-only 62',
            (build['OP-NEPTUNE']['claims_direct'], build['OP-NEPTUNE']['claims_direct_ground'],
             build['OP-NEPTUNE']['claims_direct_air'], build['OP-NEPTUNE']['claims_direct_naval'],
             build['OP-NEPTUNE']['missions_direct'], build['OP-NEPTUNE']['extent_quality']),
-           ('2049', '62', '1133', '854', '5', 'broad'))
+           ('2054', '67', '1133', '854', '5', 'broad'))
 
 
 
@@ -8354,9 +8355,10 @@ def scenario_366_us_branch_armored():
     # Changed 28 December 2026 (NARA T-311 roll 277 claims chunk 3): old expected count 33, new value 36, reason: chunk 3 added 3 US armoured units with branch Armored (US-REC-083, US-TKB-741, US-TKB-749).
     # Changed 28 December 2026 (NARA T-311 roll 277 claims chunk 4): old expected count 36, new value 45, reason: chunk 4 added 9 US armoured units with branch Armored (US-AFA-071, US-AFA-108, US-AIR-036R, US-ARM-067R, US-REC-085, US-TKB-010, US-TKB-081, US-TKB-191, US-TKB-759).
     # Changed 28 December 2026 (NARA T-311 roll 277 claims chunk 5): old expected count 45, new value 61, reason: chunk 5 added 16 US armoured units with branch Armored (US-AFA-440, US-AFA-489, US-AIB-023, US-AIB-038, US-AIB-048, US-AIR-048R, US-ARM-006B, US-ARM-040R, US-CCA-007D, US-CCB-004D, US-CCB-007D, US-ENG-033, US-FA-391, US-TKB-702, US-TKB-745, US-TKB-746).
-    expect(s + ': 61 US units have branch Armored and none have Armoured',
+    # Changed 29 December 2026 (NARA T-311 roll 278 claims, build refresh): old expected count 61, new value 113, reason: roll 278 added 52 US armoured units with branch Armored (US-AFA-023, US-AFA-038, US-AFA-048, US-AFA-054, US-AFA-073, US-AFA-095, US-AFA-420, US-AIB-010, US-AIB-025, US-AIB-027, US-AIB-028, US-AIB-036, US-AIB-037, US-AIB-047, US-AIB-052, US-AIB-060, US-AIB-061, US-AIB-127, US-AIRBN-041-2, US-AIRBN-041-3, US-ARMBN-032-2, US-ARMBN-066-2, US-ARMBN-067-1, US-CCA-003D, US-CCB-002D, US-CCB-003D, US-CCB-005D, US-CCR-003D, US-ENG-024, US-ENG-035, US-MED-076, US-ORD-029, US-REC-090AD, US-TKB-002, US-TKB-017, US-TKB-019, US-TKB-023, US-TKB-031, US-TKB-033, US-TKB-034, US-TKB-035, US-TKB-037, US-TKB-040, US-TKB-041, US-TKB-070, US-TKB-526, US-TKB-707, US-TKB-709, US-TKB-744, US-TKB-747, US-TKB-750, US-TKB-774); no US unit has branch Armoured.
+    expect(s + ': 113 US units have branch Armored and none have Armoured',
            (len(us), {u['branch'] for u in us}),
-           (61, {'Armored'}))
+           (113, {'Armored'}))
     expect(s + ': the 2nd Armored Division keeps its unit id and is Armored',
            (units['US-ARM-002D']['unit_id'], units['US-ARM-002D']['branch'], units['US-ARM-002D']['unit_name']),
            ('US-ARM-002D', 'Armored', '2nd Armored Division'))
@@ -8948,7 +8950,11 @@ def scenario_380_finish_1939():
 def scenario_381_nara_t311_r2_fullread():
     """NARA T-311 roll 2 full read (branch nara-t311-002-fullread, 1 December 2026; Scott pt740u): own-side claims from R785 (21st Panzer at La Rocque and 2nd Panzer at Gathemo, 12 August 1944);
     Allied enemy-situation positions stay notes-only. The Andelst "Tle." label of 18 October-1 November 1944 is Tle. 101. L.Div. (US 101st Airborne), so the
-    10th SS rows C14784-C14785 and place PL5473 were withdrawn before merge and must not come back."""
+    10th SS rows C14784-C14785 and place PL5473 were withdrawn before merge and must not come back.
+    The withdrawn place id PL5473 was later given to Robion, Vaucluse (NARA T-314 roll 1605), so the check is on the withdrawn
+    Andelst place itself, not on the id alone and not on the village name: no place row PL5473 may be named Andelst, and no claim
+    may point to PL5473 as an Andelst place. A genuine Andelst place under a new id is allowed (narrowed 29 December 2026,
+    branch nara-t311-278-claims, Andelst fix: old check forbade any place whose name starts with "Andelst")."""
     s = 'scenario 381'
     claims = {}
     places = {r['place_id']: r for r in common.read_dicts(os.path.join(common.ROOT, 'data', 'places.csv'))[1]}
@@ -8974,8 +8980,10 @@ def scenario_381_nara_t311_r2_fullread():
     retired = {r['claim_id'] for r in common.read_dicts(os.path.join(common.ROOT, 'data', 'retired_claims.csv'))[1]}
     expect(s + ': C14784 and C14785 are listed as retired, so their ids are never reused',
            sorted(i for i in ('C14784', 'C14785') if i in retired), ['C14784', 'C14785'])
-    expect(s + ': the withdrawn Andelst place PL5473 is not in the data (no row may point at it)',
-           [r['place_id'] for r in places.values() if r['name'].startswith('Andelst')], [])
+    expect(s + ': the withdrawn Andelst place PL5473 is not in the data (PL5473, now Robion, must not be an Andelst place)',
+           [pid for pid, r in places.items() if pid == 'PL5473' and 'Andelst' in r['name']], [])
+    expect(s + ': no claim points to PL5473 as an Andelst place',
+           sorted(x['claim_id'] for x in claims.values() if x['place_id'] == 'PL5473' and 'PL5473' in places and 'Andelst' in places['PL5473']['name']), [])
     expect(s + ': no claim places the 10th SS Panzer at an Andelst place from R785',
            sorted(x['claim_id'] for x in claims.values() if x['unit_id']=='GER-SSPZ-010D' and 'R785' in x['reference_ids']), [])
     expect(s + ': R785 supports exactly the two 12 August claims',

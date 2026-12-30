@@ -966,8 +966,8 @@ BATCH39 = lambda c: len(c['claim_id']) == 5 and 'C2127' <= c['claim_id'] <= 'C21
 BATCH40 = lambda c: len(c['claim_id']) == 5 and 'C2135' <= c['claim_id'] <= 'C2136'   # 4-digit ids only: from C21350 on, 5-digit ids sort inside this string range   # FMS B-701 Army Group B batch (scenario 40) counts only in its own scenario
 OHP2 = lambda c: 'C2160' <= c['claim_id'] <= 'C2163' or 'official-history pass 2' in c['notes']   # official-history pass 2 (scenario 42) counts only in its own scenario
 BATCH41 = lambda c: len(c['claim_id']) == 5 and 'C2137' <= c['claim_id'] <= 'C2159'   # 4-digit ids only: from C21370 on, 5-digit ids sort inside this string range   # FMS B-078 Army Group G Lorraine and Vosges batch (scenario 41) counts only in its own scenario
-BATCH43 = lambda c: 'C2164' <= c['claim_id'] <= 'C2178'   # FMS B-475 German batch (scenario 43) counts only in its own scenario
-BATCH44 = lambda c: 'C2179' <= c['claim_id'] <= 'C2191'   # FMS B-235 German batch (scenario 44) counts only in its own scenario
+BATCH43 = lambda c: len(c['claim_id']) == 5 and 'C2164' <= c['claim_id'] <= 'C2178'   # 4-digit ids only: from C21640 on, 5-digit ids sort inside this string range   # FMS B-475 German batch (scenario 43) counts only in its own scenario
+BATCH44 = lambda c: len(c['claim_id']) == 5 and 'C2179' <= c['claim_id'] <= 'C2191'   # 4-digit ids only: from C21790 on, 5-digit ids sort inside this string range   # FMS B-235 German batch (scenario 44) counts only in its own scenario
 BATCH45 = lambda c: 'C2192' <= c['claim_id'] <= 'C2202'   # FMS B-179 German batch (scenario 45) counts only in its own scenario
 BATCH46 = lambda c: 'C2203' <= c['claim_id'] <= 'C2208'   # FMS B-763 German batch (scenario 46) counts only in its own scenario
 BATCH47 = lambda c: 'C2209' <= c['claim_id'] <= 'C2213'   # FMS B-781 batch (scenario 47) counts only in its own scenario
@@ -4095,7 +4095,10 @@ def scenario_248_scope_marker():
     rel_base = len([r for r in cl(base, 'command_relations.csv') if r['subject_unit_id'] == uid])
     expect(s + ': its relations stay in command_relations.csv', len([r for r in cl(moved, 'command_relations.csv') if r['subject_unit_id'] == uid]), rel_base)
     expect(s + ': the unified units.csv header includes domain, scope and the ship columns', [c for c in common.OTHER_ONLY_UNIT_COLUMNS if c in cl(base, 'units.csv')[0]], list(common.OTHER_ONLY_UNIT_COLUMNS))
-    expect(s + ': no live unit is marked out_of_scope (data unchanged by the fold)', [u for u in common.read_dicts(common.UNITS_CSV)[1] if u['scope']], [])
+    # Changed 30 December 2026 (Greek abridged history build refresh): old expected no unit with scope set, new value the 15 Greek-history naval and air units marked out_of_scope; reason: standing rule 22 records naval and air units outside the ground scope with scope out_of_scope.
+    expect(s + ': the only units marked out_of_scope are the Greek abridged history naval and air units',
+           sorted(u['unit_id'] for u in common.read_dicts(common.UNITS_CSV)[1] if u['scope']),
+           sorted(['GER-AIR-SQN-001','GER-AIR-SQN-001-3','GRE-AIR','GRE-AIR-ARMY','GRE-AIR-NAV','GRE-AUX-ORION','GRE-CA-AVEROF','GRE-CL-ELLI','GRE-DD-HYDRA','GRE-DD-KING-GEORGIOS','GRE-DD-QUEEN-OLGA','GRE-NAVY','GRE-PG-A6','IT-AIR','UK-AIR-GRE']))
 
 
 def scenario_249_naval_unit_columns():
@@ -7606,7 +7609,9 @@ def scenario_338_symbol_code_check():
     for path in common.claim_files():
         claims.extend(common.read_dicts(path)[1])
     errs, warns = sidc.check(units, claims)
-    expect(s + ': no error and no warning on the data (every unit maps, no GZ99 fall-through, every claim has a side)', (errs, warns), ([], []))
+    # Changed 30 December 2026 (Greek abridged history build refresh): old expected no warning, new value allows only the no-side warnings on claims dated before 1 September 1939; reason: a nation allegiance row before 1 September 1939 is allowed only as a pre-war row from 1 August 1939, and adding one changes the Italian periods checked by scenario 337, and the Greek abridged history has Greek and Italian claims from 1 March 1939. Any other warning still fails.
+    early = [w for w in warns if 'no side on ' in w[1] and w[1].split('no side on ', 1)[1][:10] < '1939-09-01']
+    expect(s + ': no error, and no warning except a missing side on a claim before 1 September 1939', (errs, [w for w in warns if w not in early]), ([], []))
     c = sidc.Coder()
     expect(s + ': every unit maps to a rule other than GZ99; codes of data/sidc_codes.csv include 120202 cruiser and 110100 submarine',
            (sum(c.function(u)['rule_id'] != 'GZ99' for u in units.values()) == len(units), ('30', 'entity', '120202') in c.codes, ('35', 'entity', '110100') in c.codes),
@@ -7822,9 +7827,10 @@ def scenario_341_operation_places_mortain():
            (len(mort), {c['place_id'] for c in mort}),
            (4, {'PL0236'}))
     # Changed 30 December 2026 (Playfair vol. I claims, build refresh): OP-FRONT-BALKANS taken out of this empty-front check; old expected extent_quality none, claims_direct 0 and no participation rows, new values broad, 15 and participation rows present, reason: chunk 5 added the 15 Italo-Greek war claims (C21417-C21431, 28 October 1940 to 4 March 1941, 8 units) on the Balkans front.
-    expect(s + ': OP-FRONT-BALKANS has participation rows and extent_quality broad from the 15 Italo-Greek war claims',
+    # Changed 30 December 2026 (Greek abridged history claims, build refresh): old expected claims_direct 15, new value 493, reason: the Greek abridged history (R2372) added 478 claims on OP-FRONT-BALKANS, so the front now has the 15 Playfair claims plus those 478.
+    expect(s + ': OP-FRONT-BALKANS has participation rows and extent_quality broad from the Balkans claims',
            (build['OP-FRONT-BALKANS']['extent_quality'], build['OP-FRONT-BALKANS']['claims_direct'], any(r['operation_id'] == 'OP-FRONT-BALKANS' for r in ou)),
-           ('broad', '15', True))
+           ('broad', '493', True))
     for oid in ('OP-FRONT-NORTH-AFRICA',):
         expect(s + ': %s has no participation rows and extent_quality none' % oid,
                (build[oid]['extent_quality'], build[oid]['claims_direct'], any(r['operation_id'] == oid for r in ou)),

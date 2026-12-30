@@ -162674,8 +162674,8 @@
     "precision_km": 5,
     "country": "AL",
     "region": "Korçë",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 38,
+    "claims_ground": 38,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -162697,8 +162697,8 @@
     "precision_km": 5,
     "country": "AL",
     "region": "Korçë",
-    "claims_count": 0,
-    "claims_ground": 0,
+    "claims_count": 3,
+    "claims_ground": 3,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -162720,8 +162720,8 @@
     "precision_km": 5,
     "country": "AL",
     "region": "Korçë",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 9,
+    "claims_ground": 9,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -162743,8 +162743,8 @@
     "precision_km": 5,
     "country": "AL",
     "region": "Vlorë",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 6,
+    "claims_ground": 6,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -162766,8 +162766,8 @@
     "precision_km": 5,
     "country": "AL",
     "region": "Gjirokastër",
-    "claims_count": 0,
-    "claims_ground": 0,
+    "claims_count": 15,
+    "claims_ground": 15,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -162789,8 +162789,8 @@
     "precision_km": 5,
     "country": "AL",
     "region": "Gjirokastër",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 77,
+    "claims_ground": 77,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -162812,8 +162812,8 @@
     "precision_km": 5,
     "country": "AL",
     "region": "Gjirokastër",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 8,
+    "claims_ground": 8,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -162835,9 +162835,9 @@
     "precision_km": 5,
     "country": "GR",
     "region": "Epirus",
-    "claims_count": 0,
-    "claims_ground": 0,
-    "claims_air": 0,
+    "claims_count": 18,
+    "claims_ground": 16,
+    "claims_air": 2,
     "claims_naval": 0
    }
   },
@@ -162881,8 +162881,8 @@
     "precision_km": 10,
     "country": "GR",
     "region": "Western Macedonia",
-    "claims_count": 1,
-    "claims_ground": 1,
+    "claims_count": 12,
+    "claims_ground": 12,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -162904,9 +162904,9 @@
     "precision_km": 5,
     "country": "GR",
     "region": "Thessaly",
-    "claims_count": 1,
-    "claims_ground": 1,
-    "claims_air": 0,
+    "claims_count": 16,
+    "claims_ground": 13,
+    "claims_air": 3,
     "claims_naval": 0
    }
   },
@@ -162973,8 +162973,8 @@
     "precision_km": 25,
     "country": "GR",
     "region": "Epirus",
-    "claims_count": 3,
-    "claims_ground": 3,
+    "claims_count": 8,
+    "claims_ground": 8,
     "claims_air": 0,
     "claims_naval": 0
    }
@@ -162996,8 +162996,2032 @@
     "precision_km": 10,
     "country": "AL",
     "region": "Tirana",
+    "claims_count": 3,
+    "claims_ground": 3,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.7275,
+     37.9838
+    ]
+   },
+   "properties": {
+    "place_id": "PL7127",
+    "name": "Athens",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Attica",
+    "claims_count": 4,
+    "claims_ground": 4,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.9444,
+     40.6401
+    ]
+   },
+   "properties": {
+    "place_id": "PL7128",
+    "name": "Thessaloniki (Salonika)",
+    "alt_names": "Salonika",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Central Macedonia",
+    "claims_count": 13,
+    "claims_ground": 13,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.4018,
+     40.9396
+    ]
+   },
+   "properties": {
+    "place_id": "PL7129",
+    "name": "Kavala",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Eastern Macedonia and Thrace",
+    "claims_count": 14,
+    "claims_ground": 14,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.8744,
+     40.8457
+    ]
+   },
+   "properties": {
+    "place_id": "PL7130",
+    "name": "Alexandroupolis",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Eastern Macedonia and Thrace",
+    "claims_count": 8,
+    "claims_ground": 8,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.7889,
+     40.3006
+    ]
+   },
+   "properties": {
+    "place_id": "PL7131",
+    "name": "Kozani",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Western Macedonia",
+    "claims_count": 11,
+    "claims_ground": 11,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.6269,
+     39.7044
+    ]
+   },
+   "properties": {
+    "place_id": "PL7132",
+    "name": "Kalambaka",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Thessaly",
+    "claims_count": 6,
+    "claims_ground": 6,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.2687,
+     40.5193
+    ]
+   },
+   "properties": {
+    "place_id": "PL7133",
+    "name": "Kastoria",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Western Macedonia",
+    "claims_count": 5,
+    "claims_ground": 5,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.0,
+     40.1833
+    ]
+   },
+   "properties": {
+    "place_id": "PL7134",
+    "name": "Servia",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Western Macedonia",
+    "claims_count": 0,
+    "claims_ground": 0,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.2024,
+     40.5244
+    ]
+   },
+   "properties": {
+    "place_id": "PL7135",
+    "name": "Veroia (Verria)",
+    "alt_names": "Verria",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Central Macedonia",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.0167,
+     40.2167
+    ]
+   },
+   "properties": {
+    "place_id": "PL7136",
+    "name": "Eptachori",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 10,
+    "country": "GR",
+    "region": "Western Macedonia",
+    "claims_count": 10,
+    "claims_ground": 10,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.541,
+     41.09
+    ]
+   },
+   "properties": {
+    "place_id": "PL7137",
+    "name": "Serres",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Central Macedonia",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1473,
+     41.1528
+    ]
+   },
+   "properties": {
+    "place_id": "PL7138",
+    "name": "Drama",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Eastern Macedonia and Thrace",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.888,
+     41.135
+    ]
+   },
+   "properties": {
+    "place_id": "PL7139",
+    "name": "Xanthi",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Eastern Macedonia and Thrace",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.405,
+     41.122
+    ]
+   },
+   "properties": {
+    "place_id": "PL7140",
+    "name": "Komotini",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Eastern Macedonia and Thrace",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.7346,
+     38.2466
+    ]
+   },
+   "properties": {
+    "place_id": "PL7141",
+    "name": "Patras",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Western Greece",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.8016,
+     37.5673
+    ]
+   },
+   "properties": {
+    "place_id": "PL7142",
+    "name": "Nafplion",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Peloponnese",
     "claims_count": 1,
     "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.1442,
+     35.3387
+    ]
+   },
+   "properties": {
+    "place_id": "PL7143",
+    "name": "Heraklion, Crete",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 25,
+    "country": "GR",
+    "region": "Crete",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.3833,
+     41.2333
+    ]
+   },
+   "properties": {
+    "place_id": "PL7144",
+    "name": "Siderokastro",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Central Macedonia",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.0475,
+     40.8026
+    ]
+   },
+   "properties": {
+    "place_id": "PL7145",
+    "name": "Edessa",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Central Macedonia",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.4274,
+     40.0839
+    ]
+   },
+   "properties": {
+    "place_id": "PL7146",
+    "name": "Grevena",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Western Macedonia",
+    "claims_count": 3,
+    "claims_ground": 3,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.4075,
+     40.7917
+    ]
+   },
+   "properties": {
+    "place_id": "PL7147",
+    "name": "Yiannitsa",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Central Macedonia",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.6167,
+     39.8833
+    ]
+   },
+   "properties": {
+    "place_id": "PL7148",
+    "name": "Kalpaki (Elaia)",
+    "alt_names": "Elaia",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 8,
+    "claims_ground": 8,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.0625,
+     40.4128
+    ]
+   },
+   "properties": {
+    "place_id": "PL7149",
+    "name": "Nestori",
+    "alt_names": "Nestorion",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Western Macedonia",
+    "claims_count": 3,
+    "claims_ground": 3,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7536,
+     40.0481
+    ]
+   },
+   "properties": {
+    "place_id": "PL7150",
+    "name": "Konitsa",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 12,
+    "claims_ground": 12,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.265,
+     39.503
+    ]
+   },
+   "properties": {
+    "place_id": "PL7151",
+    "name": "Igoumenitsa",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 6,
+    "claims_ground": 6,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.3111,
+     39.6011
+    ]
+   },
+   "properties": {
+    "place_id": "PL7152",
+    "name": "Filiates",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.1167,
+     39.7667
+    ]
+   },
+   "properties": {
+    "place_id": "PL7153",
+    "name": "Votonosi",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 10,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.6667,
+     39.7333
+    ]
+   },
+   "properties": {
+    "place_id": "PL7154",
+    "name": "Klimatia (Veltista)",
+    "alt_names": "Veltista",
+    "kind": "point",
+    "precision_km": 10,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 3,
+    "claims_ground": 3,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.0186,
+     40.1064
+    ]
+   },
+   "properties": {
+    "place_id": "PL7155",
+    "name": "Samarina",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Western Macedonia",
+    "claims_count": 4,
+    "claims_ground": 4,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.9667,
+     39.9833
+    ]
+   },
+   "properties": {
+    "place_id": "PL7156",
+    "name": "Distrato",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 10,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 3,
+    "claims_ground": 3,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.05,
+     39.9333
+    ]
+   },
+   "properties": {
+    "place_id": "PL7157",
+    "name": "Vovousa",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 10,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.95,
+     40.1333
+    ]
+   },
+   "properties": {
+    "place_id": "PL7158",
+    "name": "Fourka",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 10,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.9167,
+     40.2167
+    ]
+   },
+   "properties": {
+    "place_id": "PL7159",
+    "name": "Kantziko (Drosopigi)",
+    "alt_names": "Drosopigi",
+    "kind": "point",
+    "precision_km": 10,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.9167,
+     40.05
+    ]
+   },
+   "properties": {
+    "place_id": "PL7160",
+    "name": "Pades",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 10,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.8833,
+     40.0833
+    ]
+   },
+   "properties": {
+    "place_id": "PL7161",
+    "name": "Elefthero",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 10,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.8,
+     40.35
+    ]
+   },
+   "properties": {
+    "place_id": "PL7162",
+    "name": "Grammos",
+    "alt_names": null,
+    "kind": "area",
+    "precision_km": 10,
+    "country": "GR",
+    "region": "Western Macedonia",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.92,
+     40.09
+    ]
+   },
+   "properties": {
+    "place_id": "PL7163",
+    "name": "Smolikas",
+    "alt_names": null,
+    "kind": "area",
+    "precision_km": 10,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 0,
+    "claims_ground": 0,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.4667,
+     39.9333
+    ]
+   },
+   "properties": {
+    "place_id": "PL7164",
+    "name": "Delvinaki",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 4,
+    "claims_ground": 4,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.55,
+     40.05
+    ]
+   },
+   "properties": {
+    "place_id": "PL7165",
+    "name": "Bourazani bridge, Aoos river",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 10,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 3,
+    "claims_ground": 3,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.62,
+     39.89
+    ]
+   },
+   "properties": {
+    "place_id": "PL7166",
+    "name": "Grambala height, near Kalpaki",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 3,
+    "claims_ground": 3,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.64,
+     39.89
+    ]
+   },
+   "properties": {
+    "place_id": "PL7167",
+    "name": "Psilorrachi height, near Kalpaki",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.4167,
+     39.3667
+    ]
+   },
+   "properties": {
+    "place_id": "PL7168",
+    "name": "Margariti",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.8828,
+     39.2047
+    ]
+   },
+   "properties": {
+    "place_id": "PL7169",
+    "name": "Philippias (Philippiada)",
+    "alt_names": "Philippiada",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.4078,
+     38.6214
+    ]
+   },
+   "properties": {
+    "place_id": "PL7170",
+    "name": "Agrinion",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Western Greece",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.751,
+     38.956
+    ]
+   },
+   "properties": {
+    "place_id": "PL7171",
+    "name": "Preveza",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.95,
+     40.25
+    ]
+   },
+   "properties": {
+    "place_id": "PL7172",
+    "name": "Arena pass, Pindos",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 10,
+    "country": "GR",
+    "region": "Western Macedonia",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.1167,
+     40.1833
+    ]
+   },
+   "properties": {
+    "place_id": "PL7173",
+    "name": "Doutsiko",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 10,
+    "country": "GR",
+    "region": "Western Macedonia",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.1822,
+     39.7697
+    ]
+   },
+   "properties": {
+    "place_id": "PL7174",
+    "name": "Metsovo",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.99,
+     40.6275
+    ]
+   },
+   "properties": {
+    "place_id": "PL7175",
+    "name": "Biglista (Bilisht)",
+    "alt_names": "Bilisht",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "AL",
+    "region": "Korçë",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.9,
+     40.65
+    ]
+   },
+   "properties": {
+    "place_id": "PL7176",
+    "name": "Devolis (Devoll) river",
+    "alt_names": "Devoll",
+    "kind": "line",
+    "precision_km": 10,
+    "country": "AL",
+    "region": "Korçë",
+    "claims_count": 3,
+    "claims_ground": 3,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7833,
+     40.1167
+    ]
+   },
+   "properties": {
+    "place_id": "PL7177",
+    "name": "Pournia pass, Sarandaporos valley",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 10,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.8833,
+     40.2833
+    ]
+   },
+   "properties": {
+    "place_id": "PL7178",
+    "name": "Kerasovo (Aetomilitsa)",
+    "alt_names": "Aetomilitsa",
+    "kind": "point",
+    "precision_km": 10,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.8333,
+     40.05
+    ]
+   },
+   "properties": {
+    "place_id": "PL7179",
+    "name": "Armata",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 10,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 0,
+    "claims_ground": 0,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7772,
+     40.6159
+    ]
+   },
+   "properties": {
+    "place_id": "PL7180",
+    "name": "Korytsa (Korçë), Italian form of Koritsa",
+    "alt_names": "Korce",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "AL",
+    "region": "Korçë",
+    "claims_count": 8,
+    "claims_ground": 8,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.6789,
+     40.3378
+    ]
+   },
+   "properties": {
+    "place_id": "PL7181",
+    "name": "Erseka (Ersekë)",
+    "alt_names": "Erseke",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "AL",
+    "region": "Korçë",
+    "claims_count": 5,
+    "claims_ground": 5,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.3517,
+     40.2336
+    ]
+   },
+   "properties": {
+    "place_id": "PL7182",
+    "name": "Premeti (Përmet)",
+    "alt_names": "Permet",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "AL",
+    "region": "Gjirokastër",
+    "claims_count": 19,
+    "claims_ground": 19,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.0978,
+     39.9511
+    ]
+   },
+   "properties": {
+    "place_id": "PL7183",
+    "name": "Delvino (Delvinë)",
+    "alt_names": "Delvine",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "AL",
+    "region": "Vlorë",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.1814,
+     39.6589
+    ]
+   },
+   "properties": {
+    "place_id": "PL7184",
+    "name": "Konispol (Konispoli)",
+    "alt_names": "Konispoli",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "AL",
+    "region": "Vlorë",
+    "claims_count": 5,
+    "claims_ground": 5,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.4897,
+     40.4667
+    ]
+   },
+   "properties": {
+    "place_id": "PL7185",
+    "name": "Valona (Vlorë)",
+    "alt_names": "Vlore",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "AL",
+    "region": "Vlorë",
+    "claims_count": 10,
+    "claims_ground": 9,
+    "claims_air": 1,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.5126,
+     42.0683
+    ]
+   },
+   "properties": {
+    "place_id": "PL7186",
+    "name": "Skodra (Shkodër)",
+    "alt_names": "Shkoder",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "AL",
+    "region": "Shkodër",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.0822,
+     41.1125
+    ]
+   },
+   "properties": {
+    "place_id": "PL7187",
+    "name": "Elbasan",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "AL",
+    "region": "Elbasan",
+    "claims_count": 0,
+    "claims_ground": 0,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.03,
+     40.9
+    ]
+   },
+   "properties": {
+    "place_id": "PL7188",
+    "name": "Lake Prespa",
+    "alt_names": null,
+    "kind": "area",
+    "precision_km": 25,
+    "country": "MK",
+    "region": "Prespa",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.4414,
+     41.3231
+    ]
+   },
+   "properties": {
+    "place_id": "PL7189",
+    "name": "Durazzo (Durrës)",
+    "alt_names": "Durres",
+    "kind": "point",
+    "precision_km": 5,
+    "country": "AL",
+    "region": "Durrës",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.5833,
+     40.0667
+    ]
+   },
+   "properties": {
+    "place_id": "PL7190",
+    "name": "Mertzani",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 10,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 4,
+    "claims_ground": 4,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.7447,
+     40.1017
+    ]
+   },
+   "properties": {
+    "place_id": "PL7191",
+    "name": "Himara (Himarë)",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "AL",
+    "region": "Northern Epirus",
+    "claims_count": 3,
+    "claims_ground": 3,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.2631,
+     40.0311
+    ]
+   },
+   "properties": {
+    "place_id": "PL7192",
+    "name": "Libohova (Libohovë)",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "AL",
+    "region": "Northern Epirus",
+    "claims_count": 3,
+    "claims_ground": 3,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.36,
+     39.913
+    ]
+   },
+   "properties": {
+    "place_id": "PL7193",
+    "name": "Kakavia",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 3,
+    "claims_ground": 3,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.59,
+     40.633
+    ]
+   },
+   "properties": {
+    "place_id": "PL7194",
+    "name": "Moschopolis (Voskopojë)",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "AL",
+    "region": "Albania",
+    "claims_count": 5,
+    "claims_ground": 5,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.428,
+     40.366
+    ]
+   },
+   "properties": {
+    "place_id": "PL7195",
+    "name": "Fraseri (Frashër)",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "AL",
+    "region": "Albania",
+    "claims_count": 10,
+    "claims_ground": 10,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.762,
+     40.548
+    ]
+   },
+   "properties": {
+    "place_id": "PL7196",
+    "name": "Bobostitsa (Boboshticë)",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "AL",
+    "region": "Albania",
+    "claims_count": 3,
+    "claims_ground": 3,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.158,
+     40.108
+    ]
+   },
+   "properties": {
+    "place_id": "PL7197",
+    "name": "Dervitsani (Derviçan)",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "AL",
+    "region": "Northern Epirus",
+    "claims_count": 4,
+    "claims_ground": 4,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.168,
+     39.624
+    ]
+   },
+   "properties": {
+    "place_id": "PL7198",
+    "name": "Sayada (Sagiada)",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.985,
+     39.16
+    ]
+   },
+   "properties": {
+    "place_id": "PL7199",
+    "name": "Arta",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 1,
+    "claims_ground": 1,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.768,
+     39.555
+    ]
+   },
+   "properties": {
+    "place_id": "PL7201",
+    "name": "Trikala",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Thessaly",
+    "claims_count": 0,
+    "claims_ground": 0,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.259,
+     40.453
+    ]
+   },
+   "properties": {
+    "place_id": "PL7202",
+    "name": "Argos Orestiko",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Western Macedonia",
+    "claims_count": 2,
+    "claims_ground": 2,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.25,
+     39.65
+    ]
+   },
+   "properties": {
+    "place_id": "PL7203",
+    "name": "Menina (Neraida bridge), Kalamas",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Epirus",
+    "claims_count": 0,
+    "claims_ground": 0,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.58,
+     35.61
+    ]
+   },
+   "properties": {
+    "place_id": "PL7204",
+    "name": "Gramvoussa, Kissamos Bay, west Crete",
+    "alt_names": null,
+    "kind": "sea_position",
+    "precision_km": 25,
+    "country": "GR",
+    "region": "Crete",
+    "claims_count": 2,
+    "claims_ground": 0,
+    "claims_air": 0,
+    "claims_naval": 2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.83,
+     38.37
+    ]
+   },
+   "properties": {
+    "place_id": "PL7205",
+    "name": "Nafpaktos Bay",
+    "alt_names": null,
+    "kind": "sea_position",
+    "precision_km": 10,
+    "country": "GR",
+    "region": "Central Greece",
+    "claims_count": 2,
+    "claims_ground": 0,
+    "claims_air": 0,
+    "claims_naval": 2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.48,
+     37.85
+    ]
+   },
+   "properties": {
+    "place_id": "PL7206",
+    "name": "Sea between Aegina and Salamis",
+    "alt_names": null,
+    "kind": "sea_position",
+    "precision_km": 25,
+    "country": "GR",
+    "region": "Attica",
+    "claims_count": 1,
+    "claims_ground": 0,
+    "claims_air": 0,
+    "claims_naval": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.16,
+     37.54
+    ]
+   },
+   "properties": {
+    "place_id": "PL7207",
+    "name": "Tinos Bay",
+    "alt_names": null,
+    "kind": "sea_position",
+    "precision_km": 10,
+    "country": "GR",
+    "region": "Cyclades",
+    "claims_count": 1,
+    "claims_ground": 0,
+    "claims_air": 0,
+    "claims_naval": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.7,
+     37.93
+    ]
+   },
+   "properties": {
+    "place_id": "PL7208",
+    "name": "Faliron (Phaleron), Athens",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Attica",
+    "claims_count": 5,
+    "claims_ground": 1,
+    "claims_air": 1,
+    "claims_naval": 3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.543,
+     38.041
+    ]
+   },
+   "properties": {
+    "place_id": "PL7209",
+    "name": "Eleusis",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Attica",
+    "claims_count": 1,
+    "claims_ground": 0,
+    "claims_air": 1,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.647,
+     37.943
+    ]
+   },
+   "properties": {
+    "place_id": "PL7210",
+    "name": "Piraeus",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Attica",
+    "claims_count": 1,
+    "claims_ground": 0,
+    "claims_air": 1,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.783,
+     38.109
+    ]
+   },
+   "properties": {
+    "place_id": "PL7211",
+    "name": "Tatoi",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Attica",
+    "claims_count": 0,
+    "claims_ground": 0,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.984,
+     37.934
+    ]
+   },
+   "properties": {
+    "place_id": "PL7212",
+    "name": "Corinth Canal",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GR",
+    "region": "Peloponnese",
+    "claims_count": 0,
+    "claims_ground": 0,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.544,
+     41.462
+    ]
+   },
+   "properties": {
+    "place_id": "PL7213",
+    "name": "Foggia",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "IT",
+    "region": "Apulia",
+    "claims_count": 2,
+    "claims_ground": 0,
+    "claims_air": 2,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.952,
+     40.706
+    ]
+   },
+   "properties": {
+    "place_id": "PL7214",
+    "name": "Berat",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "AL",
+    "region": "Albania",
+    "claims_count": 0,
+    "claims_ground": 0,
+    "claims_air": 0,
+    "claims_naval": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.005,
+     39.875
+    ]
+   },
+   "properties": {
+    "place_id": "PL7215",
+    "name": "Agii Saranda (Sarandë), Porto Edda",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "AL",
+    "region": "Albania",
+    "claims_count": 0,
+    "claims_ground": 0,
     "claims_air": 0,
     "claims_naval": 0
    }

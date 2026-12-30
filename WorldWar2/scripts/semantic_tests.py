@@ -963,9 +963,9 @@ BATCH36 = lambda c: len(c['claim_id']) == 5 and 'C2060' <= c['claim_id'] <= 'C20
 BATCH37 = lambda c: len(c['claim_id']) == 5 and 'C2078' <= c['claim_id'] <= 'C2115'   # 4-digit ids only: from C20780 on, 5-digit ids sort inside this string range   # FMS 19th Army batch (scenario 37) counts only in its own scenario
 BATCH38 = lambda c: len(c['claim_id']) == 5 and 'C2116' <= c['claim_id'] <= 'C2126'   # 4-digit ids only: from C21160 on, 5-digit ids sort inside this string range   # FMS B-703 Army Group G batch (scenario 38) counts only in its own scenario
 BATCH39 = lambda c: len(c['claim_id']) == 5 and 'C2127' <= c['claim_id'] <= 'C2134'   # 4-digit ids only: from C21270 on, 5-digit ids sort inside this string range   # FMS B-811 Fifteenth Army batch (scenario 39) counts only in its own scenario
-BATCH40 = lambda c: 'C2135' <= c['claim_id'] <= 'C2136'   # FMS B-701 Army Group B batch (scenario 40) counts only in its own scenario
+BATCH40 = lambda c: len(c['claim_id']) == 5 and 'C2135' <= c['claim_id'] <= 'C2136'   # 4-digit ids only: from C21350 on, 5-digit ids sort inside this string range   # FMS B-701 Army Group B batch (scenario 40) counts only in its own scenario
 OHP2 = lambda c: 'C2160' <= c['claim_id'] <= 'C2163' or 'official-history pass 2' in c['notes']   # official-history pass 2 (scenario 42) counts only in its own scenario
-BATCH41 = lambda c: 'C2137' <= c['claim_id'] <= 'C2159'   # FMS B-078 Army Group G Lorraine and Vosges batch (scenario 41) counts only in its own scenario
+BATCH41 = lambda c: len(c['claim_id']) == 5 and 'C2137' <= c['claim_id'] <= 'C2159'   # 4-digit ids only: from C21370 on, 5-digit ids sort inside this string range   # FMS B-078 Army Group G Lorraine and Vosges batch (scenario 41) counts only in its own scenario
 BATCH43 = lambda c: 'C2164' <= c['claim_id'] <= 'C2178'   # FMS B-475 German batch (scenario 43) counts only in its own scenario
 BATCH44 = lambda c: 'C2179' <= c['claim_id'] <= 'C2191'   # FMS B-235 German batch (scenario 44) counts only in its own scenario
 BATCH45 = lambda c: 'C2192' <= c['claim_id'] <= 'C2202'   # FMS B-179 German batch (scenario 45) counts only in its own scenario

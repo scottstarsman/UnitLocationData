@@ -1,3 +1,22 @@
+## 30 December 2026 — Playfair vol. I (R2371) naval and air claims (branch playfair-vol1-naval-air)
+
+Entered from the existing private notes of Playfair, *The Mediterranean and Middle East*, vol. I (R2371). No new source reading. Naval and air units are modelled as on the Greek abridged history branch: new naval and air units have scope `out_of_scope` (standing rule 22), `parent_unit_id` is blank, and the parent is a command relation.
+
+**Counts.** 318 claims C21913-C22230. 205 new units. Reused units already in the data: UK-CL-AJAX, UK-CL-GLASGOW, UK-CA-HAWKINS, UK-CL-ORION, UK-BB-RAMILLIES, UK-BB-WARSPITE, UK-CL-DESPATCH, UK-CL-ARETHUSA, AUS-CL-HOBART, UK-SQN-033, UK-SQN-080, UK-SQN-223, UK-SQN-228, UK-SQN-274, UK-FAA-808, UK-FAA-819, UK-AIR-GRE. 51 new places PL7216-PL7266. 212 command relations CR5327-CR5538. 12 losses LC2671-LC2682. 4 strength rows STR0067-STR0070. 13 people PE0921-PE0933. 12 commander tenures UC1010-UC1021. 1 staff appointment SA0014 (Willis, chief of staff). No new conflict group. No events table rows.
+
+**Annotations.**
+- Dates given only as a month, "early", "mid" or a span are entered as a day inside that span and marked inferred in the claim note, with old value none, new value the entered date, and the reason.
+- Sea positions and representative points are confidence 0.5 or 0.3, and the note says the point is inferred where the source gives no position.
+- Fifteen relations on reused ships and squadrons that already have a later published relation are closed the day before that later relation. Old value: open. New value: the day before the later relation. Reason: an open 1940 relation would overlap the later one. The end is inferred and the evidence link states it.
+- French ships of 1940 are nationality France. The Vichy code VIC has no unit yet. Open for Scott.
+- No. 237 (Rhodesian) Squadron is nationality UK. No Southern Rhodesia code exists. Open for Scott.
+- Gibraltar places use country GB, because GI is not in the country vocabulary.
+- Richelieu at Dakar, Jean Bart at Casablanca, Furious at Takoradi, and the repair ship Resource were not entered: no suitable place, or no dated place. Their unused unit rows were removed.
+
+**Tests.** `scripts/semantic_tests.py` scenario 248: old expected exactly the 15 Greek-history naval and air units marked `out_of_scope`. New value: every unit marked `out_of_scope` has domain naval or air, and those 15 units are still marked. Reason: the Playfair naval and air units are marked the same way.
+
+**Not changed.** No published claim id, unit, date or valid_from was changed. The notes are not in the repo. build/ is refreshed in the next commit. Nothing pushed.
+
 ## 30 December 2026 — Greek abridged history (R2372) claims, build refresh (branch greek-abridged-claims)
 
 `build/`, `data/references.csv`, `docs/coverage.md` and `docs/review/` regenerated once with `python3 scripts/review_sample.py`, `python3 scripts/build.py` and `python3 scripts/build_references.py` for the Greek abridged history commits from chunk 1 (`bd43f621`) through chunk 4 (`ee3b27ea`). No data row changed in this commit.

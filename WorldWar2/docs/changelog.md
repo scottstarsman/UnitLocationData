@@ -1,3 +1,7 @@
+## 30 December 2026 — Playfair, *The Mediterranean and Middle East*, vol. I (R2371) claims, colonial nationality fix: side of the 2nd Ethiopian Battalion (branch playfair-vol1-claims)
+
+- `data/unit_allegiance_overrides.csv`: new row `ETH-INF-ETH-2`, Allied, 1940-11-30 to 1941-02-03. Old value none. Reason: Scott, 30 Dec 2026: colonial units get their own nationality where clear; mixed formations stay UK; wartime polity names. The Ethiopia allegiance row starts on 1941-02-04, so claim `C21382` of 1940-11-30 had no side and the symbol check failed. The battalion was raised and led by the British and fought with Gideon Force on the Allied side (p. 404).
+
 ## 30 December 2026 — Playfair, *The Mediterranean and Middle East*, vol. I (R2371) claims, nationality fix for colonial units (branch playfair-vol1-claims)
 
 **Decision.** Scott, 30 Dec 2026: colonial units get their own nationality where clear; mixed formations stay UK; wartime polity names. Approved by Scott on PR #221.

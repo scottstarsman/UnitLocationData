@@ -5344,14 +5344,100 @@ OP-FALAISE,UK-INF-053D,53rd (Welsh) Infantry Division,ground,UK,Allied,,division
 OP-FALAISE,US-COR-005C,V Corps,ground,US,Allied,,corps,Army,active,direct,battle,1,1,1,1,0,0,1944-08-17,1944-08-17,UC0563,PE0182,Leonard T. Gerow
 OP-FALAISE,US-COR-015C,XV Corps,ground,US,Allied,,corps,Army,active,direct,battle,1,1,1,1,0,0,1944-08-13,1944-08-13,UC0573,PE0202,Wade H. Haislip
 OP-FALAISE,GER-JGGR-026-2,"II. Gruppe, Jagdgeschwader 26 (II./JG 26)",air,Germany,Axis,,air_group,Luftwaffe,active,direct,battle,1,1,1,1,0,0,1944-08-12,1944-08-12,,,
-OP-FRONT-BALKANS,GRE-ARMY,"Greek Army (General Staff, Commander-in-Chief General Papagos)",ground,Greece,Allied,,army,Army,active,direct,umbrella,6,6,6,6,0,0,1940-11-14,1941-02-13,UC0948,PE0869,Alexandros Papagos
-OP-FRONT-BALKANS,GRE-INF-012D,Greek 12th Division,ground,Greece,Allied,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-04,1941-03-04,,,
+OP-FRONT-BALKANS,GRE-ARMY,"Greek Army (General Staff, Commander-in-Chief General Papagos)",ground,Greece,Allied,,army,Army,active,direct,umbrella,11,7,11,7,0,0,1940-10-28,1941-02-13,UC0948,PE0869,Alexandros Papagos
+OP-FRONT-BALKANS,GRE-BN-KONITSA,Greek Konitsa Cover Battalion,ground,Greece,Allied,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1940-10-28,1940-10-28,,,
+OP-FRONT-BALKANS,GRE-BN-KONITSA-SCR,Greek Konitsa Screening Battalion,ground,Greece,Allied,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1940-10-30,1940-10-30,,,
+OP-FRONT-BALKANS,GRE-CAV-003,Greek 3rd Cavalry Regiment,ground,Greece,Allied,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-16,1940-11-16,,,
+OP-FRONT-BALKANS,GRE-CAV-BDE,Greek Cavalry Brigade,ground,Greece,Allied,,brigade,Army,active,direct,umbrella,9,9,9,9,0,0,1940-10-31,1940-12-05,UC0984,PE0904,Sokratis Dimaratos
+OP-FRONT-BALKANS,GRE-CAV-DIV,Greek Cavalry Division,ground,Greece,Allied,,division,Army,active,direct,umbrella,10,10,10,10,0,0,1940-10-31,1941-01-06,UC0981,PE0901,Georgios Stanotas
+OP-FRONT-BALKANS,GRE-COR-001,Greek A' Army Corps (A' Soma Stratou),ground,Greece,Allied,,corps,Army,active,direct,umbrella,9,9,9,9,0,0,1940-11-12,1941-02-14,UC0976;UC1006,PE0896;PE0891,Panagiotis Demestichas;Georgios Kosmas
+OP-FRONT-BALKANS,GRE-COR-002,Greek B' Army Corps (B' Soma Stratou),ground,Greece,Allied,,corps,Army,active,direct,umbrella,13,13,13,13,0,0,1940-10-31,1941-03-09,UC0964;UC1001,PE0884;PE0915,Dimitrios Papadopoulos;Georgios Bakos
+OP-FRONT-BALKANS,GRE-COR-003,Greek C' Army Corps (C' Soma Stratou),ground,Greece,Allied,,corps,Army,active,direct,umbrella,5,5,5,5,0,0,1940-10-31,1941-01-06,UC0966,PE0886,Georgios Tsolakoglou
+OP-FRONT-BALKANS,GRE-COR-005,"Greek E' Army Corps (E' Soma Stratou), Alexandroupolis",ground,Greece,Allied,,corps,Army,active,direct,umbrella,2,2,2,2,0,0,1940-12-15,1941-01-06,UC0974,PE0894,Konstantinos Bakopoulos
+OP-FRONT-BALKANS,GRE-DET-BEYETIS,Greek Beyetis Detachment,ground,Greece,Allied,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-22,1940-11-22,,,
+OP-FRONT-BALKANS,GRE-DET-COMBAT-A,Greek Combat Team (A' Army Corps),ground,Greece,Allied,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1940-12-08,1940-12-08,,,
+OP-FRONT-BALKANS,GRE-DET-CORFU,Greek Corfu detachment,ground,Greece,Allied,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-23,1940-11-23,,,
+OP-FRONT-BALKANS,GRE-DET-KLISSOURA,Greek Klissoura Team,ground,Greece,Allied,,regiment/battle_group,Army,active,direct,umbrella,3,3,3,3,0,0,1941-01-13,1941-01-28,,,
+OP-FRONT-BALKANS,GRE-DET-LIUBAS,Greek Liubas Detachment (Thesprotia team),ground,Greece,Allied,,regiment/battle_group,Army,active,direct,umbrella,6,6,6,6,0,0,1940-11-18,1940-12-08,UC0991,PE0910,Nikolaos Liubas
+OP-FRONT-BALKANS,GRE-DET-METSOVON,Greek Metsovon Detachment,ground,Greece,Allied,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1940-10-29,1940-10-29,,,
+OP-FRONT-BALKANS,GRE-DET-PINDOS,Greek Pindos Detachment,ground,Greece,Allied,,regiment/battle_group,Army,active,direct,umbrella,2,2,2,2,0,0,1940-10-28,1940-10-30,UC0969,PE0889,Konstantinos Davakis
+OP-FRONT-BALKANS,GRE-EVZ-039,Greek 39th Evzone Regiment,ground,Greece,Allied,,regiment/battle_group,Army,active,direct,umbrella,3,3,3,3,0,0,1940-10-29,1940-11-12,,,
+OP-FRONT-BALKANS,GRE-EVZ-040,Greek 40th Evzone Regiment,ground,Greece,Allied,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-12,1940-11-12,,,
+OP-FRONT-BALKANS,GRE-FAS-EP,Greek Epirus Field Army Section (EFAS),ground,Greece,Allied,,corps,Army,active,direct,umbrella,2,2,2,2,0,0,1941-02-14,1941-03-06,UC0999;UC1000,PE0902;PE0883,Markos Drakos;Ioannis Pitsikas
+OP-FRONT-BALKANS,GRE-FAS-KAV,Greek Kavala Field Army Section,ground,Greece,Allied,,corps,Army,active,direct,umbrella,1,1,1,1,0,0,1940-10-28,1940-10-28,UC0982,PE0902,Markos Drakos
+OP-FRONT-BALKANS,GRE-FAS-WM,Greek Western Macedonia Field Army Section (WMFAS),ground,Greece,Allied,,corps,Army,active,direct,umbrella,4,4,4,4,0,0,1940-10-28,1941-01-10,UC0963,PE0883,Ioannis Pitsikas
+OP-FRONT-BALKANS,GRE-GRP-DIV,Greek Division Group (Kavala Field Army Section),ground,Greece,Allied,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1940-10-28,1940-10-28,UC0983,PE0903,Panagiotis Dedes
+OP-FRONT-BALKANS,GRE-GRP-K,"Greek Division Group 'K' (later 'K' Team, then E' Army Corps)",ground,Greece,Allied,,corps,Army,active,direct,umbrella,2,2,2,2,0,0,1940-11-17,1940-12-01,UC0992;UC1005,PE0891;PE0896,Georgios Kosmas;Panagiotis Demestichas
+OP-FRONT-BALKANS,GRE-INF-001D,Greek I Infantry Division,ground,Greece,Allied,,division,Army,active,direct,umbrella,31,31,31,31,0,0,1940-10-28,1941-03-24,UC0965,PE0885,Vassilios Vrachnos
+OP-FRONT-BALKANS,GRE-INF-002D,Greek II Infantry Division,ground,Greece,Allied,,division,Army,active,direct,umbrella,13,13,13,13,0,0,1940-11-13,1941-03-07,UC0977,PE0897,Georgios Lavdas
+OP-FRONT-BALKANS,GRE-INF-003D,Greek III Infantry Division,ground,Greece,Allied,,division,Army,active,direct,umbrella,9,9,9,9,0,0,1940-11-13,1940-12-27,UC0978;UC0998,PE0898;PE0915,Tilemachos Papadopoulos;Georgios Bakos
+OP-FRONT-BALKANS,GRE-INF-003R,Greek 3rd Infantry Regiment,ground,Greece,Allied,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-18,1940-11-18,,,
+OP-FRONT-BALKANS,GRE-INF-004D,Greek IV Infantry Division,ground,Greece,Allied,,division,Army,active,direct,umbrella,13,13,13,13,0,0,1940-11-13,1941-03-21,UC0979,PE0899,Leonidas Stergiopoulos
+OP-FRONT-BALKANS,GRE-INF-004R,Greek 4th Infantry Regiment,ground,Greece,Allied,,regiment/battle_group,Army,active,direct,umbrella,2,2,2,2,0,0,1940-11-13,1941-01-26,,,
+OP-FRONT-BALKANS,GRE-INF-005D,Greek V Infantry Division,ground,Greece,Allied,,division,Army,active,direct,umbrella,12,12,12,12,0,0,1940-11-13,1941-03-16,UC0980,PE0900,Georgios Papastergiou
+OP-FRONT-BALKANS,GRE-INF-006D,Greek VI Infantry Division,ground,Greece,Allied,,division,Army,active,direct,umbrella,2,2,2,2,0,0,1941-02-28,1941-03-16,UC0970,PE0890,Nikolaos Markou
+OP-FRONT-BALKANS,GRE-INF-007R,Greek 7th Infantry Regiment,ground,Greece,Allied,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1941-01-10,1941-01-10,,,
+OP-FRONT-BALKANS,GRE-INF-008D,Greek VIII Infantry Division,ground,Greece,Allied,,division,Army,active,direct,umbrella,16,16,16,16,0,0,1940-10-28,1941-01-06,UC0961,PE0881,Charalambos Katsimitros
+OP-FRONT-BALKANS,GRE-INF-009D,Greek IX Infantry Division,ground,Greece,Allied,,division,Army,active,direct,umbrella,17,17,17,17,0,0,1940-10-29,1941-02-10,UC1007,PE0918,Christos Zygouris
+OP-FRONT-BALKANS,GRE-INF-010D,Greek X Infantry Division,ground,Greece,Allied,,division,Army,active,direct,umbrella,8,8,8,8,0,0,1940-11-14,1940-12-29,UC0967;UC0994;UC0995,PE0887;PE0912;PE0913,Christos Kitsos;Georgios Dromazos;Panagiotis Gazis
+OP-FRONT-BALKANS,GRE-INF-011D,Greek XI Infantry Division,ground,Greece,Allied,,division,Army,active,direct,umbrella,19,19,19,19,0,0,1940-10-29,1941-03-26,UC0968;UC0996;UC0997,PE0888;PE0914;PE0904,Georgios Kotsalos;Nikolaos Tsipouras;Sokratis Dimaratos
+OP-FRONT-BALKANS,GRE-INF-012D,Greek 12th Division,ground,Greece,Allied,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-04,1941-03-04,UC0975,PE0895,Anastasios Roussopoulos
+OP-FRONT-BALKANS,GRE-INF-013D,Greek XIII Infantry Division,ground,Greece,Allied,,division,Army,active,direct,umbrella,8,8,8,8,0,0,1940-11-03,1940-12-26,UC0993,PE0911,Sotirios Moutousis
+OP-FRONT-BALKANS,GRE-INF-015D,Greek XV Infantry Division,ground,Greece,Allied,,division,Army,active,direct,umbrella,19,19,19,19,0,0,1940-11-04,1941-03-11,UC1003,PE0916,Panagiotis Spiliotopoulos
+OP-FRONT-BALKANS,GRE-INF-016D,Greek XVI Infantry Division,ground,Greece,Allied,,division,Army,active,direct,umbrella,2,2,2,2,0,0,1941-01-06,1941-01-26,,,
+OP-FRONT-BALKANS,GRE-INF-017D,Greek XVII Infantry Division,ground,Greece,Allied,,division,Army,active,direct,umbrella,17,17,17,17,0,0,1940-11-01,1941-03-20,UC0985,PE0905,Panagiotis Bassakidis
 OP-FRONT-BALKANS,GRE-INF-020D,Greek 20th Division (as the scan of p. 470 reads; context suggests the 10th),ground,Greece,Allied,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-04,1941-03-04,,,
+OP-FRONT-BALKANS,GRE-INF-027,Greek 27th Infantry Regiment,ground,Greece,Allied,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-22,1940-11-22,,,
+OP-FRONT-BALKANS,GRE-INF-033,Greek 33rd Infantry Regiment,ground,Greece,Allied,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-22,1940-11-22,,,
+OP-FRONT-BALKANS,GRE-INF-051-3,"III Battalion, Greek 51st Infantry Regiment",ground,Greece,Allied,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1940-10-28,1940-10-28,,,
+OP-FRONT-BALKANS,GRE-INF-BDE-04,Greek IV Infantry Brigade,ground,Greece,Allied,,brigade,Army,active,direct,umbrella,2,2,2,2,0,0,1940-10-29,1940-11-01,UC1008,PE0919,Agamemnon Metaxas
+OP-FRONT-BALKANS,GRE-INF-BDE-05,Greek V Infantry Brigade,ground,Greece,Allied,,brigade,Army,active,direct,umbrella,7,7,7,7,0,0,1940-10-29,1940-12-13,UC1009;UC1004,PE0920;PE0917,Anastasios Kalis;Panagiotis Kritikos
+OP-FRONT-BALKANS,GRE-INF-BDE-16,Greek XVI Infantry Brigade,ground,Greece,Allied,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-13,1940-11-13,,,
 OP-FRONT-BALKANS,GRE-MOT-019D,Greek 19th Motorized Division,ground,Greece,Allied,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-04,1941-03-04,,,
-OP-FRONT-BALKANS,IT-ARM-CENTAURO,131st Armoured Division Centauro,ground,Italy,Axis,,division,Armoured,active,direct,umbrella,1,1,1,1,0,0,1940-10-28,1940-10-28,,,
-OP-FRONT-BALKANS,IT-CMD-ALBANIA,Italian forces in Albania (Italo-Greek war),ground,Italy,Axis,,army,Army,active,direct,umbrella,2,2,2,2,0,0,1940-10-28,1940-11-08,UC0946;UC0947,PE0866;PE0867,Visconti Prasca;Soddu
-OP-FRONT-BALKANS,IT-MTN-JULIA,3rd Alpine Division Julia,ground,Italy,Axis,,division,Army,active,direct,umbrella,2,2,2,2,0,0,1940-11-05,1940-11-07,,,
+OP-FRONT-BALKANS,GRE-REG-DELVINAKI,Greek Delvinaki Screening Regiment,ground,Greece,Allied,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1940-10-29,1940-10-29,,,
+OP-FRONT-BALKANS,IT-ALP-022,Italian 22nd Alpine Hunters,ground,Italy,Axis,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-09,1941-03-09,,,
+OP-FRONT-BALKANS,IT-ARM-009,Italian 9th Army (Albania),ground,Italy,Axis,,army,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-13,1940-11-13,UC0989,PE0875,Gabriele Nassi
+OP-FRONT-BALKANS,IT-ARM-011,Italian 11th Army (Albania),ground,Italy,Axis,,army,Army,active,direct,umbrella,2,2,2,2,0,0,1940-11-13,1941-03-09,UC0990,PE0909,Geloso
+OP-FRONT-BALKANS,IT-ARM-CENTAURO,131st Armoured Division Centauro,ground,Italy,Axis,,division,Armoured,active,direct,umbrella,4,3,4,3,0,0,1940-10-28,1941-01-26,UC0953,PE0873,Mali
+OP-FRONT-BALKANS,IT-CAV-006,Italian 6th Cavalry Regiment,ground,Italy,Axis,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-13,1940-11-13,,,
+OP-FRONT-BALKANS,IT-CAV-DIV,Italian Cavalry Division (Albania),ground,Italy,Axis,,division,Army,active,direct,umbrella,2,2,2,2,0,0,1940-11-06,1940-11-07,UC0954,PE0874,Rivolta
+OP-FRONT-BALKANS,IT-CMD-ALBANIA,Italian forces in Albania (Italo-Greek war),ground,Italy,Axis,,army,Army,active,direct,umbrella,5,5,5,5,0,0,1940-10-28,1940-11-13,UC0946;UC0947;UC1002,PE0866;PE0867;PE0868,Visconti Prasca;Soddu;Ugo Cavallero
+OP-FRONT-BALKANS,IT-COR-008,Italian VIII Army Corps,ground,Italy,Axis,,corps,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-09,1941-03-09,,,
+OP-FRONT-BALKANS,IT-COR-025,"Italian XXV Army Corps ""of Tsamouria""",ground,Italy,Axis,,corps,Army,active,direct,umbrella,2,2,2,2,0,0,1940-10-28,1940-11-05,UC0950,PE0870,Carlo Rossi
+OP-FRONT-BALKANS,IT-DIV-002,2nd Infantry Division Sforzesca,ground,Italy,Axis,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-09,1941-03-09,,,
+OP-FRONT-BALKANS,IT-DIV-007,7th Infantry Division Wolves of Tuscany,ground,Italy,Axis,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1941-01-03,1941-01-03,,,
+OP-FRONT-BALKANS,IT-DIV-011,11th Infantry Division Brennero,ground,Italy,Axis,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1941-01-06,1941-01-06,,,
+OP-FRONT-BALKANS,IT-DIV-023,23rd Infantry Division Ferrara,ground,Italy,Axis,,division,Army,active,direct,umbrella,3,3,3,3,0,0,1940-10-28,1940-11-13,UC0951,PE0871,Giannini
+OP-FRONT-BALKANS,IT-DIV-024,24th Infantry Division Pinerolo,ground,Italy,Axis,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-09,1941-03-09,,,
+OP-FRONT-BALKANS,IT-DIV-033,33rd Infantry Division Acqui,ground,Italy,Axis,,division,Army,active,direct,umbrella,2,2,2,2,0,0,1940-12-31,1941-01-06,,,
+OP-FRONT-BALKANS,IT-DIV-037,37th Infantry Division Modena,ground,Italy,Axis,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-11,1940-11-11,UC0987,PE0907,Giovanni Mali
+OP-FRONT-BALKANS,IT-DIV-038,38th Infantry Division Puglie,ground,Italy,Axis,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-09,1941-03-09,,,
+OP-FRONT-BALKANS,IT-DIV-047,47th Infantry Division Bari,ground,Italy,Axis,,division,Army,active,direct,umbrella,5,5,5,5,0,0,1940-11-02,1941-03-12,UC0986,PE0906,Giacone
+OP-FRONT-BALKANS,IT-DIV-048,48th Infantry Division Taro,ground,Italy,Axis,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1941-01-06,1941-01-06,,,
+OP-FRONT-BALKANS,IT-DIV-051,51st Infantry Division Siena,ground,Italy,Axis,,division,Army,active,direct,umbrella,3,3,3,3,0,0,1940-10-28,1941-03-19,UC0952,PE0872,Gambutti
+OP-FRONT-BALKANS,IT-DIV-053,53rd Infantry Division Arezzo,ground,Italy,Axis,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-16,1940-11-16,UC0959,PE0879,Ferone
+OP-FRONT-BALKANS,IT-DIV-056,56th Infantry Division Casale,ground,Italy,Axis,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1941-01-06,1941-01-06,,,
+OP-FRONT-BALKANS,IT-DIV-059,59th Infantry Division Cagliari,ground,Italy,Axis,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-09,1941-03-09,,,
+OP-FRONT-BALKANS,IT-DIV-LENIANO,Leniano Division,ground,Italy,Axis,,division,Army,active,direct,umbrella,2,2,2,2,0,0,1941-01-26,1941-01-30,,,
+OP-FRONT-BALKANS,IT-INF-047,Italian 47th Infantry Regiment,ground,Italy,Axis,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-03,1940-11-03,,,
+OP-FRONT-BALKANS,IT-INF-139,Italian 139th Infantry Regiment,ground,Italy,Axis,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-13,1940-11-13,,,
+OP-FRONT-BALKANS,IT-INF-BERS-01,Italian 1st Bersaglieri Regiment,ground,Italy,Axis,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-02,1940-11-02,,,
+OP-FRONT-BALKANS,IT-INF-BERS-02,Italian 2nd Bersaglieri Regiment,ground,Italy,Axis,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-05,1940-11-05,,,
+OP-FRONT-BALKANS,IT-INF-BERS-04,Italian 4th Bersaglieri Regiment,ground,Italy,Axis,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-05,1940-11-05,,,
+OP-FRONT-BALKANS,IT-INF-GREN-03,Italian 3rd Grenadier Regiment,ground,Italy,Axis,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-13,1940-11-13,,,
+OP-FRONT-BALKANS,IT-MTN-008,Italian 8th Alpine Regiment,ground,Italy,Axis,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-12,1940-11-12,,,
+OP-FRONT-BALKANS,IT-MTN-009,Italian 9th Alpine Regiment,ground,Italy,Axis,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-13,1940-11-13,,,
+OP-FRONT-BALKANS,IT-MTN-CUNEENSE,4th Alpine Division Cuneense,ground,Italy,Axis,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1941-01-06,1941-01-06,,,
+OP-FRONT-BALKANS,IT-MTN-JULIA,3rd Alpine Division Julia,ground,Italy,Axis,,division,Army,active,direct,umbrella,10,10,10,10,0,0,1940-10-28,1940-12-31,UC0960,PE0880,Girotti
+OP-FRONT-BALKANS,IT-MTN-PUSTERIA,5th Alpine Division Pusteria,ground,Italy,Axis,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1941-01-06,1941-01-06,,,
+OP-FRONT-BALKANS,IT-MTN-TRIDENTINA,2nd Alpine Division Tridentina,ground,Italy,Axis,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-08,1940-11-08,UC0988,PE0908,Ugo Santovito
 OP-FRONT-BALKANS,UK-INF-YLR-2,"2nd Battalion, The York and Lancaster Regiment",ground,UK,Allied,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-01,1940-11-01,,,
+OP-FRONT-BALKANS,GER-AIR-SQN-001,German No. 1 Air Force Squadron,air,Germany,Axis,,air_group,Air Force,active,direct,umbrella,1,1,1,1,0,0,1940-12-07,1940-12-07,,,
+OP-FRONT-BALKANS,GER-AIR-SQN-001-3,"3rd Team, German No. 1 Air Force Squadron",air,Germany,Axis,,air_squadron,Air Force,active,direct,umbrella,1,1,1,1,0,0,1940-12-07,1940-12-07,,,
+OP-FRONT-BALKANS,GRE-AIR,Greek Air Force,air,Greece,Allied,,air_force,Air Force,active,direct,umbrella,1,1,1,1,0,0,1940-10-28,1940-10-28,,,
+OP-FRONT-BALKANS,IT-AIR,Italian Air Force,air,Italy,Axis,,air_force,Air Force,active,direct,umbrella,3,3,3,3,0,0,1940-10-28,1940-11-02,,,
+OP-FRONT-BALKANS,UK-AIR-GRE,British air detachment in Greece,air,UK,Allied,,air_group,Air Force,active,direct,umbrella,1,1,1,1,0,0,1940-11-05,1940-11-05,,,
+OP-FRONT-BALKANS,GRE-NAVY,Greek Navy,naval,Greece,Allied,,fleet,Navy,active,direct,umbrella,1,1,1,1,0,0,1940-10-28,1940-10-28,,,
 OP-FRONT-EASTERN,GER-AG-NORDG,Army Group North,ground,Germany,Axis,,army_group,Army,active,rolled_only,campaign,0,0,4,4,0,0,1939-09-01,1939-10-06,UC0750,PE0658,Fedor von Bock
 OP-FRONT-EASTERN,GER-AG-SUDG,Army Group South,ground,Germany,Axis,,army_group,Army,active,rolled_only,campaign,0,0,3,3,0,0,1939-09-06,1939-10-06,UC0751,PE0462,Gerd von Rundstedt
 OP-FRONT-EASTERN,GER-ARMY-003A,Third Army (Germany),ground,Germany,Axis,,army,Army,active,rolled_only,campaign,0,0,7,7,0,0,1939-09-01,1939-09-29,UC0760,PE0666,Georg von Küchler

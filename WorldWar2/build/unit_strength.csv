@@ -1,4 +1,5 @@
 strength_id,unit_id,as_of,personnel,equipment_json,basis,scope,source_perspective,reference_ids,source_locator
+STR0053,GRE-ARMY,1939-03-01,65000,"{""army_corps_commands"": 5, ""infantry_divisions"": 14}",estimate,whole_unit,own_side_record,R2372,R2372: ch1 sec 1.2 sec para 9
 STR0001,SOV-ARMY-003A,1939-09-17,121968,"{""guns and mortars"": 752, ""tanks"": 743}",reported_actual,whole_unit,,R2257,"R2257: p. 300, Table 28"
 STR0002,SOV-ARMY-011A,1939-09-17,90000,"{""guns and mortars"": 520, ""tanks"": 265}",estimate,whole_unit,,R2257,"R2257: p. 300, Table 28"
 STR0003,SOV-KMG,1939-09-17,65595,"{""guns and mortars"": 1234, ""tanks"": 834}",reported_actual,whole_unit,,R2257,"R2257: p. 300, Table 28"
@@ -20,18 +21,31 @@ STR0044,IT-CMD-AOI,1940-08-01,371053,"{""white"": 112731, ""native"": 258322}",r
 STR0045,IT-CMD-EAST,1940-08-03,,"{""italian_battalions"": 3, ""colonial_battalions"": 23, ""batteries"": 21}",reported_actual,whole_unit,opposing_side_intelligence,R2371,R2371: p. 174
 STR0046,UK-CMD-BSL,1940-08-08,,"{""battalions"": 5}",reported_actual,whole_unit,own_side_record,R2371,R2371: p. 173
 STR0033,UK-ARM-007D,1940-09-01,,"{""cruiser_tanks"": 85}",reported_actual,whole_unit,own_side_record,R2371,R2371: p. 206
+STR0054,IT-CMD-ALBANIA,1940-10-27,,"{""infantry_battalions"": 59, ""batteries"": 135, ""heavy_batteries"": 23, ""tanks"": 150, ""cavalry_companies"": 18, ""mortar_battalions"": 6, ""machine_gun_battalions"": 1}",reported_actual,whole_unit,opposing_side_intelligence,R2372,R2372: ch2 sec 2.2
+STR0055,IT-COR-025,1940-10-27,42000,,estimate,whole_unit,opposing_side_intelligence,R2372,R2372: ch2 sec 2.2
+STR0056,IT-COR-026,1940-10-27,44000,,estimate,whole_unit,opposing_side_intelligence,R2372,R2372: ch2 sec 2.2
+STR0057,IT-MTN-JULIA,1940-10-27,10800,"{""alpine_regiments"": 2, ""cavalry_companies"": 1, ""pack_batteries"": 6}",estimate,whole_unit,opposing_side_intelligence,R2372,"R2372: ch2 sec 2.2, ch2 sec 2.10"
+STR0058,GRE-INF-008D,1940-10-27,,"{""infantry_regiment_commands"": 4, ""infantry_battalions"": 15, ""batteries"": 16, ""escort_artillery_platoons"": 5, ""self_propelled_machine_gun_battalions"": 2}",reported_actual,whole_unit,own_side_record,R2372,R2372: ch2 sec 2.2
+STR0059,GRE-DET-PINDOS,1940-10-28,2000,"{""infantry_battalions"": 2, ""pack_batteries"": 1}",estimate,whole_unit,own_side_record,R2372,R2372: ch2 sec 2.10
 STR0047,UK-CMD-SUDAN,1940-10-31,28000,,reported_actual,whole_unit,own_side_record,R2371,R2371: p. 397
+STR0060,GRE-ARMY,1940-11-13,232000,"{""infantry_divisions"": 11, ""cavalry_divisions"": 1, ""infantry_brigades"": 2, ""cavalry_brigades"": 1, ""guns"": 556}",estimate,sub_force,own_side_record,R2372,R2372: ch2 sec 2.13
+STR0061,IT-CMD-ALBANIA,1940-11-13,245000,,estimate,whole_unit,opposing_side_intelligence,R2372,R2372: ch2 sec 2.13
 STR0048,UK-CMD-EAF,1940-11-30,77000,"{""south_africans"": 27000, ""europeans_with_east_and_west_african_forces"": 6000, ""east_africans"": 33000, ""west_africans"": 9000}",estimate,whole_unit,own_side_record,R2371,R2371: p. 407
 STR0034,AUS-INF-006D,1940-12-28,,"{""guns"": 120, ""matilda_tanks"": 23}",reported_actual,whole_unit,own_side_record,R2371,R2371: p. 283
 STR0035,IT-COR-023,1940-12-28,45000,"{""guns"": 400}",estimate,whole_unit,opposing_side_intelligence,R2371,R2371: p. 282
+STR0062,GRE-ARMY,1941-01-06,,"{""infantry_divisions"": 13, ""cavalry_divisions"": 1}",reported_actual,sub_force,own_side_record,R2372,R2372: ch4 sec 4.1
+STR0063,IT-CMD-ALBANIA,1941-01-06,,"{""infantry_divisions"": 15}",reported_actual,whole_unit,opposing_side_intelligence,R2372,R2372: ch4 sec 4.1
+STR0066,GRE-ARMY,1941-01-06,,"{""infantry_divisions"": 11, ""infantry_brigades"": 1, ""cavalry_divisions"": 1}",reported_actual,sub_force,own_side_record,R2372,R2372: ch4 sec 4.15
 STR0036,IT-COR-022,1941-01-07,25000,"{""guns"": 200}",estimate,whole_unit,opposing_side_intelligence,R2371,R2371: p. 288
 STR0037,UK-ARM-007D,1941-01-15,,"{""cruiser_tanks"": 69, ""light_tanks"": 126}",reported_actual,whole_unit,own_side_record,R2371,R2371: p. 290
+STR0065,IT-CMD-ALBANIA,1941-01-19,,"{""divisions"": 21}",estimate,whole_unit,opposing_side_intelligence,R2372,R2372: ch4 sec 4.9
 STR0040,IT-ARMY-010,1941-01-24,,"{""medium_tanks"": 100, ""light_tanks"": 200}",estimate,whole_unit,opposing_side_intelligence,R2371,R2371: p. 354
 STR0038,UK-ARM-007D,1941-01-27,,"{""cruiser_tanks"": 50}",reported_actual,whole_unit,own_side_record,R2371,R2371: p. 354
 STR0051,IT-DIV-COL-2,1941-01-31,,"{""battalions"": 9, ""guns"": 32, ""light_tanks_and_armoured_cars"": 36}",estimate,whole_unit,opposing_side_intelligence,R2371,R2371: p. 401
 STR0039,UK-ARM-RTR-2,1941-02-06,,"{""cruiser_tanks"": 19, ""light_tanks"": 7}",reported_actual,whole_unit,own_side_record,R2371,R2371: p. 359
 STR0049,IT-DIV-COL-102,1941-02-10,14000,"{""brigades"": 2}",estimate,whole_unit,opposing_side_intelligence,R2371,R2371: p. 411
 STR0050,IT-DIV-COL-101,1941-02-10,6000,"{""brigades"": 2}",estimate,whole_unit,opposing_side_intelligence,R2371,R2371: p. 411
+STR0064,IT-CMD-ALBANIA,1941-03-09,,"{""infantry_divisions"": 25, ""cavalry_regiments"": 3, ""bersaglieri_regiments"": 4, ""grenadier_regiments"": 1}",estimate,whole_unit,opposing_side_intelligence,R2372,R2372: ch4 sec 4.9
 STR0052,UK-GIDEON,1941-05-19,1670,"{""officers"": 50, ""british_ncos"": 20, ""sudanese"": 800, ""ethiopians"": 800}",reported_actual,whole_unit,own_side_record,R2371,R2371: p. 427
 STR0029,GER-INF-716D,1944-05-01,7771,,reported_actual,whole_unit,own_side_record,R789,"R789: image 1415 (NAID 272194963), frame 001410, order of battle chart of 716. Inf.Division, status 1.5.44. Verpflegungsstärke 7771. Added for NARA T-311 roll 278 claims chunk 11 (images i1351-i1454, branch nara-t311-278-claims, 29 December 2026): old value none, new value this row."
 STR0031,GER-GRBN-0858-3,1944-06-10,564,,reported_actual,sub_force,own_side_record,R789,"R789: image 1440 (NAID 272194963), frame 001435, combat report of III./858 for 10.-12.6.1944. The battalion entered the fighting with a combat strength of 10 officers, 75 NCOs and 479 men, entered as the sum 564. Date: old value none, new value 1944-06-10, reason: the report covers 10.-12.6.1944 and the strength is the one at the start of the fighting on 10.6. Added for NARA T-311 roll 278 claims chunk 11 (images i1351-i1454, branch nara-t311-278-claims, 29 December 2026): old value none, new value this row."

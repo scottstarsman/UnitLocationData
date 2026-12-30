@@ -297,6 +297,8 @@ GER-AG-OBRHG,Army Group Upper Rhine (Heeresgruppe Oberrhein),Germany,ground,army
 GER-AG-STUDT,Armeegruppe Student (Army Group Student),Germany,ground,army_group,Army,1945-04-02,1945-04-02,0,1,0,0,0,1,0,0.000,1,fms_german_manuscript,0,,,0,
 GER-AG-SUDG,Army Group South,Germany,ground,army_group,Army,1939-09-06,1939-10-06,30,3,0,0,3,0,0,0.000,1,us_army_cmh,23,1939-09-13,1939-10-06,0,
 GER-AGR-123,Aufklärungsgruppe 123 (Aufkl.Gr. 123),Germany,air,air_group,Luftwaffe,1944-06-06,1944-08-31,86,2,0,0,1,1,0,0.000,1,ww2_dk,86,1944-06-06,1944-08-31,1,1944-07
+GER-AIR-SQN-001,German No. 1 Air Force Squadron,Germany,air,air_group,Air Force,1940-12-07,1940-12-07,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+GER-AIR-SQN-001-3,"3rd Team, German No. 1 Air Force Squadron",Germany,air,air_squadron,Air Force,1940-12-07,1940-12-07,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
 GER-ARKO-025B,Artillerie-Kommandeur 25 (Arko 25),Germany,ground,brigade,Army,1944-08-01,1944-08-01,0,1,0,0,0,1,0,0.000,1,nara_captured_german_records,0,,,0,
 GER-ARKO-103B,Artillerie-Kommandeur 103 (Arko 103),Germany,ground,brigade,Army,1939-11-06,1939-12-31,55,2,0,2,0,0,0,0.000,1,nara_captured_german_records,55,1939-11-06,1939-12-31,0,
 GER-ARMY-001A,First Army (Germany),Germany,ground,army,Army,1939-09-01,1945-05-05,2073,38,1,8,12,17,11,0.289,7,bundesarchiv_rh2kart;fms_german_manuscript;lexikon_wehrmacht_de;loc_12ag_situation_maps;nara_captured_german_records;okw_kriegstagebuch_schramm;us_army_cmh,1519,1940-06-18,1944-08-15,56,1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-07;1940-08;1940-09;1940-10;1940-11;1940-12;1941-01;1941-02;1941-03;1941-04;1941-05;1941-06;1941-07;1941-08;1941-09;1941-10;1941-11;1941-12;1942-01;1942-02;1942-03;1942-04;1942-05;1942-06;1942-07;1942-08;1942-09;1942-10;1942-11;1942-12;1943-01;1943-02;1943-03;1943-04;1943-05;1943-06;1943-07;1943-08;1943-09;1943-10;1943-11;1943-12;1944-01;1944-02;1944-03;1944-04;1944-05;1944-06;1944-07;1945-01
@@ -1141,12 +1143,79 @@ GER-ZW-505,"Zugwach-Abteilung 505 (train guard battalion 505), Wehrmacht order t
 GER-ZW-505-1,"1. Staffel, Zugwach-Abteilung 505 (train guard battalion 505)",Germany,ground,company,Army,1945-01-02,1945-02-27,56,22,0,0,0,22,0,0.000,1,nara_captured_german_records,8,1945-01-07,1945-01-15,0,
 GER-ZW-505-2,"2. Staffel, Zugwach-Abteilung 505 (train guard battalion 505)",Germany,ground,company,Army,1945-01-02,1945-03-12,69,27,0,0,1,26,0,0.000,1,nara_captured_german_records,13,1945-02-27,1945-03-12,0,
 GER-ZW-505-3,"3. Staffel, Zugwach-Abteilung 505 (train guard battalion 505)",Germany,ground,company,Army,1945-01-02,1945-01-07,5,2,0,0,0,2,0,0.000,1,nara_captured_german_records,5,1945-01-02,1945-01-07,0,
-GRE-ARMY,"Greek Army (General Staff, Commander-in-Chief General Papagos)",Greece,ground,army,Army,1940-11-14,1941-02-13,91,6,0,0,4,2,0,0.000,1,uk_official_history,34,1941-01-10,1941-02-13,0,
+GRE-AIR,Greek Air Force,Greece,air,air_force,Air Force,1940-10-01,1940-10-28,27,2,0,0,0,2,0,0.000,1,greek_official_history,27,1940-10-01,1940-10-28,0,
+GRE-AIR-ARMY,Greek Army Aviation Higher Command,Greece,air,air_division,Army,1940-10-01,1940-10-01,0,1,0,0,0,1,0,0.000,1,greek_official_history,0,,,0,
+GRE-AIR-NAV,Greek Naval Aviation Higher Command,Greece,air,air_division,Navy,1940-10-01,1940-10-01,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-ARMY,"Greek Army (General Staff, Commander-in-Chief General Papagos)",Greece,ground,army,Army,1940-10-28,1941-02-13,108,11,0,5,4,2,0,0.000,2,greek_official_history;uk_official_history,34,1941-01-10,1941-02-13,0,
+GRE-AUX-ORION,Auxiliary Orion,Greece,naval,naval_unit,Navy,1940-07-12,1940-07-12,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-BN-KONITSA,Greek Konitsa Cover Battalion,Greece,ground,battalion,Army,1940-10-28,1940-10-28,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-BN-KONITSA-SCR,Greek Konitsa Screening Battalion,Greece,ground,battalion,Army,1940-10-30,1940-10-30,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-CA-AVEROF,Armoured cruiser Averof,Greece,naval,naval_unit,Navy,1940-10-01,1940-10-01,0,1,0,0,0,1,0,0.000,1,greek_official_history,0,,,0,
+GRE-CAV-003,Greek 3rd Cavalry Regiment,Greece,ground,regiment/battle_group,Army,1940-11-16,1940-11-16,0,1,0,1,0,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-CAV-BDE,Greek Cavalry Brigade,Greece,ground,brigade,Army,1939-05-04,1940-12-05,581,11,0,4,6,1,0,0.000,1,greek_official_history,426,1939-09-01,1940-10-31,15,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09
+GRE-CAV-DIV,Greek Cavalry Division,Greece,ground,division,Army,1939-05-04,1941-01-06,613,13,0,7,5,1,0,0.000,1,greek_official_history,422,1939-09-01,1940-10-27,15,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09
+GRE-CD-HC,Greek Coastal Defence Higher Command,Greece,ground,corps,Navy,1940-10-01,1940-10-01,0,1,0,0,0,1,0,0.000,1,greek_official_history,0,,,0,
+GRE-CL-ELLI,Cruiser Elli,Greece,naval,naval_unit,Navy,1940-08-15,1940-08-15,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-COR-001,Greek A' Army Corps (A' Soma Stratou),Greece,ground,corps,Army,1939-05-04,1941-02-14,652,12,0,5,7,0,0,0.000,1,greek_official_history,422,1939-09-01,1940-10-27,15,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09
+GRE-COR-002,Greek B' Army Corps (B' Soma Stratou),Greece,ground,corps,Army,1939-04-03,1941-03-09,706,17,0,5,11,1,0,0.000,1,greek_official_history,422,1939-09-01,1940-10-27,15,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09
+GRE-COR-003,Greek C' Army Corps (C' Soma Stratou),Greece,ground,corps,Army,1939-05-04,1941-01-06,613,8,0,4,3,1,0,0.000,1,greek_official_history,422,1939-09-01,1940-10-27,16,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09;1940-12
+GRE-COR-004,Greek D' Army Corps (D' Soma Stratou),Greece,ground,corps,Army,1939-05-04,1940-10-27,542,2,0,1,1,0,0,0.000,1,greek_official_history,542,1939-05-04,1940-10-27,16,1939-06;1939-07;1939-08;1939-09;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09
+GRE-COR-005,"Greek E' Army Corps (E' Soma Stratou), Alexandroupolis",Greece,ground,corps,Army,1939-05-04,1941-01-06,613,4,0,3,1,0,0,0.000,1,greek_official_history,542,1939-05-04,1940-10-27,17,1939-06;1939-07;1939-08;1939-09;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09;1940-11
 GRE-CORV-KRIEZIS,Kriezis (K32),Greece,naval,naval_unit,Navy,1944-06-06,1944-06-06,0,1,0,0,1,0,0,0.000,2,uk_official_history;wikipedia,0,,,0,
 GRE-CORV-TOMBAZIS,Tombazis (K216),Greece,naval,naval_unit,Navy,1944-06-06,1944-06-06,0,1,0,0,1,0,0,0.000,2,uk_official_history;wikipedia,0,,,0,
-GRE-INF-012D,Greek 12th Division,Greece,ground,division,Army,1941-03-04,1941-03-04,0,1,0,0,0,1,0,0.000,1,uk_official_history,0,,,0,
+GRE-DD-HYDRA,Destroyer Hydra,Greece,naval,naval_unit,Navy,1940-07-12,1940-07-12,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-DD-KING-GEORGIOS,Destroyer King Georgios,Greece,naval,naval_unit,Navy,1940-07-30,1940-07-30,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-DD-QUEEN-OLGA,Destroyer Queen Olga,Greece,naval,naval_unit,Navy,1940-07-30,1940-07-30,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-DET-BEYETIS,Greek Beyetis Detachment,Greece,ground,regiment/battle_group,Army,1940-11-22,1940-11-22,0,1,0,1,0,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-DET-COMBAT-A,Greek Combat Team (A' Army Corps),Greece,ground,regiment/battle_group,Army,1940-12-08,1940-12-08,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-DET-CORFU,Greek Corfu detachment,Greece,ground,regiment/battle_group,Army,1940-11-23,1940-11-23,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-DET-KLISSOURA,Greek Klissoura Team,Greece,ground,regiment/battle_group,Army,1941-01-13,1941-01-28,15,3,0,1,2,0,0,0.000,1,greek_official_history,10,1941-01-13,1941-01-23,0,
+GRE-DET-LIUBAS,Greek Liubas Detachment (Thesprotia team),Greece,ground,regiment/battle_group,Army,1940-11-18,1940-12-08,20,6,0,1,5,0,0,0.000,1,greek_official_history,6,1940-11-30,1940-12-06,0,
+GRE-DET-METSOVON,Greek Metsovon Detachment,Greece,ground,battalion,Army,1940-10-29,1940-10-29,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-DET-PINDOS,Greek Pindos Detachment,Greece,ground,regiment/battle_group,Army,1939-09-01,1940-10-30,425,5,0,2,3,0,0,0.000,1,greek_official_history,358,1939-09-01,1940-08-24,11,1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-09
+GRE-EVZ-039,Greek 39th Evzone Regiment,Greece,ground,regiment/battle_group,Army,1940-10-27,1940-11-12,16,4,0,1,2,1,0,0.000,1,greek_official_history,8,1940-10-29,1940-11-06,0,
+GRE-EVZ-040,Greek 40th Evzone Regiment,Greece,ground,regiment/battle_group,Army,1940-11-12,1940-11-12,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-FAS-EP,Greek Epirus Field Army Section (EFAS),Greece,ground,corps,Army,1941-02-14,1941-03-06,20,2,0,2,0,0,0,0.000,1,greek_official_history,20,1941-02-14,1941-03-06,0,
+GRE-FAS-KAV,Greek Kavala Field Army Section,Greece,ground,corps,Army,1939-05-04,1940-10-28,543,2,0,1,1,0,0,0.000,1,greek_official_history,543,1939-05-04,1940-10-28,16,1939-06;1939-07;1939-08;1939-09;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09
+GRE-FAS-WM,Greek Western Macedonia Field Army Section (WMFAS),Greece,ground,corps,Army,1939-08-24,1941-01-10,505,6,0,3,3,0,0,0.000,1,greek_official_history,430,1939-08-24,1940-10-27,14,1939-09;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09;1940-12
+GRE-GRP-DIV,Greek Division Group (Kavala Field Army Section),Greece,ground,division,Army,1939-05-04,1940-10-28,543,2,0,1,0,1,0,0.000,1,greek_official_history,543,1939-05-04,1940-10-28,16,1939-06;1939-07;1939-08;1939-09;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09
+GRE-GRP-K,"Greek Division Group 'K' (later 'K' Team, then E' Army Corps)",Greece,ground,corps,Army,1940-11-17,1940-12-01,14,2,0,0,2,0,0,0.000,1,greek_official_history,14,1940-11-17,1940-12-01,0,
+GRE-INF-001D,Greek I Infantry Division,Greece,ground,division,Army,1939-05-04,1941-03-24,690,34,0,8,25,1,0,0.000,1,greek_official_history,422,1939-09-01,1940-10-27,16,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09;1941-02
+GRE-INF-002D,Greek II Infantry Division,Greece,ground,division,Army,1939-05-04,1941-03-07,673,16,0,1,14,1,0,0.000,1,greek_official_history,422,1939-09-01,1940-10-27,15,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09
+GRE-INF-003D,Greek III Infantry Division,Greece,ground,division,Army,1939-05-04,1940-12-27,603,12,0,4,7,1,0,0.000,1,greek_official_history,422,1939-09-01,1940-10-27,15,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09
+GRE-INF-003R,Greek 3rd Infantry Regiment,Greece,ground,regiment/battle_group,Army,1940-11-18,1940-11-18,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-INF-004D,Greek IV Infantry Division,Greece,ground,division,Army,1939-05-04,1941-03-21,687,16,0,2,13,1,0,0.000,1,greek_official_history,422,1939-09-01,1940-10-27,15,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09
+GRE-INF-004R,Greek 4th Infantry Regiment,Greece,ground,regiment/battle_group,Army,1940-11-13,1941-01-26,74,2,0,0,2,0,0,0.000,1,greek_official_history,74,1940-11-13,1941-01-26,1,1940-12
+GRE-INF-005D,Greek V Infantry Division,Greece,ground,division,Army,1939-05-04,1941-03-16,682,15,0,1,14,0,0,0.000,1,greek_official_history,422,1939-09-01,1940-10-27,15,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09
+GRE-INF-006D,Greek VI Infantry Division,Greece,ground,division,Army,1939-05-04,1941-03-16,682,5,0,1,2,2,0,0.000,1,greek_official_history,422,1939-09-01,1940-10-27,18,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09;1940-11;1940-12;1941-01
+GRE-INF-007D,Greek VII Infantry Division,Greece,ground,division,Army,1939-05-04,1940-10-27,542,3,0,1,1,1,0,0.000,1,greek_official_history,422,1939-09-01,1940-10-27,15,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09
+GRE-INF-007R,Greek 7th Infantry Regiment,Greece,ground,regiment/battle_group,Army,1941-01-10,1941-01-10,0,1,0,1,0,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-INF-008D,Greek VIII Infantry Division,Greece,ground,division,Army,1939-03-01,1941-01-06,677,21,0,9,12,0,0,0.000,1,greek_official_history,422,1939-09-01,1940-10-27,15,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09
+GRE-INF-009D,Greek IX Infantry Division,Greece,ground,division,Army,1939-03-01,1941-02-10,712,21,0,3,17,1,0,0.000,1,greek_official_history,357,1939-09-01,1940-08-23,16,1939-04;1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-09;1941-01
+GRE-INF-010D,Greek X Infantry Division,Greece,ground,division,Army,1939-05-04,1940-12-29,605,11,0,2,8,1,0,0.000,1,greek_official_history,422,1939-09-01,1940-10-27,15,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09
+GRE-INF-011D,Greek XI Infantry Division,Greece,ground,division,Army,1939-05-04,1941-03-26,692,22,0,1,20,1,0,0.000,1,greek_official_history,422,1939-09-01,1940-10-27,16,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09;1941-02
+GRE-INF-012D,Greek 12th Division,Greece,ground,division,Army,1939-05-04,1941-03-04,670,4,0,1,1,2,0,0.000,2,greek_official_history;uk_official_history,422,1939-09-01,1940-10-27,19,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09;1940-11;1940-12;1941-01;1941-02
+GRE-INF-013D,Greek XIII Infantry Division,Greece,ground,division,Army,1939-05-04,1940-12-26,602,12,0,1,10,1,0,0.000,1,greek_official_history,358,1939-09-01,1940-08-24,14,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-10
+GRE-INF-014D,Greek XIV Infantry Division,Greece,ground,division,Army,1939-05-04,1940-10-27,542,3,0,1,1,1,0,0.000,1,greek_official_history,422,1939-09-01,1940-10-27,15,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09
+GRE-INF-015D,Greek XV Infantry Division,Greece,ground,division,Army,1940-11-04,1941-03-11,127,19,0,2,17,0,0,0.000,1,greek_official_history,33,1941-02-04,1941-03-09,0,
+GRE-INF-016D,Greek XVI Infantry Division,Greece,ground,division,Army,1941-01-06,1941-01-26,20,2,0,0,2,0,0,0.000,1,greek_official_history,20,1941-01-06,1941-01-26,0,
+GRE-INF-017D,Greek XVII Infantry Division,Greece,ground,division,Army,1939-05-04,1941-03-20,686,19,0,3,15,1,0,0.000,1,greek_official_history,427,1939-09-01,1940-11-01,17,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09;1940-10;1941-01
 GRE-INF-020D,Greek 20th Division (as the scan of p. 470 reads; context suggests the 10th),Greece,ground,division,Army,1941-03-04,1941-03-04,0,1,0,0,0,1,0,0.000,1,uk_official_history,0,,,0,
+GRE-INF-027,Greek 27th Infantry Regiment,Greece,ground,regiment/battle_group,Army,1940-11-22,1940-11-22,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-INF-033,Greek 33rd Infantry Regiment,Greece,ground,regiment/battle_group,Army,1940-11-22,1940-11-22,0,1,0,1,0,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-INF-051,Greek 51st Infantry Regiment,Greece,ground,regiment/battle_group,Army,1940-10-27,1940-10-27,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-INF-051-1,"I Battalion, Greek 51st Infantry Regiment",Greece,ground,battalion,Army,1940-09-01,1940-09-01,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-INF-051-2,"II Battalion, Greek 51st Infantry Regiment",Greece,ground,battalion,Army,1940-09-01,1940-09-01,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-INF-051-3,"III Battalion, Greek 51st Infantry Regiment",Greece,ground,battalion,Army,1940-10-27,1940-10-28,1,2,0,0,2,0,0,0.000,1,greek_official_history,1,1940-10-27,1940-10-28,0,
+GRE-INF-BDE-03,Greek III Infantry Brigade,Greece,ground,brigade,Army,1939-05-04,1940-10-27,542,3,0,0,3,0,0,0.000,1,greek_official_history,422,1939-09-01,1940-10-27,15,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09
+GRE-INF-BDE-04,Greek IV Infantry Brigade,Greece,ground,brigade,Army,1939-05-04,1940-11-01,547,5,0,1,3,1,0,0.000,1,greek_official_history,357,1939-09-01,1940-08-23,14,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-09
+GRE-INF-BDE-05,Greek V Infantry Brigade,Greece,ground,brigade,Army,1939-05-04,1940-12-13,589,10,0,4,5,1,0,0.000,1,greek_official_history,363,1939-09-01,1940-08-29,14,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-09
+GRE-INF-BDE-07,Greek VII Infantry Brigade,Greece,ground,brigade,Army,1939-05-04,1939-09-01,120,2,0,0,1,1,0,0.000,1,greek_official_history,120,1939-05-04,1939-09-01,3,1939-06;1939-07;1939-08
+GRE-INF-BDE-16,Greek XVI Infantry Brigade,Greece,ground,brigade,Army,1939-05-04,1940-11-13,559,3,0,0,2,1,0,0.000,1,greek_official_history,439,1939-09-01,1940-11-13,16,1939-06;1939-07;1939-08;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09;1940-10
 GRE-MOT-019D,Greek 19th Motorized Division,Greece,ground,division,Army,1941-03-04,1941-03-04,0,1,0,0,0,1,0,0.000,1,uk_official_history,0,,,0,
+GRE-NAVY,Greek Navy,Greece,naval,fleet,Navy,1940-10-01,1940-10-28,27,2,0,0,0,2,0,0.000,1,greek_official_history,27,1940-10-01,1940-10-28,0,
+GRE-PG-A6,A6 patrol vessel,Greece,naval,naval_unit,Navy,1940-08-02,1940-08-02,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+GRE-REG-DELVINAKI,Greek Delvinaki Screening Regiment,Greece,ground,regiment/battle_group,Army,1940-10-29,1940-10-29,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
 IND-BRIGGS,"Briggs's force (7th Indian Infantry Brigade Group, northern Eritrea)",India,ground,brigade,Army,1941-02-23,1941-02-23,0,1,0,0,1,0,0,0.000,1,uk_official_history,0,,,0,
 IND-CAV-SKINNER,Skinner's Horse,India,ground,regiment/battle_group,Armoured,1940-10-31,1940-10-31,0,1,0,0,0,1,0,0.000,1,uk_official_history,0,,,0,
 IND-INF-004ID,4th Indian Division,India,ground,division,Army,1940-12-06,1941-03-27,111,4,0,0,4,0,0,0.000,1,uk_official_history,67,1941-01-19,1941-03-27,1,1941-02
@@ -1171,7 +1240,11 @@ IND-INF-PUN-3-2,3/2nd Punjab Regiment,India,ground,battalion,Army,1941-03-17,194
 IND-INF-RR-1-6,1/6th Rajputana Rifles,India,ground,battalion,Army,1940-12-09,1941-02-03,56,2,0,1,1,0,0,0.000,1,uk_official_history,56,1940-12-09,1941-02-03,1,1941-01
 IND-INF-RR-4-6,4/6th Rajputana Rifles,India,ground,battalion,Army,1940-12-09,1941-02-10,63,3,0,0,2,1,0,0.000,1,uk_official_history,61,1940-12-09,1941-02-08,1,1941-01
 IND-INF-SIKH-4-11,4/11th Sikhs,India,ground,battalion,Army,1941-02-08,1941-02-10,2,2,0,0,1,1,0,0.000,1,uk_official_history,2,1941-02-08,1941-02-10,0,
-IT-ARM-CENTAURO,131st Armoured Division Centauro,Italy,ground,division,Armoured,1940-10-28,1940-10-28,0,1,0,0,0,1,0,0.000,1,uk_official_history,0,,,0,
+IT-AIR,Italian Air Force,Italy,air,air_force,Air Force,1940-10-01,1940-11-02,32,4,0,0,2,2,0,0.000,1,greek_official_history,27,1940-10-01,1940-10-28,0,
+IT-ALP-022,Italian 22nd Alpine Hunters,Italy,ground,regiment/battle_group,Army,1941-03-09,1941-03-09,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+IT-ARM-009,Italian 9th Army (Albania),Italy,ground,army,Army,1940-11-13,1940-11-13,0,1,0,0,0,1,0,0.000,1,greek_official_history,0,,,0,
+IT-ARM-011,Italian 11th Army (Albania),Italy,ground,army,Army,1940-11-13,1941-03-09,116,2,0,0,1,1,0,0.000,1,greek_official_history,116,1940-11-13,1941-03-09,3,1940-12;1941-01;1941-02
+IT-ARM-CENTAURO,131st Armoured Division Centauro,Italy,ground,division,Armoured,1940-10-28,1941-01-26,90,4,0,1,2,1,0,0.000,2,greek_official_history;uk_official_history,74,1940-11-13,1941-01-26,1,1940-12
 IT-ARMY-010,Italian 10th Army,Italy,ground,army,Army,1940-06-01,1941-01-24,237,2,0,0,0,2,0,0.000,1,uk_official_history,237,1940-06-01,1941-01-24,6,1940-07;1940-08;1940-09;1940-10;1940-11;1940-12
 IT-BDE-BABINI,Babini Armoured Brigade (Special Armoured Brigade),Italy,ground,brigade,Armoured,1941-01-07,1941-01-26,19,3,0,0,3,0,0,0.000,1,uk_official_history,17,1941-01-07,1941-01-24,0,
 IT-BDE-CCNN,Blackshirt brigade reinforcing the frontier guard at Bardia and Tobruk,Italy,ground,brigade,Army,1940-06-01,1940-06-01,0,1,0,0,1,0,0,0.000,1,uk_official_history,0,,,0,
@@ -1182,19 +1255,41 @@ IT-BDE-COL-43,43rd Colonial Brigade (Italian East Africa),Italy,ground,brigade,A
 IT-BDE-COL-70,70th Colonial Brigade (Italian East Africa),Italy,ground,brigade,Army,1941-03-16,1941-03-16,0,1,0,0,1,0,0,0.000,1,uk_official_history,0,,,0,
 IT-BDE-NATALE,"Natale's colonial brigade (Italian East Africa, Gojjam)",Italy,ground,brigade,Army,1941-03-04,1941-05-19,76,3,0,0,2,1,0,0.000,1,uk_official_history,45,1941-04-04,1941-05-19,0,
 IT-BDE-TORELLI,"Torelli's colonial brigade (Italian East Africa, Gojjam)",Italy,ground,brigade,Army,1941-02-19,1941-04-05,45,2,0,0,0,2,0,0.000,1,uk_official_history,45,1941-02-19,1941-04-05,1,1941-03
-IT-CMD-ALBANIA,Italian forces in Albania (Italo-Greek war),Italy,ground,army,Army,1940-10-28,1940-11-08,11,2,0,0,2,0,0,0.000,1,uk_official_history,11,1940-10-28,1940-11-08,0,
+IT-CAV-006,Italian 6th Cavalry Regiment,Italy,ground,regiment/battle_group,Army,1940-11-13,1940-11-13,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+IT-CAV-DIV,Italian Cavalry Division (Albania),Italy,ground,division,Army,1940-10-27,1940-11-07,11,3,0,1,0,2,0,0.000,1,greek_official_history,10,1940-10-27,1940-11-06,0,
+IT-CMD-ALBANIA,Italian forces in Albania (Italo-Greek war),Italy,ground,army,Army,1939-04-07,1940-11-13,586,9,0,0,5,4,0,0.000,2,greek_official_history;uk_official_history,406,1939-09-17,1940-10-27,15,1939-05;1939-06;1939-07;1939-10;1939-11;1939-12;1940-01;1940-02;1940-03;1940-04;1940-05;1940-06;1940-07;1940-08;1940-09
 IT-CMD-AOI,"Italian forces in Italian East Africa (Duke of Aosta, Viceroy and Supreme Commander)",Italy,ground,army,Army,1940-06-01,1941-05-19,352,11,0,0,8,3,0,0.000,1,uk_official_history,189,1940-07-13,1941-01-18,7,1940-08;1940-09;1940-10;1940-11;1940-12;1941-02;1941-03
 IT-CMD-EAST,"Italian Eastern Sector, Italian East Africa (Lt-Gen Nasi)",Italy,ground,corps,Army,1940-08-03,1940-08-19,16,7,0,0,6,1,0,0.000,1,uk_official_history,8,1940-08-03,1940-08-11,0,
 IT-CMD-LIBYA,Armed Forces in Libya (headquarters group of the Governor-General and Commander-in-Chief),Italy,ground,other,Army,1940-06-10,1940-06-10,0,1,0,0,0,1,0,0.000,1,uk_official_history,0,,,0,
 IT-COL-BERTELLO,Bertello's column (Italian invasion of British Somaliland),Italy,ground,regiment/battle_group,Army,1940-08-06,1940-08-12,6,2,0,0,1,1,0,0.000,1,uk_official_history,6,1940-08-06,1940-08-12,0,
 IT-COL-BERTOLDI,Bertoldi's column (Italian invasion of British Somaliland),Italy,ground,brigade,Army,1940-08-05,1940-08-05,0,1,0,0,1,0,0,0.000,1,uk_official_history,0,,,0,
 IT-COL-DESIMONE,De Simone's column (Italian invasion of British Somaliland),Italy,ground,brigade,Army,1940-08-05,1940-08-12,7,3,0,0,2,1,0,0.000,1,uk_official_history,4,1940-08-08,1940-08-12,0,
+IT-COR-008,Italian VIII Army Corps,Italy,ground,corps,Army,1941-03-09,1941-03-09,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
 IT-COR-020,Italian XX Corps,Italy,ground,corps,Army,1941-01-24,1941-01-24,0,1,0,0,0,1,0,0.000,1,uk_official_history,0,,,0,
 IT-COR-021,Italian XXI Corps,Italy,ground,corps,Army,1940-06-01,1940-06-01,0,1,0,0,1,0,0,0.000,1,uk_official_history,0,,,0,
 IT-COR-022,Italian XXII Corps,Italy,ground,corps,Army,1940-06-01,1941-01-21,234,3,0,0,3,0,0,0.000,1,uk_official_history,220,1940-06-01,1941-01-07,6,1940-07;1940-08;1940-09;1940-10;1940-11;1940-12
 IT-COR-023,Italian XXIII Corps,Italy,ground,corps,Army,1941-01-03,1941-01-03,0,1,0,0,1,0,0,0.000,1,uk_official_history,0,,,0,
+IT-COR-025,"Italian XXV Army Corps ""of Tsamouria""",Italy,ground,corps,Army,1940-10-27,1940-11-05,9,3,0,2,0,1,0,0.000,1,greek_official_history,8,1940-10-28,1940-11-05,0,
+IT-COR-026,"Italian XXVI Army Corps ""of Korytsa""",Italy,ground,corps,Army,1940-10-27,1940-10-27,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+IT-DIV-002,2nd Infantry Division Sforzesca,Italy,ground,division,Army,1941-03-09,1941-03-09,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+IT-DIV-007,7th Infantry Division Wolves of Tuscany,Italy,ground,division,Army,1941-01-03,1941-01-03,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+IT-DIV-011,11th Infantry Division Brennero,Italy,ground,division,Army,1941-01-06,1941-01-06,0,1,0,0,0,1,0,0.000,1,greek_official_history,0,,,0,
 IT-DIV-017,17th Infantry Division Pavia,Italy,ground,division,Army,1941-01-24,1941-01-24,0,1,0,0,0,1,0,0.000,1,uk_official_history,0,,,0,
+IT-DIV-019,19th Infantry Division Venezia,Italy,ground,division,Army,1940-10-27,1940-10-27,0,1,0,1,0,0,0,0.000,1,greek_official_history,0,,,0,
+IT-DIV-023,23rd Infantry Division Ferrara,Italy,ground,division,Army,1940-10-27,1940-11-13,17,4,0,3,1,0,0,0.000,1,greek_official_history,11,1940-11-02,1940-11-13,0,
+IT-DIV-024,24th Infantry Division Pinerolo,Italy,ground,division,Army,1941-03-09,1941-03-09,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
 IT-DIV-027,27th Infantry Division Brescia,Italy,ground,division,Army,1941-01-24,1941-01-24,0,1,0,0,0,1,0,0.000,1,uk_official_history,0,,,0,
+IT-DIV-029,29th Infantry Division Piemonte,Italy,ground,division,Army,1940-10-27,1940-10-27,0,2,0,1,1,0,0,0.000,1,greek_official_history,0,,,0,
+IT-DIV-033,33rd Infantry Division Acqui,Italy,ground,division,Army,1940-12-31,1941-01-06,6,2,0,0,1,1,0,0.000,1,greek_official_history,6,1940-12-31,1941-01-06,0,
+IT-DIV-037,37th Infantry Division Modena,Italy,ground,division,Army,1940-11-11,1940-11-11,0,1,0,1,0,0,0,0.000,1,greek_official_history,0,,,0,
+IT-DIV-038,38th Infantry Division Puglie,Italy,ground,division,Army,1941-03-09,1941-03-09,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+IT-DIV-047,47th Infantry Division Bari,Italy,ground,division,Army,1940-11-02,1941-03-12,130,5,0,0,5,0,0,0.000,1,greek_official_history,71,1940-12-31,1941-03-12,2,1941-01;1941-02
+IT-DIV-048,48th Infantry Division Taro,Italy,ground,division,Army,1941-01-06,1941-01-06,0,1,0,0,0,1,0,0.000,1,greek_official_history,0,,,0,
+IT-DIV-049,49th Infantry Division Parma,Italy,ground,division,Army,1940-10-27,1940-10-27,0,2,0,1,1,0,0,0.000,1,greek_official_history,0,,,0,
+IT-DIV-051,51st Infantry Division Siena,Italy,ground,division,Army,1940-10-27,1941-03-19,143,4,0,2,2,0,0,0.000,1,greek_official_history,126,1940-11-13,1941-03-19,3,1940-12;1941-01;1941-02
+IT-DIV-053,53rd Infantry Division Arezzo,Italy,ground,division,Army,1940-10-27,1940-11-16,20,2,0,1,1,0,0,0.000,1,greek_official_history,20,1940-10-27,1940-11-16,0,
+IT-DIV-056,56th Infantry Division Casale,Italy,ground,division,Army,1941-01-06,1941-01-06,0,1,0,0,0,1,0,0.000,1,greek_official_history,0,,,0,
+IT-DIV-059,59th Infantry Division Cagliari,Italy,ground,division,Army,1941-03-09,1941-03-09,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
 IT-DIV-060,60th Infantry Division Sabratha,Italy,ground,division,Army,1941-01-07,1941-01-29,22,3,0,0,3,0,0,0.000,1,uk_official_history,17,1941-01-07,1941-01-24,0,
 IT-DIV-061,61st Infantry Division Sirte,Italy,ground,division,Army,1941-01-07,1941-01-22,15,2,0,1,1,0,0,0.000,1,uk_official_history,15,1941-01-07,1941-01-22,0,
 IT-DIV-062,62nd Infantry Division Marmarica,Italy,ground,division,Army,1940-06-01,1940-12-08,190,3,0,0,2,1,0,0.000,1,uk_official_history,104,1940-06-01,1940-09-13,4,1940-07;1940-08;1940-10;1940-11
@@ -1209,12 +1304,24 @@ IT-DIV-COL-101,101st Colonial Division (Italian East Africa),Italy,ground,divisi
 IT-DIV-COL-102,102nd Colonial Division (Italian East Africa),Italy,ground,division,Army,1941-02-10,1941-02-10,0,1,0,0,0,1,0,0.000,1,uk_official_history,0,,,0,
 IT-DIV-COL-2,2nd Colonial Division (Italian East Africa),Italy,ground,division,Army,1941-01-31,1941-02-01,1,2,0,0,2,0,0,0.000,1,uk_official_history,1,1941-01-31,1941-02-01,0,
 IT-DIV-COL-4,4th Colonial Division (Italian East Africa),Italy,ground,division,Army,1941-01-28,1941-01-31,3,2,0,0,2,0,0,0.000,1,uk_official_history,3,1941-01-28,1941-01-31,0,
+IT-DIV-LENIANO,Leniano Division,Italy,ground,division,Army,1941-01-26,1941-01-30,4,2,0,0,2,0,0,0.000,1,greek_official_history,4,1941-01-26,1941-01-30,0,
 IT-DIV-LIB1,1st Libyan Division,Italy,ground,division,Army,1940-06-01,1940-12-11,193,4,0,0,4,0,0,0.000,1,uk_official_history,104,1940-06-01,1940-09-13,4,1940-07;1940-08;1940-10;1940-11
 IT-DIV-LIB2,2nd Libyan Division,Italy,ground,division,Army,1940-09-13,1940-12-09,87,2,0,0,2,0,0,0.000,1,uk_official_history,87,1940-09-13,1940-12-09,2,1940-10;1940-11
 IT-DIV-SAVOIA,Savoia Division (Italian East Africa),Italy,ground,division,Army,1940-06-01,1940-06-01,0,1,0,0,0,1,0,0.000,1,uk_official_history,0,,,0,
 IT-GRP-MALETTI,Maletti Group (Libyan mechanized group under General Maletti),Italy,ground,brigade,Army,1940-09-11,1940-12-09,89,3,0,1,2,0,0,0.000,1,uk_official_history,87,1940-09-13,1940-12-09,2,1940-10;1940-11
+IT-INF-047,Italian 47th Infantry Regiment,Italy,ground,regiment/battle_group,Army,1940-11-03,1940-11-03,0,1,0,0,0,1,0,0.000,1,greek_official_history,0,,,0,
+IT-INF-139,Italian 139th Infantry Regiment,Italy,ground,regiment/battle_group,Army,1940-11-13,1940-11-13,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+IT-INF-BERS-01,Italian 1st Bersaglieri Regiment,Italy,ground,regiment/battle_group,Army,1940-11-02,1940-11-02,0,1,0,1,0,0,0,0.000,1,greek_official_history,0,,,0,
+IT-INF-BERS-02,Italian 2nd Bersaglieri Regiment,Italy,ground,regiment/battle_group,Army,1940-11-05,1940-11-05,0,1,0,0,0,1,0,0.000,1,greek_official_history,0,,,0,
+IT-INF-BERS-04,Italian 4th Bersaglieri Regiment,Italy,ground,regiment/battle_group,Army,1940-11-05,1940-11-05,0,1,0,0,0,1,0,0.000,1,greek_official_history,0,,,0,
+IT-INF-GREN-03,Italian 3rd Grenadier Regiment,Italy,ground,regiment/battle_group,Army,1940-11-13,1940-11-13,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
 IT-INF-GREN-11,"11th Grenadier Regiment, Savoia Division",Italy,ground,regiment/battle_group,Army,1941-02-03,1941-02-03,0,1,0,0,1,0,0,0.000,1,uk_official_history,0,,,0,
-IT-MTN-JULIA,3rd Alpine Division Julia,Italy,ground,division,Army,1940-11-05,1940-11-07,2,2,0,0,1,1,0,0.000,1,uk_official_history,2,1940-11-05,1940-11-07,0,
+IT-MTN-008,Italian 8th Alpine Regiment,Italy,ground,regiment/battle_group,Army,1940-11-12,1940-11-12,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+IT-MTN-009,Italian 9th Alpine Regiment,Italy,ground,regiment/battle_group,Army,1940-11-13,1940-11-13,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
+IT-MTN-CUNEENSE,4th Alpine Division Cuneense,Italy,ground,division,Army,1941-01-06,1941-01-06,0,1,0,0,0,1,0,0.000,1,greek_official_history,0,,,0,
+IT-MTN-JULIA,3rd Alpine Division Julia,Italy,ground,division,Army,1940-10-27,1940-12-31,65,11,0,6,4,1,0,0.000,2,greek_official_history;uk_official_history,54,1940-11-07,1940-12-31,0,
+IT-MTN-PUSTERIA,5th Alpine Division Pusteria,Italy,ground,division,Army,1941-01-06,1941-01-06,0,1,0,0,0,1,0,0.000,1,greek_official_history,0,,,0,
+IT-MTN-TRIDENTINA,2nd Alpine Division Tridentina,Italy,ground,division,Army,1940-11-08,1940-11-08,0,1,0,1,0,0,0,0.000,1,greek_official_history,0,,,0,
 JPN-ARMY-008A,8th Area Army,Japan,ground,army,Army,1942-12-02,1942-12-02,0,1,0,0,1,0,0,0.000,1,us_army_cmh,0,,,0,
 JPN-ARMY-017A,17th Army,Japan,ground,army,Army,1942-07-24,1943-02-08,199,7,0,2,5,0,0,0.000,3,jacar;us_army_cmh;usmc_history,83,1942-07-24,1942-10-15,3,1942-08;1942-09;1942-12
 JPN-ART-010,10th Independent Mountain Artillery Regiment,Japan,ground,regiment/battle_group,Army,1942-12-16,1943-02-08,54,2,0,0,2,0,0,0.000,2,jacar;us_army_cmh,54,1942-12-16,1943-02-08,1,1943-01
@@ -1677,6 +1784,7 @@ UK-AGC-HILARY,HMS Hilary (F22),UK,naval,naval_unit,Navy,1944-06-06,1944-06-06,0,
 UK-AGC-LARGS,HMS Largs,UK,naval,naval_unit,Navy,1944-06-06,1944-06-06,0,1,0,0,1,0,0,0.000,2,uk_official_history;wikipedia,0,,,0,
 UK-AGC-ROYAL-ULSTERMAN,HMS Royal Ulsterman,UK,naval,naval_unit,Navy,1944-06-06,1944-06-06,0,1,0,0,1,0,0,0.000,2,uk_official_history;wikipedia,0,,,0,
 UK-AGRA-059,59th Army Group Royal Artillery,UK,ground,brigade,Army,1944-10-15,1944-10-15,0,1,0,0,1,0,0,0.000,1,nara_captured_german_records,0,,,0,
+UK-AIR-GRE,British air detachment in Greece,UK,air,air_group,Air Force,1940-11-05,1940-11-05,0,1,0,0,1,0,0,0.000,1,greek_official_history,0,,,0,
 UK-ALR-001,1st Airlanding Light Artillery Regiment,UK,ground,regiment/battle_group,Army,1944-09-25,1944-09-25,0,1,0,0,1,0,0,0.000,1,nara_captured_german_records,0,,,0,
 UK-AM-ALBURY,HMS Albury (J41),UK,naval,naval_unit,Navy,1944-06-06,1944-06-06,0,1,0,0,1,0,0,0.000,2,uk_official_history;wikipedia,0,,,0,
 UK-AM-ARDROSSAN,HMS Ardrossan (J131),UK,naval,naval_unit,Navy,1944-06-06,1944-06-06,0,1,0,0,1,0,0,0.000,2,uk_official_history;wikipedia,0,,,0,

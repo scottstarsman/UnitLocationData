@@ -1,3 +1,15 @@
+## 30 December 2026 — Greek abridged history (R2372) claims, build refresh (branch greek-abridged-claims)
+
+`build/`, `data/references.csv`, `docs/coverage.md` and `docs/review/` regenerated once with `python3 scripts/review_sample.py`, `python3 scripts/build.py` and `python3 scripts/build_references.py` for the Greek abridged history commits from chunk 1 (`bd43f621`) through chunk 4 (`ee3b27ea`). No data row changed in this commit.
+
+`scripts/semantic_tests.py` scenarios 43 and 44: the batch filters `BATCH43` and `BATCH44` now require a 5-character claim id, the same check as scenarios 38-41 (standing rule 33). Old value: a plain string range, so five-digit ids from C21640 and C21790 sorted inside those four-digit ranges. New value: `len(claim_id) == 5` and the same string range. Reason: the Greek abridged history claims use five-digit ids, and the text comparison counted them in the FMS batches. No expectation changed.
+
+- `scripts/semantic_tests.py` scenario 341: `OP-FRONT-BALKANS` expected `claims_direct`. Old value: 15. New value: 493. Reason: the Greek abridged history (R2372) added 478 claims on that front, so the count is the 15 Playfair claims plus those 478. Extent quality stays `broad`, and participation rows stay present.
+
+- `scripts/semantic_tests.py` scenario 248: old expected no unit with `scope` set, new value the 15 naval and air units of this source marked `out_of_scope`. Reason: standing rule 22.
+- `scripts/semantic_tests.py` scenario 338: old expected no symbol warning, new value allows only a missing side on a claim dated before 1 September 1939. Reason: this source has Greek and Italian claims from 1 March 1939, and a new August 1939 allegiance row would change the Italian periods checked by scenario 337. Any other warning still fails.
+- `data/sidc_function_map.csv`: `GA02` name pattern adds `Coastal Defence`, and `GI01` adds `Klissoura Team`. Old value: the previous patterns. New value: those patterns plus the new names. Reason: GRE-CD-HC and GRE-DET-KLISSOURA fell through to GZ99.
+
 ## 30 December 2026 — Greek abridged history (R2372) claims, chunk 4: Balkans date floor, held pre-war rows, eve-of-war dates, naval and air lines (branch greek-abridged-claims)
 
 **Date floor.** The Balkans theater date floor in `schema/theaters.json` is 1939-03-01. Old value: 1940-10-28. New value: 1939-03-01. Reason: Scott, 30 Dec 2026: record claims regardless of date (rule 30); pre-war Greek and Italian dispositions. The earliest held pre-war row is 1 March 1939, before the Italian invasion of Albania on 7 April 1939, so the floor is earlier than 7 April 1939. The theater start date stays 1940-10-28. No check copies the floor separately; `scripts/theaters.py` reads `date_floor`.

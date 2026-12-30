@@ -1,3 +1,25 @@
+## 30 December 2026 — Playfair, *The Mediterranean and Middle East*, vol. I (R2371) claims, chunk 5: Italo-Greek war, Map 30, chronology and appendices (branch playfair-vol1-claims)
+
+**New rows.**
+- **18 new claims `C21417`-`C21434`** (old value none, new value these rows): Italian invasion of Greece and its collapse, the Centauro and Julia divisions, the Greek counter-offensive from 14 November 1940 to the Tepelene attack of 13 February 1941 (entered on the Greek Army, since the notes name no Greek corps or division there), the 2nd York and Lancaster landed at Suda Bay on 1 November 1940, the three Greek divisions of Appendix 7 (p. 470) on 4 March 1941, and three Map 30 arrows for Amba Alagi at confidence 0.3, marked "from map, approximate".
+- **8 new units**: `IT-CMD-ALBANIA`, `IT-ARM-CENTAURO`, `IT-MTN-JULIA`, `GRE-ARMY`, `GRE-INF-012D`, `GRE-INF-020D`, `GRE-MOT-019D`, `UK-INF-YLR-2`. Greek units use the existing nationality `Greece` and the existing folder `claims/greece`; no vocabulary was added.
+- **15 new places `PL7112`-`PL7126`**, in Albania and Greece.
+- **5 new command relations `CR5254`-`CR5258`**, with evidence links: Centauro and Julia assigned to the Italian forces in Albania; the three Greek divisions organic to the Greek Army.
+- **4 new people `PE0866`-`PE0869`** (Visconti Prasca, Soddu, Cavallero, Papagos), **3 new tenures `UC0946`-`UC0948`**, **1 new activity `PA0035`** (Cavallero went to Albania in December 1940; date old value none, new value 1940-12-01, inferred, reason: only the month is given).
+- No new losses, events, strengths, staff appointments or conflict groups.
+
+**The p. 470 doubt.** `C21430` and unit `GRE-INF-020D` follow the scan, "20th Division from Florina", at confidence 0.3. HyperWar prints "10th Division", and the main text (p. 385) gives only "two infantry divisions", so the number is uncertain.
+
+**Commanders.** `C21417` and `C21421`: commander old value unknown, new value Gen. Visconti Prasca, linked to `UC0946`. `C21422`, `C21423`, `C21424` and `C21427`: commander old value unknown, new value Gen. Papagos, linked to `UC0948`. Reason: the claim notes name this commander of the claim unit. Other chunk 5 claims keep commander unknown.
+
+**Precision.** `C21418`: precision old value 100, new value 50; reason: 100 is not in the precision vocabulary, and 50 is the widest allowed value.
+
+**Inferred values.** Tenure `UC0948` start: old value undated, new value 1940-10-28, inferred, reason: the text names Papagos without a start date. Places `PL7124` Metsovon Pass, `PL7125` Kalamas river and `PL7126` Tirana are placed approximately and inferred; `C21417` and `C21418` use them because the source gives no position, as their notes say.
+
+**Symbol change.** `data/sidc_function_map.csv`: new rule `GH04` (combined arms: Italian forces in Albania), old value none; reason: `IT-CMD-ALBANIA` fell through to GZ99.
+
+**Left out.** See the chunk 5 report: Greek corps and divisions not named in the notes; unnamed British AA, engineer and brigade units sent to Crete and Greece; British units for Greece after 5 March 1941, which vol. I does not date by arrival; Maps 25, 26, 27 and 29, which have no unit symbols; the red irregular arrows on Map 30, which name no unit.
+
 ## 30 December 2026 — Playfair, *The Mediterranean and Middle East*, vol. I (R2371) claims, chunk 4: review fixes and remaining East Africa 1941 items (branch playfair-vol1-claims)
 
 **Review fixes.**

@@ -678,7 +678,7 @@ Value coverage: confidence 5 of 5 values; echelon 19 of 19 values; event_type 19
   | R781 | general | HQ 12th Army Group situation maps, 6 Jun 1944-26 Jul 1945 (Library of Congress) | archive_document | https://www.loc.gov/item/2001628569/ | sheet cs000339 situation 1200 hrs 9 May 1945 |
   | R002 | location | OpenStreetMap Nominatim geocoder | gazetteer_geocoder | https://nominatim.openstreetmap.org/ | R781: sheet cs000339 situation 1200 hrs 9 May 1945 |
 
-## Part 2: command relations (20 of 5097)
+## Part 2: command relations (20 of 5244)
 
 A relation is one dated interval of one relationship between a subject unit and a higher unit. It is listed with the claims that state it (`data/command_relation_claims.csv`), what each stated, and the sources of those claims. Dates are inclusive; a blank end with `end_unknown` true means no source ends it.
 
@@ -842,18 +842,7 @@ A relation is one dated interval of one relationship between a subject unit and 
   | C12780 (GER-FLAKK-003C, 1944-08-24) | observed_during | - | - | B-597 ms -30- and -31-; wartime report pp.-13- and -14-: the corps retreated with Fifth Panzer Army to the Seine and crossed at Rouen, 24-26 August 1944 | R2216 https://www.fold3.com/image/160237235/ [ms -30-, -31- and -38- (Fold3 pages 83, 84 and 91)]; R2217 https://www.fold3.com/image/160237287/ [pp.-13- and -14- (Fold3 pages 115-116)] |
   | C11840 (GER-FLAKK-003C, 1944-09-30) | asserts_start_and_end | 1944-08-05 | 1944-08-31 | Ellis p. 420: III Flak Corps on the Fifth Panzer Army front, 7 August 1944; Holm: most of the corps lost in the Falaise pocket; German Wikipedia: refitting from 3 September 1944 | R1933 https://www.ww2.dk/ground/hq/iiiflak.htm [what was left fell back to Germany and in September 1944 was at Cochem, supporting Army Group B, under Luftwaffenkommando West / R1937: infobox, headquarters Cochem (September 1944)]; R1937 https://de.wikipedia.org/wiki/III._Flak-Korps [R1933: what was left fell back to Germany and in September 1944 was at Cochem, supporting Army Group B, under Luftwaffenkommando West / R1937: infobox, headquarters Cochem (September 1944)] |
 
-### R15. CR3428: No. 463 Squadron RAAF -> No. 5 Group RAF (assigned)
-
-- **Subject / higher unit:** `AUS-SQN-463` / `UK-GRP-005`
-- **Interval:** from 1944-06-01 (claim_date) to open (open_at_last_claim); end_unknown false; change_undated false; date_basis inferred; status preferred
-- **Note:** No. 463 Squadron RAAF is listed under No 5 Group in the June 1944 lists (rafweb Bomber Command June 1944 pages: the SD161 and Confidential Air Force List pages). Start at the claim date. Added in the Normandy chunk 8f pass (branch normandy-air-8f, 22 November 2026): old value none, new value this relation; reason: Scott accepted recommendations M1-M14 of the chunk 8 count (19 November 2026) and asked for sub-chunk 8f ("Go ahead and start 8f", 22 November 2026).
-- **Evidence:**
-
-  | claim | role | stated start | stated end | what the claim stated | sources of that claim (link, locator) |
-  |---|---|---|---|---|---|---|
-  | C12432 (AUS-SQN-463, 1944-06-01) | observed_during | - | - |  | R1956 https://www.rafweb.org/Members%20Pages/Orders%20of%20Battle/1944/1944_06C_Bomber.htm [No 5 Group, HQ St Vincents, Grantham ("No 463 Sqn RAAF, RAF Waddington")]; R2030 https://www.rafweb.org/Members%20Pages/Orders%20of%20Battle/1944/1944_06S_Bomber.htm [No 5 Group, HQ Morton Hall ("No 463 Sqn RAAF, RAF Waddington, Lancaster I/III")]; R2084 https://www.historyofwar.org/air/units/RAAF/463_wwII.html [Locations (November 1943-July 1945: Waddington)] |
-
-### R16. CR3784: 38th Engineer Regiment -> IJA 38th Division (Nagoya) (organic)
+### R15. CR3784: 38th Engineer Regiment -> IJA 38th Division (Nagoya) (organic)
 
 - **Subject / higher unit:** `JPN-ENG-038` / `JPN-INF-038D`
 - **Interval:** from 1943-02-08 (inferred) to open (open_at_last_claim); end_unknown false; change_undated false; date_basis narrative; status preferred
@@ -864,7 +853,7 @@ A relation is one dated interval of one relationship between a subject unit and 
   |---|---|---|---|---|---|---|
   | C12861 (JPN-ENG-038, 1943-02-08) | asserts_start | 1943-02-08 | - | Inferred start: the regiment’s only claim in this increment is the 8 February withdrawal. | R2230 https://www.jacar.archives.go.jp/das/meta/C25080236300 [C25080237000 (annex 2, 38th Engineer Regiment) and C25080237200 (withdrawal complete by 8 February)] |
 
-### R17. CR4091: 20th Infantry Division -> Warsaw Army (unspecified_subordination)
+### R16. CR4091: 20th Infantry Division -> Warsaw Army (unspecified_subordination)
 
 - **Subject / higher unit:** `POL-INF-020D` / `POL-ARMY-WARSZAWA`
 - **Interval:** from 1939-09-14 (narrative) to 1939-09-27 (narrative); end_unknown false; change_undated false; date_basis narrative; status preferred
@@ -876,7 +865,7 @@ A relation is one dated interval of one relationship between a subject unit and 
   | C14029 (POL-INF-020D, 1939-09-14) | asserts_start_and_end | 1939-09-14 | 1939-09-27 | Lelo and Domaszewicz (R2319): the division reaches Praga on 14 September 1939 and is placed under the Defence of Warsaw. End dated 27 September 1939 from Lelo's capitulation; this arrival claim does not itself date that end. | R2319 https://pism.org.uk/img/archiwum/dokumenty/B/B_I_021a.pdf [B.I.21/a, Lelo, 14 September, arrival in Praga, staff at Dworzec Wileński] |
   | C14030 (POL-INF-020D, 1939-09-27) | asserts_start_and_end | 1939-09-14 | 1939-09-27 | Lelo (R2319): the division capitulates in its Praga sector at 14:00 on 27 September 1939. Start dated 14 September 1939 from the arrival in Praga; this surrender claim does not itself date that start. | R2319 https://pism.org.uk/img/archiwum/dokumenty/B/B_I_021a.pdf [B.I.21/a, Lelo, 27 September, capitulation in Warsaw at 14:00] |
 
-### R18. CR4272: 231st Infantry Division -> Armee-Abteilung A (1939) (unspecified_subordination)
+### R17. CR4272: 231st Infantry Division -> Armee-Abteilung A (1939) (unspecified_subordination)
 
 - **Subject / higher unit:** `GER-INF-231D` / `GER-AA-00AAA`
 - **Interval:** from 1939-09-24 (order) to 1939-10-05 (order); end_unknown false; change_undated false; date_basis order; status preferred
@@ -887,7 +876,7 @@ A relation is one dated interval of one relationship between a subject unit and 
   |---|---|---|---|---|---|---|
   | C14821 (GER-INF-231D, 1939-09-26) | asserts_start_and_end | 1939-09-24 | 1939-10-05 | Armee-Abteilung A orders of 23-24 September 1939: the 231. Division at its disposal from the evening of 24 September; struck from its organisation on 5 October 1939. | R2346 https://catalog.archives.gov/medialz/dc-metro/rg-242/12004195/T314/T314-0238/T314-0238.pdf [PDF pages 211-214 and 220 (frames 000206-000209 and 000215), item E 93/18, Geheime Kommandosachen of the Generalkommando V. A.K., Abt. Ia, 23 August-21 December 1939, teleprinter messages Nr. 98 and Nr. 102 of 23 September 1939 to the Gen.Kdo. V. A.K., order of the Armee-Abteilung A Ia Nr. 529/39 geh. of 24 September 1939 to the 231. Division, and correction Ia Nr. 86/39 g.Kdos. II. Ang. of 26 September 1939 to the Kriegsgliederung of the Armee-Abteilung A] |
 
-### R19. CR4362: Reconnaissance Battalion, 45th Rifle Division -> 45th Rifle Division (organic)
+### R18. CR4362: Reconnaissance Battalion, 45th Rifle Division -> 45th Rifle Division (organic)
 
 - **Subject / higher unit:** `SOV-RB-045` / `SOV-RIF-045D`
 - **Interval:** from 1939-09-18 (claim_date) to open (open_at_last_claim); end_unknown false; change_undated false; date_basis inferred; status preferred
@@ -898,14 +887,25 @@ A relation is one dated interval of one relationship between a subject unit and 
   |---|---|---|---|---|---|---|
   | C15588 (SOV-RB-045, 1939-09-18) | observed_during | - | - | Meltyukhov (R2257) names the unit with its parent; see CR4362. | R2257 https://militera.lib.ru/research/meltyukhov2/index.html [p. 318 (militera)] |
 
-### R20. CR4595: 2nd Company, 1st Belgian Infantry Brigade -> 1st Belgian Infantry Brigade (Brigade Piron) (organic)
+### R19. CR5140: 2/5th Australian Infantry Battalion -> 17th Australian Infantry Brigade (organic)
 
-- **Subject / higher unit:** `BEL-INF-001B-2` / `BEL-INF-001B`
-- **Interval:** from 1944-09-28 (claim_date) to open (open_at_last_claim); end_unknown false; change_undated false; date_basis inferred; status preferred
-- **Note:** 2nd Company, 1st Belgian Infantry Brigade is named under 1st Belgian Infantry Brigade (Brigade Piron) in the Army Group B Ic reports (NARA T-311 roll 277, R788, chunk 3 i0526-i0700). Start = first claim used as evidence, 1944-09-28; open at the last claim. Added for NARA T-311 roll 277 claims chunk 3, branch nara-t311-277-claims, 28 December 2026: old value none, new value this relation.
+- **Subject / higher unit:** `AUS-INF-205` / `AUS-INF-017B`
+- **Interval:** from 1941-01-03 (claim_date) to open (open_at_last_claim); end_unknown false; change_undated false; date_basis inferred; status preferred
+- **Note:** 2/5th Battalion of the 17th Australian Infantry Brigade (p. 286). Start = first claim used as evidence, 1941-01-03; open at the last claim. Added for Playfair vol. I claims chunk 1 (Western Desert, June 1940-February 1941, branch playfair-vol1-claims, 29 December 2026): old value none, new value this relation.
 - **Evidence:**
 
   | claim | role | stated start | stated end | what the claim stated | sources of that claim (link, locator) |
   |---|---|---|---|---|---|---|
-  | C16958 (BEL-INF-001B-2, 1944-09-28) | observed_during | - | - | The report names 2nd Company, 1st Belgian Infantry Brigade under 1st Belgian Infantry Brigade (Brigade Piron) (R788). | R788 https://catalog.archives.gov/id/272193915 [image 684 (NAID 272193915), frame 000679] |
+  | C21132 (, ) | observed_during | - | - | Evidence claim C21132 of AUS-INF-205 (Playfair, vol. I, R2371). |  |
+
+### R20. CR5253: Natale's colonial brigade (Italian East Africa, Gojjam) -> Italian forces in Italian East Africa (Duke of Aosta, Viceroy and Supreme Commander) (assigned)
+
+- **Subject / higher unit:** `IT-BDE-NATALE` / `IT-CMD-AOI`
+- **Interval:** from 1941-03-04 (claim_date) to open (open_at_last_claim); end_unknown false; change_undated false; date_basis inferred; status preferred
+- **Note:** Colonel Natale, commanding the brigade in Burye and Enjabara (p. 424). Start = first claim used as evidence, 1941-03-04; open at the last claim. Added for Playfair vol. I claims chunk 4 (review fixes and remaining East Africa 1941 items, branch playfair-vol1-claims, 30 December 2026): old value none, new value this relation.
+- **Evidence:**
+
+  | claim | role | stated start | stated end | what the claim stated | sources of that claim (link, locator) |
+  |---|---|---|---|---|---|---|
+  | C21410 (, ) | observed_during | - | - | Evidence claim C21410 of IT-BDE-NATALE (Playfair, vol. I, R2371). |  |
 

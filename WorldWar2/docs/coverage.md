@@ -6,15 +6,20 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 
 | Domain | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---:|---:|---:|---:|---:|---:|
-| ground | 39 | 2 | 2055 | 2096 | 288 | 17305 |
+| ground | 39 | 2 | 2214 | 2255 | 288 | 17691 |
 | air | 20 | 0 | 1361 | 1381 | 608 | 2505 |
 | naval | 62 | 0 | 928 | 990 | 343 | 1194 |
-| **All** | **121** | **2** | **4344** | **4467** | **1239** | **21004** |
+| **All** | **121** | **2** | **4503** | **4626** | **1239** | **21390** |
 
 | Domain | Nationality | Echelon | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---|---|---:|---:|---:|---:|---:|---:|
 | ground | Allied | army | 1 | 0 | 0 | 1 | 1 | 0 |
 | ground | Allied | other | 2 | 0 | 0 | 2 | 0 | 0 |
+| ground | Australia | corps | 0 | 0 | 1 | 1 | 0 | 1 |
+| ground | Australia | division | 0 | 0 | 1 | 1 | 0 | 2 |
+| ground | Australia | brigade | 0 | 0 | 3 | 3 | 0 | 14 |
+| ground | Australia | regiment/battle_group | 0 | 0 | 1 | 1 | 0 | 1 |
+| ground | Australia | battalion | 0 | 0 | 8 | 8 | 0 | 11 |
 | ground | Australia | other | 1 | 0 | 0 | 1 | 0 | 0 |
 | ground | Belgium | corps | 0 | 0 | 2 | 2 | 0 | 2 |
 | ground | Belgium | division | 0 | 0 | 10 | 10 | 0 | 10 |
@@ -32,7 +37,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | France | army | 0 | 0 | 5 | 5 | 2 | 39 |
 | ground | France | corps | 0 | 0 | 8 | 8 | 2 | 46 |
 | ground | France | division | 0 | 0 | 59 | 59 | 10 | 343 |
-| ground | France | brigade | 0 | 0 | 2 | 2 | 0 | 2 |
+| ground | France | brigade | 0 | 0 | 3 | 3 | 0 | 3 |
 | ground | France | regiment/battle_group | 0 | 0 | 8 | 8 | 0 | 8 |
 | ground | France | battalion | 0 | 0 | 3 | 3 | 0 | 3 |
 | ground | Germany | army_group | 3 | 0 | 10 | 13 | 9 | 99 |
@@ -44,6 +49,14 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | Germany | battalion | 3 | 0 | 48 | 51 | 0 | 91 |
 | ground | Germany | company | 0 | 0 | 71 | 71 | 0 | 141 |
 | ground | Germany | other | 5 | 0 | 20 | 25 | 0 | 51 |
+| ground | Greece | army | 0 | 0 | 1 | 1 | 0 | 6 |
+| ground | Greece | division | 0 | 0 | 3 | 3 | 0 | 3 |
+| ground | Italy | army | 0 | 0 | 3 | 3 | 0 | 15 |
+| ground | Italy | corps | 0 | 0 | 5 | 5 | 0 | 13 |
+| ground | Italy | division | 0 | 0 | 21 | 21 | 0 | 39 |
+| ground | Italy | brigade | 0 | 0 | 12 | 12 | 0 | 22 |
+| ground | Italy | regiment/battle_group | 0 | 0 | 2 | 2 | 0 | 3 |
+| ground | Italy | other | 0 | 0 | 1 | 1 | 0 | 1 |
 | ground | Japan | army | 0 | 0 | 2 | 2 | 0 | 8 |
 | ground | Japan | division | 0 | 0 | 2 | 2 | 0 | 7 |
 | ground | Japan | brigade | 0 | 0 | 1 | 1 | 0 | 5 |
@@ -72,13 +85,13 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | Switzerland | brigade | 0 | 0 | 11 | 11 | 0 | 11 |
 | ground | UK | army_group | 0 | 0 | 1 | 1 | 1 | 28 |
 | ground | UK | army | 0 | 0 | 1 | 1 | 0 | 53 |
-| ground | UK | corps | 0 | 0 | 5 | 5 | 1 | 215 |
-| ground | UK | division | 0 | 0 | 21 | 21 | 7 | 1213 |
-| ground | UK | brigade | 0 | 0 | 63 | 63 | 7 | 421 |
-| ground | UK | regiment/battle_group | 0 | 0 | 65 | 65 | 0 | 115 |
-| ground | UK | battalion | 0 | 0 | 141 | 141 | 0 | 359 |
-| ground | UK | company | 0 | 0 | 65 | 65 | 0 | 75 |
-| ground | UK | other | 2 | 0 | 0 | 2 | 0 | 0 |
+| ground | UK | corps | 0 | 0 | 7 | 7 | 1 | 218 |
+| ground | UK | division | 0 | 0 | 27 | 27 | 7 | 1235 |
+| ground | UK | brigade | 0 | 0 | 90 | 90 | 7 | 520 |
+| ground | UK | regiment/battle_group | 0 | 0 | 76 | 76 | 0 | 146 |
+| ground | UK | battalion | 0 | 0 | 179 | 179 | 0 | 439 |
+| ground | UK | company | 0 | 0 | 73 | 73 | 0 | 85 |
+| ground | UK | other | 2 | 0 | 4 | 6 | 0 | 9 |
 | ground | US | army_group | 0 | 0 | 2 | 2 | 2 | 36 |
 | ground | US | army | 0 | 0 | 5 | 5 | 3 | 209 |
 | ground | US | corps | 1 | 0 | 16 | 17 | 8 | 623 |
@@ -149,7 +162,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | naval | US | naval_division | 0 | 0 | 21 | 21 | 0 | 21 |
 | naval | US | task_force | 0 | 0 | 6 | 6 | 0 | 10 |
 | naval | US | task_group | 14 | 0 | 14 | 28 | 0 | 15 |
-| **All** | | | **121** | **2** | **4344** | **4467** | **1239** | **21004** |
+| **All** | | | **121** | **2** | **4503** | **4626** | **1239** | **21390** |
 
 ## Operations
 
@@ -157,23 +170,23 @@ Generated from `data/operations.csv` and every claim's `operation_id` (all domai
 
 | op_type | Operation rows | Rows used by a claim | Claims whose operation_id is of this type |
 |---|---:|---:|---:|
-| umbrella | 15 | 8 | 1230 |
+| umbrella | 15 | 10 | 1616 |
 | campaign | 13 | 13 | 15647 |
 | operation | 34 | 34 | 2941 |
 | battle | 27 | 27 | 779 |
 | phase | 8 | 7 | 407 |
-| **All** | **97** | **89** | **21004** |
+| **All** | **97** | **91** | **21390** |
 
-Derived extent quality (preferred coordinates, headquarters rows and points 200 km from the median excluded): focal 60, compact 5, broad 22, none 10. A map pin (`primary_place_id`) is a sourced place, not this centroid.
+Derived extent quality (preferred coordinates, headquarters rows and points 200 km from the median excluded): focal 60, compact 5, broad 24, none 8. A map pin (`primary_place_id`) is a sourced place, not this centroid.
 
 ## Places
 
-Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (aliases, claim and unit counts, first and last claim date) is in `build/places.csv`; `build/places.geojson` has one point per place. 6923 places and 2549 alias names for 21004 claims (all domains; claims_ground / claims_air / claims_naval are on each place row).
+Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (aliases, claim and unit counts, first and last claim date) is in `build/places.csv`; `build/places.geojson` has one point per place. 7087 places and 2549 alias names for 21390 claims (all domains; claims_ground / claims_air / claims_naval are on each place row).
 
 | kind | Places | Claims |
 |---|---:|---:|
-| point | 6708 | 19725 |
-| area | 135 | 1099 |
+| point | 6866 | 20089 |
+| area | 141 | 1121 |
 | line | 28 | 67 |
 | sea_position | 52 | 113 |
 
@@ -189,15 +202,24 @@ Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (a
 | Luxembourg (LU) | 161 | 488 |
 | Ukraine (UA) | 152 | 299 |
 | Belarus (BY) | 85 | 178 |
+| Libya (LY) | 34 | 98 |
+| Eritrea (ER) | 14 | 64 |
+| Somalia (SO) | 24 | 62 |
+| Egypt (EG) | 21 | 56 |
 | Papua New Guinea (PG) | 4 | 50 |
 | Austria (AT) | 31 | 49 |
+| Ethiopia (ET) | 33 | 46 |
 | Lithuania (LT) | 13 | 34 |
 | Czechia (CZ) | 17 | 30 |
 | Micronesia (Federated States of) (FM) | 1 | 29 |
+| Kenya (KE) | 12 | 24 |
+| Sudan (SD) | 10 | 20 |
 | Russia (RU) | 16 | 19 |
 | Slovakia (SK) | 8 | 12 |
 | Switzerland (CH) | 11 | 11 |
+| Greece (GR) | 7 | 9 |
 | Vanuatu (VU) | 3 | 7 |
+| Albania (AL) | 8 | 6 |
 | Italy (IT) | 6 | 6 |
 | Moldova (MD) | 2 | 4 |
 | Norway (NO) | 2 | 4 |
@@ -206,3 +228,4 @@ Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (a
 | Isle of Man (IM) | 1 | 1 |
 | Latvia (LV) | 1 | 1 |
 | New Caledonia (NC) | 2 | 1 |
+| Yemen (YE) | 1 | 1 |

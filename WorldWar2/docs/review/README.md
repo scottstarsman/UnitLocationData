@@ -85,16 +85,16 @@ Computed from the data by `python scripts/review_sample.py --counts`; the block 
 | what | count |
 |---|---|
 | claims (rows of `data/claims/`, `build/all_claims.csv`) | 21004, dated 1939-08-01 to 1945-05-31 |
-| units in `data/units.csv` | 4467: 4344 active (have claims), 121 placeholders |
-| claim files (one per active unit) | 4336 |
+| units in `data/units.csv` | 4626: 4503 active (have claims), 121 placeholders |
+| claim files (one per active unit) | 4495 |
 | conflict groups / claims in a group | 561 / 1295 |
-| places (`data/places.csv`) / retired in `data/place_merges.csv` | 6923 / 9 |
+| places (`data/places.csv`) / retired in `data/place_merges.csv` | 7087 / 9 |
 | operations / operation relations | 97 / 16 |
-| command relations (`data/command_relations.csv`) | 5097 |
-| relation-to-claim evidence links (`data/command_relation_claims.csv`) | 8574 |
+| command relations (`data/command_relations.csv`) | 5244 |
+| relation-to-claim evidence links (`data/command_relation_claims.csv`) | 8722 |
 | documented relation overlaps (`data/command_relation_overlaps.csv`) | 52 |
 | deferred relations (`docs/deferred_relations.md`, ids D01 onward) | 9 |
-| references (`data/references.csv`, generated) | 2360, of which 1833 cited by at least one claim (the others are cited by units or operations) |
+| references (`data/references.csv`, generated) | 2361, of which 1833 cited by at least one claim (the others are cited by units or operations) |
 | claim-reference roles (`data/claim_reference_roles.csv`) | 82 |
 | nationalities / retired claim ids / claim-key exceptions | 43 / 30 / 848 |
 | controlled vocabularies in `schema/vocabularies.json` | 74 |
@@ -111,15 +111,15 @@ Claims by status: preferred 20260, alternate 722, disputed 22. Claims by confide
 
 Placeholder units by nationality: UK 37, Germany 35, US 28, Japan 11, Allied 3, Soviet Union 2, Australia 1, Canada 1, Netherlands 1, Poland 1, Slovakia 1.
 
-Command relations by relationship: assigned 2714, organic 1383, unspecified_subordination 585, attached 276, operational_control 79, unknown 28, reserve 15, administrative_control 14, supporting 2, coordinating 1.
+Command relations by relationship: assigned 2789, organic 1443, unspecified_subordination 585, attached 288, operational_control 79, unknown 28, reserve 15, administrative_control 14, supporting 2, coordinating 1.
 
-Command relations: start basis claim_date 3385, narrative 1081, assignment_table 515, order 93, inferred 23; end basis open_at_last_claim 3675, inferred_from_next_claim 707, narrative 349, assignment_table 254, inferred 98, order 14; `end_unknown` true 227; `change_undated` true 36; status preferred 5085, alternate 12.
+Command relations: start basis claim_date 3528, narrative 1085, assignment_table 515, order 93, inferred 23; end basis open_at_last_claim 3818, inferred_from_next_claim 707, narrative 349, assignment_table 254, inferred 102, order 14; `end_unknown` true 239; `change_undated` true 36; status preferred 5232, alternate 12.
 
-Evidence roles of relation links: observed_during 5308, asserts_start 2201, asserts_start_and_end 565, asserts_end 263, listed_by_higher_unit 237.
+Evidence roles of relation links: observed_during 5448, asserts_start 2205, asserts_start_and_end 565, asserts_end 267, listed_by_higher_unit 237.
 
-References by source family: wikipedia 1059, historyofwar_org 281, us_army_cmh 245, lexikon_wehrmacht_de 221, ww2_dk 92, fms_german_manuscript 77, rafweb_org 64, ww2byday_com 33, nara_captured_german_records 30, pism_org_uk 23, us_navy_nhhc 21, us_dept_state_frus 20, germandocsinrussia_org 14, avalon_law_yale_edu 13, canada_dhh_reports 13, prlib 12, jacar 11, geonames 6, niehorster_org 6, uk_official_history 6, nafziger_naf 5, secondary_history 5, bundesarchiv_rh2kart 4, thesecondwar_pl 4, netherlands_defence 3, usaf_historical_division 3, bg387_association 2, dday_overlord_com 2, erenow_org 2, nara_guides 2, niod_dejong_koninkrijk 2, ownv_nl 2, pegasusarchive_org 2, trailblazersww2_org 2, uk_hansard 2, us_army_unit_history 2, usmc_history 2, uswarmemorials_org 2, wwiiaircraftperformance_org 2, 1939_pl 1, 69th_infantry_division_org 1, 6juin1944_com 1, actu_fr 1, afhra_unit_records 1, airborneinnormandy_com 1, anciens_aerodromes_com 1, army_mil 1, army_mod_uk 1, atf40_fr 1, atlasfrance_hypotheses 1, battle_of_arnhem_com 1, bevrijdingsmuseumzeeland_nl 1, bigpigeon_us 1, britishmilitaryhistory_co_uk 1, bundesarchiv_de 1, bundesarchiv_ehri 1, canada_ca 1, cgsc_contentdm_oclc_org 1, dehavillandmuseum_co_uk 1, delattre_french_first_army 1, delefosse_v1 1, en_kilroytrip_fr 1, encyclopedia_ushmm_org 1, eucmh_com 1, europeremembers_com 1, fleetairarmarchive_net 1, francearchives_gouv_fr 1, globalsecurity_org 1, historynet 1, ibiblio_pha 1, jacar_go_jp 1, junobeach_org 1, konfliktlandschaften 1, les_tirailleurs_fr 1, loc_12ag_situation_maps 1, mexico_diputados 1, militaire_spectator 1, militera_lib_ru 1, morison_us_naval_operations 1, muzeummw_pl 1, normandie1944_jimdoweb_com 1, normandie44lamemoire_com 1, okw_kriegstagebuch_schramm 1, oocities_sturmvogel 1, openstreetmap 1, ouest_france_fr 1, pattonthirdarmy_com 1, persee_revue_historique_des_armees 1, projectoverlord_co_uk 1, przystanekhistoria_pl 1, tracesofwar_com 1, un_treaty_collection 1, unithistories_com 1, us_war_department 1, usaf_historical_research_center 1, usaf_station_list_anderson 1, ussbs 1, valka_cz 1, veterans_gc_ca 1, warfarehistorynetwork_com 1, wartimes_ca 1, wikimanche_fr 1; by type: encyclopedia 1059, reference_compilation 673, archive_document 234, official_history 226, assignment_table 81, unit_history 37, news_or_web_article 31, gazetteer_geocoder 8, monument_or_memorial 6, other 5.
+References by source family: wikipedia 1059, historyofwar_org 281, us_army_cmh 245, lexikon_wehrmacht_de 221, ww2_dk 92, fms_german_manuscript 77, rafweb_org 64, ww2byday_com 33, nara_captured_german_records 30, pism_org_uk 23, us_navy_nhhc 21, us_dept_state_frus 20, germandocsinrussia_org 14, avalon_law_yale_edu 13, canada_dhh_reports 13, prlib 12, jacar 11, uk_official_history 7, geonames 6, niehorster_org 6, nafziger_naf 5, secondary_history 5, bundesarchiv_rh2kart 4, thesecondwar_pl 4, netherlands_defence 3, usaf_historical_division 3, bg387_association 2, dday_overlord_com 2, erenow_org 2, nara_guides 2, niod_dejong_koninkrijk 2, ownv_nl 2, pegasusarchive_org 2, trailblazersww2_org 2, uk_hansard 2, us_army_unit_history 2, usmc_history 2, uswarmemorials_org 2, wwiiaircraftperformance_org 2, 1939_pl 1, 69th_infantry_division_org 1, 6juin1944_com 1, actu_fr 1, afhra_unit_records 1, airborneinnormandy_com 1, anciens_aerodromes_com 1, army_mil 1, army_mod_uk 1, atf40_fr 1, atlasfrance_hypotheses 1, battle_of_arnhem_com 1, bevrijdingsmuseumzeeland_nl 1, bigpigeon_us 1, britishmilitaryhistory_co_uk 1, bundesarchiv_de 1, bundesarchiv_ehri 1, canada_ca 1, cgsc_contentdm_oclc_org 1, dehavillandmuseum_co_uk 1, delattre_french_first_army 1, delefosse_v1 1, en_kilroytrip_fr 1, encyclopedia_ushmm_org 1, eucmh_com 1, europeremembers_com 1, fleetairarmarchive_net 1, francearchives_gouv_fr 1, globalsecurity_org 1, historynet 1, ibiblio_pha 1, jacar_go_jp 1, junobeach_org 1, konfliktlandschaften 1, les_tirailleurs_fr 1, loc_12ag_situation_maps 1, mexico_diputados 1, militaire_spectator 1, militera_lib_ru 1, morison_us_naval_operations 1, muzeummw_pl 1, normandie1944_jimdoweb_com 1, normandie44lamemoire_com 1, okw_kriegstagebuch_schramm 1, oocities_sturmvogel 1, openstreetmap 1, ouest_france_fr 1, pattonthirdarmy_com 1, persee_revue_historique_des_armees 1, projectoverlord_co_uk 1, przystanekhistoria_pl 1, tracesofwar_com 1, un_treaty_collection 1, unithistories_com 1, us_war_department 1, usaf_historical_research_center 1, usaf_station_list_anderson 1, ussbs 1, valka_cz 1, veterans_gc_ca 1, warfarehistorynetwork_com 1, wartimes_ca 1, wikimanche_fr 1; by type: encyclopedia 1059, reference_compilation 673, archive_document 234, official_history 227, assignment_table 81, unit_history 37, news_or_web_article 31, gazetteer_geocoder 8, monument_or_memorial 6, other 5.
 
-Places by kind: point 6708, area 135, sea_position 52, line 28.
+Places by kind: point 6866, area 141, sea_position 52, line 28.
 
 <!-- counts:end -->
 

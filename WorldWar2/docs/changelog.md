@@ -1,3 +1,9 @@
+## 30 December 2026 — Playfair, *The Mediterranean and Middle East*, vol. I (R2371) claims, build refresh (branch playfair-vol1-claims)
+
+`build/`, `data/references.csv`, `docs/coverage.md` and `docs/review/` regenerated once with `python3 scripts/review_sample.py`, `python3 scripts/build.py` and `python3 scripts/build_references.py` for the Playfair vol. I commits from chunk 1 (`d6f6a1c7`) through chunk 5 (`1abb912b`). No data row changed in this commit. In `data/references.csv` only the generated counts changed: `R2371` claims_count 0 to 386, commanders_count 0 to 74, first_claim_id blank to `C21049`; `R002` claims_count 13439 to 13745. No dataset zip was rebuilt.
+
+**Totals on this branch (all five chunks):** 386 claims `C21049`-`C21434` (UK 254, Italy 93, Australia 29, Greece 9, France 1); 159 units; 164 places `PL6963`-`PL7126`; 147 command relations `CR5112`-`CR5258` and 148 relation evidence links; 67 losses and captures `LC2538`-`LC2604`; 35 events `EV0268`-`EV0302`; 20 strength rows `STR0033`-`STR0052`; 80 people `PE0790`-`PE0869`; 74 tenures `UC0875`-`UC0948` and 93 commander links; 24 activities `PA0012`-`PA0035`; 1 reference `R2371`. No new staff appointments or conflict groups.
+
 ## 30 December 2026 — Playfair, *The Mediterranean and Middle East*, vol. I (R2371) claims, chunk 5: Italo-Greek war, Map 30, chronology and appendices (branch playfair-vol1-claims)
 
 **New rows.**

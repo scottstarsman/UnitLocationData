@@ -5,8 +5,22 @@ ALL-FAAA-001A,First Allied Airborne Army,Allied,ground,army,1939-09-03,,Allied,3
 ALL-SHAEF-000H,Supreme Headquarters Allied Expeditionary Force (SHAEF),Allied,ground,other,1939-09-03,,Allied,3,10031002251100000000,HQ02,Command and Control
 AUS-CA-AUSTRALIA,HMAS Australia,Australia,naval,naval_unit,1939-09-03,,Allied,3,10033000001202020002,SH-CA,Cruiser
 AUS-CA-CANBERRA,HMAS Canberra,Australia,naval,naval_unit,1939-09-03,,Allied,3,10033000001202020002,SH-CA,Cruiser
+AUS-CAV-006,6th Australian Cavalry Regiment,Australia,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171213000000,GC01,Reconnaissance/Cavalry/Scout
 AUS-CL-HOBART,HMAS Hobart,Australia,naval,naval_unit,1939-09-03,,Allied,3,10033000001202020003,SH-CL,Cruiser
+AUS-COR-001,1st Australian Corps,Australia,ground,corps,1939-09-03,,Allied,3,10031000221210000000,GH01,Combined Arms
 AUS-CW-000H,Coastwatchers (Organisation Ferdinand),Australia,ground,other,1939-09-03,,Allied,3,10031000251213000000,GC01,Reconnaissance/Cavalry/Scout
+AUS-INF-006D,6th Australian Division,Australia,ground,division,1939-09-03,,Allied,3,10031000211211000000,GI02,Infantry
+AUS-INF-016B,16th Australian Infantry Brigade,Australia,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
+AUS-INF-017B,17th Australian Infantry Brigade,Australia,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
+AUS-INF-019B,19th Australian Infantry Brigade,Australia,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
+AUS-INF-201,2/1st Australian Infantry Battalion,Australia,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+AUS-INF-202,2/2nd Australian Infantry Battalion,Australia,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+AUS-INF-203,2/3rd Australian Infantry Battalion,Australia,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+AUS-INF-205,2/5th Australian Infantry Battalion,Australia,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+AUS-INF-206,2/6th Australian Infantry Battalion,Australia,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+AUS-INF-207,2/7th Australian Infantry Battalion,Australia,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+AUS-INF-208,2/8th Australian Infantry Battalion,Australia,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+AUS-INF-211,2/11th Australian Infantry Battalion,Australia,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 AUS-SQN-010,No. 10 Squadron RAAF,Australia,air,air_squadron,1939-09-03,,Allied,3,10031000161208000000,AF99,Aviation Fixed Wing
 AUS-SQN-453,No. 453 Squadron RAAF,Australia,air,air_squadron,1939-09-03,,Allied,3,10031000161208000000,AF99,Aviation Fixed Wing
 AUS-SQN-455,No. 455 Squadron RAAF,Australia,air,air_squadron,1939-09-03,,Allied,3,10031000161208000000,AF99,Aviation Fixed Wing
@@ -198,6 +212,7 @@ FR-ARMY-003A39,French Third Army (1939),France,ground,army,1939-09-03,,Allied,3,
 FR-ARMY-004A39,French Fourth Army (1939),France,ground,army,1939-09-03,,Allied,3,10031000231210000000,GH01,Combined Arms
 FR-ARMY-005A39,French Fifth Army (1939),France,ground,army,1939-09-03,,Allied,3,10031000231210000000,GH01,Combined Arms
 FR-ARMY-ATLANT,French Forces of the West (Détachement d'Armée de l'Atlantique from March 1945),France,ground,army,1939-09-03,,Allied,3,10031000231210000000,GH01,Combined Arms
+FR-BDE-ORIENT,Brigade d'Orient (Free French),France,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI02,Infantry
 FR-CAV-003D39,French 3rd Light Cavalry Division (1939),France,ground,division,1939-09-03,,Allied,3,10031000211213000000,GC01,Reconnaissance/Cavalry/Scout
 FR-CC-002L,"Combat Command L, French 2nd Armoured Division",France,ground,regiment/battle_group,1939-09-03,,Allied,3,10031004171210000000,GK01,Combined Arms
 FR-CC-002V,"Combat Command V, French 2nd Armoured Division",France,ground,regiment/battle_group,1939-09-03,,Allied,3,10031004171210000000,GK01,Combined Arms
@@ -1182,10 +1197,194 @@ GER-ZW-505,"Zugwach-Abteilung 505 (train guard battalion 505), Wehrmacht order t
 GER-ZW-505-1,"1. Staffel, Zugwach-Abteilung 505 (train guard battalion 505)",Germany,ground,company,1939-08-01,,Axis,6,10061000151211000000,GI02,Infantry
 GER-ZW-505-2,"2. Staffel, Zugwach-Abteilung 505 (train guard battalion 505)",Germany,ground,company,1939-08-01,,Axis,6,10061000151211000000,GI02,Infantry
 GER-ZW-505-3,"3. Staffel, Zugwach-Abteilung 505 (train guard battalion 505)",Germany,ground,company,1939-08-01,,Axis,6,10061000151211000000,GI02,Infantry
+GRE-ARMY,"Greek Army (General Staff, Commander-in-Chief General Papagos)",Greece,ground,army,1939-09-01,1940-10-27,neutral,4,10041000231210000000,GH01,Combined Arms
+GRE-ARMY,"Greek Army (General Staff, Commander-in-Chief General Papagos)",Greece,ground,army,1940-10-28,,Allied,3,10031000231210000000,GH01,Combined Arms
 GRE-CORV-KRIEZIS,Kriezis (K32),Greece,naval,naval_unit,1939-09-01,1940-10-27,neutral,4,10043000001202050000,SH-CORV,Corvette
 GRE-CORV-KRIEZIS,Kriezis (K32),Greece,naval,naval_unit,1940-10-28,,Allied,3,10033000001202050000,SH-CORV,Corvette
 GRE-CORV-TOMBAZIS,Tombazis (K216),Greece,naval,naval_unit,1939-09-01,1940-10-27,neutral,4,10043000001202050000,SH-CORV,Corvette
 GRE-CORV-TOMBAZIS,Tombazis (K216),Greece,naval,naval_unit,1940-10-28,,Allied,3,10033000001202050000,SH-CORV,Corvette
+GRE-INF-012D,Greek 12th Division,Greece,ground,division,1939-09-01,1940-10-27,neutral,4,10041000211211000000,GI02,Infantry
+GRE-INF-012D,Greek 12th Division,Greece,ground,division,1940-10-28,,Allied,3,10031000211211000000,GI02,Infantry
+GRE-INF-020D,Greek 20th Division (as the scan of p. 470 reads; context suggests the 10th),Greece,ground,division,1939-09-01,1940-10-27,neutral,4,10041000211211000000,GI02,Infantry
+GRE-INF-020D,Greek 20th Division (as the scan of p. 470 reads; context suggests the 10th),Greece,ground,division,1940-10-28,,Allied,3,10031000211211000000,GI02,Infantry
+GRE-MOT-019D,Greek 19th Motorized Division,Greece,ground,division,1939-09-01,1940-10-27,neutral,4,10041000211211000000,GI02,Infantry
+GRE-MOT-019D,Greek 19th Motorized Division,Greece,ground,division,1940-10-28,,Allied,3,10031000211211000000,GI02,Infantry
+IT-ARM-CENTAURO,131st Armoured Division Centauro,Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211205000000,GR02,Armor
+IT-ARM-CENTAURO,131st Armoured Division Centauro,Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211205000000,GR02,Armor
+IT-ARM-CENTAURO,131st Armoured Division Centauro,Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211205000000,GR02,Armor
+IT-ARM-CENTAURO,131st Armoured Division Centauro,Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211205000000,GR02,Armor
+IT-ARMY-010,Italian 10th Army,Italy,ground,army,1939-09-01,1940-06-09,neutral,4,10041000231210000000,GH01,Combined Arms
+IT-ARMY-010,Italian 10th Army,Italy,ground,army,1940-06-10,1943-09-08,Axis,6,10061000231210000000,GH01,Combined Arms
+IT-ARMY-010,Italian 10th Army,Italy,ground,army,1943-09-09,1943-10-12,,1,10011000231210000000,GH01,Combined Arms
+IT-ARMY-010,Italian 10th Army,Italy,ground,army,1943-10-13,,co-belligerent,3,10031000231210000000,GH01,Combined Arms
+IT-BDE-BABINI,Babini Armoured Brigade (Special Armoured Brigade),Italy,ground,brigade,1939-09-01,1940-06-09,neutral,4,10041000181205000000,GR02,Armor
+IT-BDE-BABINI,Babini Armoured Brigade (Special Armoured Brigade),Italy,ground,brigade,1940-06-10,1943-09-08,Axis,6,10061000181205000000,GR02,Armor
+IT-BDE-BABINI,Babini Armoured Brigade (Special Armoured Brigade),Italy,ground,brigade,1943-09-09,1943-10-12,,1,10011000181205000000,GR02,Armor
+IT-BDE-BABINI,Babini Armoured Brigade (Special Armoured Brigade),Italy,ground,brigade,1943-10-13,,co-belligerent,3,10031000181205000000,GR02,Armor
+IT-BDE-CCNN,Blackshirt brigade reinforcing the frontier guard at Bardia and Tobruk,Italy,ground,brigade,1939-09-01,1940-06-09,neutral,4,10041000181211000000,GI02,Infantry
+IT-BDE-CCNN,Blackshirt brigade reinforcing the frontier guard at Bardia and Tobruk,Italy,ground,brigade,1940-06-10,1943-09-08,Axis,6,10061000181211000000,GI02,Infantry
+IT-BDE-CCNN,Blackshirt brigade reinforcing the frontier guard at Bardia and Tobruk,Italy,ground,brigade,1943-09-09,1943-10-12,,1,10011000181211000000,GI02,Infantry
+IT-BDE-CCNN,Blackshirt brigade reinforcing the frontier guard at Bardia and Tobruk,Italy,ground,brigade,1943-10-13,,co-belligerent,3,10031000181211000000,GI02,Infantry
+IT-BDE-COL-13,13th Colonial Brigade (Italian East Africa),Italy,ground,brigade,1939-09-01,1940-06-09,neutral,4,10041000181211000000,GI02,Infantry
+IT-BDE-COL-13,13th Colonial Brigade (Italian East Africa),Italy,ground,brigade,1940-06-10,1943-09-08,Axis,6,10061000181211000000,GI02,Infantry
+IT-BDE-COL-13,13th Colonial Brigade (Italian East Africa),Italy,ground,brigade,1943-09-09,1943-10-12,,1,10011000181211000000,GI02,Infantry
+IT-BDE-COL-13,13th Colonial Brigade (Italian East Africa),Italy,ground,brigade,1943-10-13,,co-belligerent,3,10031000181211000000,GI02,Infantry
+IT-BDE-COL-14,14th Colonial Brigade (Italian East Africa),Italy,ground,brigade,1939-09-01,1940-06-09,neutral,4,10041000181211000000,GI02,Infantry
+IT-BDE-COL-14,14th Colonial Brigade (Italian East Africa),Italy,ground,brigade,1940-06-10,1943-09-08,Axis,6,10061000181211000000,GI02,Infantry
+IT-BDE-COL-14,14th Colonial Brigade (Italian East Africa),Italy,ground,brigade,1943-09-09,1943-10-12,,1,10011000181211000000,GI02,Infantry
+IT-BDE-COL-14,14th Colonial Brigade (Italian East Africa),Italy,ground,brigade,1943-10-13,,co-belligerent,3,10031000181211000000,GI02,Infantry
+IT-BDE-COL-41,41st Colonial Brigade (Italian East Africa),Italy,ground,brigade,1939-09-01,1940-06-09,neutral,4,10041000181211000000,GI02,Infantry
+IT-BDE-COL-41,41st Colonial Brigade (Italian East Africa),Italy,ground,brigade,1940-06-10,1943-09-08,Axis,6,10061000181211000000,GI02,Infantry
+IT-BDE-COL-41,41st Colonial Brigade (Italian East Africa),Italy,ground,brigade,1943-09-09,1943-10-12,,1,10011000181211000000,GI02,Infantry
+IT-BDE-COL-41,41st Colonial Brigade (Italian East Africa),Italy,ground,brigade,1943-10-13,,co-belligerent,3,10031000181211000000,GI02,Infantry
+IT-BDE-COL-43,43rd Colonial Brigade (Italian East Africa),Italy,ground,brigade,1939-09-01,1940-06-09,neutral,4,10041000181211000000,GI02,Infantry
+IT-BDE-COL-43,43rd Colonial Brigade (Italian East Africa),Italy,ground,brigade,1940-06-10,1943-09-08,Axis,6,10061000181211000000,GI02,Infantry
+IT-BDE-COL-43,43rd Colonial Brigade (Italian East Africa),Italy,ground,brigade,1943-09-09,1943-10-12,,1,10011000181211000000,GI02,Infantry
+IT-BDE-COL-43,43rd Colonial Brigade (Italian East Africa),Italy,ground,brigade,1943-10-13,,co-belligerent,3,10031000181211000000,GI02,Infantry
+IT-BDE-COL-70,70th Colonial Brigade (Italian East Africa),Italy,ground,brigade,1939-09-01,1940-06-09,neutral,4,10041000181211000000,GI02,Infantry
+IT-BDE-COL-70,70th Colonial Brigade (Italian East Africa),Italy,ground,brigade,1940-06-10,1943-09-08,Axis,6,10061000181211000000,GI02,Infantry
+IT-BDE-COL-70,70th Colonial Brigade (Italian East Africa),Italy,ground,brigade,1943-09-09,1943-10-12,,1,10011000181211000000,GI02,Infantry
+IT-BDE-COL-70,70th Colonial Brigade (Italian East Africa),Italy,ground,brigade,1943-10-13,,co-belligerent,3,10031000181211000000,GI02,Infantry
+IT-BDE-NATALE,"Natale's colonial brigade (Italian East Africa, Gojjam)",Italy,ground,brigade,1939-09-01,1940-06-09,neutral,4,10041000181211000000,GI02,Infantry
+IT-BDE-NATALE,"Natale's colonial brigade (Italian East Africa, Gojjam)",Italy,ground,brigade,1940-06-10,1943-09-08,Axis,6,10061000181211000000,GI02,Infantry
+IT-BDE-NATALE,"Natale's colonial brigade (Italian East Africa, Gojjam)",Italy,ground,brigade,1943-09-09,1943-10-12,,1,10011000181211000000,GI02,Infantry
+IT-BDE-NATALE,"Natale's colonial brigade (Italian East Africa, Gojjam)",Italy,ground,brigade,1943-10-13,,co-belligerent,3,10031000181211000000,GI02,Infantry
+IT-BDE-TORELLI,"Torelli's colonial brigade (Italian East Africa, Gojjam)",Italy,ground,brigade,1939-09-01,1940-06-09,neutral,4,10041000181211000000,GI02,Infantry
+IT-BDE-TORELLI,"Torelli's colonial brigade (Italian East Africa, Gojjam)",Italy,ground,brigade,1940-06-10,1943-09-08,Axis,6,10061000181211000000,GI02,Infantry
+IT-BDE-TORELLI,"Torelli's colonial brigade (Italian East Africa, Gojjam)",Italy,ground,brigade,1943-09-09,1943-10-12,,1,10011000181211000000,GI02,Infantry
+IT-BDE-TORELLI,"Torelli's colonial brigade (Italian East Africa, Gojjam)",Italy,ground,brigade,1943-10-13,,co-belligerent,3,10031000181211000000,GI02,Infantry
+IT-CMD-ALBANIA,Italian forces in Albania (Italo-Greek war),Italy,ground,army,1939-09-01,1940-06-09,neutral,4,10041000231210000000,GH04,Combined Arms
+IT-CMD-ALBANIA,Italian forces in Albania (Italo-Greek war),Italy,ground,army,1940-06-10,1943-09-08,Axis,6,10061000231210000000,GH04,Combined Arms
+IT-CMD-ALBANIA,Italian forces in Albania (Italo-Greek war),Italy,ground,army,1943-09-09,1943-10-12,,1,10011000231210000000,GH04,Combined Arms
+IT-CMD-ALBANIA,Italian forces in Albania (Italo-Greek war),Italy,ground,army,1943-10-13,,co-belligerent,3,10031000231210000000,GH04,Combined Arms
+IT-CMD-AOI,"Italian forces in Italian East Africa (Duke of Aosta, Viceroy and Supreme Commander)",Italy,ground,army,1939-09-01,1940-06-09,neutral,4,10041000231210000000,GH02,Combined Arms
+IT-CMD-AOI,"Italian forces in Italian East Africa (Duke of Aosta, Viceroy and Supreme Commander)",Italy,ground,army,1940-06-10,1943-09-08,Axis,6,10061000231210000000,GH02,Combined Arms
+IT-CMD-AOI,"Italian forces in Italian East Africa (Duke of Aosta, Viceroy and Supreme Commander)",Italy,ground,army,1943-09-09,1943-10-12,,1,10011000231210000000,GH02,Combined Arms
+IT-CMD-AOI,"Italian forces in Italian East Africa (Duke of Aosta, Viceroy and Supreme Commander)",Italy,ground,army,1943-10-13,,co-belligerent,3,10031000231210000000,GH02,Combined Arms
+IT-CMD-EAST,"Italian Eastern Sector, Italian East Africa (Lt-Gen Nasi)",Italy,ground,corps,1939-09-01,1940-06-09,neutral,4,10041000221210000000,GH02,Combined Arms
+IT-CMD-EAST,"Italian Eastern Sector, Italian East Africa (Lt-Gen Nasi)",Italy,ground,corps,1940-06-10,1943-09-08,Axis,6,10061000221210000000,GH02,Combined Arms
+IT-CMD-EAST,"Italian Eastern Sector, Italian East Africa (Lt-Gen Nasi)",Italy,ground,corps,1943-09-09,1943-10-12,,1,10011000221210000000,GH02,Combined Arms
+IT-CMD-EAST,"Italian Eastern Sector, Italian East Africa (Lt-Gen Nasi)",Italy,ground,corps,1943-10-13,,co-belligerent,3,10031000221210000000,GH02,Combined Arms
+IT-CMD-LIBYA,Armed Forces in Libya (headquarters group of the Governor-General and Commander-in-Chief),Italy,ground,other,1939-09-01,1940-06-09,neutral,4,10041000251210000000,GH01,Combined Arms
+IT-CMD-LIBYA,Armed Forces in Libya (headquarters group of the Governor-General and Commander-in-Chief),Italy,ground,other,1940-06-10,1943-09-08,Axis,6,10061000251210000000,GH01,Combined Arms
+IT-CMD-LIBYA,Armed Forces in Libya (headquarters group of the Governor-General and Commander-in-Chief),Italy,ground,other,1943-09-09,1943-10-12,,1,10011000251210000000,GH01,Combined Arms
+IT-CMD-LIBYA,Armed Forces in Libya (headquarters group of the Governor-General and Commander-in-Chief),Italy,ground,other,1943-10-13,,co-belligerent,3,10031000251210000000,GH01,Combined Arms
+IT-COL-BERTELLO,Bertello's column (Italian invasion of British Somaliland),Italy,ground,regiment/battle_group,1939-09-01,1940-06-09,neutral,4,10041000171210000000,GH02,Combined Arms
+IT-COL-BERTELLO,Bertello's column (Italian invasion of British Somaliland),Italy,ground,regiment/battle_group,1940-06-10,1943-09-08,Axis,6,10061000171210000000,GH02,Combined Arms
+IT-COL-BERTELLO,Bertello's column (Italian invasion of British Somaliland),Italy,ground,regiment/battle_group,1943-09-09,1943-10-12,,1,10011000171210000000,GH02,Combined Arms
+IT-COL-BERTELLO,Bertello's column (Italian invasion of British Somaliland),Italy,ground,regiment/battle_group,1943-10-13,,co-belligerent,3,10031000171210000000,GH02,Combined Arms
+IT-COL-BERTOLDI,Bertoldi's column (Italian invasion of British Somaliland),Italy,ground,brigade,1939-09-01,1940-06-09,neutral,4,10041000181210000000,GH02,Combined Arms
+IT-COL-BERTOLDI,Bertoldi's column (Italian invasion of British Somaliland),Italy,ground,brigade,1940-06-10,1943-09-08,Axis,6,10061000181210000000,GH02,Combined Arms
+IT-COL-BERTOLDI,Bertoldi's column (Italian invasion of British Somaliland),Italy,ground,brigade,1943-09-09,1943-10-12,,1,10011000181210000000,GH02,Combined Arms
+IT-COL-BERTOLDI,Bertoldi's column (Italian invasion of British Somaliland),Italy,ground,brigade,1943-10-13,,co-belligerent,3,10031000181210000000,GH02,Combined Arms
+IT-COL-DESIMONE,De Simone's column (Italian invasion of British Somaliland),Italy,ground,brigade,1939-09-01,1940-06-09,neutral,4,10041000181210000000,GH02,Combined Arms
+IT-COL-DESIMONE,De Simone's column (Italian invasion of British Somaliland),Italy,ground,brigade,1940-06-10,1943-09-08,Axis,6,10061000181210000000,GH02,Combined Arms
+IT-COL-DESIMONE,De Simone's column (Italian invasion of British Somaliland),Italy,ground,brigade,1943-09-09,1943-10-12,,1,10011000181210000000,GH02,Combined Arms
+IT-COL-DESIMONE,De Simone's column (Italian invasion of British Somaliland),Italy,ground,brigade,1943-10-13,,co-belligerent,3,10031000181210000000,GH02,Combined Arms
+IT-COR-020,Italian XX Corps,Italy,ground,corps,1939-09-01,1940-06-09,neutral,4,10041000221210000000,GH01,Combined Arms
+IT-COR-020,Italian XX Corps,Italy,ground,corps,1940-06-10,1943-09-08,Axis,6,10061000221210000000,GH01,Combined Arms
+IT-COR-020,Italian XX Corps,Italy,ground,corps,1943-09-09,1943-10-12,,1,10011000221210000000,GH01,Combined Arms
+IT-COR-020,Italian XX Corps,Italy,ground,corps,1943-10-13,,co-belligerent,3,10031000221210000000,GH01,Combined Arms
+IT-COR-021,Italian XXI Corps,Italy,ground,corps,1939-09-01,1940-06-09,neutral,4,10041000221210000000,GH01,Combined Arms
+IT-COR-021,Italian XXI Corps,Italy,ground,corps,1940-06-10,1943-09-08,Axis,6,10061000221210000000,GH01,Combined Arms
+IT-COR-021,Italian XXI Corps,Italy,ground,corps,1943-09-09,1943-10-12,,1,10011000221210000000,GH01,Combined Arms
+IT-COR-021,Italian XXI Corps,Italy,ground,corps,1943-10-13,,co-belligerent,3,10031000221210000000,GH01,Combined Arms
+IT-COR-022,Italian XXII Corps,Italy,ground,corps,1939-09-01,1940-06-09,neutral,4,10041000221210000000,GH01,Combined Arms
+IT-COR-022,Italian XXII Corps,Italy,ground,corps,1940-06-10,1943-09-08,Axis,6,10061000221210000000,GH01,Combined Arms
+IT-COR-022,Italian XXII Corps,Italy,ground,corps,1943-09-09,1943-10-12,,1,10011000221210000000,GH01,Combined Arms
+IT-COR-022,Italian XXII Corps,Italy,ground,corps,1943-10-13,,co-belligerent,3,10031000221210000000,GH01,Combined Arms
+IT-COR-023,Italian XXIII Corps,Italy,ground,corps,1939-09-01,1940-06-09,neutral,4,10041000221210000000,GH01,Combined Arms
+IT-COR-023,Italian XXIII Corps,Italy,ground,corps,1940-06-10,1943-09-08,Axis,6,10061000221210000000,GH01,Combined Arms
+IT-COR-023,Italian XXIII Corps,Italy,ground,corps,1943-09-09,1943-10-12,,1,10011000221210000000,GH01,Combined Arms
+IT-COR-023,Italian XXIII Corps,Italy,ground,corps,1943-10-13,,co-belligerent,3,10031000221210000000,GH01,Combined Arms
+IT-DIV-017,17th Infantry Division Pavia,Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211211000000,GI01,Infantry
+IT-DIV-017,17th Infantry Division Pavia,Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211211000000,GI01,Infantry
+IT-DIV-017,17th Infantry Division Pavia,Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211211000000,GI01,Infantry
+IT-DIV-017,17th Infantry Division Pavia,Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211211000000,GI01,Infantry
+IT-DIV-027,27th Infantry Division Brescia,Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211211000000,GI01,Infantry
+IT-DIV-027,27th Infantry Division Brescia,Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211211000000,GI01,Infantry
+IT-DIV-027,27th Infantry Division Brescia,Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211211000000,GI01,Infantry
+IT-DIV-027,27th Infantry Division Brescia,Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211211000000,GI01,Infantry
+IT-DIV-060,60th Infantry Division Sabratha,Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211211000000,GI01,Infantry
+IT-DIV-060,60th Infantry Division Sabratha,Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211211000000,GI01,Infantry
+IT-DIV-060,60th Infantry Division Sabratha,Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211211000000,GI01,Infantry
+IT-DIV-060,60th Infantry Division Sabratha,Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211211000000,GI01,Infantry
+IT-DIV-061,61st Infantry Division Sirte,Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211211000000,GI01,Infantry
+IT-DIV-061,61st Infantry Division Sirte,Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211211000000,GI01,Infantry
+IT-DIV-061,61st Infantry Division Sirte,Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211211000000,GI01,Infantry
+IT-DIV-061,61st Infantry Division Sirte,Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211211000000,GI01,Infantry
+IT-DIV-062,62nd Infantry Division Marmarica,Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211211000000,GI01,Infantry
+IT-DIV-062,62nd Infantry Division Marmarica,Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211211000000,GI01,Infantry
+IT-DIV-062,62nd Infantry Division Marmarica,Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211211000000,GI01,Infantry
+IT-DIV-062,62nd Infantry Division Marmarica,Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211211000000,GI01,Infantry
+IT-DIV-063,63rd Infantry Division Cirene,Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211211000000,GI01,Infantry
+IT-DIV-063,63rd Infantry Division Cirene,Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211211000000,GI01,Infantry
+IT-DIV-063,63rd Infantry Division Cirene,Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211211000000,GI01,Infantry
+IT-DIV-063,63rd Infantry Division Cirene,Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211211000000,GI01,Infantry
+IT-DIV-064,64th Infantry Division Catanzaro,Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211211000000,GI01,Infantry
+IT-DIV-064,64th Infantry Division Catanzaro,Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211211000000,GI01,Infantry
+IT-DIV-064,64th Infantry Division Catanzaro,Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211211000000,GI01,Infantry
+IT-DIV-064,64th Infantry Division Catanzaro,Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211211000000,GI01,Infantry
+IT-DIV-AFRICA,Africa Division (Italian East Africa),Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211211000000,GI02,Infantry
+IT-DIV-AFRICA,Africa Division (Italian East Africa),Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211211000000,GI02,Infantry
+IT-DIV-AFRICA,Africa Division (Italian East Africa),Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211211000000,GI02,Infantry
+IT-DIV-AFRICA,Africa Division (Italian East Africa),Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211211000000,GI02,Infantry
+IT-DIV-CCNN1,1st Blackshirt Division (23 March),Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211211000000,GI02,Infantry
+IT-DIV-CCNN1,1st Blackshirt Division (23 March),Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211211000000,GI02,Infantry
+IT-DIV-CCNN1,1st Blackshirt Division (23 March),Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211211000000,GI02,Infantry
+IT-DIV-CCNN1,1st Blackshirt Division (23 March),Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211211000000,GI02,Infantry
+IT-DIV-CCNN2,2nd Blackshirt Division (28 October),Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211211000000,GI02,Infantry
+IT-DIV-CCNN2,2nd Blackshirt Division (28 October),Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211211000000,GI02,Infantry
+IT-DIV-CCNN2,2nd Blackshirt Division (28 October),Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211211000000,GI02,Infantry
+IT-DIV-CCNN2,2nd Blackshirt Division (28 October),Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211211000000,GI02,Infantry
+IT-DIV-CCNN4,4th Blackshirt Division (3 January),Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211211000000,GI02,Infantry
+IT-DIV-CCNN4,4th Blackshirt Division (3 January),Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211211000000,GI02,Infantry
+IT-DIV-CCNN4,4th Blackshirt Division (3 January),Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211211000000,GI02,Infantry
+IT-DIV-CCNN4,4th Blackshirt Division (3 January),Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211211000000,GI02,Infantry
+IT-DIV-COL-1,1st Colonial Division (Italian East Africa),Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211211000000,GI02,Infantry
+IT-DIV-COL-1,1st Colonial Division (Italian East Africa),Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211211000000,GI02,Infantry
+IT-DIV-COL-1,1st Colonial Division (Italian East Africa),Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211211000000,GI02,Infantry
+IT-DIV-COL-1,1st Colonial Division (Italian East Africa),Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211211000000,GI02,Infantry
+IT-DIV-COL-101,101st Colonial Division (Italian East Africa),Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211211000000,GI02,Infantry
+IT-DIV-COL-101,101st Colonial Division (Italian East Africa),Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211211000000,GI02,Infantry
+IT-DIV-COL-101,101st Colonial Division (Italian East Africa),Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211211000000,GI02,Infantry
+IT-DIV-COL-101,101st Colonial Division (Italian East Africa),Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211211000000,GI02,Infantry
+IT-DIV-COL-102,102nd Colonial Division (Italian East Africa),Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211211000000,GI02,Infantry
+IT-DIV-COL-102,102nd Colonial Division (Italian East Africa),Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211211000000,GI02,Infantry
+IT-DIV-COL-102,102nd Colonial Division (Italian East Africa),Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211211000000,GI02,Infantry
+IT-DIV-COL-102,102nd Colonial Division (Italian East Africa),Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211211000000,GI02,Infantry
+IT-DIV-COL-2,2nd Colonial Division (Italian East Africa),Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211211000000,GI02,Infantry
+IT-DIV-COL-2,2nd Colonial Division (Italian East Africa),Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211211000000,GI02,Infantry
+IT-DIV-COL-2,2nd Colonial Division (Italian East Africa),Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211211000000,GI02,Infantry
+IT-DIV-COL-2,2nd Colonial Division (Italian East Africa),Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211211000000,GI02,Infantry
+IT-DIV-COL-4,4th Colonial Division (Italian East Africa),Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211211000000,GI02,Infantry
+IT-DIV-COL-4,4th Colonial Division (Italian East Africa),Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211211000000,GI02,Infantry
+IT-DIV-COL-4,4th Colonial Division (Italian East Africa),Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211211000000,GI02,Infantry
+IT-DIV-COL-4,4th Colonial Division (Italian East Africa),Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211211000000,GI02,Infantry
+IT-DIV-LIB1,1st Libyan Division,Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211211000000,GI02,Infantry
+IT-DIV-LIB1,1st Libyan Division,Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211211000000,GI02,Infantry
+IT-DIV-LIB1,1st Libyan Division,Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211211000000,GI02,Infantry
+IT-DIV-LIB1,1st Libyan Division,Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211211000000,GI02,Infantry
+IT-DIV-LIB2,2nd Libyan Division,Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211211000000,GI02,Infantry
+IT-DIV-LIB2,2nd Libyan Division,Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211211000000,GI02,Infantry
+IT-DIV-LIB2,2nd Libyan Division,Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211211000000,GI02,Infantry
+IT-DIV-LIB2,2nd Libyan Division,Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211211000000,GI02,Infantry
+IT-DIV-SAVOIA,Savoia Division (Italian East Africa),Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211211000000,GI02,Infantry
+IT-DIV-SAVOIA,Savoia Division (Italian East Africa),Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211211000000,GI02,Infantry
+IT-DIV-SAVOIA,Savoia Division (Italian East Africa),Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211211000000,GI02,Infantry
+IT-DIV-SAVOIA,Savoia Division (Italian East Africa),Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211211000000,GI02,Infantry
+IT-GRP-MALETTI,Maletti Group (Libyan mechanized group under General Maletti),Italy,ground,brigade,1939-09-01,1940-06-09,neutral,4,10041000181211020000,GM01,"Infantry, Armored/Mechanized/Tracked"
+IT-GRP-MALETTI,Maletti Group (Libyan mechanized group under General Maletti),Italy,ground,brigade,1940-06-10,1943-09-08,Axis,6,10061000181211020000,GM01,"Infantry, Armored/Mechanized/Tracked"
+IT-GRP-MALETTI,Maletti Group (Libyan mechanized group under General Maletti),Italy,ground,brigade,1943-09-09,1943-10-12,,1,10011000181211020000,GM01,"Infantry, Armored/Mechanized/Tracked"
+IT-GRP-MALETTI,Maletti Group (Libyan mechanized group under General Maletti),Italy,ground,brigade,1943-10-13,,co-belligerent,3,10031000181211020000,GM01,"Infantry, Armored/Mechanized/Tracked"
+IT-INF-GREN-11,"11th Grenadier Regiment, Savoia Division",Italy,ground,regiment/battle_group,1939-09-01,1940-06-09,neutral,4,10041000171211000000,GI01,Infantry
+IT-INF-GREN-11,"11th Grenadier Regiment, Savoia Division",Italy,ground,regiment/battle_group,1940-06-10,1943-09-08,Axis,6,10061000171211000000,GI01,Infantry
+IT-INF-GREN-11,"11th Grenadier Regiment, Savoia Division",Italy,ground,regiment/battle_group,1943-09-09,1943-10-12,,1,10011000171211000000,GI01,Infantry
+IT-INF-GREN-11,"11th Grenadier Regiment, Savoia Division",Italy,ground,regiment/battle_group,1943-10-13,,co-belligerent,3,10031000171211000000,GI01,Infantry
+IT-MTN-JULIA,3rd Alpine Division Julia,Italy,ground,division,1939-09-01,1940-06-09,neutral,4,10041000211211000027,GG01,Infantry
+IT-MTN-JULIA,3rd Alpine Division Julia,Italy,ground,division,1940-06-10,1943-09-08,Axis,6,10061000211211000027,GG01,Infantry
+IT-MTN-JULIA,3rd Alpine Division Julia,Italy,ground,division,1943-09-09,1943-10-12,,1,10011000211211000027,GG01,Infantry
+IT-MTN-JULIA,3rd Alpine Division Julia,Italy,ground,division,1943-10-13,,co-belligerent,3,10031000211211000027,GG01,Infantry
 JPN-AIRFLOT-022,22nd Air Flotilla,Japan,air,air_division,1939-09-01,,Axis,6,10061000211208000000,AF99,Aviation Fixed Wing
 JPN-AIRFLOT-024,24th Air Flotilla,Japan,air,air_division,1939-09-01,,Axis,6,10061000211208000000,AF99,Aviation Fixed Wing
 JPN-AIRFLOT-025,25th Air Flotilla,Japan,air,air_division,1939-09-01,,Axis,6,10061000211208000000,AF99,Aviation Fixed Wing
@@ -2311,6 +2510,7 @@ SVK-INF-001D,1st Infantry Division (Jánošík),Slovakia,ground,division,1939-09
 SVK-INF-002D,2nd Infantry Division (Škultéty),Slovakia,ground,division,1939-09-01,,Axis,6,10061000211211000000,GI01,Infantry
 SVK-INF-003D,3rd Infantry Division (Rázus),Slovakia,ground,division,1939-09-01,,Axis,6,10061000211211000000,GI01,Infantry
 SVK-RG-KALIN,Mobile Group Kalinčiak (Rýchla skupina Kalinčiak),Slovakia,ground,brigade,1939-09-01,,Axis,6,10061000181210000000,GH01,Combined Arms
+UK-AA-001SA,1st South African Anti-Aircraft Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181301000000,AD02,Air Defense
 UK-ABN-001C,I Airborne Corps,UK,ground,corps,1939-09-03,,Allied,3,10031000221211000001,GP01,Infantry
 UK-ABN-001D,1st Airborne Division,UK,ground,division,1939-09-03,,Allied,3,10031000211211000001,GP01,Infantry
 UK-ABN-005B,5th Parachute Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000001,GP01,Infantry
@@ -2430,10 +2630,13 @@ UK-AM-WEDGEPORT,HMS Wedgeport (J139),UK,naval,naval_unit,1939-09-03,,Allied,3,10
 UK-AM-WHITEHAVEN,HMS Whitehaven (J121),UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001204020000,SH-AM,Mine Sweeper
 UK-AM-WORTHING,HMS Worthing (J72),UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001204020000,SH-AM,Mine Sweeper
 UK-ARM-001D,1st Armoured Division (as reported),UK,ground,division,1939-09-03,,Allied,3,10031000211205000000,GR02,Armor
+UK-ARM-002D,2nd Armoured Division,UK,ground,division,1939-09-03,,Allied,3,10031000211205000000,GR02,Armor
 UK-ARM-004B,4th Armoured Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181205000000,GR02,Armor
 UK-ARM-006B,6th Armoured Brigade (British),UK,ground,brigade,1939-09-03,,Allied,3,10031000181205000000,GR02,Armor
 UK-ARM-006D,6th Armoured Division,UK,ground,division,1939-09-03,,Allied,3,10031000211205000000,GR02,Armor
+UK-ARM-007B,7th Armoured Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181205000000,GR02,Armor
 UK-ARM-007D,7th Armoured Division,UK,ground,division,1939-09-03,,Allied,3,10031000211205000000,GR02,Armor
+UK-ARM-007SG,"Support Group, 7th Armoured Division",UK,ground,brigade,1939-09-03,,Allied,3,10031000181205000000,GR02,Armor
 UK-ARM-008B,8th Armoured Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181205000000,GR02,Armor
 UK-ARM-008R,8th King's Royal Irish Hussars,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171205000000,GR02,Armor
 UK-ARM-009,9th Armoured Battalion (as written),UK,ground,battalion,1939-09-03,,Allied,3,10031000161205000000,GR02,Armor
@@ -2462,6 +2665,9 @@ UK-ARM-GRDD,Guards Armoured Division,UK,ground,division,1939-09-03,,Allied,3,100
 UK-ARM-HUS-11,11th Hussars,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171205000000,GR02,Armor
 UK-ARM-HUS-1519,15th/19th Hussars,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171205000000,GR02,Armor
 UK-ARM-HUS-23,23rd Hussars,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171205000000,GR02,Armor
+UK-ARM-HUS-3,3rd The King's Own Hussars,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171205000000,GR02,Armor
+UK-ARM-HUS-7,7th Queen's Own Hussars,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171205000000,GR02,Armor
+UK-ARM-KDG-1,1st King's Dragoon Guards,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171205000000,GR02,Armor
 UK-ARM-LBY-1,1st Lothians and Border Yeomanry (squadron reported),UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171205000000,GR02,Armor
 UK-ARM-MON-3,"3rd Battalion, Monmouthshire Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-ARM-NOTTS,Nottinghamshire Yeomanry (written Notts.Yeo),UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171205000000,GR02,Armor
@@ -2470,7 +2676,12 @@ UK-ARM-NYEO-1,1st Northamptonshire Yeomanry,UK,ground,regiment/battle_group,1939
 UK-ARM-NYEO-2,2nd Northamptonshire Yeomanry,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171205000000,GR02,Armor
 UK-ARM-RDG-47,4th/7th Royal Dragoon Guards,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171205000000,GR02,Armor
 UK-ARM-RT-5,5th Royal Tank Regiment (5th Tank Battalion),UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171205000000,GR02,Armor
+UK-ARM-RTR-1,1st Royal Tank Regiment,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171205000000,GR02,Armor
+UK-ARM-RTR-2,2nd Royal Tank Regiment,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171205000000,GR02,Armor
 UK-ARM-RTR-3,3rd Royal Tank Regiment,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171205000000,GR02,Armor
+UK-ARM-RTR-4,4th Royal Tank Regiment,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171205000000,GR02,Armor
+UK-ARM-RTR-6,6th Royal Tank Regiment,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171205000000,GR02,Armor
+UK-ARM-RTR-7,"7th Royal Tank Regiment, Western Desert 1940-41",UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171205000000,GR02,Armor
 UK-ARM-SYEO,Staffordshire Yeomanry,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171205000000,GR02,Armor
 UK-ARM-WESTM,"Westminster Dragoons (special tank battalion for mine clearing, 79th English Armoured Division)",UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171205000000,GR02,Armor
 UK-ARMY-002A,Second Army,UK,ground,army,1939-09-03,,Allied,3,10031000231210000000,GH01,Combined Arms
@@ -2491,19 +2702,34 @@ UK-BB-NELSON,HMS Nelson (28),UK,naval,naval_unit,1939-09-03,,Allied,3,1003300000
 UK-BB-RAMILLIES,HMS Ramillies (07),UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001202010000,SH-BB,Battleship
 UK-BB-RODNEY,HMS Rodney (29),UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001202010000,SH-BB,Battleship
 UK-BB-WARSPITE,HMS Warspite (03),UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001202010000,SH-BB,Battleship
+UK-BDE-001SA,1st South African Infantry Brigade Group,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
+UK-BDE-002SA,2nd South African Infantry Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
+UK-BDE-005SA,5th South African Infantry Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
+UK-BDE-021EA,21st East African Infantry Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
+UK-BDE-022EA,22nd East African Infantry Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
+UK-BDE-023NIG,23rd Nigerian Infantry Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
+UK-BDE-024GC,24th Gold Coast Infantry Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
+UK-BDE-025EA,25th East African Infantry Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
+UK-BDE-EA-1,1st East African Infantry Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
+UK-BDE-EA-2,2nd East African Infantry Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
+UK-BDE-GC,"Gold Coast Brigade Group (West African contingent, Kenya)",UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI02,Infantry
+UK-BDE-NIG,"Nigerian Brigade Group (West African contingent, Kenya)",UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI02,Infantry
 UK-BF-D,Bombarding Force D,UK,naval,task_group,1939-09-03,,Allied,3,10033000001210000000,NF99,Navy Task Organization
 UK-BF-E,Bombarding Force E,UK,naval,task_group,1939-09-03,,Allied,3,10033000001210000000,NF99,Navy Task Organization
 UK-BF-K,Bombarding Force K,UK,naval,task_group,1939-09-03,,Allied,3,10033000001210000000,NF99,Navy Task Organization
 UK-BM-EREBUS,HMS Erebus (I02),UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001202000000,SH-BM,"Surface Combatant, Line"
 UK-BM-ROBERTS,HMS Roberts (F40),UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001202000000,SH-BM,"Surface Combatant, Line"
 UK-BOMCMD-000H,RAF Bomber Command,UK,air,air_force,1939-09-03,,Allied,3,10031000231208000000,AF99,Aviation Fixed Wing
+UK-BRIGGS,"Briggs's force (7th Indian Infantry Brigade Group, northern Eritrea)",UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
 UK-BSIP-000H,British Solomon Islands Protectorate district officers and scouts,UK,ground,other,1939-09-03,,Allied,3,10031000251213000000,GC00,Reconnaissance/Cavalry/Scout
 UK-CA-FROBISHER,HMS Frobisher (D81),UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001202020002,SH-CA,Cruiser
 UK-CA-HAWKINS,HMS Hawkins (D86),UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001202020002,SH-CA,Cruiser
+UK-CAV-SKINNER,Skinner's Horse,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171210000000,GH03,Combined Arms
 UK-CDO-001B,1st Special Service (Commando) Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211007600,GX01,Infantry
 UK-CDO-004B,4th Special Service (Commando) Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211007600,GX01,Infantry
 UK-CDO-045,No. 45 (Royal Marine) Commando,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211007600,GX01,Infantry
 UK-CDO-047,No. 47 (Royal Marine) Commando,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211007600,GX01,Infantry
+UK-CDO-051,51st (Middle East) Commando,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211007600,GX01,Infantry
 UK-CDO-RMC,Royal Marine Commandos (number not given),UK,ground,brigade,1939-09-03,,Allied,3,10031000181211007600,GX01,Infantry
 UK-CF-01,1st Motor Torpedo Boat Flotilla,UK,naval,naval_division,1939-09-03,,Allied,3,10033000001210001700,NF07,Navy Task Organization
 UK-CF-05,5th Motor Torpedo Boat Flotilla,UK,naval,naval_division,1939-09-03,,Allied,3,10033000001210001700,NF07,Navy Task Organization
@@ -2536,6 +2762,10 @@ UK-CL-ORION,HMS Orion (85),UK,naval,naval_unit,1939-09-03,,Allied,3,100330000012
 UK-CL-SCYLLA,HMS Scylla (98),UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001202020003,SH-CL,Cruiser
 UK-CL-SIRIUS,HMS Sirius (82),UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001202020003,SH-CL,Cruiser
 UK-CM-ADVENTURE,HMS Adventure (M23),UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001204010000,SH-CM,Mine Layer
+UK-CMD-BSL,British Somaliland force (headquarters group),UK,ground,other,1939-09-03,,Allied,3,10031000251210000000,GH01,Combined Arms
+UK-CMD-CYR,Cyrenaica Command (headquarters group),UK,ground,other,1939-09-03,,Allied,3,10031000251210000000,GH01,Combined Arms
+UK-CMD-EAF,East Africa Force,UK,ground,corps,1939-09-03,,Allied,3,10031000221210000000,GH02,Combined Arms
+UK-CMD-SUDAN,Troops in the Sudan (headquarters group),UK,ground,other,1939-09-03,,Allied,3,10031000251210000000,GH01,Combined Arms
 UK-CML-01,1st Motor Launch Flotilla,UK,naval,naval_division,1939-09-03,,Allied,3,10033000001210000000,NF99,Navy Task Organization
 UK-CML-02,2nd Motor Launch Flotilla,UK,naval,naval_division,1939-09-03,,Allied,3,10033000001210000000,NF99,Navy Task Organization
 UK-CML-04,4th Motor Launch Flotilla,UK,naval,naval_division,1939-09-03,,Allied,3,10033000001210000000,NF99,Navy Task Organization
@@ -2555,6 +2785,7 @@ UK-CML-23,23rd Motor Launch Flotilla,UK,naval,naval_division,1939-09-03,,Allied,
 UK-CML-33,33rd Motor Launch Flotilla,UK,naval,naval_division,1939-09-03,,Allied,3,10033000001210000000,NF99,Navy Task Organization
 UK-CML-50,50th Motor Launch Flotilla,UK,naval,naval_division,1939-09-03,,Allied,3,10033000001210000000,NF99,Navy Task Organization
 UK-CML-51,51st Motor Launch Flotilla,UK,naval,naval_division,1939-09-03,,Allied,3,10033000001210000000,NF99,Navy Task Organization
+UK-COMBE,Combe Force (wheeled group under Lieutenant-Colonel Combe),UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171210000000,GH01,Combined Arms
 UK-COMMFLT-003,No. 3 Group Communication Flight RAF,UK,air,air_flight,1939-09-03,,Allied,3,10031000141208000000,AF99,Aviation Fixed Wing
 UK-COMMFLT-004,No. 4 Group Communication Flight RAF,UK,air,air_flight,1939-09-03,,Allied,3,10031000141208000000,AF99,Aviation Fixed Wing
 UK-COMMFLT-005,No. 5 Group Communication Flight RAF,UK,air,air_flight,1939-09-03,,Allied,3,10031000141208000000,AF99,Aviation Fixed Wing
@@ -2570,6 +2801,7 @@ UK-COR-001C,I Corps,UK,ground,corps,1939-09-03,,Allied,3,10031000221210000000,GH
 UK-COR-008C,VIII Corps,UK,ground,corps,1939-09-03,,Allied,3,10031000221210000000,GH01,Combined Arms
 UK-COR-012C,XII Corps,UK,ground,corps,1939-09-03,,Allied,3,10031000221210000000,GH01,Combined Arms
 UK-COR-030C,XXX Corps,UK,ground,corps,1939-09-03,,Allied,3,10031000221210000000,GH01,Combined Arms
+UK-COR-WDF,Western Desert Force (XIII Corps from 1 January 1941),UK,ground,corps,1939-09-03,,Allied,3,10031000221210000000,GH01,Combined Arms
 UK-CORV-ARMERIA,HMS Armeria (K187),UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001202050000,SH-CORV,Corvette
 UK-CORV-AZALEA,HMS Azalea (K25),UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001202050000,SH-CORV,Corvette
 UK-CORV-BLUEBELL,HMS Bluebell (K80),UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001202050000,SH-CORV,Corvette
@@ -2668,6 +2900,7 @@ UK-DF-23,23rd Destroyer Flotilla,UK,naval,naval_division,1939-09-03,,Allied,3,10
 UK-DF-25,25th Destroyer Flotilla,UK,naval,naval_division,1939-09-03,,Allied,3,10033000001210000000,NF99,Navy Task Organization
 UK-DF-26,26th Destroyer Flotilla,UK,naval,naval_division,1939-09-03,,Allied,3,10033000001210000000,NF99,Navy Task Organization
 UK-DIST-NETH,Netherlands District,UK,ground,other,1939-09-03,,Allied,3,10031002251100000000,HQ03,Command and Control
+UK-DIV-001SA,1st South African Division,UK,ground,division,1939-09-03,,Allied,3,10031000211211000000,GI02,Infantry
 UK-DU-AFTDU,Airborne Forces Tactical Development Unit RAF,UK,air,air_flight,1939-09-03,,Allied,3,10031000141208000000,AF99,Aviation Fixed Wing
 UK-DU-ATDU,Aircraft Torpedo Development Unit RAF,UK,air,air_flight,1939-09-03,,Allied,3,10031000141208000000,AF99,Aviation Fixed Wing
 UK-DU-ATTDU,Air Transport Tactical Development Unit RAF,UK,air,air_flight,1939-09-03,,Allied,3,10031000141208000000,AF99,Aviation Fixed Wing
@@ -2715,6 +2948,8 @@ UK-FSP-092,No. 92 Forward Staging Post RAF,UK,air,air_flight,1939-09-03,,Allied,
 UK-FSP-093,No. 93 Forward Staging Post RAF,UK,air,air_flight,1939-09-03,,Allied,3,10031000141202000000,AS04,Air Traffic Services/Airfield Operations
 UK-FSP-094,No. 94 Forward Staging Post RAF,UK,air,air_flight,1939-09-03,,Allied,3,10031000141202000000,AS04,Air Traffic Services/Airfield Operations
 UK-FTRCMD-000H,Air Defence of Great Britain (RAF Fighter Command before and after),UK,air,air_force,1939-09-03,,Allied,3,10031000231301000000,AD02,Air Defense
+UK-GAZELLE,Gazelle Force,UK,ground,brigade,1939-09-03,,Allied,3,10031000181210000000,GH03,Combined Arms
+UK-GD-COLD-3,"3rd Battalion, Coldstream Guards",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-GD-COLD-4,"4th Battalion, Coldstream Guards",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-GD-COLD-5,"5th Battalion, Coldstream Guards",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-GD-GREN-1,"1st Battalion, Grenadier Guards",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
@@ -2729,6 +2964,7 @@ UK-GD-SCOTS-3,"3rd Battalion, Scots Guards",UK,ground,battalion,1939-09-03,,Alli
 UK-GD-WELSH-1,"1st Battalion, Welsh Guards",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-GD-WELSH-2,"2nd Battalion, Welsh Guards",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-GHQ-LIAISON,G.H.Q. Liaison Regiment,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171211000000,GI02,Infantry
+UK-GIDEON,Gideon Force,UK,ground,brigade,1939-09-03,,Allied,3,10031000181210000000,GH03,Combined Arms
 UK-GLD-PILOT,Glider Pilot Regiment,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171211000001,GP01,Infantry
 UK-GRP-001,No. 1 Group RAF,UK,air,air_wing,1939-09-03,,Allied,3,10031000181208000000,AF99,Aviation Fixed Wing
 UK-GRP-002,No. 2 Group RAF,UK,air,air_wing,1939-09-03,,Allied,3,10031000181208000000,AF99,Aviation Fixed Wing
@@ -2773,13 +3009,25 @@ UK-GSU-014,No. 14 (Hamilcar) Glider Servicing Unit RAF,UK,air,air_flight,1939-09
 UK-GSU-015,No. 15 (Hamilcar) Glider Servicing Unit RAF,UK,air,air_flight,1939-09-03,,Allied,3,10031000141611007800,AS02,Maintenance
 UK-HAA-193,193rd Heavy Anti-Aircraft Battery,UK,ground,company,1939-09-03,,Allied,3,10031000151301000000,AD02,Air Defense
 UK-HGMU-001,No. 1 Heavy Glider Maintenance Unit RAF,UK,air,air_flight,1939-09-03,,Allied,3,10031000141611007800,AS02,Maintenance
+UK-HQ-BTE,British Troops in Egypt (headquarters group),UK,ground,other,1939-09-03,,Allied,3,10031000251210000000,GH01,Combined Arms
+UK-INF-001AD,1st African Division (later 11th African Division),UK,ground,division,1939-09-03,,Allied,3,10031000211211000000,GI02,Infantry
 UK-INF-001D,1st Infantry Division (written 1st English Division),UK,ground,division,1939-09-03,,Allied,3,10031000211211000000,GI01,Infantry
+UK-INF-002AD,2nd African Division (later 12th African Division),UK,ground,division,1939-09-03,,Allied,3,10031000211211000000,GI02,Infantry
 UK-INF-003D,3rd Infantry Division,UK,ground,division,1939-09-03,,Allied,3,10031000211211000000,GI01,Infantry
+UK-INF-004ID,4th Indian Division,UK,ground,division,1939-09-03,,Allied,3,10031000211211000000,GI02,Infantry
 UK-INF-005D,5th Infantry Division,UK,ground,division,1939-09-03,,Allied,3,10031000211211000000,GI01,Infantry
+UK-INF-005IB,5th Indian Infantry Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
+UK-INF-005ID,5th Indian Division,UK,ground,division,1939-09-03,,Allied,3,10031000211211000000,GI02,Infantry
+UK-INF-007IB,7th Indian Infantry Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
 UK-INF-008B,8th Infantry Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
 UK-INF-008D,8th Infantry Division (British),UK,ground,division,1939-09-03,,Allied,3,10031000211211000000,GI01,Infantry
 UK-INF-009B,9th Infantry Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
+UK-INF-009IB,9th Indian Infantry Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
+UK-INF-010IB,10th Indian Infantry Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
+UK-INF-011IB,11th Indian Infantry Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
 UK-INF-015D,15th (Scottish) Infantry Division,UK,ground,division,1939-09-03,,Allied,3,10031000211211000000,GI01,Infantry
+UK-INF-016B,16th Infantry Brigade (British),UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
+UK-INF-029IB,29th Indian Infantry Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
 UK-INF-043D,43rd (Wessex) Infantry Division,UK,ground,division,1939-09-03,,Allied,3,10031000211211000000,GI01,Infantry
 UK-INF-044B,44th Infantry Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
 UK-INF-046B,46th Infantry Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI01,Infantry
@@ -2821,16 +3069,20 @@ UK-INF-231B,231st Infantry Brigade,UK,ground,brigade,1939-09-03,,Allied,3,100310
 UK-INF-271B,271st Brigade (as written),UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI02,Infantry
 UK-INF-ASH-2,"2nd Battalion, Argyll and Sutherland Highlanders",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-ASH-7,"7th Battalion, Argyll and Sutherland Highlanders",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+UK-INF-BAL-4-10,4/10th Baluch Regiment,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-BORDER-1,"1st Battalion, Border Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-BW-1,"1st Battalion, Black Watch",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
+UK-INF-BW-2,"2nd Battalion, The Black Watch",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-BW-5,"5th Battalion, Black Watch",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-BW-7,"7th Battalion, Black Watch",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-CAM-5,"5th Battalion, Cameronians (Scottish Rifles) (written V. Cameroons)",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-CAM-6,"6th Battalion, Cameronians (Scottish Rifles)",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-CAM-7,"7th Battalion, Cameronians (Scottish Rifles)",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-CAM-9,"9th Battalion, Cameronians (Scottish Rifles)",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+UK-INF-CAMH-2,"2nd Battalion, Queen's Own Cameron Highlanders",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-CHESH-2,"2nd Battalion, Cheshire Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-CORNW-5,"5th Battalion, Duke of Cornwall's Light Infantry",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+UK-INF-DEOR-1,1st Duke of Edinburgh's Own Rifles,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-DEVON-2,"2nd Battalion, Devonshire Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-DLI-10,"10th Battalion, Durham Light Infantry",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-DLI-11,"11th Battalion, Durham Light Infantry",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
@@ -2849,9 +3101,14 @@ UK-INF-DWR-8,"8th Battalion, Duke of Wellington's Regiment",UK,ground,battalion,
 UK-INF-ELANC-1,"1st Battalion, East Lancashire Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-ELANC-4,"4th Battalion, East Lancashire Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-ELANC-5,"5th Battalion, East Lancashire Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
+UK-INF-ESS-1,"1st Battalion, The Essex Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-ESSEX-2,"2nd Battalion, Essex Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
+UK-INF-ETH-2,2nd Ethiopian Battalion,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-EYORK-2,"2nd Battalion, East Yorkshire Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-EYORK-5,"5th Battalion, East Yorkshire Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
+UK-INF-FFR-3-12,3/12th Frontier Force Regiment,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
+UK-INF-FFRIF-6-13,6/13th Frontier Force Rifles,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+UK-INF-GAR-3-18,3/18th Royal Garhwal Rifles,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-GH-1,"1st Battalion, Glasgow Highlanders",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-GH-2,"2nd Battalion, Glasgow Highlanders",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-GH-5,"5th Battalion, Green Howards (written: 5th Battalion, Yorkshire Regiment, 69th Infantry Brigade)",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
@@ -2869,9 +3126,13 @@ UK-INF-HAMP-7,"7th Battalion, Hampshire Regiment",UK,ground,battalion,1939-09-03
 UK-INF-HERE-1,"1st Battalion, Herefordshire Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-HLI-1,"1st Battalion, Highland Light Infantry",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-HLI-10,"10th Battalion, Highland Light Infantry",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+UK-INF-HLI-2,"2nd Battalion, The Highland Light Infantry",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-HLI-5,"5th Battalion, Highland Light Infantry",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-HLI-6,"6th Battalion, Highland Light Infantry",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-HVY-053,"Heavy divisional battalion, 53rd English Infantry Division (as written: Schweres Div.Btl.)",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+UK-INF-KAR-1,"1st Battalion, King's African Rifles",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+UK-INF-KAR-2,"2nd Battalion, King's African Rifles",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+UK-INF-KAR-5,5th King's African Rifles,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-KFNE-2,"II Battalion, K.F.N.E. (as written; abbreviation not identified), 185th Infantry Brigade, 3rd English Infantry Division",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-KOSB-1,"1st Battalion, King's Own Scottish Borderers",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-KOSB-5,"5th Battalion, King's Own Scottish Borderers (written V./KOSB)",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
@@ -2879,6 +3140,7 @@ UK-INF-KOSB-6,"6th Battalion, King's Own Scottish Borderers",UK,ground,battalion
 UK-INF-KOSB-7,"7th Battalion, King's Own Scottish Borderers",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-KOYLI,King's Own Yorkshire Light Infantry (battalion not numbered; handwritten correction from Shropshire),UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171211000000,GI01,Infantry
 UK-INF-KOYLI-14,"1st Battalion, King's Own Yorkshire Light Infantry (written 1/4 KOYLI)",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+UK-INF-KRRC-1,"1st Battalion, King's Royal Rifle Corps",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-KRRC-12,"12th Battalion, King's Royal Rifle Corps",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-KRRC-2,"2nd Battalion, King's Royal Rifle Corps",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-KSLI-1,"1st Battalion, King's Shropshire Light Infantry",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
@@ -2891,12 +3153,21 @@ UK-INF-LF-5,"5th Battalion, Lancashire Fusiliers",UK,ground,battalion,1939-09-03
 UK-INF-LF-5-2,"2nd Company, 5th Battalion, Lancashire Fusiliers",UK,ground,company,1939-09-03,,Allied,3,10031000151211000000,GI02,Infantry
 UK-INF-LINC-2,"2nd Battalion, Lincolnshire Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-LINC-4,"4th Battalion, Lincolnshire Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
+UK-INF-MAH-2-5,2/5th Mahratta Light Infantry,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+UK-INF-MAH-3-5,3/5th Mahratta Light Infantry,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-MANCH-7,"7th Battalion, Manchester Regiment (written VII./Manchester)",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-MON-2,"2nd Battalion, Monmouthshire Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-MX-8,"8th Battalion, Middlesex Regiment (written VIII./M.X., heavy battalion of the 43rd English Infantry Division)",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+UK-INF-NMR-1,1st Natal Mounted Rifles,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-NORFOLK-1,"1st Battalion, Royal Norfolk Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
+UK-INF-NRR-1,"1st Battalion, Northern Rhodesia Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-OBL-1,"1st Battalion, Oxfordshire and Buckinghamshire Light Infantry",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-OBL-2,"2nd Battalion, Oxfordshire and Buckinghamshire Light Infantry",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+UK-INF-PUN-1-2,1/2nd Punjab Regiment,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
+UK-INF-PUN-3-1,3/1st Punjab Regiment,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
+UK-INF-PUN-3-14,3/14th Punjab Regiment,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
+UK-INF-PUN-3-15,3/15th Punjab Regiment,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
+UK-INF-PUN-3-2,3/2nd Punjab Regiment,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-QUEENS-1,"1st Battalion, Queen's Royal Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-QUEENS-5,"1/5th Battalion, Queen's Royal Regiment (written 1/V Queens)",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-QUEENS-5-1,"1st Company, 1/5th Battalion, Queen's Royal Regiment",UK,ground,company,1939-09-03,,Allied,3,10031000151211000000,GI02,Infantry
@@ -2904,7 +3175,13 @@ UK-INF-QUEENS-6,"6th Battalion, Queen's Royal Regiment",UK,ground,battalion,1939
 UK-INF-QUEENS-6-1,"1st Company, 6th Battalion, Queen's Royal Regiment",UK,ground,company,1939-09-03,,Allied,3,10031000151211000000,GI02,Infantry
 UK-INF-QUEENS-7,"7th Battalion, Queen's Royal Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-RB-1,"1st Battalion, Rifle Brigade",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+UK-INF-RB-2,"2nd Battalion, Rifle Brigade",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-RB-8,"8th Battalion, Rifle Brigade",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+UK-INF-RF-1,"1st Battalion, Royal Fusiliers",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
+UK-INF-RNC-1,1st Royal Natal Carbineers,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI04,Infantry
+UK-INF-RNF-1,"1st Battalion, Royal Northumberland Fusiliers",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
+UK-INF-RR-1-6,1/6th Rajputana Rifles,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+UK-INF-RR-4-6,4/6th Rajputana Rifles,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-RS-79,"7th/9th Battalion, Royal Scots (written VII./IX. Royal Scots), 155th Infantry Brigade, 52nd (Lowland) Infantry Division",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-RS-8,"8th Battalion, Royal Scots (written VIII R.S.)",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-RSF-11,"11th Battalion, Royal Scots Fusiliers",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
@@ -2916,6 +3193,7 @@ UK-INF-RWF-6,"6th Battalion, Royal Welch Fusiliers",UK,ground,battalion,1939-09-
 UK-INF-RWF-7,"7th Battalion, Royal Welch Fusiliers",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-SEAF-5,"5th Battalion, Seaforth Highlanders",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-SEAF-7,"7th Battalion, Seaforth Highlanders",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
+UK-INF-SIKH-4-11,4/11th Sikhs,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI05,Infantry
 UK-INF-SLANC-1,"1st Battalion, South Lancashire Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-SOMLI-4,"4th Battalion, Somerset Light Infantry",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
 UK-INF-SOMLI-7,"7th Battalion, Somerset Light Infantry",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI01,Infantry
@@ -2925,6 +3203,7 @@ UK-INF-SSTAFF-6-2,"2nd Company, 6th Battalion, South Staffordshire Regiment",UK,
 UK-INF-STAFF-7,"7th Battalion, South Staffordshire Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-SUFFOLK-1,"1st Battalion, Suffolk Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-SWB-2,"2nd Battalion, South Wales Borderers",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
+UK-INF-TS-1,1st Transvaal Scottish,UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI04,Infantry
 UK-INF-TYNE,"1st Battalion, Tyneside Scottish (Black Watch)",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-WARW-2,"2nd Battalion, Royal Warwickshire Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-WELCH-1,"1st Battalion, Welch Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
@@ -2933,7 +3212,10 @@ UK-INF-WELCH-5,"5th Battalion, Welch Regiment",UK,ground,battalion,1939-09-03,,A
 UK-INF-WELCH-5-1,"1st Company, 5th Battalion, Welch Regiment",UK,ground,company,1939-09-03,,Allied,3,10031000151211000000,GI02,Infantry
 UK-INF-WILTS-4,"4th Battalion, Wiltshire Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-WILTS-5,"5th Battalion, Wiltshire Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
+UK-INF-WOR-1,"1st Battalion, The Worcestershire Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-WORC-1,"1st Battalion, Worcestershire Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
+UK-INF-WYR-2,"2nd Battalion, The West Yorkshire Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
+UK-INF-YLR-2,"2nd Battalion, The York and Lancaster Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-INF-YLR-4,"4th Battalion, York and Lancaster Regiment",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
 UK-LAA-015,"15th Light Anti-Aircraft Battalion (written 15th light Flak battalion, 7th English Armoured Division)",UK,ground,battalion,1939-09-03,,Allied,3,10031000161301000000,AD02,Air Defense
 UK-LAA-020,20th Light Anti-Aircraft Battalion,UK,ground,battalion,1939-09-03,,Allied,3,10031000161301000000,AD02,Air Defense
@@ -3276,8 +3558,12 @@ UK-PG-LOCUST,HMS Locust (T28),UK,naval,naval_unit,1939-09-03,,Allied,3,100330000
 UK-PG-MAGPIE,HMS Magpie (U82),UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001205020000,SH-PG,"Patrol Ship, General"
 UK-PG-REDPOLE,HMS Redpole (U69),UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001205020000,SH-PG,"Patrol Ship, General"
 UK-PG-STORK,HMS Stork (L81),UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001205020000,SH-PG,"Patrol Ship, General"
+UK-RA-031FB,"31st Field Battery, Royal Artillery",UK,ground,company,1939-09-03,,Allied,3,10031000151303000000,GA03,Field Artillery
 UK-RA-081R,"81st Field Regiment, Royal Artillery (written Artillery Regiment 81, 53rd English Infantry Division)",UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171303000000,GA03,Field Artillery
 UK-RA-459,"459th Battery, Royal Artillery (written 459th Artillery Battalion, Artillery Regiment 81, 53rd English Infantry Division)",UK,ground,company,1939-09-03,,Allied,3,10031000151303000000,GA03,Field Artillery
+UK-RA-EALB-1,1st East African Light Battery,UK,ground,company,1939-09-03,,Allied,3,10031000151211000000,GI03,Infantry
+UK-RA-HKSG-23,"23rd Battery, Hong Kong and Singapore Brigade, Royal Artillery",UK,ground,company,1939-09-03,,Allied,3,10031000151303000000,GA03,Field Artillery
+UK-RA-MTN-22,"22nd Mountain Battery, Royal Artillery",UK,ground,company,1939-09-03,,Allied,3,10031000151303000000,GA03,Field Artillery
 UK-RAFREGT-2705,No. 2705 Squadron RAF Regiment,UK,ground,company,1939-09-03,,Allied,3,10031000151211000000,GU01,Infantry
 UK-RAFREGT-2706,No. 2706 Squadron RAF Regiment,UK,ground,company,1939-09-03,,Allied,3,10031000151211000000,GU01,Infantry
 UK-RAFREGT-2708,No. 2708 Squadron RAF Regiment,UK,ground,company,1939-09-03,,Allied,3,10031000151211000000,GU01,Infantry
@@ -3336,6 +3622,7 @@ UK-REC-043,43rd Reconnaissance Regiment,UK,ground,regiment/battle_group,1939-09-
 UK-REC-049,49th Reconnaissance Regiment,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171213000000,GC01,Reconnaissance/Cavalry/Scout
 UK-REC-053,53rd Reconnaissance Regiment,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171213000000,GC01,Reconnaissance/Cavalry/Scout
 UK-REC-061,61st Reconnaissance Regiment,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171213000000,GC01,Reconnaissance/Cavalry/Scout
+UK-REC-EA,East African Reconnaissance Regiment,UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171213000000,GC01,Reconnaissance/Cavalry/Scout
 UK-RFA-025,"25th Field Regiment, Royal Artillery (army troops)",UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171303000000,GA03,Field Artillery
 UK-RFA-065,"65th Field Regiment, Royal Artillery",UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171303000000,GA03,Field Artillery
 UK-RFA-094,"94th Field Regiment, Royal Artillery",UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171303000000,GA03,Field Artillery
@@ -3350,6 +3637,13 @@ UK-RFA-168,"168th Field Regiment, Royal Artillery",UK,ground,regiment/battle_gro
 UK-RHA-003,"3rd Regiment, Royal Horse Artillery",UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171303000000,GA03,Field Artillery
 UK-RHA-013,"13th Regiment, Royal Horse Artillery",UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171303000000,GA03,Field Artillery
 UK-SAS-002B,2nd Special Air Service Brigade,UK,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI02,Infantry
+UK-SCC,Somaliland Camel Corps,UK,ground,battalion,1939-09-03,,Allied,3,10031000161210000000,GH01,Combined Arms
+UK-SDF,Sudan Defence Force,UK,ground,brigade,1939-09-03,,Allied,3,10031000181210000000,GH02,Combined Arms
+UK-SDF-EAC-3,"No. 3 Company, Eastern Arab Corps, Sudan Defence Force",UK,ground,company,1939-09-03,,Allied,3,10031000151210000000,GH01,Combined Arms
+UK-SDF-FB,"Frontier Battalion, Sudan Defence Force",UK,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
+UK-SDF-MI-6,"No. 6 Mounted Infantry Company, Sudan Defence Force",UK,ground,company,1939-09-03,,Allied,3,10031000151211000000,GI01,Infantry
+UK-SDF-MMG-3,"No. 3 Motor Machine-Gun Company, Sudan Defence Force",UK,ground,company,1939-09-03,,Allied,3,10031000151211000000,GI03,Infantry
+UK-SDF-MMG-5,"No. 5 Motor Machine-Gun Company, Sudan Defence Force",UK,ground,company,1939-09-03,,Allied,3,10031000151211000000,GI03,Infantry
 UK-SE-6190,No. 6190 Servicing Echelon RAF,UK,air,air_flight,1939-09-03,,Allied,3,10031000141611007800,AS02,Maintenance
 UK-SE-6196,No. 6196 Servicing Echelon RAF,UK,air,air_flight,1939-09-03,,Allied,3,10031000141611007800,AS02,Maintenance
 UK-SE-6295,No. 6295 Servicing Echelon RAF,UK,air,air_flight,1939-09-03,,Allied,3,10031000141611007800,AS02,Maintenance
@@ -3484,6 +3778,7 @@ UK-SE-9630,No. 9630 Servicing Echelon RAF,UK,air,air_flight,1939-09-03,,Allied,3
 UK-SE-9635,No. 9635 Servicing Echelon RAF,UK,air,air_flight,1939-09-03,,Allied,3,10031000141611007800,AS02,Maintenance
 UK-SE-9640,No. 9640 Servicing Echelon RAF,UK,air,air_flight,1939-09-03,,Allied,3,10031000141611007800,AS02,Maintenance
 UK-SE-9692,No. 9692 Servicing Echelon RAF,UK,air,air_flight,1939-09-03,,Allied,3,10031000141611007800,AS02,Maintenance
+UK-SELBY,Selby Force (Matruh garrison force under Brigadier Selby),UK,ground,brigade,1939-09-03,,Allied,3,10031000001211000000,GF01,Infantry
 UK-SERVSEC-001,No. 1 Group Servicing Section RAF,UK,air,air_flight,1939-09-03,,Allied,3,10031000141611007800,AS02,Maintenance
 UK-SERVSEC-003,No. 3 Group Servicing Section RAF,UK,air,air_flight,1939-09-03,,Allied,3,10031000141611007800,AS02,Maintenance
 UK-SERVSEC-004,No. 4 Group Servicing Section RAF,UK,air,air_flight,1939-09-03,,Allied,3,10031000141611007800,AS02,Maintenance

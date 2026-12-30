@@ -51,6 +51,10 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | Germany | other | 5 | 0 | 20 | 25 | 0 | 51 |
 | ground | Greece | army | 0 | 0 | 1 | 1 | 0 | 6 |
 | ground | Greece | division | 0 | 0 | 3 | 3 | 0 | 3 |
+| ground | India | division | 0 | 0 | 2 | 2 | 0 | 11 |
+| ground | India | brigade | 0 | 0 | 7 | 7 | 0 | 27 |
+| ground | India | regiment/battle_group | 0 | 0 | 1 | 1 | 0 | 1 |
+| ground | India | battalion | 0 | 0 | 14 | 14 | 0 | 27 |
 | ground | Italy | army | 0 | 0 | 3 | 3 | 0 | 15 |
 | ground | Italy | corps | 0 | 0 | 5 | 5 | 0 | 13 |
 | ground | Italy | division | 0 | 0 | 21 | 21 | 0 | 39 |
@@ -75,6 +79,9 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | Slovakia | army | 0 | 0 | 1 | 1 | 0 | 2 |
 | ground | Slovakia | division | 0 | 0 | 3 | 3 | 0 | 3 |
 | ground | Slovakia | brigade | 1 | 0 | 0 | 1 | 0 | 0 |
+| ground | South Africa | division | 0 | 0 | 1 | 1 | 0 | 1 |
+| ground | South Africa | brigade | 0 | 0 | 4 | 4 | 0 | 18 |
+| ground | South Africa | battalion | 0 | 0 | 4 | 4 | 0 | 7 |
 | ground | Soviet Union | army_group | 0 | 0 | 2 | 2 | 0 | 3 |
 | ground | Soviet Union | army | 1 | 0 | 7 | 8 | 0 | 27 |
 | ground | Soviet Union | corps | 0 | 0 | 21 | 21 | 0 | 130 |
@@ -86,10 +93,10 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | UK | army_group | 0 | 0 | 1 | 1 | 1 | 28 |
 | ground | UK | army | 0 | 0 | 1 | 1 | 0 | 53 |
 | ground | UK | corps | 0 | 0 | 7 | 7 | 1 | 218 |
-| ground | UK | division | 0 | 0 | 27 | 27 | 7 | 1235 |
-| ground | UK | brigade | 0 | 0 | 90 | 90 | 7 | 520 |
-| ground | UK | regiment/battle_group | 0 | 0 | 76 | 76 | 0 | 146 |
-| ground | UK | battalion | 0 | 0 | 179 | 179 | 0 | 439 |
+| ground | UK | division | 0 | 0 | 24 | 24 | 7 | 1223 |
+| ground | UK | brigade | 0 | 0 | 79 | 79 | 7 | 475 |
+| ground | UK | regiment/battle_group | 0 | 0 | 75 | 75 | 0 | 145 |
+| ground | UK | battalion | 0 | 0 | 161 | 161 | 0 | 405 |
 | ground | UK | company | 0 | 0 | 73 | 73 | 0 | 85 |
 | ground | UK | other | 2 | 0 | 4 | 6 | 0 | 9 |
 | ground | US | army_group | 0 | 0 | 2 | 2 | 2 | 36 |

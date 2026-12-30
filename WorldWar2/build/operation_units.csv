@@ -5727,6 +5727,12 @@ OP-FRONT-MEDITERRANEAN,FR-ARMY-001A,French First Army (Army B until 25 September
 OP-FRONT-MEDITERRANEAN,FR-INF-009D,French 9th Colonial Infantry Division,ground,France,Allied,,division,Army,active,direct,umbrella,2,2,2,2,0,0,1944-06-18,1944-06-19,UC0045;UC0046,PE0329;PE0553,Magnan;Jean Valluy
 OP-FRONT-MEDITERRANEAN,GER-GEB-157D,157th Mountain Division (157. Gebirgs-Division),ground,Germany,Axis,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1944-12-18,1944-12-18,,,
 OP-FRONT-MEDITERRANEAN,GER-INF-071D,71st Infantry Division,ground,Germany,Axis,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1943-08-26,1943-08-26,UC0830,PE0730,Karl Weisenberger
+OP-FRONT-MEDITERRANEAN,IND-INF-004ID,4th Indian Division,ground,India,Allied,,division,Army,active,direct,umbrella,2,2,2,2,0,0,1940-12-06,1940-12-09,UC0882;UC0883,PE0794;PE0795,Philip Neame;Noel Beresford-Peirse
+OP-FRONT-MEDITERRANEAN,IND-INF-005IB,5th Indian Infantry Brigade,ground,India,Allied,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1940-12-09,1940-12-09,UC0898,PE0810,William Lloyd
+OP-FRONT-MEDITERRANEAN,IND-INF-011IB,11th Indian Infantry Brigade,ground,India,Allied,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1940-12-09,1940-12-09,UC0897,PE0809,Reginald Savory
+OP-FRONT-MEDITERRANEAN,IND-INF-PUN-3-1,3/1st Punjab Regiment,ground,India,Allied,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1940-12-09,1940-12-09,,,
+OP-FRONT-MEDITERRANEAN,IND-INF-RR-1-6,1/6th Rajputana Rifles,ground,India,Allied,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1940-12-09,1940-12-09,,,
+OP-FRONT-MEDITERRANEAN,IND-INF-RR-4-6,4/6th Rajputana Rifles,ground,India,Allied,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1940-12-09,1940-12-09,,,
 OP-FRONT-MEDITERRANEAN,IT-ARMY-010,Italian 10th Army,ground,Italy,Axis,"side on start_date is Axis, on end_date is co-belligerent",army,Army,active,direct,umbrella,1,1,1,1,0,0,1941-01-24,1941-01-24,UC0889;UC0891;UC0890,PE0802;PE0801;PE0805,Mario Berti;Giuseppe Tellera;Italo Gariboldi
 OP-FRONT-MEDITERRANEAN,IT-BDE-BABINI,Babini Armoured Brigade (Special Armoured Brigade),ground,Italy,Axis,"side on start_date is Axis, on end_date is co-belligerent",brigade,Armoured,active,direct,umbrella,3,3,3,3,0,0,1941-01-07,1941-01-26,UC0896,PE0808,Babini
 OP-FRONT-MEDITERRANEAN,IT-CMD-LIBYA,Armed Forces in Libya (headquarters group of the Governor-General and Commander-in-Chief),ground,Italy,Axis,"side on start_date is Axis, on end_date is co-belligerent",other,Army,active,direct,umbrella,1,1,1,1,0,0,1940-06-10,1940-06-10,UC0887;UC0888,PE0799;PE0800,Italo Balbo;Rodolfo Graziani
@@ -5765,22 +5771,40 @@ OP-FRONT-MEDITERRANEAN,UK-COMBE,Combe Force (wheeled group under Lieutenant-Colo
 OP-FRONT-MEDITERRANEAN,UK-COR-WDF,Western Desert Force (XIII Corps from 1 January 1941),ground,UK,Allied,,corps,Army,active,direct,umbrella,1,1,1,1,0,0,1940-06-11,1940-06-11,UC0877,PE0380,Richard O'Connor
 OP-FRONT-MEDITERRANEAN,UK-GD-COLD-3,"3rd Battalion, Coldstream Guards",ground,UK,Allied,,battalion,Army,active,direct,umbrella,4,4,4,4,0,0,1940-09-13,1940-09-16,UC0901,PE0813,J. Moubray
 OP-FRONT-MEDITERRANEAN,UK-HQ-BTE,British Troops in Egypt (headquarters group),ground,UK,Allied,,other,Army,active,direct,umbrella,1,1,1,1,0,0,1941-02-04,1941-02-04,UC0875;UC0876,PE0791;PE0380,Henry Maitland Wilson;Richard O'Connor
-OP-FRONT-MEDITERRANEAN,UK-INF-004ID,4th Indian Division,ground,UK,Allied,,division,Army,active,direct,umbrella,2,2,2,2,0,0,1940-12-06,1940-12-09,UC0882;UC0883,PE0794;PE0795,Philip Neame;Noel Beresford-Peirse
-OP-FRONT-MEDITERRANEAN,UK-INF-005IB,5th Indian Infantry Brigade,ground,UK,Allied,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1940-12-09,1940-12-09,UC0898,PE0810,William Lloyd
-OP-FRONT-MEDITERRANEAN,UK-INF-011IB,11th Indian Infantry Brigade,ground,UK,Allied,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1940-12-09,1940-12-09,UC0897,PE0809,Reginald Savory
 OP-FRONT-MEDITERRANEAN,UK-INF-016B,16th Infantry Brigade (British),ground,UK,Allied,,brigade,Army,active,direct,umbrella,2,2,2,2,0,0,1940-12-10,1940-12-19,UC0899,PE0811,C. E. N. Lomax
 OP-FRONT-MEDITERRANEAN,UK-INF-ASH-2,"2nd Battalion, Argyll and Sutherland Highlanders",ground,UK,Allied,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1940-12-10,1940-12-10,,,
 OP-FRONT-MEDITERRANEAN,UK-INF-CAMH-2,"2nd Battalion, Queen's Own Cameron Highlanders",ground,UK,Allied,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1940-12-09,1940-12-09,,,
 OP-FRONT-MEDITERRANEAN,UK-INF-KRRC-1,"1st Battalion, King's Royal Rifle Corps",ground,UK,Allied,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1940-06-12,1940-06-12,,,
-OP-FRONT-MEDITERRANEAN,UK-INF-PUN-3-1,3/1st Punjab Regiment,ground,UK,Allied,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1940-12-09,1940-12-09,,,
 OP-FRONT-MEDITERRANEAN,UK-INF-RB-2,"2nd Battalion, Rifle Brigade",ground,UK,Allied,,battalion,Army,active,direct,umbrella,4,4,4,4,0,0,1940-09-13,1941-02-05,UC0906,PE0819,J. M. L. Renton
 OP-FRONT-MEDITERRANEAN,UK-INF-RF-1,"1st Battalion, Royal Fusiliers",ground,UK,Allied,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1940-12-09,1940-12-09,,,
 OP-FRONT-MEDITERRANEAN,UK-INF-RNF-1,"1st Battalion, Royal Northumberland Fusiliers",ground,UK,Allied,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1940-09-13,1941-01-03,,,
-OP-FRONT-MEDITERRANEAN,UK-INF-RR-1-6,1/6th Rajputana Rifles,ground,UK,Allied,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1940-12-09,1940-12-09,,,
-OP-FRONT-MEDITERRANEAN,UK-INF-RR-4-6,4/6th Rajputana Rifles,ground,UK,Allied,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1940-12-09,1940-12-09,,,
 OP-FRONT-MEDITERRANEAN,UK-RA-031FB,"31st Field Battery, Royal Artillery",ground,UK,Allied,,company,Army,active,direct,umbrella,1,1,1,1,0,0,1940-12-09,1940-12-09,,,
 OP-FRONT-MEDITERRANEAN,UK-SELBY,Selby Force (Matruh garrison force under Brigadier Selby),ground,UK,Allied,,brigade,Army,active,direct,umbrella,2,2,2,2,0,0,1940-12-09,1940-12-11,UC0900,PE0812,Arthur Selby
 OP-FRONT-OTHER,FR-BDE-ORIENT,Brigade d'Orient (Free French),ground,France,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1941-04-08,1941-04-08,,,
+OP-FRONT-OTHER,IND-BRIGGS,"Briggs's force (7th Indian Infantry Brigade Group, northern Eritrea)",ground,India,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1941-02-23,1941-02-23,UC0924,PE0840,Briggs
+OP-FRONT-OTHER,IND-CAV-SKINNER,Skinner's Horse,ground,India,,,regiment/battle_group,Armoured,active,direct,umbrella,1,1,1,1,0,0,1940-10-31,1940-10-31,,,
+OP-FRONT-OTHER,IND-INF-004ID,4th Indian Division,ground,India,,,division,Army,active,direct,umbrella,2,2,2,2,0,0,1941-01-19,1941-03-27,UC0882;UC0883,PE0794;PE0795,Philip Neame;Noel Beresford-Peirse
+OP-FRONT-OTHER,IND-INF-005IB,5th Indian Infantry Brigade,ground,India,,,brigade,Army,active,direct,umbrella,4,4,4,4,0,0,1941-01-27,1941-03-15,UC0898,PE0810,William Lloyd
+OP-FRONT-OTHER,IND-INF-005ID,5th Indian Division,ground,India,,,division,Army,active,direct,umbrella,7,7,7,7,0,0,1940-08-02,1941-05-05,UC0936;UC0934,PE0855;PE0837,L. M. Heath;A. G. O. M. Mayne
+OP-FRONT-OTHER,IND-INF-007IB,7th Indian Infantry Brigade,ground,India,,,brigade,Army,active,direct,umbrella,2,2,2,2,0,0,1941-03-01,1941-04-03,UC0941,PE0840,Briggs
+OP-FRONT-OTHER,IND-INF-009IB,9th Indian Infantry Brigade,ground,India,,,brigade,Army,active,direct,umbrella,5,5,5,5,0,0,1941-01-31,1941-03-31,UC0921,PE0837,A. G. O. M. Mayne
+OP-FRONT-OTHER,IND-INF-010IB,10th Indian Infantry Brigade,ground,India,,,brigade,Army,active,direct,umbrella,5,5,5,5,0,0,1941-01-22,1941-04-08,UC0922;UC0925,PE0838;PE0841,W. J. Slim;T. W. Rees
+OP-FRONT-OTHER,IND-INF-011IB,11th Indian Infantry Brigade,ground,India,,,brigade,Army,active,direct,umbrella,5,5,5,5,0,0,1941-01-25,1941-03-15,UC0897,PE0809,Reginald Savory
+OP-FRONT-OTHER,IND-INF-029IB,29th Indian Infantry Brigade,ground,India,,,brigade,Army,active,direct,umbrella,3,3,3,3,0,0,1941-02-01,1941-05-04,UC0923,PE0839,J. C. O. Marriott
+OP-FRONT-OTHER,IND-INF-BAL-4-10,4/10th Baluch Regiment,ground,India,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-17,1941-03-17,,,
+OP-FRONT-OTHER,IND-INF-FFR-3-12,3/12th Frontier Force Regiment,ground,India,,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1941-03-16,1941-05-10,,,
+OP-FRONT-OTHER,IND-INF-FFRIF-6-13,6/13th Frontier Force Rifles,ground,India,,,battalion,Army,active,direct,umbrella,3,3,3,3,0,0,1941-03-17,1941-05-08,,,
+OP-FRONT-OTHER,IND-INF-GAR-3-18,3/18th Royal Garhwal Rifles,ground,India,,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1941-03-17,1941-05-03,,,
+OP-FRONT-OTHER,IND-INF-MAH-2-5,2/5th Mahratta Light Infantry,ground,India,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-15,1941-03-15,,,
+OP-FRONT-OTHER,IND-INF-MAH-3-5,3/5th Mahratta Light Infantry,ground,India,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-16,1941-03-16,,,
+OP-FRONT-OTHER,IND-INF-PUN-1-2,1/2nd Punjab Regiment,ground,India,,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1940-08-01,1940-08-15,,,
+OP-FRONT-OTHER,IND-INF-PUN-3-1,3/1st Punjab Regiment,ground,India,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-02-03,1941-02-03,,,
+OP-FRONT-OTHER,IND-INF-PUN-3-14,3/14th Punjab Regiment,ground,India,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-02-03,1941-02-03,,,
+OP-FRONT-OTHER,IND-INF-PUN-3-15,3/15th Punjab Regiment,ground,India,,,battalion,Army,active,direct,umbrella,3,3,3,3,0,0,1940-08-01,1940-08-12,,,
+OP-FRONT-OTHER,IND-INF-PUN-3-2,3/2nd Punjab Regiment,ground,India,,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1941-03-17,1941-05-04,,,
+OP-FRONT-OTHER,IND-INF-RR-1-6,1/6th Rajputana Rifles,ground,India,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-02-03,1941-02-03,,,
+OP-FRONT-OTHER,IND-INF-RR-4-6,4/6th Rajputana Rifles,ground,India,,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1941-02-08,1941-02-10,,,
+OP-FRONT-OTHER,IND-INF-SIKH-4-11,4/11th Sikhs,ground,India,,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1941-02-08,1941-02-10,,,
 OP-FRONT-OTHER,IT-BDE-COL-13,13th Colonial Brigade (Italian East Africa),ground,Italy,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1941-04-10,1941-04-10,,,
 OP-FRONT-OTHER,IT-BDE-COL-14,14th Colonial Brigade (Italian East Africa),ground,Italy,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1941-04-10,1941-04-10,,,
 OP-FRONT-OTHER,IT-BDE-COL-41,41st Colonial Brigade (Italian East Africa),ground,Italy,,,brigade,Army,active,direct,umbrella,2,2,2,2,0,0,1941-01-21,1941-01-23,,,
@@ -5801,11 +5825,16 @@ OP-FRONT-OTHER,IT-DIV-COL-2,2nd Colonial Division (Italian East Africa),ground,I
 OP-FRONT-OTHER,IT-DIV-COL-4,4th Colonial Division (Italian East Africa),ground,Italy,,,division,Army,active,direct,umbrella,2,2,2,2,0,0,1941-01-28,1941-01-31,,,
 OP-FRONT-OTHER,IT-DIV-SAVOIA,Savoia Division (Italian East Africa),ground,Italy,,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1940-06-01,1940-06-01,,,
 OP-FRONT-OTHER,IT-INF-GREN-11,"11th Grenadier Regiment, Savoia Division",ground,Italy,,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1941-02-03,1941-02-03,,,
-OP-FRONT-OTHER,UK-AA-001SA,1st South African Anti-Aircraft Brigade,ground,UK,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1940-06-01,1940-06-01,,,
+OP-FRONT-OTHER,SAF-AA-001SA,1st South African Anti-Aircraft Brigade,ground,South Africa,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1940-06-01,1940-06-01,,,
+OP-FRONT-OTHER,SAF-BDE-001SA,1st South African Infantry Brigade Group,ground,South Africa,,,brigade,Army,active,direct,umbrella,11,11,11,11,0,0,1940-07-01,1941-05-14,UC0930,PE0847,D. H. Pienaar
+OP-FRONT-OTHER,SAF-BDE-002SA,2nd South African Infantry Brigade,ground,South Africa,,,brigade,Army,active,direct,umbrella,4,4,4,4,0,0,1940-12-31,1941-02-22,UC0937,PE0856,F. L. A. Buchanan
+OP-FRONT-OTHER,SAF-BDE-005SA,5th South African Infantry Brigade,ground,South Africa,,,brigade,Army,active,direct,umbrella,2,2,2,2,0,0,1941-01-06,1941-01-31,UC0938,PE0857,B. F. Armstrong
+OP-FRONT-OTHER,SAF-DIV-001SA,1st South African Division,ground,South Africa,,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1940-12-31,1940-12-31,UC0928,PE0845,G. L. Brink
+OP-FRONT-OTHER,SAF-INF-DEOR-1,1st Duke of Edinburgh's Own Rifles,ground,South Africa,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-04-19,1941-04-19,,,
+OP-FRONT-OTHER,SAF-INF-NMR-1,1st Natal Mounted Rifles,ground,South Africa,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-01-06,1941-01-06,,,
+OP-FRONT-OTHER,SAF-INF-RNC-1,1st Royal Natal Carbineers,ground,South Africa,,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1941-02-17,1941-04-22,,,
+OP-FRONT-OTHER,SAF-INF-TS-1,1st Transvaal Scottish,ground,South Africa,,,battalion,Army,active,direct,umbrella,3,3,3,3,0,0,1941-02-18,1941-04-22,,,
 OP-FRONT-OTHER,UK-ARM-RTR-4,4th Royal Tank Regiment,ground,UK,,,regiment/battle_group,Armoured,active,direct,umbrella,1,1,1,1,0,0,1941-03-27,1941-03-27,,,
-OP-FRONT-OTHER,UK-BDE-001SA,1st South African Infantry Brigade Group,ground,UK,,,brigade,Army,active,direct,umbrella,11,11,11,11,0,0,1940-07-01,1941-05-14,UC0930,PE0847,D. H. Pienaar
-OP-FRONT-OTHER,UK-BDE-002SA,2nd South African Infantry Brigade,ground,UK,,,brigade,Army,active,direct,umbrella,4,4,4,4,0,0,1940-12-31,1941-02-22,UC0937,PE0856,F. L. A. Buchanan
-OP-FRONT-OTHER,UK-BDE-005SA,5th South African Infantry Brigade,ground,UK,,,brigade,Army,active,direct,umbrella,2,2,2,2,0,0,1941-01-06,1941-01-31,UC0938,PE0857,B. F. Armstrong
 OP-FRONT-OTHER,UK-BDE-021EA,21st East African Infantry Brigade,ground,UK,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1941-02-28,1941-02-28,,,
 OP-FRONT-OTHER,UK-BDE-022EA,22nd East African Infantry Brigade,ground,UK,,,brigade,Army,active,direct,umbrella,6,6,6,6,0,0,1941-02-11,1941-04-05,UC0931,PE0848,C. C. Fowkes
 OP-FRONT-OTHER,UK-BDE-023NIG,23rd Nigerian Infantry Brigade,ground,UK,,,brigade,Army,active,direct,umbrella,6,6,6,6,0,0,1941-02-22,1941-03-26,UC0932,PE0849,G. R. Smallwood
@@ -5815,53 +5844,24 @@ OP-FRONT-OTHER,UK-BDE-EA-1,1st East African Infantry Brigade,ground,UK,,,brigade
 OP-FRONT-OTHER,UK-BDE-EA-2,2nd East African Infantry Brigade,ground,UK,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1940-06-10,1940-06-10,,,
 OP-FRONT-OTHER,UK-BDE-GC,"Gold Coast Brigade Group (West African contingent, Kenya)",ground,UK,,,brigade,Army,active,direct,umbrella,2,2,2,2,0,0,1940-06-30,1940-12-16,,,
 OP-FRONT-OTHER,UK-BDE-NIG,"Nigerian Brigade Group (West African contingent, Kenya)",ground,UK,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1940-06-30,1940-06-30,,,
-OP-FRONT-OTHER,UK-BRIGGS,"Briggs's force (7th Indian Infantry Brigade Group, northern Eritrea)",ground,UK,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1941-02-23,1941-02-23,UC0924,PE0840,Briggs
-OP-FRONT-OTHER,UK-CAV-SKINNER,Skinner's Horse,ground,UK,,,regiment/battle_group,Armoured,active,direct,umbrella,1,1,1,1,0,0,1940-10-31,1940-10-31,,,
 OP-FRONT-OTHER,UK-CDO-051,51st (Middle East) Commando,ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-08,1941-03-08,,,
 OP-FRONT-OTHER,UK-CMD-BSL,British Somaliland force (headquarters group),ground,UK,,,other,Army,active,direct,umbrella,6,6,6,6,0,0,1940-06-10,1940-08-18,UC0911;UC0912,PE0825;PE0826,Arthur Reginald Chater;Alfred Reade Godwin-Austen
 OP-FRONT-OTHER,UK-CMD-EAF,East Africa Force,ground,UK,,,corps,Army,active,direct,umbrella,2,2,2,2,0,0,1940-06-10,1940-06-10,UC0913;UC0914,PE0827;PE0828,Douglas Povah Dickinson;Alan Gordon Cunningham
 OP-FRONT-OTHER,UK-CMD-SUDAN,Troops in the Sudan (headquarters group),ground,UK,,,other,Army,active,direct,umbrella,1,1,1,1,0,0,1940-06-01,1940-06-01,UC0910,PE0824,William Platt
-OP-FRONT-OTHER,UK-DIV-001SA,1st South African Division,ground,UK,,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1940-12-31,1940-12-31,UC0928,PE0845,G. L. Brink
 OP-FRONT-OTHER,UK-GAZELLE,Gazelle Force,ground,UK,,,brigade,Army,active,direct,umbrella,2,2,2,2,0,0,1941-01-24,1941-02-02,UC0920,PE0836,F. W. Messervy
 OP-FRONT-OTHER,UK-GIDEON,Gideon Force,ground,UK,,,brigade,Army,active,direct,umbrella,4,4,4,4,0,0,1941-02-19,1941-05-19,UC0926;UC0942,PE0843;PE0844,O. C. Wingate;J. E. H. Boustead
 OP-FRONT-OTHER,UK-INF-001AD,1st African Division (later 11th African Division),ground,UK,,,division,Army,active,direct,umbrella,3,3,3,3,0,0,1940-07-01,1941-04-06,UC0929,PE0846,H. E. de R. Wetherall
 OP-FRONT-OTHER,UK-INF-002AD,2nd African Division (later 12th African Division),ground,UK,,,division,Army,active,direct,umbrella,2,2,2,2,0,0,1940-07-01,1941-02-22,UC0940,PE0826,Alfred Reade Godwin-Austen
-OP-FRONT-OTHER,UK-INF-004ID,4th Indian Division,ground,UK,,,division,Army,active,direct,umbrella,2,2,2,2,0,0,1941-01-19,1941-03-27,UC0882;UC0883,PE0794;PE0795,Philip Neame;Noel Beresford-Peirse
-OP-FRONT-OTHER,UK-INF-005IB,5th Indian Infantry Brigade,ground,UK,,,brigade,Army,active,direct,umbrella,4,4,4,4,0,0,1941-01-27,1941-03-15,UC0898,PE0810,William Lloyd
-OP-FRONT-OTHER,UK-INF-005ID,5th Indian Division,ground,UK,,,division,Army,active,direct,umbrella,7,7,7,7,0,0,1940-08-02,1941-05-05,UC0936;UC0934,PE0855;PE0837,L. M. Heath;A. G. O. M. Mayne
-OP-FRONT-OTHER,UK-INF-007IB,7th Indian Infantry Brigade,ground,UK,,,brigade,Army,active,direct,umbrella,2,2,2,2,0,0,1941-03-01,1941-04-03,UC0941,PE0840,Briggs
-OP-FRONT-OTHER,UK-INF-009IB,9th Indian Infantry Brigade,ground,UK,,,brigade,Army,active,direct,umbrella,5,5,5,5,0,0,1941-01-31,1941-03-31,UC0921,PE0837,A. G. O. M. Mayne
-OP-FRONT-OTHER,UK-INF-010IB,10th Indian Infantry Brigade,ground,UK,,,brigade,Army,active,direct,umbrella,5,5,5,5,0,0,1941-01-22,1941-04-08,UC0922;UC0925,PE0838;PE0841,W. J. Slim;T. W. Rees
-OP-FRONT-OTHER,UK-INF-011IB,11th Indian Infantry Brigade,ground,UK,,,brigade,Army,active,direct,umbrella,5,5,5,5,0,0,1941-01-25,1941-03-15,UC0897,PE0809,Reginald Savory
-OP-FRONT-OTHER,UK-INF-029IB,29th Indian Infantry Brigade,ground,UK,,,brigade,Army,active,direct,umbrella,3,3,3,3,0,0,1941-02-01,1941-05-04,UC0923,PE0839,J. C. O. Marriott
-OP-FRONT-OTHER,UK-INF-BAL-4-10,4/10th Baluch Regiment,ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-17,1941-03-17,,,
 OP-FRONT-OTHER,UK-INF-BW-2,"2nd Battalion, The Black Watch",ground,UK,,,battalion,Army,active,direct,umbrella,5,5,5,5,0,0,1940-07-01,1940-08-17,,,
 OP-FRONT-OTHER,UK-INF-CAMH-2,"2nd Battalion, Queen's Own Cameron Highlanders",ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-02-03,1941-02-03,,,
-OP-FRONT-OTHER,UK-INF-DEOR-1,1st Duke of Edinburgh's Own Rifles,ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-04-19,1941-04-19,,,
 OP-FRONT-OTHER,UK-INF-ESS-1,"1st Battalion, The Essex Regiment",ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1940-06-01,1940-06-01,,,
 OP-FRONT-OTHER,UK-INF-ETH-2,2nd Ethiopian Battalion,ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-30,1940-11-30,,,
-OP-FRONT-OTHER,UK-INF-FFR-3-12,3/12th Frontier Force Regiment,ground,UK,,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1941-03-16,1941-05-10,,,
-OP-FRONT-OTHER,UK-INF-FFRIF-6-13,6/13th Frontier Force Rifles,ground,UK,,,battalion,Army,active,direct,umbrella,3,3,3,3,0,0,1941-03-17,1941-05-08,,,
-OP-FRONT-OTHER,UK-INF-GAR-3-18,3/18th Royal Garhwal Rifles,ground,UK,,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1941-03-17,1941-05-03,,,
 OP-FRONT-OTHER,UK-INF-HLI-2,"2nd Battalion, The Highland Light Infantry",ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-15,1941-03-15,,,
 OP-FRONT-OTHER,UK-INF-KAR-1,"1st Battalion, King's African Rifles",ground,UK,,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1940-07-01,1940-07-10,,,
 OP-FRONT-OTHER,UK-INF-KAR-2,"2nd Battalion, King's African Rifles",ground,UK,,,battalion,Army,active,direct,umbrella,4,4,4,4,0,0,1940-08-01,1940-08-15,,,
 OP-FRONT-OTHER,UK-INF-KAR-5,5th King's African Rifles,ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-31,1941-03-31,,,
-OP-FRONT-OTHER,UK-INF-MAH-2-5,2/5th Mahratta Light Infantry,ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-15,1941-03-15,,,
-OP-FRONT-OTHER,UK-INF-MAH-3-5,3/5th Mahratta Light Infantry,ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-16,1941-03-16,,,
-OP-FRONT-OTHER,UK-INF-NMR-1,1st Natal Mounted Rifles,ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-01-06,1941-01-06,,,
 OP-FRONT-OTHER,UK-INF-NRR-1,"1st Battalion, Northern Rhodesia Regiment",ground,UK,,,battalion,Army,active,direct,umbrella,4,4,4,4,0,0,1940-08-01,1940-08-15,,,
-OP-FRONT-OTHER,UK-INF-PUN-1-2,1/2nd Punjab Regiment,ground,UK,,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1940-08-01,1940-08-15,,,
-OP-FRONT-OTHER,UK-INF-PUN-3-1,3/1st Punjab Regiment,ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-02-03,1941-02-03,,,
-OP-FRONT-OTHER,UK-INF-PUN-3-14,3/14th Punjab Regiment,ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-02-03,1941-02-03,,,
-OP-FRONT-OTHER,UK-INF-PUN-3-15,3/15th Punjab Regiment,ground,UK,,,battalion,Army,active,direct,umbrella,3,3,3,3,0,0,1940-08-01,1940-08-12,,,
-OP-FRONT-OTHER,UK-INF-PUN-3-2,3/2nd Punjab Regiment,ground,UK,,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1941-03-17,1941-05-04,,,
 OP-FRONT-OTHER,UK-INF-RF-1,"1st Battalion, Royal Fusiliers",ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-02-08,1941-02-08,,,
-OP-FRONT-OTHER,UK-INF-RNC-1,1st Royal Natal Carbineers,ground,UK,,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1941-02-17,1941-04-22,,,
-OP-FRONT-OTHER,UK-INF-RR-1-6,1/6th Rajputana Rifles,ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-02-03,1941-02-03,,,
-OP-FRONT-OTHER,UK-INF-RR-4-6,4/6th Rajputana Rifles,ground,UK,,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1941-02-08,1941-02-10,,,
-OP-FRONT-OTHER,UK-INF-SIKH-4-11,4/11th Sikhs,ground,UK,,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1941-02-08,1941-02-10,,,
-OP-FRONT-OTHER,UK-INF-TS-1,1st Transvaal Scottish,ground,UK,,,battalion,Army,active,direct,umbrella,3,3,3,3,0,0,1941-02-18,1941-04-22,,,
 OP-FRONT-OTHER,UK-INF-WOR-1,"1st Battalion, The Worcestershire Regiment",ground,UK,,,battalion,Army,active,direct,umbrella,3,3,3,3,0,0,1940-06-01,1941-05-05,,,
 OP-FRONT-OTHER,UK-INF-WYR-2,"2nd Battalion, The West Yorkshire Regiment",ground,UK,,,battalion,Army,active,direct,umbrella,3,3,3,3,0,0,1940-06-01,1941-03-16,,,
 OP-FRONT-OTHER,UK-RA-EALB-1,1st East African Light Battery,ground,UK,,,company,Army,active,direct,umbrella,2,2,2,2,0,0,1940-08-01,1940-08-12,,,

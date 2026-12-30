@@ -961,11 +961,11 @@ def scenario_25_brigades_batch_3_german():
 BATCH35 = lambda c: len(c['claim_id']) == 5 and 'C2031' <= c['claim_id'] <= 'C2058'   # 4-digit ids only: from C20310 on, 5-digit ids sort inside this string range   # source fixes from de Lattre and Ellis (scenario 35) count only in their own scenario
 BATCH36 = lambda c: len(c['claim_id']) == 5 and 'C2060' <= c['claim_id'] <= 'C2077'   # 4-digit ids only: from C20600 on, 5-digit ids sort inside this string range   # FMS B-466 batch (scenario 36) counts only in its own scenario
 BATCH37 = lambda c: len(c['claim_id']) == 5 and 'C2078' <= c['claim_id'] <= 'C2115'   # 4-digit ids only: from C20780 on, 5-digit ids sort inside this string range   # FMS 19th Army batch (scenario 37) counts only in its own scenario
-BATCH38 = lambda c: 'C2116' <= c['claim_id'] <= 'C2126'   # FMS B-703 Army Group G batch (scenario 38) counts only in its own scenario
-BATCH39 = lambda c: 'C2127' <= c['claim_id'] <= 'C2134'   # FMS B-811 Fifteenth Army batch (scenario 39) counts only in its own scenario
-BATCH40 = lambda c: 'C2135' <= c['claim_id'] <= 'C2136'   # FMS B-701 Army Group B batch (scenario 40) counts only in its own scenario
+BATCH38 = lambda c: len(c['claim_id']) == 5 and 'C2116' <= c['claim_id'] <= 'C2126'   # 4-digit ids only: from C21160 on, 5-digit ids sort inside this string range   # FMS B-703 Army Group G batch (scenario 38) counts only in its own scenario
+BATCH39 = lambda c: len(c['claim_id']) == 5 and 'C2127' <= c['claim_id'] <= 'C2134'   # 4-digit ids only: from C21270 on, 5-digit ids sort inside this string range   # FMS B-811 Fifteenth Army batch (scenario 39) counts only in its own scenario
+BATCH40 = lambda c: len(c['claim_id']) == 5 and 'C2135' <= c['claim_id'] <= 'C2136'   # 4-digit ids only: from C21350 on, 5-digit ids sort inside this string range   # FMS B-701 Army Group B batch (scenario 40) counts only in its own scenario
 OHP2 = lambda c: 'C2160' <= c['claim_id'] <= 'C2163' or 'official-history pass 2' in c['notes']   # official-history pass 2 (scenario 42) counts only in its own scenario
-BATCH41 = lambda c: 'C2137' <= c['claim_id'] <= 'C2159'   # FMS B-078 Army Group G Lorraine and Vosges batch (scenario 41) counts only in its own scenario
+BATCH41 = lambda c: len(c['claim_id']) == 5 and 'C2137' <= c['claim_id'] <= 'C2159'   # 4-digit ids only: from C21370 on, 5-digit ids sort inside this string range   # FMS B-078 Army Group G Lorraine and Vosges batch (scenario 41) counts only in its own scenario
 BATCH43 = lambda c: 'C2164' <= c['claim_id'] <= 'C2178'   # FMS B-475 German batch (scenario 43) counts only in its own scenario
 BATCH44 = lambda c: 'C2179' <= c['claim_id'] <= 'C2191'   # FMS B-235 German batch (scenario 44) counts only in its own scenario
 BATCH45 = lambda c: 'C2192' <= c['claim_id'] <= 'C2202'   # FMS B-179 German batch (scenario 45) counts only in its own scenario
@@ -7821,7 +7821,11 @@ def scenario_341_operation_places_mortain():
     expect(s + ': all four preferred Mortain claims sit at PL0236',
            (len(mort), {c['place_id'] for c in mort}),
            (4, {'PL0236'}))
-    for oid in ('OP-FRONT-NORTH-AFRICA', 'OP-FRONT-BALKANS'):
+    # Changed 30 December 2026 (Playfair vol. I claims, build refresh): OP-FRONT-BALKANS taken out of this empty-front check; old expected extent_quality none, claims_direct 0 and no participation rows, new values broad, 15 and participation rows present, reason: chunk 5 added the 15 Italo-Greek war claims (C21417-C21431, 28 October 1940 to 4 March 1941, 8 units) on the Balkans front.
+    expect(s + ': OP-FRONT-BALKANS has participation rows and extent_quality broad from the 15 Italo-Greek war claims',
+           (build['OP-FRONT-BALKANS']['extent_quality'], build['OP-FRONT-BALKANS']['claims_direct'], any(r['operation_id'] == 'OP-FRONT-BALKANS' for r in ou)),
+           ('broad', '15', True))
+    for oid in ('OP-FRONT-NORTH-AFRICA',):
         expect(s + ': %s has no participation rows and extent_quality none' % oid,
                (build[oid]['extent_quality'], build[oid]['claims_direct'], any(r['operation_id'] == oid for r in ou)),
                ('none', '0', False))

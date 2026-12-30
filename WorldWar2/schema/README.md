@@ -469,6 +469,15 @@ Lookup table, hand-maintained, sorted by `code`. It is the single list of nation
 
 How the former spellings map: the unit id prefix is `GER`, the nationality value is `Germany` (units, claims, folder `germany`) and the operation scope is now also `Germany` (it was `German`); "German" is only the adjective in names. The three `Allied` units (AFHQ, SHAEF, First Allied Airborne Army) keep the explicit value `Allied` of kind `multinational`: no source in the table says which nation staffed them, so no nationality was assigned.
 
+## Nationality of Commonwealth and colonial units (Scott, 30 Dec 2026)
+
+- Commonwealth and colonial units take the nationality of the country or colony they were raised in, under wartime polity names. Examples: `IND` India, `SAF` South Africa, `NGA` Nigeria, `GCO` Gold Coast, `NYA` Nyasaland, `KEN` Kenya, `SDN` Sudan, `BSO` British Somaliland, `NRH` Northern Rhodesia, `ETH` Ethiopia.
+- Mixed formations (for example the 11th and 12th African Divisions, the East African brigades, Gazelle Force and Gideon Force), British headquarters groups and units whose origin is not stated stay `UK`.
+- A new nation gets a three-letter code in `data/nationalities.csv`. The unit id starts with that code, and the claims folder is the nationality name in lower case (for example `data/claims/south africa`, `data/claims/northern rhodesia`).
+- Codes added on the branch `playfair-vol1-claims`: `NGA`, `GCO`, `NYA`, `KEN`, `SDN`, `BSO`, `NRH`. `IND`, `SAF` and `ETH` already existed.
+- Each new nation needs a row in `data/nation_allegiance.csv`. The Allied rows for the colonial nations copy the UK dates (1939-09-03 to 1945-09-02), are not separately sourced, and are open for sourcing later. The 2nd Ethiopian Battalion (`ETH-INF-ETH-2`) has an Allied override in `data/unit_allegiance_overrides.csv` for 1940-11-30 to 1941-02-03, because the Ethiopia row starts on 1941-02-04.
+- Standing rule 32 in `docs/HANDOFF.md`.
+
 ## Foreign keys
 
 The references between tables are declared as `foreignKeys` (Frictionless Table Schema style) in `claims.schema.json`, `units.schema.json` and `relations.schema.json`, and enforced by `scripts/validate.py` (a blank value is allowed; a `separator` marks a column that holds a list of keys; `alsoAllowed` names accepted extra values):

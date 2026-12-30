@@ -1,3 +1,19 @@
+## 30 December 2026 — Greek abridged history (R2372) claims, chunk 3: completion pass, chapters 1-4 (branch greek-abridged-claims)
+
+**Counts, chunk 3.** 213 claims citing R2372 (Greece 182, Italy 31), C21608-C21820; 30 units; 3 places PL7201-PL7203 (PL7200 was a duplicate of Arta and was not kept); 14 command relations CR5298-CR5311; 20 losses and captures LC2649-LC2668; 5 events EV0317-EV0321; 2 strength rows STR0065-STR0066; 2 people PE0916-PE0917; 4 tenures UC1003-UC1006.
+
+**EFAS.** The A' Army Corps and the B' Army Corps are placed under the Epirus Field Army Section from 14 February 1941. CR5298 (A' Army Corps) is evidenced by the corps claim C21608. CR5299 (B' Army Corps) is evidenced by the corps claim C21609. Both evidence claims belong to the corps.
+
+**Annotations.**
+- Eve-of-war Italian dispositions whose text says 27 October 1940 are dated 1940-10-28, because the Balkans theater accepts no claim before that day. Old value of the date: 27 October 1940. New value: 1940-10-28. Reason: theater date floor.
+- C21750, IT-DIV-019 on 28 October 1940, was dropped: old value a new row, new value none; reason: same unit, date and event type as C21444. Later claim ids were closed up, so the chunk 3 claims run C21608-C21820 with no gaps.
+- Duplicate rows dropped earlier in this pass, before the ids were closed up: GRE-INF-005D 13 November 1940 (existing C21535), GRE-EVZ-039 29 October 1940 (existing C21480), GRE-DET-METSOVON 29 October 1940 (existing C21499), and GRE-INF-008D 30 November 1940 (existing C21645).
+- End-of-December 1940 placements of the Acqui, Giulia and Bari Divisions opposite the B' Army Corps (C21784-C21786) are dated 1940-12-31. Old value: "end of December 1940". New value: 1940-12-31. Reason: the text gives no day.
+- LC2668, Italian losses 9-26 March 1941: the source gives over 11,800 killed and wounded together. Entered under killed, count 11800, as a lower bound. Old value: none. New value: this row.
+- CR5311, Combat Team of the A' Army Corps assigned to the A' Army Corps: valid_from set to 1940-12-08, the date of evidence claim C21814. The note says the team was at Kakavia from 5 December.
+
+**Not changed.** The held pre-war rows stay outside the repo. The Balkans date floor is unchanged. No new conflict group.
+
 ## 30 December 2026 — Greek abridged history (R2372) claims, chunk 2: chapters 3-4, 14 November 1940 to 26 March 1941 (branch greek-abridged-claims)
 
 **Renumbering.** Chunk 1 claim ids were unpublished. They were renumbered to run contiguously from C21435: old C21500-C21630 with gaps became C21435-C21545. Every reference to those ids in the data tables, the chunk 1 checklist and this changelog was updated. Command relations were renumbered to CR5259-CR5286 with no gaps. The mapping is kept outside the repo.

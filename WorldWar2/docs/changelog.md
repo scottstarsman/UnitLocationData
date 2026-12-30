@@ -1,3 +1,25 @@
+## 30 December 2026 — Playfair, *The Mediterranean and Middle East*, vol. I (R2371) claims, chunk 4: review fixes and remaining East Africa 1941 items (branch playfair-vol1-claims)
+
+**Review fixes.**
+- `PL7054` Aden, country: old value `SA`, new value `YE`; reason: `SA` is Saudi Arabia, and Aden is in Yemen. `YE` was not in the country vocabulary, so it was added to `schema/vocabularies.json`, as the vocabulary note allows when a place in a new country is added. The country column is required, so it cannot be left blank.
+- Commanders that chunk 3 set to unknown, restored where Playfair names the commander of the claim unit (old value unknown): `C21331` Brig. F. L. A. Buchanan (new tenure `UC0937`), `C21334` Brig. B. F. Armstrong (`UC0938`), `C21332` Brig. W. Owen (`UC0939`), `C21349` Maj-Gen A. R. Godwin-Austen (`UC0940`), `C21282` and `C21311` Maj-Gen L. M. Heath (`UC0936`), `C21310` Brig. Briggs (`UC0941`), `C21367` Lt-Col J. E. H. Boustead (`UC0942`). Reason: the source names the commander, and each claim is now linked to a tenure.
+- `C21328` (Admiral Bonetti) and `C21321` (Lt-Col B. C. Fletcher): commander column stays unknown, and the name is kept in the claim note; reason: Bonetti commanded at Massawa, not the Italian forces in East Africa as a whole, and Fletcher commanded Fletcher Force, not the 4th Royal Tank Regiment.
+
+**New rows.**
+- **32 new claims `C21385`-`C21416`** (old value none, new value these rows): battalions of the 11th, 5th, 9th and 29th Indian Infantry Brigades at Keren and Amba Alagi; the 13th and 14th Colonial Brigades; Torelli's and Natale's brigades in Gojjam; four Map 28 arrows at confidence 0.3, marked "from map, approximate".
+- **13 new units**: nine Indian battalions, `IT-BDE-COL-13`, `IT-BDE-COL-14`, `IT-BDE-TORELLI`, `IT-BDE-NATALE`.
+- **2 new places**: `PL7110` Dangila, `PL7111` Addis Derra, both placed approximately and inferred.
+- **15 new command relations `CR5239`-`CR5253`**, with evidence links.
+- **2 new loss rows `LC2603`-`LC2604`** (Acqua Col casualties).
+- **11 new people `PE0855`-`PE0865`**: Heath, Buchanan, Armstrong, Owen, and the Italian commanders Lorenzini, Volpini, Pinna, Pesenti, Natale, Torelli and Maraventano.
+- **10 new tenures `UC0936`-`UC0945`**, **4 new activities `PA0031`-`PA0034`**.
+
+**Inferred values.** Tenure starts are the first dated mention, annotated in the tenure note. `UC0936` end: old value none, new value 1941-04-15, inferred, reason: Mayne replaced Heath and his tenure starts then. `UC0944` end: old value none, new value 1941-04-04, inferred, reason: Maraventano replaced Natale. Dates and places not stated are annotated in the claim notes.
+
+**Symbol change.** `data/sidc_function_map.csv`: new rule `GI05` (infantry: Sikhs), old value none; reason: `UK-INF-SIKH-4-11` fell through to GZ99.
+
+**Left out.** Positions from Maps 25, 26, 27, 29 and 30, which show no unit symbols (Map 28 arrows entered); the Italo-Greek war; the chronology and appendices.
+
 ## 30 December 2026 — Playfair, *The Mediterranean and Middle East*, vol. I (R2371) claims, chunk 3: East Africa 1941, chapters XXI-XXIII (branch playfair-vol1-claims)
 
 **Scope.** Third chunk of claims from the private reading notes of Playfair vol. I: East Africa in 1941, chapters XXI-XXIII (pp. 391-451). Platt's advance from Kassala to Keren, Asmara and Massawa; Cunningham's advance from Kismayu through Mogadishu and Harar to Addis Ababa; the British Somaliland landing; Gideon Force in Gojjam; the southern Ethiopian operations of the 1st South African Division; Amba Alagi. The notes stay outside the repo. `build/` was not rebuilt.

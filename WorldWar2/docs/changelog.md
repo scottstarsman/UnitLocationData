@@ -1,3 +1,13 @@
+## 30 December 2026 — Playfair vol. I naval and air claims, No. 237 (Rhodesian) Squadron to Southern Rhodesia (branch playfair-vol1-naval-air)
+
+Scott, 30 Dec 2026, 4:58 PM ET: No. 237 (Rhodesian) Squadron gets its own Southern Rhodesia nationality code under rule 32.
+
+- Vocabulary `data/nationalities.csv`: new nationality `SRH` Southern Rhodesia (folder `southern rhodesia`), following the pattern of `NRH`, `IND` and `SAF`. Old value none. New value this row.
+- `data/nation_allegiance.csv`: new Allied row for `SRH`, 1939-09-03 to 1945-09-02, copied from the UK dates, citing R2371 and marked as not separately sourced, as for the other colonial nations. Old value none. New value this row.
+- Unit id `UK-SQN-237` renamed `SRH-SQN-237`. Nationality old value `UK`, new value `Southern Rhodesia`. Claims file moved from `data/claims/uk/UK-SQN-237.csv` to `data/claims/southern rhodesia/SRH-SQN-237.csv`. The unit was new on this branch, so no published id changed.
+- Rows touched: 1 unit row; 1 claim (`C22108`); 1 command relation (`CR5510`, subject old value `UK-SQN-237`, new value `SRH-SQN-237`). Each carries a Review sentence with the old value, the new value and the reason. The earlier unit note "Nationality UK: no Southern Rhodesia code exists; open for Scott." was removed because the point is now decided.
+- No map-symbol rule was needed: the symbol checks passed without one.
+
 ## 30 December 2026 — Playfair vol. I naval and air claims, build refresh (branch playfair-vol1-naval-air)
 
 `build/`, `data/references.csv`, `docs/coverage.md` and `docs/review/` regenerated once with `python3 scripts/review_sample.py`, `python3 scripts/build.py` and `python3 scripts/build_references.py` for the commits `14273792`, `bd9b5df8` and `b18b7ff1`. No data changed in this commit. `data/references.csv` R2371: old claim count 386, new value 704, reason: the 318 naval and air claims cite R2371. Nothing pushed.

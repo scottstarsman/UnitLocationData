@@ -76,6 +76,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | Netherlands | battalion | 0 | 0 | 6 | 6 | 3 | 7 |
 | ground | Netherlands | other | 1 | 0 | 0 | 1 | 1 | 0 |
 | ground | Nigeria | brigade | 0 | 0 | 2 | 2 | 0 | 7 |
+| ground | Northern Rhodesia | battalion | 0 | 0 | 1 | 1 | 0 | 4 |
 | ground | Nyasaland | battalion | 0 | 0 | 2 | 2 | 0 | 6 |
 | ground | Poland | army | 0 | 0 | 14 | 14 | 0 | 75 |
 | ground | Poland | division | 0 | 0 | 30 | 30 | 1 | 252 |
@@ -105,7 +106,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | UK | division | 0 | 0 | 24 | 24 | 7 | 1223 |
 | ground | UK | brigade | 0 | 0 | 74 | 74 | 7 | 461 |
 | ground | UK | regiment/battle_group | 0 | 0 | 75 | 75 | 0 | 145 |
-| ground | UK | battalion | 0 | 0 | 155 | 155 | 0 | 394 |
+| ground | UK | battalion | 0 | 0 | 154 | 154 | 0 | 390 |
 | ground | UK | company | 0 | 0 | 69 | 69 | 0 | 80 |
 | ground | UK | other | 2 | 0 | 4 | 6 | 0 | 9 |
 | ground | US | army_group | 0 | 0 | 2 | 2 | 2 | 36 |

@@ -96,10 +96,10 @@ Computed from the data by `python scripts/review_sample.py --counts`; the block 
 | deferred relations (`docs/deferred_relations.md`, ids D01 onward) | 9 |
 | references (`data/references.csv`, generated) | 2361, of which 1834 cited by at least one claim (the others are cited by units or operations) |
 | claim-reference roles (`data/claim_reference_roles.csv`) | 82 |
-| nationalities / retired claim ids / claim-key exceptions | 49 / 30 / 848 |
+| nationalities / retired claim ids / claim-key exceptions | 50 / 30 / 848 |
 | controlled vocabularies in `schema/vocabularies.json` | 74 |
 
-Claims by nationality: US 7749, Germany 6511, UK 4004, Canada 910, Soviet Union 583, France 469, Poland 466, Japan 242, Italy 93, India 66, Netherlands 60, Belgium 51, Australia 46, Czechoslovakia 28, South Africa 26, Norway 19, Greece 11, Switzerland 11, New Zealand 9, Nigeria 7, Sudan 7, Gold Coast 6, Nyasaland 6, Slovakia 5, British Somaliland 2, Allied 1, Ethiopia 1, Kenya 1.
+Claims by nationality: US 7749, Germany 6511, UK 4000, Canada 910, Soviet Union 583, France 469, Poland 466, Japan 242, Italy 93, India 66, Netherlands 60, Belgium 51, Australia 46, Czechoslovakia 28, South Africa 26, Norway 19, Greece 11, Switzerland 11, New Zealand 9, Nigeria 7, Sudan 7, Gold Coast 6, Nyasaland 6, Slovakia 5, Northern Rhodesia 4, British Somaliland 2, Allied 1, Ethiopia 1, Kenya 1.
 
 Claims by echelon: division 9786, corps 2358, battalion 1559, regiment/battle_group 1510, air_squadron 1351, brigade 1060, army 935, naval_unit 752, air_group 628, naval_division 340, air_flight 301, company 252, army_group 167, air_wing 165, other 68, naval_squadron 52, task_group 36, air_division 31, air_force 14, air_corps 13, task_force 10, fleet 2.
 

@@ -1,3 +1,9 @@
+## 30 December 2026 — Playfair, *The Mediterranean and Middle East*, vol. I (R2371) claims, nationality fix for the 1st Northern Rhodesia Regiment (branch playfair-vol1-claims)
+
+- `UK-INF-NRR-1` to `NRH-INF-NRR-1`, 1st Battalion, Northern Rhodesia Regiment; nationality old value `UK`, new value `Northern Rhodesia`; claims moved from `data/claims/uk` to `data/claims/northern rhodesia`. Reason: Scott, 30 Dec 2026: colonial units get their own nationality where clear; mixed formations stay UK; wartime polity names. The approved list was only examples, and the rule covers this unit because its origin is clear.
+- Vocabulary: new nationality `NRH` Northern Rhodesia (folder `northern rhodesia`), old value none. `data/nation_allegiance.csv`: new Allied row for `NRH`, 1939-09-03 to 1945-09-02, as for the UK; side taken from the UK row, no separate declaration source read. Old value none. Reason: Scott, 30 Dec 2026: colonial units get their own nationality where clear; mixed formations stay UK; wartime polity names.
+- Rows touched: 1 unit row; 4 claims; 1 command relation (`CR5170`); 1 relation evidence link. Each carries the note "Review: nationality change; unit id old value `UK-INF-NRR-1`, new value `NRH-INF-NRR-1`; reason: ...".
+
 ## 30 December 2026 — Playfair, *The Mediterranean and Middle East*, vol. I (R2371) claims, colonial nationality fix: side of the 2nd Ethiopian Battalion (branch playfair-vol1-claims)
 
 - `data/unit_allegiance_overrides.csv`: new row `ETH-INF-ETH-2`, Allied, 1940-11-30 to 1941-02-03. Old value none. Reason: Scott, 30 Dec 2026: colonial units get their own nationality where clear; mixed formations stay UK; wartime polity names. The Ethiopia allegiance row starts on 1941-02-04, so claim `C21382` of 1940-11-30 had no side and the symbol check failed. The battalion was raised and led by the British and fought with Gideon Force on the Allied side (p. 404).

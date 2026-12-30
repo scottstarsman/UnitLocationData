@@ -1,3 +1,7 @@
+## 30 December 2026 — Playfair vol. I naval and air claims, side of the Vichy ships from 25 June 1940 (branch playfair-vol1-naval-air)
+
+- `data/unit_allegiance_overrides.csv`: nine new rows, one for each Vichy unit of this branch (`VIC-AV-COMMANDANT-TESTE`, `VIC-BB-BRETAGNE`, `VIC-BB-JEAN-BART`, `VIC-BB-PROVENCE`, `VIC-BB-RICHELIEU`, `VIC-BC-DUNKERQUE`, `VIC-BC-STRASBOURG`, `VIC-DD-MOGADOR`, `VIC-FORCE-X`): side `neutral`, 1940-06-25 to 1940-07-09, citing R2371. Side old value none, new value neutral for those days. Reason: the Vichy allegiance row starts on 10 July 1940, so the eleven Vichy claims dated 3-8 July 1940 had no side, and the symbol check (scenario 338) failed. The side is carried back to 25 June 1940, the date Scott gave for French ships becoming Vichy. The published Vichy allegiance row is unchanged.
+
 ## 30 December 2026 — Playfair vol. I naval and air claims, the four ships left out (branch playfair-vol1-naval-air)
 
 Scott, 30 Dec 2026, 4:58 PM ET: enter Richelieu at Dakar, Jean Bart at Casablanca, Furious at Takoradi and the repair ship Resource, and add those places.

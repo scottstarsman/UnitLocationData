@@ -8,8 +8,8 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 |---|---:|---:|---:|---:|---:|---:|
 | ground | 39 | 2 | 2307 | 2348 | 288 | 18149 |
 | air | 20 | 0 | 1426 | 1446 | 608 | 2611 |
-| naval | 62 | 0 | 1083 | 1145 | 343 | 1426 |
-| **All** | **121** | **2** | **4816** | **4939** | **1239** | **22186** |
+| naval | 62 | 0 | 1088 | 1150 | 343 | 1431 |
+| **All** | **121** | **2** | **4821** | **4944** | **1239** | **22191** |
 
 | Domain | Nationality | Echelon | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---|---|---:|---:|---:|---:|---:|---:|
@@ -148,11 +148,12 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | air | Poland | air_wing | 0 | 0 | 2 | 2 | 0 | 3 |
 | air | Poland | air_squadron | 0 | 0 | 12 | 12 | 0 | 29 |
 | air | South Africa | air_squadron | 0 | 0 | 8 | 8 | 0 | 8 |
+| air | Southern Rhodesia | air_squadron | 0 | 0 | 1 | 1 | 0 | 1 |
 | air | UK | air_division | 0 | 0 | 2 | 2 | 0 | 2 |
 | air | UK | air_group | 0 | 0 | 38 | 38 | 32 | 78 |
 | air | UK | air_force | 0 | 0 | 6 | 6 | 2 | 6 |
 | air | UK | air_flight | 0 | 0 | 268 | 268 | 0 | 302 |
-| air | UK | air_squadron | 0 | 0 | 253 | 253 | 7 | 521 |
+| air | UK | air_squadron | 0 | 0 | 252 | 252 | 7 | 520 |
 | air | UK | air_wing | 0 | 0 | 24 | 24 | 21 | 34 |
 | air | US | other | 0 | 0 | 1 | 1 | 1 | 1 |
 | air | US | air_division | 2 | 0 | 11 | 13 | 10 | 20 |
@@ -163,8 +164,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | naval | Australia | naval_unit | 0 | 0 | 10 | 10 | 0 | 14 |
 | naval | Canada | naval_unit | 0 | 0 | 17 | 17 | 17 | 18 |
 | naval | Canada | naval_division | 1 | 0 | 5 | 6 | 0 | 6 |
-| naval | France | naval_unit | 0 | 0 | 17 | 17 | 9 | 20 |
-| naval | France | task_group | 0 | 0 | 1 | 1 | 0 | 1 |
+| naval | France | naval_unit | 0 | 0 | 12 | 12 | 9 | 13 |
 | naval | France | fleet | 0 | 0 | 1 | 1 | 0 | 1 |
 | naval | Germany | other | 0 | 0 | 1 | 1 | 0 | 1 |
 | naval | Germany | naval_division | 0 | 0 | 51 | 51 | 0 | 54 |
@@ -185,7 +185,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | naval | Poland | other | 0 | 0 | 1 | 1 | 0 | 1 |
 | naval | Poland | naval_unit | 0 | 0 | 14 | 14 | 5 | 18 |
 | naval | UK | task_group | 8 | 0 | 17 | 25 | 0 | 17 |
-| naval | UK | naval_unit | 0 | 0 | 282 | 282 | 179 | 374 |
+| naval | UK | naval_unit | 0 | 0 | 284 | 284 | 179 | 376 |
 | naval | UK | naval_division | 27 | 0 | 242 | 269 | 0 | 243 |
 | naval | UK | naval_squadron | 0 | 0 | 36 | 36 | 0 | 36 |
 | naval | UK | task_force | 0 | 0 | 1 | 1 | 0 | 10 |
@@ -195,7 +195,9 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | naval | US | naval_division | 0 | 0 | 21 | 21 | 0 | 21 |
 | naval | US | task_force | 0 | 0 | 6 | 6 | 0 | 10 |
 | naval | US | task_group | 14 | 0 | 14 | 28 | 0 | 15 |
-| **All** | | | **121** | **2** | **4816** | **4939** | **1239** | **22186** |
+| naval | Vichy France | naval_unit | 0 | 0 | 8 | 8 | 0 | 10 |
+| naval | Vichy France | task_group | 0 | 0 | 1 | 1 | 0 | 1 |
+| **All** | | | **121** | **2** | **4821** | **4944** | **1239** | **22191** |
 
 ## Operations
 
@@ -203,22 +205,22 @@ Generated from `data/operations.csv` and every claim's `operation_id` (all domai
 
 | op_type | Operation rows | Rows used by a claim | Claims whose operation_id is of this type |
 |---|---:|---:|---:|
-| umbrella | 15 | 11 | 2412 |
+| umbrella | 15 | 11 | 2417 |
 | campaign | 13 | 13 | 15647 |
 | operation | 34 | 34 | 2941 |
 | battle | 27 | 27 | 779 |
 | phase | 8 | 7 | 407 |
-| **All** | **97** | **92** | **22186** |
+| **All** | **97** | **92** | **22191** |
 
-Derived extent quality (preferred coordinates, headquarters rows and points 200 km from the median excluded): focal 60, compact 5, broad 25, none 7. A map pin (`primary_place_id`) is a sourced place, not this centroid.
+Derived extent quality (preferred coordinates, headquarters rows and points 200 km from the median excluded): focal 60, compact 5, broad 24, none 8. A map pin (`primary_place_id`) is a sourced place, not this centroid.
 
 ## Places
 
-Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (aliases, claim and unit counts, first and last claim date) is in `build/places.csv`; `build/places.geojson` has one point per place. 7226 places and 2567 alias names for 22186 claims (all domains; claims_ground / claims_air / claims_naval are on each place row).
+Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (aliases, claim and unit counts, first and last claim date) is in `build/places.csv`; `build/places.geojson` has one point per place. 7230 places and 2567 alias names for 22191 claims (all domains; claims_ground / claims_air / claims_naval are on each place row).
 
 | kind | Places | Claims |
 |---|---:|---:|
-| point | 6980 | 20790 |
+| point | 6984 | 20795 |
 | area | 144 | 1129 |
 | line | 29 | 70 |
 | sea_position | 73 | 197 |
@@ -238,7 +240,7 @@ Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (a
 | Albania (AL) | 28 | 250 |
 | Belarus (BY) | 85 | 178 |
 | Libya (LY) | 37 | 136 |
-| Egypt (EG) | 27 | 101 |
+| Egypt (EG) | 28 | 102 |
 | Eritrea (ER) | 16 | 80 |
 | Somalia (SO) | 24 | 77 |
 | Italy (IT) | 22 | 66 |
@@ -262,11 +264,14 @@ Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (a
 | Norway (NO) | 2 | 4 |
 | Saudi Arabia (SA) | 1 | 3 |
 | Denmark (DK) | 1 | 2 |
+| Morocco (MA) | 1 | 2 |
 | Portugal (PT) | 1 | 2 |
 | Turkey (TR) | 1 | 2 |
+| Ghana (GH) | 1 | 1 |
 | Hungary (HU) | 1 | 1 |
 | Isle of Man (IM) | 1 | 1 |
 | Latvia (LV) | 1 | 1 |
 | North Macedonia (MK) | 1 | 1 |
 | New Caledonia (NC) | 2 | 1 |
+| Senegal (SN) | 1 | 1 |
 | Israel (IL) | 1 | 0 |

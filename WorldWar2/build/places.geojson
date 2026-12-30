@@ -166198,6 +166198,98 @@
     "claims_air": 0,
     "claims_naval": 2
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.4677,
+     14.7167
+    ]
+   },
+   "properties": {
+    "place_id": "PL7267",
+    "name": "Dakar",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "SN",
+    "region": "Senegal",
+    "claims_count": 1,
+    "claims_ground": 0,
+    "claims_air": 0,
+    "claims_naval": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.5898,
+     33.5731
+    ]
+   },
+   "properties": {
+    "place_id": "PL7268",
+    "name": "Casablanca",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "MA",
+    "region": "Morocco",
+    "claims_count": 2,
+    "claims_ground": 0,
+    "claims_air": 0,
+    "claims_naval": 2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.7554,
+     4.8845
+    ]
+   },
+   "properties": {
+    "place_id": "PL7269",
+    "name": "Takoradi",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 5,
+    "country": "GH",
+    "region": "Gold Coast",
+    "claims_count": 1,
+    "claims_ground": 0,
+    "claims_air": 0,
+    "claims_naval": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.8667,
+     31.1833
+    ]
+   },
+   "properties": {
+    "place_id": "PL7270",
+    "name": "Gabbary, Alexandria",
+    "alt_names": null,
+    "kind": "point",
+    "precision_km": 3,
+    "country": "EG",
+    "region": "Egypt",
+    "claims_count": 1,
+    "claims_ground": 0,
+    "claims_air": 0,
+    "claims_naval": 1
+   }
   }
  ]
 }

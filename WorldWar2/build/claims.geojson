@@ -19156,6 +19156,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     29.8667,
+     31.1833
+    ]
+   },
+   "properties": {
+    "claim_id": "C22235",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "UK-AUX-RESOURCE",
+    "unit_name": "HMS Resource",
+    "nationality": "UK",
+    "domain": "naval",
+    "theater": "mediterranean",
+    "sub_theater": "north_africa",
+    "echelon": "naval_unit",
+    "branch": "Navy",
+    "date": "1939-09-03",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL7270",
+    "location_name": "Gabbary, Alexandria",
+    "location_represents": "main_body",
+    "precision_km": 3,
+    "confidence": 0.3,
+    "event_type": "hq_observation",
+    "current_activity": "Repair ship Resource, named with Gabbary dock in the account of the Alexandria naval base",
+    "operation_id": "OP-FRONT-MEDITERRANEAN",
+    "operation": "Mediterranean and Italy",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": null,
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1939-09-03",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2371",
+    "source_locator": "R2371: p. 75",
+    "sidc": "10033000001210000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      20.0167,
      49.4667
     ]
@@ -113056,6 +113106,56 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -7.5898,
+     33.5731
+    ]
+   },
+   "properties": {
+    "claim_id": "C22231",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "FR-BB-RICHELIEU",
+    "unit_name": "Richelieu",
+    "nationality": "France",
+    "domain": "naval",
+    "theater": "mediterranean",
+    "sub_theater": "north_africa",
+    "echelon": "naval_unit",
+    "branch": "Navy",
+    "date": "1940-06-18",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL7268",
+    "location_name": "Casablanca",
+    "location_represents": "main_body",
+    "precision_km": 5,
+    "confidence": 0.7,
+    "event_type": "relocation",
+    "current_activity": "Richelieu sailed from Brest to Casablanca on 18 June 1940",
+    "operation_id": "OP-FRONT-MEDITERRANEAN",
+    "operation": "Mediterranean and Italy",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Mediterranean",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-06-18",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2371",
+    "source_locator": "R2371: p. 130",
+    "sidc": "10033000001202010000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      7.5865,
      48.2644
     ]
@@ -116214,9 +116314,9 @@
     "claim_id": "C21950",
     "conflict_group_id": null,
     "claim_status": "preferred",
-    "unit_id": "FR-BB-BRETAGNE",
+    "unit_id": "VIC-BB-BRETAGNE",
     "unit_name": "Bretagne",
-    "nationality": "France",
+    "nationality": "Vichy France",
     "domain": "naval",
     "theater": "mediterranean",
     "sub_theater": "north_africa",
@@ -116248,7 +116348,7 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2371",
     "source_locator": "R2371: p. 136",
-    "sidc": "10033040001202010000"
+    "sidc": "10043040001202010000"
    }
   },
   {
@@ -116264,9 +116364,9 @@
     "claim_id": "C21951",
     "conflict_group_id": null,
     "claim_status": "preferred",
-    "unit_id": "FR-BC-DUNKERQUE",
+    "unit_id": "VIC-BC-DUNKERQUE",
     "unit_name": "Dunkerque",
-    "nationality": "France",
+    "nationality": "Vichy France",
     "domain": "naval",
     "theater": "mediterranean",
     "sub_theater": "north_africa",
@@ -116298,7 +116398,7 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2371",
     "source_locator": "R2371: p. 136",
-    "sidc": "10033000001202010000"
+    "sidc": "10043000001202010000"
    }
   },
   {
@@ -116314,9 +116414,9 @@
     "claim_id": "C21952",
     "conflict_group_id": null,
     "claim_status": "preferred",
-    "unit_id": "FR-BB-PROVENCE",
+    "unit_id": "VIC-BB-PROVENCE",
     "unit_name": "Provence",
-    "nationality": "France",
+    "nationality": "Vichy France",
     "domain": "naval",
     "theater": "mediterranean",
     "sub_theater": "north_africa",
@@ -116348,7 +116448,7 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2371",
     "source_locator": "R2371: p. 136",
-    "sidc": "10033000001202010000"
+    "sidc": "10043000001202010000"
    }
   },
   {
@@ -116364,9 +116464,9 @@
     "claim_id": "C21953",
     "conflict_group_id": null,
     "claim_status": "preferred",
-    "unit_id": "FR-DD-MOGADOR",
+    "unit_id": "VIC-DD-MOGADOR",
     "unit_name": "Mogador",
-    "nationality": "France",
+    "nationality": "Vichy France",
     "domain": "naval",
     "theater": "mediterranean",
     "sub_theater": "north_africa",
@@ -116398,7 +116498,7 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2371",
     "source_locator": "R2371: p. 136",
-    "sidc": "10033000001202030000"
+    "sidc": "10043000001202030000"
    }
   },
   {
@@ -116414,9 +116514,9 @@
     "claim_id": "C21954",
     "conflict_group_id": null,
     "claim_status": "preferred",
-    "unit_id": "FR-BC-STRASBOURG",
+    "unit_id": "VIC-BC-STRASBOURG",
     "unit_name": "Strasbourg",
-    "nationality": "France",
+    "nationality": "Vichy France",
     "domain": "naval",
     "theater": "mediterranean",
     "sub_theater": "north_africa",
@@ -116448,7 +116548,7 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2371",
     "source_locator": "R2371: p. 136",
-    "sidc": "10033000001202010000"
+    "sidc": "10043000001202010000"
    }
   },
   {
@@ -116914,9 +117014,9 @@
     "claim_id": "C21955",
     "conflict_group_id": null,
     "claim_status": "preferred",
-    "unit_id": "FR-BC-STRASBOURG",
+    "unit_id": "VIC-BC-STRASBOURG",
     "unit_name": "Strasbourg",
-    "nationality": "France",
+    "nationality": "Vichy France",
     "domain": "naval",
     "theater": "mediterranean",
     "sub_theater": "north_africa",
@@ -116948,7 +117048,7 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2371",
     "source_locator": "R2371: p. 137",
-    "sidc": "10033000001202010000"
+    "sidc": "10043000001202010000"
    }
   },
   {
@@ -117014,9 +117114,9 @@
     "claim_id": "C21957",
     "conflict_group_id": null,
     "claim_status": "preferred",
-    "unit_id": "FR-FORCE-X",
+    "unit_id": "VIC-FORCE-X",
     "unit_name": "Force X",
-    "nationality": "France",
+    "nationality": "Vichy France",
     "domain": "naval",
     "theater": "mediterranean",
     "sub_theater": "north_africa",
@@ -117048,7 +117148,7 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2371",
     "source_locator": "R2371: p. 141",
-    "sidc": "10033000001210000000"
+    "sidc": "10043000001210000000"
    }
   },
   {
@@ -117264,9 +117364,9 @@
     "claim_id": "C22185",
     "conflict_group_id": null,
     "claim_status": "preferred",
-    "unit_id": "FR-AV-COMMANDANT-TESTE",
+    "unit_id": "VIC-AV-COMMANDANT-TESTE",
     "unit_name": "Commandant Teste",
-    "nationality": "France",
+    "nationality": "Vichy France",
     "domain": "naval",
     "theater": "mediterranean",
     "sub_theater": "north_africa",
@@ -117298,7 +117398,7 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2371",
     "source_locator": "R2371: p. 137",
-    "sidc": "10033000001301000000"
+    "sidc": "10043000001301000000"
    }
   },
   {
@@ -117364,9 +117464,9 @@
     "claim_id": "C21956",
     "conflict_group_id": null,
     "claim_status": "preferred",
-    "unit_id": "FR-BC-DUNKERQUE",
+    "unit_id": "VIC-BC-DUNKERQUE",
     "unit_name": "Dunkerque",
-    "nationality": "France",
+    "nationality": "Vichy France",
     "domain": "naval",
     "theater": "mediterranean",
     "sub_theater": "north_africa",
@@ -117398,7 +117498,7 @@
     "location_temporal_offset_days": 0,
     "reference_ids": "R2371",
     "source_locator": "R2371: p. 137",
-    "sidc": "10033000001202010000"
+    "sidc": "10043000001202010000"
    }
   },
   {
@@ -117499,6 +117599,56 @@
     "reference_ids": "R2371",
     "source_locator": "R2371: p. 150",
     "sidc": "10031000161208004600"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.5898,
+     33.5731
+    ]
+   },
+   "properties": {
+    "claim_id": "C22233",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "VIC-BB-JEAN-BART",
+    "unit_name": "Jean Bart",
+    "nationality": "Vichy France",
+    "domain": "naval",
+    "theater": "mediterranean",
+    "sub_theater": "north_africa",
+    "echelon": "naval_unit",
+    "branch": "Navy",
+    "date": "1940-07-06",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL7268",
+    "location_name": "Casablanca",
+    "location_represents": "main_body",
+    "precision_km": 5,
+    "confidence": 0.5,
+    "event_type": "other",
+    "current_activity": "Jean Bart at Casablanca was left alone, as it had no main armament",
+    "operation_id": "OP-FRONT-MEDITERRANEAN",
+    "operation": "Mediterranean and Italy",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Mediterranean",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-07-06",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2371",
+    "source_locator": "R2371: p. 137",
+    "sidc": "10043000001202010000"
    }
   },
   {
@@ -117949,6 +118099,56 @@
     "reference_ids": "R2371",
     "source_locator": "R2371: p. 151",
     "sidc": "10033000001202030000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.4677,
+     14.7167
+    ]
+   },
+   "properties": {
+    "claim_id": "C22232",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "VIC-BB-RICHELIEU",
+    "unit_name": "Richelieu",
+    "nationality": "Vichy France",
+    "domain": "naval",
+    "theater": "atlantic",
+    "sub_theater": null,
+    "echelon": "naval_unit",
+    "branch": "Navy",
+    "date": "1940-07-08",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL7267",
+    "location_name": "Dakar",
+    "location_represents": "main_body",
+    "precision_km": 5,
+    "confidence": 0.7,
+    "event_type": "attack",
+    "current_activity": "Richelieu at Dakar was damaged at dawn by a torpedo attack by six Hermes aircraft, after proposals from Admiral Onslow's flagship were ignored on 7 July",
+    "operation_id": "OP-FRONT-ATLANTIC",
+    "operation": "Atlantic",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Atlantic",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-07-08",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2371",
+    "source_locator": "R2371: p. 137",
+    "sidc": "10043000001202010000"
    }
   },
   {
@@ -124064,9 +124264,9 @@
     "claim_id": "C22108",
     "conflict_group_id": null,
     "claim_status": "preferred",
-    "unit_id": "UK-SQN-237",
+    "unit_id": "SRH-SQN-237",
     "unit_name": "No. 237 (Rhodesian) Squadron RAF",
-    "nationality": "UK",
+    "nationality": "Southern Rhodesia",
     "domain": "air",
     "theater": "other",
     "sub_theater": "east_africa",
@@ -140599,6 +140799,56 @@
     "reference_ids": "R2372",
     "source_locator": "R2372: ch3 sec 3.10",
     "sidc": "10031000181213000000"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.7554,
+     4.8845
+    ]
+   },
+   "properties": {
+    "claim_id": "C22234",
+    "conflict_group_id": null,
+    "claim_status": "preferred",
+    "unit_id": "UK-CV-FURIOUS",
+    "unit_name": "HMS Furious",
+    "nationality": "UK",
+    "domain": "naval",
+    "theater": "atlantic",
+    "sub_theater": null,
+    "echelon": "naval_unit",
+    "branch": "Navy",
+    "date": "1940-12-01",
+    "commander": "unknown",
+    "commander_person_id": null,
+    "commander_on_date": null,
+    "commander_on_date_person_id": null,
+    "commander_on_date_source": null,
+    "commander_on_date_basis": null,
+    "place_id": "PL7269",
+    "location_name": "Takoradi",
+    "location_represents": "main_body",
+    "precision_km": 5,
+    "confidence": 0.3,
+    "event_type": "other",
+    "current_activity": "Furious carried 34 Hurricanes (No. 73 Squadron and 18 reserve) to Takoradi, the aircraft arriving in Egypt from about 2 December",
+    "operation_id": "OP-FRONT-ATLANTIC",
+    "operation": "Atlantic",
+    "operation_type": "umbrella",
+    "campaign": null,
+    "operation_name": "Atlantic",
+    "sub_operation_name": null,
+    "strength_status": "unknown",
+    "location_date": "1940-12-01",
+    "location_basis": "documented_on_date",
+    "location_temporal_offset_days": 0,
+    "reference_ids": "R2371",
+    "source_locator": "R2371: p. 232",
+    "sidc": "10033000001201000000"
    }
   },
   {

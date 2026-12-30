@@ -222,12 +222,8 @@ FR-ARMY-003A39,French Third Army (1939),France,ground,army,1939-09-03,,Allied,3,
 FR-ARMY-004A39,French Fourth Army (1939),France,ground,army,1939-09-03,,Allied,3,10031000231210000000,GH01,Combined Arms
 FR-ARMY-005A39,French Fifth Army (1939),France,ground,army,1939-09-03,,Allied,3,10031000231210000000,GH01,Combined Arms
 FR-ARMY-ATLANT,French Forces of the West (Détachement d'Armée de l'Atlantique from March 1945),France,ground,army,1939-09-03,,Allied,3,10031000231210000000,GH01,Combined Arms
-FR-AV-COMMANDANT-TESTE,Commandant Teste,France,naval,naval_unit,1939-09-03,,Allied,3,10033000001301000000,SH-AV,Auxiliary Ship
-FR-BB-BRETAGNE,Bretagne,France,naval,naval_unit,1939-09-03,,Allied,3,10033000001202010000,SH-BB,Battleship
 FR-BB-LORRAINE,Lorraine,France,naval,naval_unit,1939-09-03,,Allied,3,10033000001202010000,SH-BB,Battleship
-FR-BB-PROVENCE,Provence,France,naval,naval_unit,1939-09-03,,Allied,3,10033000001202010000,SH-BB,Battleship
-FR-BC-DUNKERQUE,Dunkerque,France,naval,naval_unit,1939-09-03,,Allied,3,10033000001202010000,SH-BC,Battleship
-FR-BC-STRASBOURG,Strasbourg,France,naval,naval_unit,1939-09-03,,Allied,3,10033000001202010000,SH-BC,Battleship
+FR-BB-RICHELIEU,Richelieu,France,naval,naval_unit,1939-09-03,,Allied,3,10033000001202010000,SH-BB,Battleship
 FR-BDE-ORIENT,Brigade d'Orient (Free French),France,ground,brigade,1939-09-03,,Allied,3,10031000181211000000,GI02,Infantry
 FR-CAV-003D39,French 3rd Light Cavalry Division (1939),France,ground,division,1939-09-03,,Allied,3,10031000211213000000,GC01,Reconnaissance/Cavalry/Scout
 FR-CC-002L,"Combat Command L, French 2nd Armoured Division",France,ground,regiment/battle_group,1939-09-03,,Allied,3,10031004171210000000,GK01,Combined Arms
@@ -248,11 +244,9 @@ FR-COR-009C39,French IX Corps (1939),France,ground,corps,1939-09-03,,Allied,3,10
 FR-COR-020C39,French XX Corps (1939),France,ground,corps,1939-09-03,,Allied,3,10031000221210000000,GH01,Combined Arms
 FR-CORV-ACONIT,Aconit (K58),France,naval,naval_unit,1939-09-03,,Allied,3,10033000001202050000,SH-CORV,Corvette
 FR-CORV-RENONCULE,Renoncule (K117),France,naval,naval_unit,1939-09-03,,Allied,3,10033000001202050000,SH-CORV,Corvette
-FR-DD-MOGADOR,Mogador,France,naval,naval_unit,1939-09-03,,Allied,3,10033000001202030000,SH-DD,Destroyer
 FR-DE-LA-COMBATTANTE,La Combattante (L19),France,naval,naval_unit,1939-09-03,,Allied,3,10033000001202030400,SH-DE,Destroyer
 FR-DLM-002D39,French 2nd Light Mechanised Division (1939),France,ground,division,1939-09-03,,Allied,3,10031000211211000000,GI02,Infantry
 FR-FFI-MORBIHAN-2,"II Battalion, Morbihan-South Battalion, FFI (as written: II. Bataillon, Morbihan-Süd-Batl.)",France,ground,battalion,1939-09-03,,Allied,3,10031000161211000000,GI02,Infantry
-FR-FORCE-X,Force X,France,naval,task_group,1939-09-03,,Allied,3,10033000001210000000,NF99,Navy Task Organization
 FR-INF-001D,French 1st Infantry Division (1st Free French Division),France,ground,division,1939-09-03,,Allied,3,10031000211211000000,GI01,Infantry
 FR-INF-002D,French 2nd Moroccan Infantry Division,France,ground,division,1939-09-03,,Allied,3,10031000211211000000,GI01,Infantry
 FR-INF-003D,French 3rd Algerian Infantry Division,France,ground,division,1939-09-03,,Allied,3,10031000211211000000,GI01,Infantry
@@ -3035,6 +3029,7 @@ SOV-TNKR-008,8th Tank Regiment,Soviet Union,ground,regiment/battle_group,1939-10
 SOV-TNKR-008,8th Tank Regiment,Soviet Union,ground,regiment/battle_group,1939-11-30,1940-03-13,non-aligned-belligerent,4,10041000171205000000,GR02,Armor
 SOV-TNKR-008,8th Tank Regiment,Soviet Union,ground,regiment/battle_group,1940-03-14,1941-06-21,neutral,4,10041000171205000000,GR02,Armor
 SOV-TNKR-008,8th Tank Regiment,Soviet Union,ground,regiment/battle_group,1941-06-22,,Allied,3,10031000171205000000,GR02,Armor
+SRH-SQN-237,No. 237 (Rhodesian) Squadron RAF,Southern Rhodesia,air,air_squadron,1939-09-03,,Allied,3,10031000161208000000,AF99,Aviation Fixed Wing
 SVK-ARMY-BERNOLAK,Field Army Bernolák (Poľná armáda Bernolák),Slovakia,ground,army,1939-09-01,,Axis,6,10061000231210000000,GH01,Combined Arms
 SVK-INF-001D,1st Infantry Division (Jánošík),Slovakia,ground,division,1939-09-01,,Axis,6,10061000211211000000,GI01,Infantry
 SVK-INF-002D,2nd Infantry Division (Škultéty),Slovakia,ground,division,1939-09-01,,Axis,6,10061000211211000000,GI01,Infantry
@@ -3229,6 +3224,7 @@ UK-AT-073,"73rd Anti-Tank Regiment, Royal Artillery (written Panzerjäger-Abteil
 UK-AT-086,"86th Anti-Tank Regiment, Royal Artillery, corps troops of XII Corps (written 86th Anti-Tank Battalion)",UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171303000000,GA03,Field Artillery
 UK-AT-091,"91st Anti-Tank Regiment, Royal Artillery (written 91st English Anti-Tank Battalion)",UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171303000000,GA03,Field Artillery
 UK-AT-097,"97th Anti-Tank Regiment, Royal Artillery",UK,ground,regiment/battle_group,1939-09-03,,Allied,3,10031000171303000000,GA03,Field Artillery
+UK-AUX-RESOURCE,HMS Resource,UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001210000000,NF99,Navy Task Organization
 UK-AV-ALBATROSS,HMS Albatross,UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001301000000,SH-AV,Auxiliary Ship
 UK-BB-BARHAM,HMS Barham,UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001202010000,SH-BB,Battleship
 UK-BB-MALAYA,HMS Malaya,UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001202010000,SH-BB,Battleship
@@ -3378,6 +3374,7 @@ UK-CV-ARGUS,HMS Argus,UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001201000
 UK-CV-ARK-ROYAL,HMS Ark Royal,UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001201000000,SH-CV,Carrier
 UK-CV-EAGLE,HMS Eagle,UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001201000000,SH-CV,Carrier
 UK-CV-FORMIDABLE,HMS Formidable,UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001201000000,SH-CV,Carrier
+UK-CV-FURIOUS,HMS Furious,UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001201000000,SH-CV,Carrier
 UK-CV-GLORIOUS,HMS Glorious,UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001201000000,SH-CV,Carrier
 UK-CV-HERMES,HMS Hermes,UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001201000000,SH-CV,Carrier
 UK-CV-ILLUSTRIOUS,HMS Illustrious,UK,naval,naval_unit,1939-09-03,,Allied,3,10033000001201000000,SH-CV,Carrier
@@ -4504,7 +4501,6 @@ UK-SQN-233,No. 233 Squadron RAF,UK,air,air_squadron,1939-09-03,,Allied,3,1003100
 UK-SQN-234,No. 234 Squadron RAF,UK,air,air_squadron,1939-09-03,,Allied,3,10031000161208000000,AF99,Aviation Fixed Wing
 UK-SQN-235,No. 235 Squadron RAF,UK,air,air_squadron,1939-09-03,,Allied,3,10031000161208000000,AF99,Aviation Fixed Wing
 UK-SQN-236,No. 236 Squadron RAF,UK,air,air_squadron,1939-09-03,,Allied,3,10031000161208000000,AF99,Aviation Fixed Wing
-UK-SQN-237,No. 237 (Rhodesian) Squadron RAF,UK,air,air_squadron,1939-09-03,,Allied,3,10031000161208000000,AF99,Aviation Fixed Wing
 UK-SQN-239,No. 239 Squadron RAF,UK,air,air_squadron,1939-09-03,,Allied,3,10031000161208000000,AF99,Aviation Fixed Wing
 UK-SQN-245,No. 245 Squadron RAF,UK,air,air_squadron,1939-09-03,,Allied,3,10031000161208000000,AF99,Aviation Fixed Wing
 UK-SQN-247,No. 247 Squadron RAF,UK,air,air_squadron,1939-09-03,,Allied,3,10031000161208000000,AF99,Aviation Fixed Wing
@@ -7554,3 +7550,12 @@ US-YMSU-4,"YMS Sweep Unit 4, Assault Force U",US,naval,naval_division,1939-09-01
 US-YMSU-4,"YMS Sweep Unit 4, Assault Force U",US,naval,naval_division,1941-12-08,,Allied,3,10033000001210040000,NF03,Task Unit
 US-YMSU-5,"YMS Sweep Unit 5, Assault Force U",US,naval,naval_division,1939-09-01,1941-12-07,neutral,4,10043000001210040000,NF03,Task Unit
 US-YMSU-5,"YMS Sweep Unit 5, Assault Force U",US,naval,naval_division,1941-12-08,,Allied,3,10033000001210040000,NF03,Task Unit
+VIC-AV-COMMANDANT-TESTE,Commandant Teste,Vichy France,naval,naval_unit,1940-06-25,,neutral,4,10043000001301000000,SH-AV,Auxiliary Ship
+VIC-BB-BRETAGNE,Bretagne,Vichy France,naval,naval_unit,1940-06-25,,neutral,4,10043000001202010000,SH-BB,Battleship
+VIC-BB-JEAN-BART,Jean Bart,Vichy France,naval,naval_unit,1940-06-25,,neutral,4,10043000001202010000,SH-BB,Battleship
+VIC-BB-PROVENCE,Provence,Vichy France,naval,naval_unit,1940-06-25,,neutral,4,10043000001202010000,SH-BB,Battleship
+VIC-BB-RICHELIEU,Richelieu,Vichy France,naval,naval_unit,1940-06-25,,neutral,4,10043000001202010000,SH-BB,Battleship
+VIC-BC-DUNKERQUE,Dunkerque,Vichy France,naval,naval_unit,1940-06-25,,neutral,4,10043000001202010000,SH-BC,Battleship
+VIC-BC-STRASBOURG,Strasbourg,Vichy France,naval,naval_unit,1940-06-25,,neutral,4,10043000001202010000,SH-BC,Battleship
+VIC-DD-MOGADOR,Mogador,Vichy France,naval,naval_unit,1940-06-25,,neutral,4,10043000001202030000,SH-DD,Destroyer
+VIC-FORCE-X,Force X,Vichy France,naval,task_group,1940-06-25,,neutral,4,10043000001210000000,NF99,Navy Task Organization

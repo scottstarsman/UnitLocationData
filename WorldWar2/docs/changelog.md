@@ -1,3 +1,15 @@
+## 30 December 2026 — Playfair vol. I naval and air claims, French ships after the armistice as Vichy (branch playfair-vol1-naval-air)
+
+Scott, 30 Dec 2026, 4:58 PM ET: French ships become Vichy once France falls, from 25 June 1940, when the armistice took effect; claims before that stay France; ships that went to the British or Free French are not called Vichy.
+
+**Model.** Unit nationality is a single static value, and a claim's nationality must equal its unit's, so a nationality cannot change by date within one unit. The dated mechanism in the data, `data/unit_allegiance_overrides.csv`, changes only the side, not the nationality. The choice made: a French ship whose claims are all dated after 25 June 1940, and which the notes do not show joining the British or Free French, is renamed with the `VIC` prefix and given nationality `Vichy France`, with its claims file moved to `data/claims/vichy france/`. Ships with a claim before 25 June 1940, or that joined the Free French, stay `FR` France. All renamed units were new on this branch, so no published id changed.
+
+- Renamed, nationality old value `France`, new value `Vichy France`: `FR-AV-COMMANDANT-TESTE` to `VIC-AV-COMMANDANT-TESTE` (C22185, 5 July 1940); `FR-BB-BRETAGNE` to `VIC-BB-BRETAGNE` (C21950, 3 July); `FR-BB-PROVENCE` to `VIC-BB-PROVENCE` (C21952, 3 July); `FR-BC-DUNKERQUE` to `VIC-BC-DUNKERQUE` (C21951, 3 July; C21956, 6 July); `FR-BC-STRASBOURG` to `VIC-BC-STRASBOURG` (C21954, 3 July; C21955, 4 July); `FR-DD-MOGADOR` to `VIC-DD-MOGADOR` (C21953, 3 July); `FR-FORCE-X` to `VIC-FORCE-X` (C21957, 5 July; Godfroy's squadron was immobilized at Alexandria, and the notes do not show it going over to the British).
+- Relations updated: `CR5336`, `CR5337`, `CR5339`-`CR5343` (subject old value the FR id, new value the VIC id; higher unit stays `FR-NAVY`). Loss `LC2672` (Bretagne): unit old value `FR-BB-BRETAGNE`, new value `VIC-BB-BRETAGNE`.
+- Kept France: `FR-BB-LORRAINE` (C22184, 14 May 1940, before the armistice); `FR-NAVY` (C22186, 14 June 1940, before the armistice; it stays the parent of the Vichy ships in the relations); `FR-SS-NARVAL` (C21946, 26 June 1940: entered Malta to join de Gaulle, so Free French).
+- Each changed unit, claim, relation and loss row carries a Review sentence with old value, new value and reason; the kept units and their claims carry a Review sentence saying why they stay France.
+- Open: the Vichy allegiance row starts on 10 July 1940, so the nine Vichy claims dated 3-6 July 1940 have no side and the validator warns that their symbol shows identity Unknown. The published allegiance start was not changed.
+
 ## 30 December 2026 — Playfair vol. I naval and air claims, No. 237 (Rhodesian) Squadron to Southern Rhodesia (branch playfair-vol1-naval-air)
 
 Scott, 30 Dec 2026, 4:58 PM ET: No. 237 (Rhodesian) Squadron gets its own Southern Rhodesia nationality code under rule 32.

@@ -1,3 +1,24 @@
+## 30 December 2026 — Playfair vol. I naval and air claims, the four ships left out (branch playfair-vol1-naval-air)
+
+Scott, 30 Dec 2026, 4:58 PM ET: enter Richelieu at Dakar, Jean Bart at Casablanca, Furious at Takoradi and the repair ship Resource, and add those places.
+
+**Places.** `PL7267` Dakar (Senegal), `PL7268` Casablanca (Morocco), `PL7269` Takoradi (Gold Coast), `PL7270` Gabbary, Alexandria (Egypt). Old value none. Coordinates are approximate, from the modern settlement or feature.
+
+**Vocabulary.** `schema/vocabularies.json` country: added `SN` Senegal and `GH` Ghana, the modern countries of Dakar and Takoradi. Old value none. Reason: the schema allows a country code to be added when a new place needs one.
+
+**Units.** New, all scope `out_of_scope`: `FR-BB-RICHELIEU` (France), `VIC-BB-RICHELIEU` (Vichy France), `VIC-BB-JEAN-BART` (Vichy France), `UK-CV-FURIOUS`, `UK-AUX-RESOURCE` (auxiliary, no ship_type).
+
+**Claims.** `C22231`-`C22235`.
+- `C22231` FR-BB-RICHELIEU, 18 June 1940, Casablanca (p. 130), nationality France, because the date is before 25 June 1940.
+- `C22232` VIC-BB-RICHELIEU, 8 July 1940, Dakar, damaged by Hermes aircraft (p. 137), nationality Vichy France.
+- `C22233` VIC-BB-JEAN-BART, Casablanca, left alone (p. 137), nationality Vichy France. Date entered as 1940-07-06, inferred: old value none; reason: the sentence follows the 6 July attack on Dunkerque and comes before the 7-8 July action at Dakar, and gives no date of its own. The 19 June sailing from St Nazaire (p. 130) is not entered: the notes give no destination for it.
+- `C22234` UK-CV-FURIOUS, Takoradi (p. 232). Date entered as 1940-12-01, inferred: old value none; reason: no day is given for the arrival at Takoradi, only that the Hurricanes arrived in Egypt from about 2 December. Location caveat: that Furious itself reached Takoradi is inferred. Confidence 0.3. The later consignments (pp. 253, 324) are plans or give no place for Furious.
+- `C22235` UK-AUX-RESOURCE, Gabbary, Alexandria (p. 75). Date entered as 1939-09-03, inferred: old value none; reason: the page gives no date, and the passage describes the base at the outbreak of war. Location caveat: the page names Resource and Gabbary dock together; that Resource was at Gabbary is inferred. Confidence 0.3.
+
+**Richelieu and the Vichy rule.** Richelieu has one claim before 25 June 1940 and one after. Unit nationality is static and a claim's nationality must equal its unit's, so the ship has two records: `FR-BB-RICHELIEU` for the June claim and `VIC-BB-RICHELIEU` for the July claim. Each unit note names the other record. No lineage row was added, because the lineage kinds describe redesignation, reconstitution or absorption, not a change of allegiance.
+
+**Relations.** `CR5539` FR-BB-RICHELIEU to FR-NAVY; `CR5540` VIC-BB-RICHELIEU to FR-NAVY; `CR5541` VIC-BB-JEAN-BART to FR-NAVY; `CR5542` UK-AUX-RESOURCE to UK-MEDFLEET; each assigned from the claim date, with an evidence link. Furious gets no relation: the notes do not say which command it served under on the ferry trips.
+
 ## 30 December 2026 — Playfair vol. I naval and air claims, French ships after the armistice as Vichy (branch playfair-vol1-naval-air)
 
 Scott, 30 Dec 2026, 4:58 PM ET: French ships become Vichy once France falls, from 25 June 1940, when the armistice took effect; claims before that stay France; ships that went to the British or Free French are not called Vichy.

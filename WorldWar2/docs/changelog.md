@@ -1,3 +1,7 @@
+## 30 December 2026 — Playfair vol. I naval and air claims, build refresh (branch playfair-vol1-naval-air)
+
+`build/`, `data/references.csv`, `docs/coverage.md` and `docs/review/` regenerated once with `python3 scripts/review_sample.py`, `python3 scripts/build.py` and `python3 scripts/build_references.py` for the commits `14273792`, `bd9b5df8` and `b18b7ff1`. No data changed in this commit. `data/references.csv` R2371: old claim count 386, new value 704, reason: the 318 naval and air claims cite R2371. Nothing pushed.
+
 ## 30 December 2026 — Playfair vol. I naval and air claims, semantic test fixes (branch playfair-vol1-naval-air)
 
 No data changed in this commit. Four semantic tests failed after the naval and air claims were added, each for a reason in the test itself or in a count the new claims change.

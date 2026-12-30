@@ -5780,7 +5780,11 @@ OP-FRONT-MEDITERRANEAN,UK-INF-RF-1,"1st Battalion, Royal Fusiliers",ground,UK,Al
 OP-FRONT-MEDITERRANEAN,UK-INF-RNF-1,"1st Battalion, Royal Northumberland Fusiliers",ground,UK,Allied,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1940-09-13,1941-01-03,,,
 OP-FRONT-MEDITERRANEAN,UK-RA-031FB,"31st Field Battery, Royal Artillery",ground,UK,Allied,,company,Army,active,direct,umbrella,1,1,1,1,0,0,1940-12-09,1940-12-09,,,
 OP-FRONT-MEDITERRANEAN,UK-SELBY,Selby Force (Matruh garrison force under Brigadier Selby),ground,UK,Allied,,brigade,Army,active,direct,umbrella,2,2,2,2,0,0,1940-12-09,1940-12-11,UC0900,PE0812,Arthur Selby
+OP-FRONT-OTHER,BSO-SCC,Somaliland Camel Corps,ground,British Somaliland,,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1940-06-10,1940-08-05,,,
+OP-FRONT-OTHER,ETH-INF-ETH-2,2nd Ethiopian Battalion,ground,Ethiopia,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-30,1940-11-30,,,
 OP-FRONT-OTHER,FR-BDE-ORIENT,Brigade d'Orient (Free French),ground,France,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1941-04-08,1941-04-08,,,
+OP-FRONT-OTHER,GCO-BDE-024GC,24th Gold Coast Infantry Brigade,ground,Gold Coast,,,brigade,Army,active,direct,umbrella,4,4,4,4,0,0,1941-02-11,1941-03-21,UC0933,PE0850,C. E. M. Richards
+OP-FRONT-OTHER,GCO-BDE-GC,"Gold Coast Brigade Group (West African contingent, Kenya)",ground,Gold Coast,,,brigade,Army,active,direct,umbrella,2,2,2,2,0,0,1940-06-30,1940-12-16,,,
 OP-FRONT-OTHER,IND-BRIGGS,"Briggs's force (7th Indian Infantry Brigade Group, northern Eritrea)",ground,India,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1941-02-23,1941-02-23,UC0924,PE0840,Briggs
 OP-FRONT-OTHER,IND-CAV-SKINNER,Skinner's Horse,ground,India,,,regiment/battle_group,Armoured,active,direct,umbrella,1,1,1,1,0,0,1940-10-31,1940-10-31,,,
 OP-FRONT-OTHER,IND-INF-004ID,4th Indian Division,ground,India,,,division,Army,active,direct,umbrella,2,2,2,2,0,0,1941-01-19,1941-03-27,UC0882;UC0883,PE0794;PE0795,Philip Neame;Noel Beresford-Peirse
@@ -5825,6 +5829,11 @@ OP-FRONT-OTHER,IT-DIV-COL-2,2nd Colonial Division (Italian East Africa),ground,I
 OP-FRONT-OTHER,IT-DIV-COL-4,4th Colonial Division (Italian East Africa),ground,Italy,,,division,Army,active,direct,umbrella,2,2,2,2,0,0,1941-01-28,1941-01-31,,,
 OP-FRONT-OTHER,IT-DIV-SAVOIA,Savoia Division (Italian East Africa),ground,Italy,,,division,Army,active,direct,umbrella,1,1,1,1,0,0,1940-06-01,1940-06-01,,,
 OP-FRONT-OTHER,IT-INF-GREN-11,"11th Grenadier Regiment, Savoia Division",ground,Italy,,,regiment/battle_group,Army,active,direct,umbrella,1,1,1,1,0,0,1941-02-03,1941-02-03,,,
+OP-FRONT-OTHER,KEN-INF-KAR-5,5th King's African Rifles,ground,Kenya,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-31,1941-03-31,,,
+OP-FRONT-OTHER,NGA-BDE-023NIG,23rd Nigerian Infantry Brigade,ground,Nigeria,,,brigade,Army,active,direct,umbrella,6,6,6,6,0,0,1941-02-22,1941-03-26,UC0932,PE0849,G. R. Smallwood
+OP-FRONT-OTHER,NGA-BDE-NIG,"Nigerian Brigade Group (West African contingent, Kenya)",ground,Nigeria,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1940-06-30,1940-06-30,,,
+OP-FRONT-OTHER,NYA-INF-KAR-1,"1st Battalion, King's African Rifles",ground,Nyasaland,,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1940-07-01,1940-07-10,,,
+OP-FRONT-OTHER,NYA-INF-KAR-2,"2nd Battalion, King's African Rifles",ground,Nyasaland,,,battalion,Army,active,direct,umbrella,4,4,4,4,0,0,1940-08-01,1940-08-15,,,
 OP-FRONT-OTHER,SAF-AA-001SA,1st South African Anti-Aircraft Brigade,ground,South Africa,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1940-06-01,1940-06-01,,,
 OP-FRONT-OTHER,SAF-BDE-001SA,1st South African Infantry Brigade Group,ground,South Africa,,,brigade,Army,active,direct,umbrella,11,11,11,11,0,0,1940-07-01,1941-05-14,UC0930,PE0847,D. H. Pienaar
 OP-FRONT-OTHER,SAF-BDE-002SA,2nd South African Infantry Brigade,ground,South Africa,,,brigade,Army,active,direct,umbrella,4,4,4,4,0,0,1940-12-31,1941-02-22,UC0937,PE0856,F. L. A. Buchanan
@@ -5834,16 +5843,18 @@ OP-FRONT-OTHER,SAF-INF-DEOR-1,1st Duke of Edinburgh's Own Rifles,ground,South Af
 OP-FRONT-OTHER,SAF-INF-NMR-1,1st Natal Mounted Rifles,ground,South Africa,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-01-06,1941-01-06,,,
 OP-FRONT-OTHER,SAF-INF-RNC-1,1st Royal Natal Carbineers,ground,South Africa,,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1941-02-17,1941-04-22,,,
 OP-FRONT-OTHER,SAF-INF-TS-1,1st Transvaal Scottish,ground,South Africa,,,battalion,Army,active,direct,umbrella,3,3,3,3,0,0,1941-02-18,1941-04-22,,,
+OP-FRONT-OTHER,SDN-SDF,Sudan Defence Force,ground,Sudan,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1940-06-01,1940-06-01,,,
+OP-FRONT-OTHER,SDN-SDF-EAC-3,"No. 3 Company, Eastern Arab Corps, Sudan Defence Force",ground,Sudan,,,company,Army,active,direct,umbrella,1,1,1,1,0,0,1940-07-04,1940-07-04,,,
+OP-FRONT-OTHER,SDN-SDF-FB,"Frontier Battalion, Sudan Defence Force",ground,Sudan,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-04-30,1941-04-30,UC0927,PE0844,J. E. H. Boustead
+OP-FRONT-OTHER,SDN-SDF-MI-6,"No. 6 Mounted Infantry Company, Sudan Defence Force",ground,Sudan,,,company,Army,active,direct,umbrella,1,1,1,1,0,0,1940-07-04,1940-07-04,,,
+OP-FRONT-OTHER,SDN-SDF-MMG-3,"No. 3 Motor Machine-Gun Company, Sudan Defence Force",ground,Sudan,,,company,Army,active,direct,umbrella,1,1,1,1,0,0,1940-07-04,1940-07-04,,,
+OP-FRONT-OTHER,SDN-SDF-MMG-5,"No. 5 Motor Machine-Gun Company, Sudan Defence Force",ground,Sudan,,,company,Army,active,direct,umbrella,2,2,2,2,0,0,1940-07-04,1940-07-04,,,
 OP-FRONT-OTHER,UK-ARM-RTR-4,4th Royal Tank Regiment,ground,UK,,,regiment/battle_group,Armoured,active,direct,umbrella,1,1,1,1,0,0,1941-03-27,1941-03-27,,,
 OP-FRONT-OTHER,UK-BDE-021EA,21st East African Infantry Brigade,ground,UK,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1941-02-28,1941-02-28,,,
 OP-FRONT-OTHER,UK-BDE-022EA,22nd East African Infantry Brigade,ground,UK,,,brigade,Army,active,direct,umbrella,6,6,6,6,0,0,1941-02-11,1941-04-05,UC0931,PE0848,C. C. Fowkes
-OP-FRONT-OTHER,UK-BDE-023NIG,23rd Nigerian Infantry Brigade,ground,UK,,,brigade,Army,active,direct,umbrella,6,6,6,6,0,0,1941-02-22,1941-03-26,UC0932,PE0849,G. R. Smallwood
-OP-FRONT-OTHER,UK-BDE-024GC,24th Gold Coast Infantry Brigade,ground,UK,,,brigade,Army,active,direct,umbrella,4,4,4,4,0,0,1941-02-11,1941-03-21,UC0933,PE0850,C. E. M. Richards
 OP-FRONT-OTHER,UK-BDE-025EA,25th East African Infantry Brigade,ground,UK,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1940-12-31,1940-12-31,UC0939,PE0858,W. Owen
 OP-FRONT-OTHER,UK-BDE-EA-1,1st East African Infantry Brigade,ground,UK,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1940-06-10,1940-06-10,,,
 OP-FRONT-OTHER,UK-BDE-EA-2,2nd East African Infantry Brigade,ground,UK,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1940-06-10,1940-06-10,,,
-OP-FRONT-OTHER,UK-BDE-GC,"Gold Coast Brigade Group (West African contingent, Kenya)",ground,UK,,,brigade,Army,active,direct,umbrella,2,2,2,2,0,0,1940-06-30,1940-12-16,,,
-OP-FRONT-OTHER,UK-BDE-NIG,"Nigerian Brigade Group (West African contingent, Kenya)",ground,UK,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1940-06-30,1940-06-30,,,
 OP-FRONT-OTHER,UK-CDO-051,51st (Middle East) Commando,ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-08,1941-03-08,,,
 OP-FRONT-OTHER,UK-CMD-BSL,British Somaliland force (headquarters group),ground,UK,,,other,Army,active,direct,umbrella,6,6,6,6,0,0,1940-06-10,1940-08-18,UC0911;UC0912,PE0825;PE0826,Arthur Reginald Chater;Alfred Reade Godwin-Austen
 OP-FRONT-OTHER,UK-CMD-EAF,East Africa Force,ground,UK,,,corps,Army,active,direct,umbrella,2,2,2,2,0,0,1940-06-10,1940-06-10,UC0913;UC0914,PE0827;PE0828,Douglas Povah Dickinson;Alan Gordon Cunningham
@@ -5855,11 +5866,7 @@ OP-FRONT-OTHER,UK-INF-002AD,2nd African Division (later 12th African Division),g
 OP-FRONT-OTHER,UK-INF-BW-2,"2nd Battalion, The Black Watch",ground,UK,,,battalion,Army,active,direct,umbrella,5,5,5,5,0,0,1940-07-01,1940-08-17,,,
 OP-FRONT-OTHER,UK-INF-CAMH-2,"2nd Battalion, Queen's Own Cameron Highlanders",ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-02-03,1941-02-03,,,
 OP-FRONT-OTHER,UK-INF-ESS-1,"1st Battalion, The Essex Regiment",ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1940-06-01,1940-06-01,,,
-OP-FRONT-OTHER,UK-INF-ETH-2,2nd Ethiopian Battalion,ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1940-11-30,1940-11-30,,,
 OP-FRONT-OTHER,UK-INF-HLI-2,"2nd Battalion, The Highland Light Infantry",ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-15,1941-03-15,,,
-OP-FRONT-OTHER,UK-INF-KAR-1,"1st Battalion, King's African Rifles",ground,UK,,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1940-07-01,1940-07-10,,,
-OP-FRONT-OTHER,UK-INF-KAR-2,"2nd Battalion, King's African Rifles",ground,UK,,,battalion,Army,active,direct,umbrella,4,4,4,4,0,0,1940-08-01,1940-08-15,,,
-OP-FRONT-OTHER,UK-INF-KAR-5,5th King's African Rifles,ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-03-31,1941-03-31,,,
 OP-FRONT-OTHER,UK-INF-NRR-1,"1st Battalion, Northern Rhodesia Regiment",ground,UK,,,battalion,Army,active,direct,umbrella,4,4,4,4,0,0,1940-08-01,1940-08-15,,,
 OP-FRONT-OTHER,UK-INF-RF-1,"1st Battalion, Royal Fusiliers",ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-02-08,1941-02-08,,,
 OP-FRONT-OTHER,UK-INF-WOR-1,"1st Battalion, The Worcestershire Regiment",ground,UK,,,battalion,Army,active,direct,umbrella,3,3,3,3,0,0,1940-06-01,1941-05-05,,,
@@ -5868,13 +5875,6 @@ OP-FRONT-OTHER,UK-RA-EALB-1,1st East African Light Battery,ground,UK,,,company,A
 OP-FRONT-OTHER,UK-RA-HKSG-23,"23rd Battery, Hong Kong and Singapore Brigade, Royal Artillery",ground,UK,,,company,Army,active,direct,umbrella,1,1,1,1,0,0,1940-08-01,1940-08-01,,,
 OP-FRONT-OTHER,UK-RA-MTN-22,"22nd Mountain Battery, Royal Artillery",ground,UK,,,company,Army,active,direct,umbrella,1,1,1,1,0,0,1940-06-10,1940-06-10,,,
 OP-FRONT-OTHER,UK-REC-EA,East African Reconnaissance Regiment,ground,UK,,,regiment/battle_group,Armoured,active,direct,umbrella,1,1,1,1,0,0,1940-06-10,1940-06-10,,,
-OP-FRONT-OTHER,UK-SCC,Somaliland Camel Corps,ground,UK,,,battalion,Army,active,direct,umbrella,2,2,2,2,0,0,1940-06-10,1940-08-05,,,
-OP-FRONT-OTHER,UK-SDF,Sudan Defence Force,ground,UK,,,brigade,Army,active,direct,umbrella,1,1,1,1,0,0,1940-06-01,1940-06-01,,,
-OP-FRONT-OTHER,UK-SDF-EAC-3,"No. 3 Company, Eastern Arab Corps, Sudan Defence Force",ground,UK,,,company,Army,active,direct,umbrella,1,1,1,1,0,0,1940-07-04,1940-07-04,,,
-OP-FRONT-OTHER,UK-SDF-FB,"Frontier Battalion, Sudan Defence Force",ground,UK,,,battalion,Army,active,direct,umbrella,1,1,1,1,0,0,1941-04-30,1941-04-30,UC0927,PE0844,J. E. H. Boustead
-OP-FRONT-OTHER,UK-SDF-MI-6,"No. 6 Mounted Infantry Company, Sudan Defence Force",ground,UK,,,company,Army,active,direct,umbrella,1,1,1,1,0,0,1940-07-04,1940-07-04,,,
-OP-FRONT-OTHER,UK-SDF-MMG-3,"No. 3 Motor Machine-Gun Company, Sudan Defence Force",ground,UK,,,company,Army,active,direct,umbrella,1,1,1,1,0,0,1940-07-04,1940-07-04,,,
-OP-FRONT-OTHER,UK-SDF-MMG-5,"No. 5 Motor Machine-Gun Company, Sudan Defence Force",ground,UK,,,company,Army,active,direct,umbrella,2,2,2,2,0,0,1940-07-04,1940-07-04,,,
 OP-FRONT-PACIFIC,JPN-ARMY-008A,8th Area Army,ground,Japan,Axis,,army,Army,active,direct,umbrella,1,1,1,1,0,0,1942-12-02,1942-12-02,,,
 OP-FRONT-PACIFIC,JPN-ARMY-017A,17th Army,ground,Japan,Axis,,army,Army,active,direct,campaign,1,1,7,7,0,0,1942-07-24,1943-02-08,UC0703,PE0613,Harukichi Hyakutake
 OP-FRONT-PACIFIC,JPN-ART-010,10th Independent Mountain Artillery Regiment,ground,Japan,Axis,,regiment/battle_group,Army,active,rolled_only,campaign,0,0,2,2,0,0,1942-12-16,1943-02-08,,,

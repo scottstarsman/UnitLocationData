@@ -1,3 +1,14 @@
+## 29 December 2026 — NARA T-311 roll 278 (R789) claims, build refresh (branch nara-t311-278-claims)
+
+`build/`, `data/references.csv` and `docs/coverage.md` regenerated once with `python3 scripts/build.py` for the roll 278 commits from chunk 1 (`389d9ed5`) through chunk 11 (`7cf68363`). No data row changed in this commit. In `data/references.csv` only the generated counts changed: `R789` claims_count 0 to 3363, commanders_count 0 to 32, first_claim_id blank to `C0554`; `R002` claims_count 10097 to 13439. No dataset zip was rebuilt.
+
+- **Unused ids on this roll, left unused and not to be reused:**
+  - Claims: `C17728`, `C17795`, `C17841`, `C17906` and `C17921` (the five gaps in the chunk 1 range `C17700`–`C18033`; `C17728` was reserved for the 31 October 1944 mention of the 91st Luftlande-Division, left out because that division was disestablished on 10 August 1944, and later entered as the second formation `GER-LL-091DSF`); `C20317` and `C20334` (chunk 7, written for the 27th Armoured Brigade and removed because `C1676` records that brigade as disestablished on 29 July 1944).
+  - Places: `PL6295` (chunk 2, not used because Ede already exists as `PL3515`); `PL6332` (chunk 3, Andelst, removed again); `PL6696` (chunk 6, duplicate of the existing Flossdorf place `PL3680`).
+  - Command relations: `CR5022` and `CR5027` (chunk 9, assigned during the work and removed before the commit).
+  - Conflict group: `G582` (chunk 8, assigned and then removed because semantic test scenario 221 requires `C9154` to keep a blank conflict group).
+  - Next free ids stay: claim `C21049`, place `PL6963`, relation `CR5112`, conflict group `G587`.
+
 ## 29 December 2026 — NARA T-311 roll 278 (R789) claims, chunk 11 (images i1351–i1454) (branch nara-t311-278-claims)
 
 **Scope.** Eleventh and last chunk of claims from the cover-to-cover read of NARA T-311 roll 278 (R789; NAID 272194963), images i1351–i1454 (i1453 end card, i1454 roll label): the rest of the Der Adjutant folder, April–June 1944 drafts, letters and combat reports of the first days in Normandy. Same conventions as chunks 1–10. The private page notes stay outside the repo. `build/` was not rebuilt. Last page entered: i1454.

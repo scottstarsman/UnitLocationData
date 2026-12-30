@@ -1,4 +1,5 @@
 strength_id,unit_id,as_of,personnel,equipment_json,basis,scope,source_perspective,reference_ids,source_locator
+STR0053,GRE-ARMY,1939-03-01,65000,"{""army_corps_commands"": 5, ""infantry_divisions"": 14}",estimate,whole_unit,own_side_record,R2372,R2372: ch1 sec 1.2 sec para 9
 STR0001,SOV-ARMY-003A,1939-09-17,121968,"{""guns and mortars"": 752, ""tanks"": 743}",reported_actual,whole_unit,,R2257,"R2257: p. 300, Table 28"
 STR0002,SOV-ARMY-011A,1939-09-17,90000,"{""guns and mortars"": 520, ""tanks"": 265}",estimate,whole_unit,,R2257,"R2257: p. 300, Table 28"
 STR0003,SOV-KMG,1939-09-17,65595,"{""guns and mortars"": 1234, ""tanks"": 834}",reported_actual,whole_unit,,R2257,"R2257: p. 300, Table 28"
@@ -20,7 +21,15 @@ STR0044,IT-CMD-AOI,1940-08-01,371053,"{""white"": 112731, ""native"": 258322}",r
 STR0045,IT-CMD-EAST,1940-08-03,,"{""italian_battalions"": 3, ""colonial_battalions"": 23, ""batteries"": 21}",reported_actual,whole_unit,opposing_side_intelligence,R2371,R2371: p. 174
 STR0046,UK-CMD-BSL,1940-08-08,,"{""battalions"": 5}",reported_actual,whole_unit,own_side_record,R2371,R2371: p. 173
 STR0033,UK-ARM-007D,1940-09-01,,"{""cruiser_tanks"": 85}",reported_actual,whole_unit,own_side_record,R2371,R2371: p. 206
+STR0054,IT-CMD-ALBANIA,1940-10-27,,"{""infantry_battalions"": 59, ""batteries"": 135, ""heavy_batteries"": 23, ""tanks"": 150, ""cavalry_companies"": 18, ""mortar_battalions"": 6, ""machine_gun_battalions"": 1}",reported_actual,whole_unit,opposing_side_intelligence,R2372,R2372: ch2 sec 2.2
+STR0055,IT-COR-025,1940-10-27,42000,,estimate,whole_unit,opposing_side_intelligence,R2372,R2372: ch2 sec 2.2
+STR0056,IT-COR-026,1940-10-27,44000,,estimate,whole_unit,opposing_side_intelligence,R2372,R2372: ch2 sec 2.2
+STR0057,IT-MTN-JULIA,1940-10-27,10800,"{""alpine_regiments"": 2, ""cavalry_companies"": 1, ""pack_batteries"": 6}",estimate,whole_unit,opposing_side_intelligence,R2372,"R2372: ch2 sec 2.2, ch2 sec 2.10"
+STR0058,GRE-INF-008D,1940-10-27,,"{""infantry_regiment_commands"": 4, ""infantry_battalions"": 15, ""batteries"": 16, ""escort_artillery_platoons"": 5, ""self_propelled_machine_gun_battalions"": 2}",reported_actual,whole_unit,own_side_record,R2372,R2372: ch2 sec 2.2
+STR0059,GRE-DET-PINDOS,1940-10-28,2000,"{""infantry_battalions"": 2, ""pack_batteries"": 1}",estimate,whole_unit,own_side_record,R2372,R2372: ch2 sec 2.10
 STR0047,UK-CMD-SUDAN,1940-10-31,28000,,reported_actual,whole_unit,own_side_record,R2371,R2371: p. 397
+STR0060,GRE-ARMY,1940-11-13,232000,"{""infantry_divisions"": 11, ""cavalry_divisions"": 1, ""infantry_brigades"": 2, ""cavalry_brigades"": 1, ""guns"": 556}",estimate,sub_force,own_side_record,R2372,R2372: ch2 sec 2.13
+STR0061,IT-CMD-ALBANIA,1940-11-13,245000,,estimate,whole_unit,opposing_side_intelligence,R2372,R2372: ch2 sec 2.13
 STR0048,UK-CMD-EAF,1940-11-30,77000,"{""south_africans"": 27000, ""europeans_with_east_and_west_african_forces"": 6000, ""east_africans"": 33000, ""west_africans"": 9000}",estimate,whole_unit,own_side_record,R2371,R2371: p. 407
 STR0034,AUS-INF-006D,1940-12-28,,"{""guns"": 120, ""matilda_tanks"": 23}",reported_actual,whole_unit,own_side_record,R2371,R2371: p. 283
 STR0035,IT-COR-023,1940-12-28,45000,"{""guns"": 400}",estimate,whole_unit,opposing_side_intelligence,R2371,R2371: p. 282

@@ -1,10 +1,26 @@
+## 30 December 2026 — Greek abridged history (R2372) claims, chunk 2: chapters 3-4, 14 November 1940 to 26 March 1941 (branch greek-abridged-claims)
+
+**Renumbering.** Chunk 1 claim ids were unpublished. They were renumbered to run contiguously from C21435: old C21500-C21630 with gaps became C21435-C21545. Every reference to those ids in the data tables, the chunk 1 checklist and this changelog was updated. Command relations were renumbered to CR5259-CR5286 with no gaps. The mapping is kept outside the repo.
+
+**Counts, chunk 2.** 62 claims citing R2372 (Greece 59, Italy 3), C21546-C21607; 8 units; 9 places PL7191-PL7199; 11 command relations CR5287-CR5297; 21 losses and captures LC2628-LC2648; 9 events EV0308-EV0316; 3 strength rows STR0062-STR0064; 6 people PE0910-PE0915; 12 tenures UC0991-UC1002.
+
+**Conflicts with published Playfair claims.** Published ids, units and dates are unchanged.
+- C21424 Pogradec: conflict group G590. New claims C21546 (30 November 1940, reconnaissance troops of the C' Army Corps) and C21547 (7 December 1940, XVII Division), both on GRE-ARMY, status alternate. C21424: conflict_group_id old value blank, new value G590; claim_status unchanged (preferred); reason recorded in its notes.
+- C21425 Agii Saranda and Argyrokastro: conflict group G591. New claims C21548 (Agii Saranda, 6 December 1940) and C21549 (Argyrokastro, 8 December 1940), both on GRE-ARMY, status alternate. C21425: conflict_group_id old value blank, new value G591; claim_status unchanged (preferred); reason recorded in its notes.
+
+**Changed relation.** CR5273 (XV Division assigned to the C' Army Corps from 4 November 1940): valid_to old value blank, new value 1940-12-11; valid_to_basis old value open_at_last_claim, new value inferred_from_next_claim; valid_to_earliest old value blank, new value 1940-11-04; reason: the XV Division left the Koritsa area on the night of 5/6 December 1940 and was at the disposal of the B' Army Corps by 8 December, arriving at Fraseri on 12 December (R2372, ch. 3, 3.10). The new relation CR5293 records the assignment to the B' Army Corps from 12 December 1940.
+
+**Not changed.** The held pre-war rows stay outside the repo. Eve-of-war rows stay dated 1940-10-28, as annotated in chunk 1. The Balkans date floor is unchanged.
+
+**Not entered.** Many dated placements in chapters 3-4, especially subordinate regiments and detachments, and several command changes, remain. They are listed in the private checklist. Relations placing the A' and B' Army Corps under the new Epirus Field Army Section were not kept, because the evidence claim belongs to the field army section rather than to the corps.
+
 ## 30 December 2026 — Greek abridged history (R2372) claims, chunk 1: chapters 1-2, to 13 November 1940 (branch greek-abridged-claims)
 
 Source: Hellenic Army General Staff, Army History Directorate, *An Abridged History of the Greek-Italian and Greek-German War 1940-1941 (Land Operations)* (Athens, 1997), English edition, read from the typed chapter text on stratistoria.wordpress.com. New reference `R2372` (official_history, family greek_official_history). The source is an official but abridged history; confidence is 0.7 where the text states unit, date and place, 0.5 where one of them is inferred, and 0.3 where the place is only a representative point.
 
-**Counts.** 111 claims (Greece 72, Italy 39), ids C21500-C21630 with gaps where prepared rows were held or merged (gaps are allowed for ids never committed); 51 units; 64 places `PL7127`-`PL7190`; 28 command relations `CR5259`-`CR5311` with gaps; 23 losses and captures `LC2605`-`LC2627`; 5 events `EV0303`-`EV0307`; 9 strength rows `STR0053`-`STR0061`; 40 people `PE0870`-`PE0909`; 42 tenures `UC0949`-`UC0990`; 1 claim key exception; reference `R2372`.
+**Counts.** 111 claims (Greece 72, Italy 39), ids C21435-C21545, renumbered in chunk 2 to run contiguously with no gaps; 51 units; 64 places `PL7127`-`PL7190`; 28 command relations `CR5259`-`CR5286`, renumbered in chunk 2 to run contiguously with no gaps; 23 losses and captures `LC2605`-`LC2627`; 5 events `EV0303`-`EV0307`; 9 strength rows `STR0053`-`STR0061`; 40 people `PE0870`-`PE0909`; 42 tenures `UC0949`-`UC0990`; 1 claim key exception; reference `R2372`.
 
-**Claim ids.** The first prepared ids, `C21435`-`C21499`, belonged to rows dated before 28 October 1940 that were held back (see below), so the entered claims start at `C21500`.
+**Claim ids.** The first prepared ids, `C21435`-`C21499`, belonged to rows dated before 28 October 1940 that were held back (see below), Those held rows stay outside the repo. After the chunk 2 renumbering, the entered claims run contiguously from `C21435`.
 
 **Held back: dates before 28 October 1940.** 71 prepared claims for 1939 and August-September 1940 (peace stations, Plan IB and Plan IBa dispositions, the Italian occupation of Albania, the August 1940 measures) were taken out because validation rejects Balkans claims dated before 1940-10-28 (the Balkans date floor). They are kept outside the repo in the working checklist. Five units whose only claims were those rows were also left out: `GRE-INF-013D`, `GRE-INF-BDE-07`, `GRE-INF-BDE-16`, `GRE-INF-051-1`, `GRE-INF-051-2`. Entering them needs a decision on the date floor.
 
@@ -12,11 +28,11 @@ Source: Hellenic Army General Staff, Army History Directorate, *An Abridged Hist
 
 **Inferred places.** Where the source gives no place, a representative point is used and annotated in the claim notes (old value none, new value the place, inferred, with the reason). Examples: Tirana for the Italian high command in Albania; Korytsa for XXVI Corps and the 9th Army; Premeti for XXV Corps and the 11th Army; Heraklion for the V Division in Crete.
 
-**Text slips.** "the all Division" read as I Division (`C21516`); "the VI Division had allocated" read as VIII Division (`C21546`); "November 29" read as 29 October (`C21609`, `C21610`); "IV Infantry Division" read as IV Infantry Brigade (`C21617`). Each is marked inferred in the claim notes.
+**Text slips.** "the all Division" read as I Division (`C21451`); "the VI Division had allocated" read as VIII Division (`C21476`); "November 29" read as 29 October (`C21524`, `C21525`); "IV Infantry Division" read as IV Infantry Brigade (`C21532`). Each is marked inferred in the claim notes.
 
 **Conflicts with published Playfair claims.** Published ids, units and dates are unchanged.
-- `C21418` Centauro: conflict group `G587`. New claim `C21504`, status alternate, places Centauro at Tepeleni-Argyrocastro on the eve of the attack, against the inferred Tirana of `C21418`. `C21418`: conflict_group_id old value blank, new value `G587`; claim_status unchanged (preferred); reason recorded in its notes.
-- `C21417` start of the Italian attack: new claim `C21544` gives 0530, half an hour before the 0600 deadline. A conflict group was tried (`G588`) and rejected by validation, because the two claims differ only in the time of day, not in date or place. `G588` was removed from both claims (conflict_group_id old value `G588`, new value blank), and the pair is listed in `data/claim_key_exceptions.csv`; both stay preferred.
+- `C21418` Centauro: conflict group `G587`. New claim `C21439`, status alternate, places Centauro at Tepeleni-Argyrocastro on the eve of the attack, against the inferred Tirana of `C21418`. `C21418`: conflict_group_id old value blank, new value `G587`; claim_status unchanged (preferred); reason recorded in its notes.
+- `C21417` start of the Italian attack: new claim `C21475` gives 0530, half an hour before the 0600 deadline. A conflict group was tried (`G588`) and rejected by validation, because the two claims differ only in the time of day, not in date or place. `G588` was removed from both claims (conflict_group_id old value `G588`, new value blank), and the pair is listed in `data/claim_key_exceptions.csv`; both stay preferred.
 - Tenure `UC0947` (Soddu from 10 November 1940): new alternate tenure `UC0949`, Soddu from 8 November 1940, conflict group `G589`, status alternate. `UC0947` is unchanged. `UC0946` (Prasca) is unchanged; its published end of 10 November is not altered.
 - `C21424` (Pogradec) and `C21425` (Agii Saranda and Argyrokastro) belong to chapter 3 and are left for the next chunk. `C21430` (20th Division): chapters 1-4 do not place it, so no claim was added.
 

@@ -4096,9 +4096,13 @@ def scenario_248_scope_marker():
     expect(s + ': its relations stay in command_relations.csv', len([r for r in cl(moved, 'command_relations.csv') if r['subject_unit_id'] == uid]), rel_base)
     expect(s + ': the unified units.csv header includes domain, scope and the ship columns', [c for c in common.OTHER_ONLY_UNIT_COLUMNS if c in cl(base, 'units.csv')[0]], list(common.OTHER_ONLY_UNIT_COLUMNS))
     # Changed 30 December 2026 (Greek abridged history build refresh): old expected no unit with scope set, new value the 15 Greek-history naval and air units marked out_of_scope; reason: standing rule 22 records naval and air units outside the ground scope with scope out_of_scope.
-    expect(s + ': the only units marked out_of_scope are the Greek abridged history naval and air units',
-           sorted(u['unit_id'] for u in common.read_dicts(common.UNITS_CSV)[1] if u['scope']),
-           sorted(['GER-AIR-SQN-001','GER-AIR-SQN-001-3','GRE-AIR','GRE-AIR-ARMY','GRE-AIR-NAV','GRE-AUX-ORION','GRE-CA-AVEROF','GRE-CL-ELLI','GRE-DD-HYDRA','GRE-DD-KING-GEORGIOS','GRE-DD-QUEEN-OLGA','GRE-NAVY','GRE-PG-A6','IT-AIR','UK-AIR-GRE']))
+    # Changed 30 December 2026 (Playfair vol. I naval and air branch): old expected exactly the 15 Greek-history naval and air units marked out_of_scope, new value a generic check that every unit marked out_of_scope is a naval or air unit and that those 15 Greek-history units are still marked; reason: standing rule 22 marks naval and air units outside the ground scope out_of_scope, and the Playfair vol. I naval and air units are now marked the same way, so a fixed list of 15 would fail for a genuine data reason. The check is not weakened: a ground unit marked out_of_scope, or a Greek-history unit losing the marker, still fails.
+    _greek_oos = ['GER-AIR-SQN-001','GER-AIR-SQN-001-3','GRE-AIR','GRE-AIR-ARMY','GRE-AIR-NAV','GRE-AUX-ORION','GRE-CA-AVEROF','GRE-CL-ELLI','GRE-DD-HYDRA','GRE-DD-KING-GEORGIOS','GRE-DD-QUEEN-OLGA','GRE-NAVY','GRE-PG-A6','IT-AIR','UK-AIR-GRE']
+    _oos = [u for u in common.read_dicts(common.UNITS_CSV)[1] if u['scope'] == 'out_of_scope']
+    expect(s + ': every unit marked out_of_scope is a naval or air unit',
+           sorted(u['unit_id'] for u in _oos if u['domain'] not in ('naval', 'air')), [])
+    expect(s + ': the 15 Greek abridged history naval and air units stay marked out_of_scope',
+           sorted(u['unit_id'] for u in _oos if u['unit_id'] in _greek_oos), sorted(_greek_oos))
 
 
 def scenario_249_naval_unit_columns():

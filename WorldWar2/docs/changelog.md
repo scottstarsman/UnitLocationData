@@ -1,3 +1,12 @@
+## 29 December 2026 — NARA T-311 roll 278 (R789) claims, review sample and semantic expectations after the build refresh (branch nara-t311-278-claims)
+
+After the build refresh (`b89d4950`), `scripts/run_checks.sh` reported `docs/review` stale and two semantic expectations out of date. Fixed:
+
+- `docs/review/` regenerated with `python3 scripts/review_sample.py`, and `build/` regenerated again with `python3 scripts/build.py` (only `build/manifest.json` changed, the source-tree hash).
+- Semantic scenario 366 (US branch spelling Armored): expected count old value 61, new value 113; reason: roll 278 added 52 US units with branch Armored. No US unit has branch Armoured.
+- Semantic scenario 347 (Neptune all-domain counts): expected all-domain total old value 2049, new value 2054, and ground old value 62, new value 67; reason: roll 278 added 5 ground claims of Operation Neptune on 6 June 1944 (`C21031`, `C21036`, `C21041`, `C21042`, `C21044`). Air and naval counts unchanged.
+- No data row changed.
+
 ## 29 December 2026 — NARA T-311 roll 278 (R789) claims, build refresh (branch nara-t311-278-claims)
 
 `build/`, `data/references.csv` and `docs/coverage.md` regenerated once with `python3 scripts/build.py` for the roll 278 commits from chunk 1 (`389d9ed5`) through chunk 11 (`7cf68363`). No data row changed in this commit. In `data/references.csv` only the generated counts changed: `R789` claims_count 0 to 3363, commanders_count 0 to 32, first_claim_id blank to `C0554`; `R002` claims_count 10097 to 13439. No dataset zip was rebuilt.

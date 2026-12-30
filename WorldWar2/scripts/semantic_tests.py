@@ -7926,11 +7926,12 @@ def scenario_347_neptune_beaches_and_all_domain_counts():
            sorted((r['place_id'], r['role']) for r in places),
            sorted([('PL0357', 'landing_area'), ('PL0258', 'landing_area'), ('PL0156', 'landing_area'),
                    ('PL0180', 'landing_area'), ('PL0344', 'landing_area')]))
-    expect(s + ': build/operations.csv Neptune claims_direct is the all-domain total 2049 (62 ground, 1133 air, 854 naval), not the old ground-only 62',
+    # Changed 29 December 2026 (NARA T-311 roll 278 claims, build refresh): old expected all-domain total 2049 and ground 62, new values 2054 and 67, reason: roll 278 added 5 ground claims of Operation Neptune (C21031 50th Division, C21036 Fallschirmjäger-Regiment 6, C21041 6th Airborne Division, C21042 Royal Marine Commandos, C21044 Ost-Bataillon 642, all 6 June 1944); air and naval counts unchanged.
+    expect(s + ': build/operations.csv Neptune claims_direct is the all-domain total 2054 (67 ground, 1133 air, 854 naval), not the old ground-only 62',
            (build['OP-NEPTUNE']['claims_direct'], build['OP-NEPTUNE']['claims_direct_ground'],
             build['OP-NEPTUNE']['claims_direct_air'], build['OP-NEPTUNE']['claims_direct_naval'],
             build['OP-NEPTUNE']['missions_direct'], build['OP-NEPTUNE']['extent_quality']),
-           ('2049', '62', '1133', '854', '5', 'broad'))
+           ('2054', '67', '1133', '854', '5', 'broad'))
 
 
 
@@ -8354,9 +8355,10 @@ def scenario_366_us_branch_armored():
     # Changed 28 December 2026 (NARA T-311 roll 277 claims chunk 3): old expected count 33, new value 36, reason: chunk 3 added 3 US armoured units with branch Armored (US-REC-083, US-TKB-741, US-TKB-749).
     # Changed 28 December 2026 (NARA T-311 roll 277 claims chunk 4): old expected count 36, new value 45, reason: chunk 4 added 9 US armoured units with branch Armored (US-AFA-071, US-AFA-108, US-AIR-036R, US-ARM-067R, US-REC-085, US-TKB-010, US-TKB-081, US-TKB-191, US-TKB-759).
     # Changed 28 December 2026 (NARA T-311 roll 277 claims chunk 5): old expected count 45, new value 61, reason: chunk 5 added 16 US armoured units with branch Armored (US-AFA-440, US-AFA-489, US-AIB-023, US-AIB-038, US-AIB-048, US-AIR-048R, US-ARM-006B, US-ARM-040R, US-CCA-007D, US-CCB-004D, US-CCB-007D, US-ENG-033, US-FA-391, US-TKB-702, US-TKB-745, US-TKB-746).
-    expect(s + ': 61 US units have branch Armored and none have Armoured',
+    # Changed 29 December 2026 (NARA T-311 roll 278 claims, build refresh): old expected count 61, new value 113, reason: roll 278 added 52 US armoured units with branch Armored (US-AFA-023, US-AFA-038, US-AFA-048, US-AFA-054, US-AFA-073, US-AFA-095, US-AFA-420, US-AIB-010, US-AIB-025, US-AIB-027, US-AIB-028, US-AIB-036, US-AIB-037, US-AIB-047, US-AIB-052, US-AIB-060, US-AIB-061, US-AIB-127, US-AIRBN-041-2, US-AIRBN-041-3, US-ARMBN-032-2, US-ARMBN-066-2, US-ARMBN-067-1, US-CCA-003D, US-CCB-002D, US-CCB-003D, US-CCB-005D, US-CCR-003D, US-ENG-024, US-ENG-035, US-MED-076, US-ORD-029, US-REC-090AD, US-TKB-002, US-TKB-017, US-TKB-019, US-TKB-023, US-TKB-031, US-TKB-033, US-TKB-034, US-TKB-035, US-TKB-037, US-TKB-040, US-TKB-041, US-TKB-070, US-TKB-526, US-TKB-707, US-TKB-709, US-TKB-744, US-TKB-747, US-TKB-750, US-TKB-774); no US unit has branch Armoured.
+    expect(s + ': 113 US units have branch Armored and none have Armoured',
            (len(us), {u['branch'] for u in us}),
-           (61, {'Armored'}))
+           (113, {'Armored'}))
     expect(s + ': the 2nd Armored Division keeps its unit id and is Armored',
            (units['US-ARM-002D']['unit_id'], units['US-ARM-002D']['branch'], units['US-ARM-002D']['unit_name']),
            ('US-ARM-002D', 'Armored', '2nd Armored Division'))

@@ -84,7 +84,7 @@ Computed from the data by `python scripts/review_sample.py --counts`; the block 
 
 | what | count |
 |---|---|
-| claims (rows of `data/claims/`, `build/all_claims.csv`) | 21004, dated 1939-08-01 to 1945-05-31 |
+| claims (rows of `data/claims/`, `build/all_claims.csv`) | 21390, dated 1939-08-01 to 1945-05-31 |
 | units in `data/units.csv` | 4626: 4503 active (have claims), 121 placeholders |
 | claim files (one per active unit) | 4495 |
 | conflict groups / claims in a group | 561 / 1295 |
@@ -94,20 +94,20 @@ Computed from the data by `python scripts/review_sample.py --counts`; the block 
 | relation-to-claim evidence links (`data/command_relation_claims.csv`) | 8722 |
 | documented relation overlaps (`data/command_relation_overlaps.csv`) | 52 |
 | deferred relations (`docs/deferred_relations.md`, ids D01 onward) | 9 |
-| references (`data/references.csv`, generated) | 2361, of which 1833 cited by at least one claim (the others are cited by units or operations) |
+| references (`data/references.csv`, generated) | 2361, of which 1834 cited by at least one claim (the others are cited by units or operations) |
 | claim-reference roles (`data/claim_reference_roles.csv`) | 82 |
 | nationalities / retired claim ids / claim-key exceptions | 43 / 30 / 848 |
 | controlled vocabularies in `schema/vocabularies.json` | 74 |
 
-Claims by nationality: US 7749, Germany 6511, UK 3872, Canada 910, Soviet Union 583, France 468, Poland 466, Japan 242, Netherlands 60, Belgium 51, Czechoslovakia 28, Norway 19, Australia 17, Switzerland 11, New Zealand 9, Slovakia 5, Greece 2, Allied 1.
+Claims by nationality: US 7749, Germany 6511, UK 4126, Canada 910, Soviet Union 583, France 469, Poland 466, Japan 242, Italy 93, Netherlands 60, Belgium 51, Australia 46, Czechoslovakia 28, Norway 19, Greece 11, Switzerland 11, New Zealand 9, Slovakia 5, Allied 1.
 
-Claims by echelon: division 9720, corps 2341, regiment/battle_group 1475, battalion 1468, air_squadron 1351, brigade 924, army 914, naval_unit 752, air_group 628, naval_division 340, air_flight 301, company 242, army_group 167, air_wing 165, other 58, naval_squadron 52, task_group 36, air_division 31, air_force 14, air_corps 13, task_force 10, fleet 2.
+Claims by echelon: division 9786, corps 2358, battalion 1559, regiment/battle_group 1510, air_squadron 1351, brigade 1060, army 935, naval_unit 752, air_group 628, naval_division 340, air_flight 301, company 252, army_group 167, air_wing 165, other 68, naval_squadron 52, task_group 36, air_division 31, air_force 14, air_corps 13, task_force 10, fleet 2.
 
-Claims by branch: Army 12788, Air Force 1947, Armoured 1885, Navy 1313, Armored 1095, Luftwaffe 980, Waffen-SS 448, Airborne 396, Marines 152.
+Claims by branch: Army 13113, Air Force 1947, Armoured 1946, Navy 1313, Armored 1095, Luftwaffe 980, Waffen-SS 448, Airborne 396, Marines 152.
 
-Claims by event type: other 11630, hq_observation 2572, attack 1640, relocation 1032, defense 924, hq_move 592, arrival 587, capture 493, subordinate_assignment 298, command_change 272, withdrawal 242, regroup 226, landing 139, counterattack 94, surrender 90, activation 79, destruction 50, redesignation 34, sortie 9, commissioning 1.
+Claims by event type: other 11679, hq_observation 2572, attack 1756, relocation 1072, defense 999, arrival 607, hq_move 592, capture 544, subordinate_assignment 298, command_change 276, withdrawal 270, regroup 226, landing 139, counterattack 95, surrender 92, activation 79, destruction 50, redesignation 34, sortie 9, commissioning 1.
 
-Claims by status: preferred 20260, alternate 722, disputed 22. Claims by confidence: 0.1 5, 0.3 5689, 0.5 13212, 0.7 2020, 0.9 78.
+Claims by status: preferred 20646, alternate 722, disputed 22. Claims by confidence: 0.1 5, 0.3 5784, 0.5 13482, 0.7 2041, 0.9 78.
 
 Placeholder units by nationality: UK 37, Germany 35, US 28, Japan 11, Allied 3, Soviet Union 2, Australia 1, Canada 1, Netherlands 1, Poland 1, Slovakia 1.
 

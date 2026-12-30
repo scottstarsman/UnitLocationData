@@ -1,3 +1,8 @@
+## 30 December 2026 — Playfair, *The Mediterranean and Middle East*, vol. I (R2371) claims, build refresh fix (branch playfair-vol1-claims)
+
+- The first build refresh (`b7a8a68e`) ran `build.py` before its changelog entry was written, so `build/manifest.json` held a source-tree hash from before that entry, and `docs/review/` was regenerated after the build. `review_sample.py` and `build.py` were run again after the changelog, and the manifest and review sample are committed here.
+- `scripts/semantic_tests.py` scenario 341: `OP-FRONT-BALKANS` taken out of the empty-front check. Old expected values: extent_quality `none`, claims_direct 0, no participation rows. New values: `broad`, 15, participation rows present. Reason: chunk 5 added the 15 Italo-Greek war claims (`C21417`-`C21431`, 28 October 1940 to 4 March 1941, 8 units) on the Balkans front. `OP-FRONT-NORTH-AFRICA` is still checked as empty. No data row changed.
+
 ## 30 December 2026 — Playfair, *The Mediterranean and Middle East*, vol. I (R2371) claims, build refresh (branch playfair-vol1-claims)
 
 `build/`, `data/references.csv`, `docs/coverage.md` and `docs/review/` regenerated once with `python3 scripts/review_sample.py`, `python3 scripts/build.py` and `python3 scripts/build_references.py` for the Playfair vol. I commits from chunk 1 (`d6f6a1c7`) through chunk 5 (`1abb912b`). No data row changed in this commit. In `data/references.csv` only the generated counts changed: `R2371` claims_count 0 to 386, commanders_count 0 to 74, first_claim_id blank to `C21049`; `R002` claims_count 13439 to 13745. No dataset zip was rebuilt.

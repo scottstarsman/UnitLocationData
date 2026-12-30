@@ -7821,7 +7821,11 @@ def scenario_341_operation_places_mortain():
     expect(s + ': all four preferred Mortain claims sit at PL0236',
            (len(mort), {c['place_id'] for c in mort}),
            (4, {'PL0236'}))
-    for oid in ('OP-FRONT-NORTH-AFRICA', 'OP-FRONT-BALKANS'):
+    # Changed 30 December 2026 (Playfair vol. I claims, build refresh): OP-FRONT-BALKANS taken out of this empty-front check; old expected extent_quality none, claims_direct 0 and no participation rows, new values broad, 15 and participation rows present, reason: chunk 5 added the 15 Italo-Greek war claims (C21417-C21431, 28 October 1940 to 4 March 1941, 8 units) on the Balkans front.
+    expect(s + ': OP-FRONT-BALKANS has participation rows and extent_quality broad from the 15 Italo-Greek war claims',
+           (build['OP-FRONT-BALKANS']['extent_quality'], build['OP-FRONT-BALKANS']['claims_direct'], any(r['operation_id'] == 'OP-FRONT-BALKANS' for r in ou)),
+           ('broad', '15', True))
+    for oid in ('OP-FRONT-NORTH-AFRICA',):
         expect(s + ': %s has no participation rows and extent_quality none' % oid,
                (build[oid]['extent_quality'], build[oid]['claims_direct'], any(r['operation_id'] == oid for r in ou)),
                ('none', '0', False))

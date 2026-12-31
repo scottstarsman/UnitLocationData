@@ -968,10 +968,10 @@ OHP2 = lambda c: 'C2160' <= c['claim_id'] <= 'C2163' or 'official-history pass 2
 BATCH41 = lambda c: len(c['claim_id']) == 5 and 'C2137' <= c['claim_id'] <= 'C2159'   # 4-digit ids only: from C21370 on, 5-digit ids sort inside this string range   # FMS B-078 Army Group G Lorraine and Vosges batch (scenario 41) counts only in its own scenario
 BATCH43 = lambda c: len(c['claim_id']) == 5 and 'C2164' <= c['claim_id'] <= 'C2178'   # 4-digit ids only: from C21640 on, 5-digit ids sort inside this string range   # FMS B-475 German batch (scenario 43) counts only in its own scenario
 BATCH44 = lambda c: len(c['claim_id']) == 5 and 'C2179' <= c['claim_id'] <= 'C2191'   # 4-digit ids only: from C21790 on, 5-digit ids sort inside this string range   # FMS B-235 German batch (scenario 44) counts only in its own scenario
-BATCH45 = lambda c: 'C2192' <= c['claim_id'] <= 'C2202'   # FMS B-179 German batch (scenario 45) counts only in its own scenario
-BATCH46 = lambda c: 'C2203' <= c['claim_id'] <= 'C2208'   # FMS B-763 German batch (scenario 46) counts only in its own scenario
-BATCH47 = lambda c: 'C2209' <= c['claim_id'] <= 'C2213'   # FMS B-781 batch (scenario 47) counts only in its own scenario
-BATCH48 = lambda c: 'C2214' <= c['claim_id'] <= 'C2225'   # FMS B-831 batch (scenario 48) counts only in its own scenario
+BATCH45 = lambda c: len(c['claim_id']) == 5 and 'C2192' <= c['claim_id'] <= 'C2202'   # 4-digit ids only (rule 33, 30 December 2026, Playfair vol. I naval and air branch): from C21920 on, 5-digit ids sort inside this string range; old filter had no length check, new filter keeps only 5-character ids   # FMS B-179 German batch (scenario 45) counts only in its own scenario
+BATCH46 = lambda c: len(c['claim_id']) == 5 and 'C2203' <= c['claim_id'] <= 'C2208'   # 4-digit ids only (rule 33, 30 December 2026, Playfair vol. I naval and air branch): from C21920 on, 5-digit ids sort inside this string range; old filter had no length check, new filter keeps only 5-character ids   # FMS B-763 German batch (scenario 46) counts only in its own scenario
+BATCH47 = lambda c: len(c['claim_id']) == 5 and 'C2209' <= c['claim_id'] <= 'C2213'   # 4-digit ids only (rule 33, 30 December 2026, Playfair vol. I naval and air branch): from C21920 on, 5-digit ids sort inside this string range; old filter had no length check, new filter keeps only 5-character ids   # FMS B-781 batch (scenario 47) counts only in its own scenario
+BATCH48 = lambda c: len(c['claim_id']) == 5 and 'C2214' <= c['claim_id'] <= 'C2225'   # 4-digit ids only (rule 33, 30 December 2026, Playfair vol. I naval and air branch): from C21920 on, 5-digit ids sort inside this string range; old filter had no length check, new filter keeps only 5-character ids   # FMS B-831 batch (scenario 48) counts only in its own scenario
 BATCH49 = lambda c: 'C2226' <= c['claim_id'] <= 'C2235'   # FMS B-084 batch (scenario 49) counts only in its own scenario
 BATCH50 = lambda c: 'C2236' <= c['claim_id'] <= 'C2247'   # FMS B-849 batch (scenario 50) counts only in its own scenario
 BATCH96 = lambda c: 'C7062' <= c['claim_id'] <= 'C7068'   # NARA T-315 roll 940 (47th VGD Ia files) batch (scenario 96)
@@ -4096,9 +4096,13 @@ def scenario_248_scope_marker():
     expect(s + ': its relations stay in command_relations.csv', len([r for r in cl(moved, 'command_relations.csv') if r['subject_unit_id'] == uid]), rel_base)
     expect(s + ': the unified units.csv header includes domain, scope and the ship columns', [c for c in common.OTHER_ONLY_UNIT_COLUMNS if c in cl(base, 'units.csv')[0]], list(common.OTHER_ONLY_UNIT_COLUMNS))
     # Changed 30 December 2026 (Greek abridged history build refresh): old expected no unit with scope set, new value the 15 Greek-history naval and air units marked out_of_scope; reason: standing rule 22 records naval and air units outside the ground scope with scope out_of_scope.
-    expect(s + ': the only units marked out_of_scope are the Greek abridged history naval and air units',
-           sorted(u['unit_id'] for u in common.read_dicts(common.UNITS_CSV)[1] if u['scope']),
-           sorted(['GER-AIR-SQN-001','GER-AIR-SQN-001-3','GRE-AIR','GRE-AIR-ARMY','GRE-AIR-NAV','GRE-AUX-ORION','GRE-CA-AVEROF','GRE-CL-ELLI','GRE-DD-HYDRA','GRE-DD-KING-GEORGIOS','GRE-DD-QUEEN-OLGA','GRE-NAVY','GRE-PG-A6','IT-AIR','UK-AIR-GRE']))
+    # Changed 30 December 2026 (Playfair vol. I naval and air branch): old expected exactly the 15 Greek-history naval and air units marked out_of_scope, new value a generic check that every unit marked out_of_scope is a naval or air unit and that those 15 Greek-history units are still marked; reason: standing rule 22 marks naval and air units outside the ground scope out_of_scope, and the Playfair vol. I naval and air units are now marked the same way, so a fixed list of 15 would fail for a genuine data reason. The check is not weakened: a ground unit marked out_of_scope, or a Greek-history unit losing the marker, still fails.
+    _greek_oos = ['GER-AIR-SQN-001','GER-AIR-SQN-001-3','GRE-AIR','GRE-AIR-ARMY','GRE-AIR-NAV','GRE-AUX-ORION','GRE-CA-AVEROF','GRE-CL-ELLI','GRE-DD-HYDRA','GRE-DD-KING-GEORGIOS','GRE-DD-QUEEN-OLGA','GRE-NAVY','GRE-PG-A6','IT-AIR','UK-AIR-GRE']
+    _oos = [u for u in common.read_dicts(common.UNITS_CSV)[1] if u['scope'] == 'out_of_scope']
+    expect(s + ': every unit marked out_of_scope is a naval or air unit',
+           sorted(u['unit_id'] for u in _oos if u['domain'] not in ('naval', 'air')), [])
+    expect(s + ': the 15 Greek abridged history naval and air units stay marked out_of_scope',
+           sorted(u['unit_id'] for u in _oos if u['unit_id'] in _greek_oos), sorted(_greek_oos))
 
 
 def scenario_249_naval_unit_columns():
@@ -6689,9 +6693,13 @@ def scenario_316_normandy_chunk6d():
         'UK-GRP-012': ('UK-SQN-025', 'UK-SQN-504', 'POL-SQN-307', 'POL-SQN-316'),
         'UK-GRP-013': ('UK-SQN-118', 'POL-SQN-309'),
     }
+    # Changed 30 December 2026 (Playfair vol. I naval and air branch): old expected only the 6 June 1944 group relation for every ADGB squadron, new value the same
+    # relation plus, for UK-SQN-080 and UK-SQN-274, an earlier Playfair vol. I (R2371) relation assigned to UK-RAF-ME, closed on 1944-06-05 (inferred) the day before
+    # the 6 June relation; reason: those two squadrons served in the Middle East in 1940-41 and that earlier service is now recorded. The 6 June relations are still checked exactly.
+    _earlier_me = {'UK-SQN-080': ('UK-RAF-ME', 'assigned', '1940-11-15', '1944-06-05'), 'UK-SQN-274': ('UK-RAF-ME', 'assigned', '1941-01-23', '1944-06-05')}
     expect(s + ': the squadrons that stay in ADGB are assigned to their group from 6 June, open',
            sorted((u, rel(u)) for g, us in groups.items() for u in us),
-           sorted((u, [(g, 'assigned', '1944-06-06', '')]) for g, us in groups.items() for u in us))
+           sorted((u, sorted([(g, 'assigned', '1944-06-06', '')] + ([_earlier_me[u]] if u in _earlier_me else []))) for g, us in groups.items() for u in us))
     # Changed 19 November 2026 (chunk 8a, decision M9): old expected value 85 and 157 Squadrons absent (False, False), new value present (True, True);
     # reason: they were left to chunk 8 and entered in 8a under No 100 Group (scenario 325).
     expect(s + ': 43 new squadrons in 6d; 85 and 157 Squadrons were left to chunk 8 and entered in 8a',
@@ -6705,11 +6713,14 @@ def scenario_316_normandy_chunk6d():
            rel('UK-SQN-263'),
            [('UK-GRP-010', 'assigned', '1944-06-06', '1944-07-16'), ('UK-WG-136', 'organic', '1944-07-17', '1944-07-23'),
             ('UK-WG-146', 'organic', '1944-08-05', '')])
+    # Changed 30 December 2026 (Playfair vol. I naval and air branch): old expected only the three 1944 relations for UK-SQN-033, new value those three plus an earlier
+    # Playfair vol. I (R2371) relation assigned to UK-RAF-ME from 1940-06-14, closed on 1944-06-05 (inferred); reason: 33 Squadron served in the Middle East in 1940 and that
+    # earlier service is now recorded. UK-SQN-074 and UK-SQN-127 keep the old expected value.
     for sq, wing in (('UK-SQN-033', 'UK-WG-135'), ('UK-SQN-074', 'UK-WG-145'), ('UK-SQN-127', 'UK-WG-132')):
         expect(s + ': %s: 11 Group to 16 July, 134 Wing 3-16 July, %s from 17 July' % (sq, wing),
                rel(sq),
                sorted([('UK-GRP-011', 'assigned', '1944-06-06', '1944-07-16'), ('UK-WG-134', 'organic', '1944-07-03', '1944-07-16'),
-                       (wing, 'organic', '1944-07-17', '')]))
+                       (wing, 'organic', '1944-07-17', '')] + ([('UK-RAF-ME', 'assigned', '1940-06-14', '1944-06-05')] if sq == 'UK-SQN-033' else [])))
     expect(s + ': 137 Squadron moves from 11 Group to 124 Wing on 13 August',
            rel('UK-SQN-137'),
            [('UK-GRP-011', 'assigned', '1944-06-06', '1944-08-12'), ('UK-WG-124', 'organic', '1944-08-13', '')])
@@ -7828,9 +7839,10 @@ def scenario_341_operation_places_mortain():
            (4, {'PL0236'}))
     # Changed 30 December 2026 (Playfair vol. I claims, build refresh): OP-FRONT-BALKANS taken out of this empty-front check; old expected extent_quality none, claims_direct 0 and no participation rows, new values broad, 15 and participation rows present, reason: chunk 5 added the 15 Italo-Greek war claims (C21417-C21431, 28 October 1940 to 4 March 1941, 8 units) on the Balkans front.
     # Changed 30 December 2026 (Greek abridged history claims, build refresh): old expected claims_direct 15, new value 493, reason: the Greek abridged history (R2372) added 478 claims on OP-FRONT-BALKANS, so the front now has the 15 Playfair claims plus those 478.
+    # Changed 30 December 2026 (Playfair vol. I naval and air branch): old expected claims_direct 493, new value 520, reason: the Playfair vol. I (R2371) naval and air claims added 27 claims on OP-FRONT-BALKANS.
     expect(s + ': OP-FRONT-BALKANS has participation rows and extent_quality broad from the Balkans claims',
            (build['OP-FRONT-BALKANS']['extent_quality'], build['OP-FRONT-BALKANS']['claims_direct'], any(r['operation_id'] == 'OP-FRONT-BALKANS' for r in ou)),
-           ('broad', '493', True))
+           ('broad', '520', True))
     for oid in ('OP-FRONT-NORTH-AFRICA',):
         expect(s + ': %s has no participation rows and extent_quality none' % oid,
                (build[oid]['extent_quality'], build[oid]['claims_direct'], any(r['operation_id'] == oid for r in ou)),

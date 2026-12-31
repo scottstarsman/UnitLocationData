@@ -7,9 +7,9 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | Domain | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---:|---:|---:|---:|---:|---:|
 | ground | 39 | 2 | 2307 | 2348 | 288 | 18149 |
-| air | 20 | 0 | 1368 | 1388 | 608 | 2516 |
-| naval | 62 | 0 | 936 | 998 | 343 | 1203 |
-| **All** | **121** | **2** | **4611** | **4734** | **1239** | **21868** |
+| air | 20 | 0 | 1426 | 1446 | 608 | 2611 |
+| naval | 62 | 0 | 1088 | 1150 | 343 | 1431 |
+| **All** | **121** | **2** | **4821** | **4944** | **1239** | **22191** |
 
 | Domain | Nationality | Echelon | Placeholder | Partial | Active | Total | With formed_date | Claim rows |
 |---|---|---|---:|---:|---:|---:|---:|---:|
@@ -123,7 +123,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | ground | US | company | 0 | 0 | 18 | 18 | 0 | 25 |
 | ground | US | other | 0 | 0 | 1 | 1 | 0 | 1 |
 | air | Allied | other | 0 | 0 | 1 | 1 | 0 | 1 |
-| air | Australia | air_squadron | 0 | 0 | 10 | 10 | 0 | 14 |
+| air | Australia | air_squadron | 0 | 0 | 11 | 11 | 0 | 15 |
 | air | Belgium | air_squadron | 0 | 0 | 2 | 2 | 0 | 8 |
 | air | Canada | air_wing | 0 | 0 | 1 | 1 | 1 | 1 |
 | air | Canada | air_squadron | 0 | 0 | 39 | 39 | 0 | 92 |
@@ -133,7 +133,7 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | air | Germany | air_group | 0 | 0 | 71 | 71 | 0 | 290 |
 | air | Germany | air_squadron | 0 | 0 | 19 | 19 | 1 | 38 |
 | air | Germany | air_division | 0 | 0 | 9 | 9 | 0 | 11 |
-| air | Germany | air_corps | 0 | 0 | 5 | 5 | 1 | 13 |
+| air | Germany | air_corps | 0 | 0 | 7 | 7 | 1 | 15 |
 | air | Germany | air_wing | 12 | 0 | 26 | 38 | 1 | 73 |
 | air | Germany | air_force | 0 | 0 | 3 | 3 | 0 | 6 |
 | air | Greece | air_force | 0 | 0 | 1 | 1 | 0 | 2 |
@@ -147,29 +147,35 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | air | Norway | air_squadron | 0 | 0 | 4 | 4 | 0 | 14 |
 | air | Poland | air_wing | 0 | 0 | 2 | 2 | 0 | 3 |
 | air | Poland | air_squadron | 0 | 0 | 12 | 12 | 0 | 29 |
-| air | UK | air_group | 0 | 0 | 36 | 36 | 32 | 74 |
-| air | UK | air_force | 0 | 0 | 5 | 5 | 2 | 5 |
-| air | UK | air_flight | 0 | 0 | 267 | 267 | 0 | 301 |
-| air | UK | air_squadron | 0 | 0 | 215 | 215 | 7 | 450 |
-| air | UK | air_wing | 0 | 0 | 21 | 21 | 21 | 29 |
+| air | South Africa | air_squadron | 0 | 0 | 8 | 8 | 0 | 8 |
+| air | Southern Rhodesia | air_squadron | 0 | 0 | 1 | 1 | 0 | 1 |
+| air | UK | air_division | 0 | 0 | 2 | 2 | 0 | 2 |
+| air | UK | air_group | 0 | 0 | 38 | 38 | 32 | 78 |
+| air | UK | air_force | 0 | 0 | 6 | 6 | 2 | 6 |
+| air | UK | air_flight | 0 | 0 | 268 | 268 | 0 | 302 |
+| air | UK | air_squadron | 0 | 0 | 252 | 252 | 7 | 520 |
+| air | UK | air_wing | 0 | 0 | 24 | 24 | 21 | 34 |
 | air | US | other | 0 | 0 | 1 | 1 | 1 | 1 |
 | air | US | air_division | 2 | 0 | 11 | 13 | 10 | 20 |
 | air | US | air_force | 0 | 0 | 3 | 3 | 3 | 3 |
 | air | US | air_group | 0 | 0 | 111 | 111 | 103 | 203 |
 | air | US | air_squadron | 0 | 0 | 423 | 423 | 390 | 658 |
 | air | US | air_wing | 0 | 0 | 32 | 32 | 30 | 59 |
-| naval | Australia | naval_unit | 0 | 0 | 3 | 3 | 0 | 3 |
+| naval | Australia | naval_unit | 0 | 0 | 10 | 10 | 0 | 14 |
 | naval | Canada | naval_unit | 0 | 0 | 17 | 17 | 17 | 18 |
 | naval | Canada | naval_division | 1 | 0 | 5 | 6 | 0 | 6 |
-| naval | France | naval_unit | 0 | 0 | 9 | 9 | 9 | 10 |
+| naval | France | naval_unit | 0 | 0 | 12 | 12 | 9 | 13 |
+| naval | France | fleet | 0 | 0 | 1 | 1 | 0 | 1 |
 | naval | Germany | other | 0 | 0 | 1 | 1 | 0 | 1 |
 | naval | Germany | naval_division | 0 | 0 | 51 | 51 | 0 | 54 |
-| naval | Germany | naval_unit | 0 | 0 | 65 | 65 | 63 | 146 |
+| naval | Germany | naval_unit | 0 | 0 | 66 | 66 | 63 | 147 |
 | naval | Germany | task_group | 0 | 0 | 7 | 7 | 3 | 7 |
 | naval | Germany | naval_squadron | 0 | 0 | 12 | 12 | 0 | 12 |
 | naval | Germany | fleet | 0 | 0 | 1 | 1 | 0 | 1 |
 | naval | Greece | naval_unit | 0 | 0 | 9 | 9 | 2 | 9 |
 | naval | Greece | fleet | 0 | 0 | 1 | 1 | 0 | 2 |
+| naval | Italy | naval_unit | 0 | 0 | 40 | 40 | 0 | 41 |
+| naval | Italy | fleet | 0 | 0 | 1 | 1 | 0 | 2 |
 | naval | Japan | naval_unit | 2 | 0 | 64 | 66 | 0 | 106 |
 | naval | Japan | naval_division | 0 | 0 | 10 | 10 | 0 | 18 |
 | naval | Japan | naval_squadron | 0 | 0 | 4 | 4 | 0 | 7 |
@@ -178,16 +184,20 @@ A **placeholder** is a unit that exists in the table (identity, echelon, sometim
 | naval | Norway | naval_unit | 0 | 0 | 3 | 3 | 3 | 5 |
 | naval | Poland | other | 0 | 0 | 1 | 1 | 0 | 1 |
 | naval | Poland | naval_unit | 0 | 0 | 14 | 14 | 5 | 18 |
-| naval | UK | task_group | 8 | 0 | 14 | 22 | 0 | 14 |
-| naval | UK | naval_unit | 0 | 0 | 205 | 205 | 179 | 248 |
-| naval | UK | naval_division | 27 | 0 | 240 | 267 | 0 | 241 |
-| naval | UK | naval_squadron | 0 | 0 | 32 | 32 | 0 | 32 |
+| naval | UK | task_group | 8 | 0 | 17 | 25 | 0 | 17 |
+| naval | UK | naval_unit | 0 | 0 | 284 | 284 | 179 | 376 |
+| naval | UK | naval_division | 27 | 0 | 242 | 269 | 0 | 243 |
+| naval | UK | naval_squadron | 0 | 0 | 36 | 36 | 0 | 36 |
+| naval | UK | task_force | 0 | 0 | 1 | 1 | 0 | 10 |
+| naval | UK | fleet | 0 | 0 | 1 | 1 | 0 | 11 |
 | naval | US | naval_unit | 5 | 0 | 123 | 128 | 59 | 194 |
 | naval | US | naval_squadron | 4 | 0 | 1 | 5 | 0 | 1 |
 | naval | US | naval_division | 0 | 0 | 21 | 21 | 0 | 21 |
 | naval | US | task_force | 0 | 0 | 6 | 6 | 0 | 10 |
 | naval | US | task_group | 14 | 0 | 14 | 28 | 0 | 15 |
-| **All** | | | **121** | **2** | **4611** | **4734** | **1239** | **21868** |
+| naval | Vichy France | naval_unit | 0 | 0 | 8 | 8 | 0 | 10 |
+| naval | Vichy France | task_group | 0 | 0 | 1 | 1 | 0 | 1 |
+| **All** | | | **121** | **2** | **4821** | **4944** | **1239** | **22191** |
 
 ## Operations
 
@@ -195,63 +205,73 @@ Generated from `data/operations.csv` and every claim's `operation_id` (all domai
 
 | op_type | Operation rows | Rows used by a claim | Claims whose operation_id is of this type |
 |---|---:|---:|---:|
-| umbrella | 15 | 10 | 2094 |
+| umbrella | 15 | 11 | 2417 |
 | campaign | 13 | 13 | 15647 |
 | operation | 34 | 34 | 2941 |
 | battle | 27 | 27 | 779 |
 | phase | 8 | 7 | 407 |
-| **All** | **97** | **91** | **21868** |
+| **All** | **97** | **92** | **22191** |
 
 Derived extent quality (preferred coordinates, headquarters rows and points 200 km from the median excluded): focal 60, compact 5, broad 24, none 8. A map pin (`primary_place_id`) is a sourced place, not this centroid.
 
 ## Places
 
-Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (aliases, claim and unit counts, first and last claim date) is in `build/places.csv`; `build/places.geojson` has one point per place. 7175 places and 2567 alias names for 21868 claims (all domains; claims_ground / claims_air / claims_naval are on each place row).
+Generated from `data/places.csv` and the claims' `place_id`. Per-place detail (aliases, claim and unit counts, first and last claim date) is in `build/places.csv`; `build/places.geojson` has one point per place. 7230 places and 2567 alias names for 22191 claims (all domains; claims_ground / claims_air / claims_naval are on each place row).
 
 | kind | Places | Claims |
 |---|---:|---:|
-| point | 6946 | 20550 |
+| point | 6984 | 20795 |
 | area | 144 | 1129 |
 | line | 29 | 70 |
-| sea_position | 56 | 119 |
+| sea_position | 73 | 197 |
 
 | country | Places | Claims |
 |---|---:|---:|
-| France (FR) | 2219 | 6666 |
+| France (FR) | 2220 | 6668 |
 | Germany (DE) | 2071 | 5911 |
 | Netherlands (NL) | 684 | 2500 |
-| United Kingdom (GB) | 436 | 1652 |
+| United Kingdom (GB) | 437 | 1673 |
 | Belgium (BE) | 541 | 1634 |
 | Poland (PL) | 401 | 838 |
 | Solomon Islands (SB) | 53 | 577 |
 | Luxembourg (LU) | 161 | 488 |
 | Ukraine (UA) | 152 | 299 |
-| Greece (GR) | 74 | 248 |
-| Albania (AL) | 27 | 242 |
+| Greece (GR) | 83 | 272 |
+| Albania (AL) | 28 | 250 |
 | Belarus (BY) | 85 | 178 |
-| Libya (LY) | 34 | 98 |
-| Eritrea (ER) | 14 | 64 |
-| Somalia (SO) | 24 | 62 |
-| Egypt (EG) | 21 | 56 |
+| Libya (LY) | 37 | 136 |
+| Egypt (EG) | 28 | 102 |
+| Eritrea (ER) | 16 | 80 |
+| Somalia (SO) | 24 | 77 |
+| Italy (IT) | 22 | 66 |
 | Papua New Guinea (PG) | 4 | 50 |
 | Austria (AT) | 31 | 49 |
-| Ethiopia (ET) | 33 | 46 |
+| Ethiopia (ET) | 33 | 47 |
+| Malta (MT) | 5 | 44 |
 | Lithuania (LT) | 13 | 34 |
 | Czechia (CZ) | 17 | 30 |
 | Micronesia (Federated States of) (FM) | 1 | 29 |
-| Kenya (KE) | 12 | 24 |
-| Sudan (SD) | 10 | 20 |
+| Sudan (SD) | 12 | 28 |
+| Kenya (KE) | 12 | 27 |
 | Russia (RU) | 16 | 19 |
 | Slovakia (SK) | 8 | 12 |
+| Yemen (YE) | 1 | 12 |
 | Switzerland (CH) | 11 | 11 |
-| Italy (IT) | 7 | 8 |
+| Algeria (DZ) | 1 | 9 |
+| Tunisia (TN) | 1 | 8 |
 | Vanuatu (VU) | 3 | 7 |
 | Moldova (MD) | 2 | 4 |
 | Norway (NO) | 2 | 4 |
+| Saudi Arabia (SA) | 1 | 3 |
 | Denmark (DK) | 1 | 2 |
+| Morocco (MA) | 1 | 2 |
+| Portugal (PT) | 1 | 2 |
+| Turkey (TR) | 1 | 2 |
+| Ghana (GH) | 1 | 1 |
 | Hungary (HU) | 1 | 1 |
 | Isle of Man (IM) | 1 | 1 |
 | Latvia (LV) | 1 | 1 |
 | North Macedonia (MK) | 1 | 1 |
 | New Caledonia (NC) | 2 | 1 |
-| Yemen (YE) | 1 | 1 |
+| Senegal (SN) | 1 | 1 |
+| Israel (IL) | 1 | 0 |

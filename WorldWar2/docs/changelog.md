@@ -1,3 +1,81 @@
+## 30 December 2026 — Playfair vol. I naval and air claims, side of the Vichy ships from 25 June 1940 (branch playfair-vol1-naval-air)
+
+- `data/unit_allegiance_overrides.csv`: nine new rows, one for each Vichy unit of this branch (`VIC-AV-COMMANDANT-TESTE`, `VIC-BB-BRETAGNE`, `VIC-BB-JEAN-BART`, `VIC-BB-PROVENCE`, `VIC-BB-RICHELIEU`, `VIC-BC-DUNKERQUE`, `VIC-BC-STRASBOURG`, `VIC-DD-MOGADOR`, `VIC-FORCE-X`): side `neutral`, 1940-06-25 to 1940-07-09, citing R2371. Side old value none, new value neutral for those days. Reason: the Vichy allegiance row starts on 10 July 1940, so the eleven Vichy claims dated 3-8 July 1940 had no side, and the symbol check (scenario 338) failed. The side is carried back to 25 June 1940, the date Scott gave for French ships becoming Vichy. The published Vichy allegiance row is unchanged.
+
+## 30 December 2026 — Playfair vol. I naval and air claims, the four ships left out (branch playfair-vol1-naval-air)
+
+Scott, 30 Dec 2026, 4:58 PM ET: enter Richelieu at Dakar, Jean Bart at Casablanca, Furious at Takoradi and the repair ship Resource, and add those places.
+
+**Places.** `PL7267` Dakar (Senegal), `PL7268` Casablanca (Morocco), `PL7269` Takoradi (Gold Coast), `PL7270` Gabbary, Alexandria (Egypt). Old value none. Coordinates are approximate, from the modern settlement or feature.
+
+**Vocabulary.** `schema/vocabularies.json` country: added `SN` Senegal and `GH` Ghana, the modern countries of Dakar and Takoradi. Old value none. Reason: the schema allows a country code to be added when a new place needs one.
+
+**Units.** New, all scope `out_of_scope`: `FR-BB-RICHELIEU` (France), `VIC-BB-RICHELIEU` (Vichy France), `VIC-BB-JEAN-BART` (Vichy France), `UK-CV-FURIOUS`, `UK-AUX-RESOURCE` (auxiliary, no ship_type).
+
+**Claims.** `C22231`-`C22235`.
+- `C22231` FR-BB-RICHELIEU, 18 June 1940, Casablanca (p. 130), nationality France, because the date is before 25 June 1940.
+- `C22232` VIC-BB-RICHELIEU, 8 July 1940, Dakar, damaged by Hermes aircraft (p. 137), nationality Vichy France.
+- `C22233` VIC-BB-JEAN-BART, Casablanca, left alone (p. 137), nationality Vichy France. Date entered as 1940-07-06, inferred: old value none; reason: the sentence follows the 6 July attack on Dunkerque and comes before the 7-8 July action at Dakar, and gives no date of its own. The 19 June sailing from St Nazaire (p. 130) is not entered: the notes give no destination for it.
+- `C22234` UK-CV-FURIOUS, Takoradi (p. 232). Date entered as 1940-12-01, inferred: old value none; reason: no day is given for the arrival at Takoradi, only that the Hurricanes arrived in Egypt from about 2 December. Location caveat: that Furious itself reached Takoradi is inferred. Confidence 0.3. The later consignments (pp. 253, 324) are plans or give no place for Furious.
+- `C22235` UK-AUX-RESOURCE, Gabbary, Alexandria (p. 75). Date entered as 1939-09-03, inferred: old value none; reason: the page gives no date, and the passage describes the base at the outbreak of war. Location caveat: the page names Resource and Gabbary dock together; that Resource was at Gabbary is inferred. Confidence 0.3.
+
+**Richelieu and the Vichy rule.** Richelieu has one claim before 25 June 1940 and one after. Unit nationality is static and a claim's nationality must equal its unit's, so the ship has two records: `FR-BB-RICHELIEU` for the June claim and `VIC-BB-RICHELIEU` for the July claim. Each unit note names the other record. No lineage row was added, because the lineage kinds describe redesignation, reconstitution or absorption, not a change of allegiance.
+
+**Relations.** `CR5539` FR-BB-RICHELIEU to FR-NAVY; `CR5540` VIC-BB-RICHELIEU to FR-NAVY; `CR5541` VIC-BB-JEAN-BART to FR-NAVY; `CR5542` UK-AUX-RESOURCE to UK-MEDFLEET; each assigned from the claim date, with an evidence link. Furious gets no relation: the notes do not say which command it served under on the ferry trips.
+
+## 30 December 2026 — Playfair vol. I naval and air claims, French ships after the armistice as Vichy (branch playfair-vol1-naval-air)
+
+Scott, 30 Dec 2026, 4:58 PM ET: French ships become Vichy once France falls, from 25 June 1940, when the armistice took effect; claims before that stay France; ships that went to the British or Free French are not called Vichy.
+
+**Model.** Unit nationality is a single static value, and a claim's nationality must equal its unit's, so a nationality cannot change by date within one unit. The dated mechanism in the data, `data/unit_allegiance_overrides.csv`, changes only the side, not the nationality. The choice made: a French ship whose claims are all dated after 25 June 1940, and which the notes do not show joining the British or Free French, is renamed with the `VIC` prefix and given nationality `Vichy France`, with its claims file moved to `data/claims/vichy france/`. Ships with a claim before 25 June 1940, or that joined the Free French, stay `FR` France. All renamed units were new on this branch, so no published id changed.
+
+- Renamed, nationality old value `France`, new value `Vichy France`: `FR-AV-COMMANDANT-TESTE` to `VIC-AV-COMMANDANT-TESTE` (C22185, 5 July 1940); `FR-BB-BRETAGNE` to `VIC-BB-BRETAGNE` (C21950, 3 July); `FR-BB-PROVENCE` to `VIC-BB-PROVENCE` (C21952, 3 July); `FR-BC-DUNKERQUE` to `VIC-BC-DUNKERQUE` (C21951, 3 July; C21956, 6 July); `FR-BC-STRASBOURG` to `VIC-BC-STRASBOURG` (C21954, 3 July; C21955, 4 July); `FR-DD-MOGADOR` to `VIC-DD-MOGADOR` (C21953, 3 July); `FR-FORCE-X` to `VIC-FORCE-X` (C21957, 5 July; Godfroy's squadron was immobilized at Alexandria, and the notes do not show it going over to the British).
+- Relations updated: `CR5336`, `CR5337`, `CR5339`-`CR5343` (subject old value the FR id, new value the VIC id; higher unit stays `FR-NAVY`). Loss `LC2672` (Bretagne): unit old value `FR-BB-BRETAGNE`, new value `VIC-BB-BRETAGNE`.
+- Kept France: `FR-BB-LORRAINE` (C22184, 14 May 1940, before the armistice); `FR-NAVY` (C22186, 14 June 1940, before the armistice; it stays the parent of the Vichy ships in the relations); `FR-SS-NARVAL` (C21946, 26 June 1940: entered Malta to join de Gaulle, so Free French).
+- Each changed unit, claim, relation and loss row carries a Review sentence with old value, new value and reason; the kept units and their claims carry a Review sentence saying why they stay France.
+- Open: the Vichy allegiance row starts on 10 July 1940, so the nine Vichy claims dated 3-6 July 1940 have no side and the validator warns that their symbol shows identity Unknown. The published allegiance start was not changed.
+
+## 30 December 2026 — Playfair vol. I naval and air claims, No. 237 (Rhodesian) Squadron to Southern Rhodesia (branch playfair-vol1-naval-air)
+
+Scott, 30 Dec 2026, 4:58 PM ET: No. 237 (Rhodesian) Squadron gets its own Southern Rhodesia nationality code under rule 32.
+
+- Vocabulary `data/nationalities.csv`: new nationality `SRH` Southern Rhodesia (folder `southern rhodesia`), following the pattern of `NRH`, `IND` and `SAF`. Old value none. New value this row.
+- `data/nation_allegiance.csv`: new Allied row for `SRH`, 1939-09-03 to 1945-09-02, copied from the UK dates, citing R2371 and marked as not separately sourced, as for the other colonial nations. Old value none. New value this row.
+- Unit id `UK-SQN-237` renamed `SRH-SQN-237`. Nationality old value `UK`, new value `Southern Rhodesia`. Claims file moved from `data/claims/uk/UK-SQN-237.csv` to `data/claims/southern rhodesia/SRH-SQN-237.csv`. The unit was new on this branch, so no published id changed.
+- Rows touched: 1 unit row; 1 claim (`C22108`); 1 command relation (`CR5510`, subject old value `UK-SQN-237`, new value `SRH-SQN-237`). Each carries a Review sentence with the old value, the new value and the reason. The earlier unit note "Nationality UK: no Southern Rhodesia code exists; open for Scott." was removed because the point is now decided.
+- No map-symbol rule was needed: the symbol checks passed without one.
+
+## 30 December 2026 — Playfair vol. I naval and air claims, build refresh (branch playfair-vol1-naval-air)
+
+`build/`, `data/references.csv`, `docs/coverage.md` and `docs/review/` regenerated once with `python3 scripts/review_sample.py`, `python3 scripts/build.py` and `python3 scripts/build_references.py` for the commits `14273792`, `bd9b5df8` and `b18b7ff1`. No data changed in this commit. `data/references.csv` R2371: old claim count 386, new value 704, reason: the 318 naval and air claims cite R2371. Nothing pushed.
+
+## 30 December 2026 — Playfair vol. I naval and air claims, semantic test fixes (branch playfair-vol1-naval-air)
+
+No data changed in this commit. Four semantic tests failed after the naval and air claims were added, each for a reason in the test itself or in a count the new claims change.
+
+- `scripts/semantic_tests.py` scenarios 45-48: the batch filters `BATCH45`-`BATCH48` now require a 5-character claim id, the same check as scenarios 35-44 (standing rule 33). Old value: a plain string range, so the five-digit ids C21920-C22230 sorted inside those four-digit ranges and were counted as FMS batch rows. New value: only 5-character ids count. Reason: the Playfair naval and air claims C21913-C22230 are five-digit ids.
+- `scripts/semantic_tests.py` scenario 316: old expected only the 1944 relations of UK-SQN-033, UK-SQN-080 and UK-SQN-274. New value: the same 1944 relations plus each squadron's earlier Playfair vol. I (R2371) relation assigned to UK-RAF-ME, closed on 1944-06-05 (inferred). Reason: those squadrons served in the Middle East in 1940-41 and that earlier service is now recorded. The 1944 relations are still checked exactly.
+- `scripts/semantic_tests.py` scenario 341: `OP-FRONT-BALKANS` expected `claims_direct`. Old value: 493. New value: 520. Reason: the Playfair vol. I naval and air claims added 27 claims on that front.
+
+## 30 December 2026 — Playfair vol. I (R2371) naval and air claims (branch playfair-vol1-naval-air)
+
+Entered from the existing private notes of Playfair, *The Mediterranean and Middle East*, vol. I (R2371). No new source reading. Naval and air units are modelled as on the Greek abridged history branch: new naval and air units have scope `out_of_scope` (standing rule 22), `parent_unit_id` is blank, and the parent is a command relation.
+
+**Counts.** 318 claims C21913-C22230. 205 new units. Reused units already in the data: UK-CL-AJAX, UK-CL-GLASGOW, UK-CA-HAWKINS, UK-CL-ORION, UK-BB-RAMILLIES, UK-BB-WARSPITE, UK-CL-DESPATCH, UK-CL-ARETHUSA, AUS-CL-HOBART, UK-SQN-033, UK-SQN-080, UK-SQN-223, UK-SQN-228, UK-SQN-274, UK-FAA-808, UK-FAA-819, UK-AIR-GRE. 51 new places PL7216-PL7266. 212 command relations CR5327-CR5538. 12 losses LC2671-LC2682. 4 strength rows STR0067-STR0070. 13 people PE0921-PE0933. 12 commander tenures UC1010-UC1021. 1 staff appointment SA0014 (Willis, chief of staff). No new conflict group. No events table rows.
+
+**Annotations.**
+- Dates given only as a month, "early", "mid" or a span are entered as a day inside that span and marked inferred in the claim note, with old value none, new value the entered date, and the reason.
+- Sea positions and representative points are confidence 0.5 or 0.3, and the note says the point is inferred where the source gives no position.
+- Fifteen relations on reused ships and squadrons that already have a later published relation are closed the day before that later relation. Old value: open. New value: the day before the later relation. Reason: an open 1940 relation would overlap the later one. The end is inferred and the evidence link states it.
+- French ships of 1940 are nationality France. The Vichy code VIC has no unit yet. Open for Scott.
+- No. 237 (Rhodesian) Squadron is nationality UK. No Southern Rhodesia code exists. Open for Scott.
+- Gibraltar places use country GB, because GI is not in the country vocabulary.
+- Richelieu at Dakar, Jean Bart at Casablanca, Furious at Takoradi, and the repair ship Resource were not entered: no suitable place, or no dated place. Their unused unit rows were removed.
+
+**Tests.** `scripts/semantic_tests.py` scenario 248: old expected exactly the 15 Greek-history naval and air units marked `out_of_scope`. New value: every unit marked `out_of_scope` has domain naval or air, and those 15 units are still marked. Reason: the Playfair naval and air units are marked the same way.
+
+**Not changed.** No published claim id, unit, date or valid_from was changed. The notes are not in the repo. build/ is refreshed in the next commit. Nothing pushed.
+
 ## 30 December 2026 — Greek abridged history (R2372) claims, build refresh (branch greek-abridged-claims)
 
 `build/`, `data/references.csv`, `docs/coverage.md` and `docs/review/` regenerated once with `python3 scripts/review_sample.py`, `python3 scripts/build.py` and `python3 scripts/build_references.py` for the Greek abridged history commits from chunk 1 (`bd43f621`) through chunk 4 (`ee3b27ea`). No data row changed in this commit.
